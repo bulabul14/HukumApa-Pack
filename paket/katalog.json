@@ -14,7 +14,7 @@
   {
    "id": "pidana",
    "nama": "Hukum Pidana",
-   "deskripsi": "KUHP, KUHAP, Tipikor, KPK, Narkotika, Psikotropika, TPKS, dan Perlindungan Anak.",
+   "deskripsi": "KUHP, KUHAP, Tipikor, KPK, Narkotika, Psikotropika, TPKS, PKDRT, dan Perlindungan Anak.",
    "isi": [
     "kuhp",
     "uu-1-2026",
@@ -28,6 +28,7 @@
     "uu-35-2009",
     "uu-5-1997",
     "uu-12-2022",
+    "uu-23-2004",
     "uu-23-2002",
     "uu-35-2014",
     "uu-17-2016"
@@ -56,6 +57,7 @@
     "uu-9-2004",
     "uu-51-2009",
     "uu-18-2003",
+    "uu-16-2004",
     "uu-11-2021",
     "uu-2-2014"
    ]
@@ -196,10 +198,11 @@
   {
    "id": "keluarga",
    "nama": "Keluarga, Pendidikan, dan Kesehatan",
-   "deskripsi": "Perkawinan, Perlindungan Anak, Kesehatan, Jaminan Kesehatan, Rumah Sakit, Haji dan Umrah, serta Sistem Pendidikan Nasional.",
+   "deskripsi": "Perkawinan, Penghapusan KDRT, Perlindungan Anak, Kesehatan, Jaminan Kesehatan, Rumah Sakit, Haji dan Umrah, serta Sistem Pendidikan Nasional.",
    "isi": [
     "uu-1-1974",
     "uu-16-2019",
+    "uu-23-2004",
     "uu-23-2002",
     "uu-35-2014",
     "uu-17-2016",
@@ -273,9 +276,10 @@
   {
    "id": "usaha",
    "nama": "Usaha dan Investasi",
-   "deskripsi": "Perseroan Terbatas, BUMN, Perbankan, UMKM, Merek, Paten, Hak Cipta, Penanaman Modal, Perdagangan, Perlindungan Konsumen, dan Pengadaan Barang/Jasa.",
+   "deskripsi": "Perseroan Terbatas, Kepailitan dan PKPU, BUMN, Perbankan, UMKM, Merek, Paten, Hak Cipta, Penanaman Modal, Perdagangan, Perlindungan Konsumen, dan Pengadaan Barang/Jasa.",
    "isi": [
     "uu-40-2007",
+    "uu-37-2004",
     "uu-19-2003",
     "uu-1-2025",
     "uu-16-2025",
@@ -328,8 +332,9 @@
   {
    "id": "tanah",
    "nama": "Pertanahan, Tata Ruang, dan Bangunan",
-   "deskripsi": "Reforma Agraria, Penataan Ruang, Pengadaan Tanah, Perumahan, dan Bangunan Gedung.",
+   "deskripsi": "Pokok Agraria, Reforma Agraria, Penataan Ruang, Pengadaan Tanah, Perumahan, dan Bangunan Gedung.",
    "isi": [
+    "uu-5-1960",
     "uu-10-2026",
     "uu-26-2007",
     "pp-34-2026",
@@ -6416,11 +6421,11 @@
    "angka": "39 butir perubahan",
    "bpk_id": 195550,
    "pdf": "https://peraturan.bpk.go.id/Details/195550",
-   "versi": 2,
-   "berkas": "uu-11-2021-v2.json.gz",
-   "ukuran": 14570,
-   "ukuran_asli": 83084,
-   "sha256": "b8b03f79932d059a2ac085b6f7e5f170ffbbf15123b6eea1304110c5cd3a2cbe",
+   "versi": 3,
+   "berkas": "uu-11-2021-v3.json.gz",
+   "ukuran": 14579,
+   "ukuran_asli": 83413,
+   "sha256": "392b7171f45597049bc4864f08b13324deb4dad0387479afef8b297583cd2aef",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-23"
@@ -6608,6 +6613,98 @@
    "ukuran": 25124,
    "ukuran_asli": 146784,
    "sha256": "326170d2530098cf1a174c10f4a9cae9d0541278b8bd4b1bc01a99d6a1e9e450",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "uu-5-1960",
+   "jenis": "Undang-Undang",
+   "nomor": "5",
+   "tahun": 1960,
+   "singkatan": "UU Pokok Agraria (UUPA)",
+   "judul": "Peraturan Dasar Pokok-Pokok Agraria",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 67,
+   "angka": "4 bab dan ketentuan konversi",
+   "bpk_id": 51310,
+   "pdf": "https://peraturan.bpk.go.id/Details/51310",
+   "versi": 1,
+   "berkas": "uu-5-1960-v1.json.gz",
+   "ukuran": 22142,
+   "ukuran_asli": 96773,
+   "sha256": "ebf9fe0c3593dc245f710cefbd0d669befb35d74c9330bd502f21937fd0ed27b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "uu-23-2004",
+   "jenis": "Undang-Undang",
+   "nomor": "23",
+   "tahun": 2004,
+   "singkatan": "UU PKDRT",
+   "judul": "Penghapusan Kekerasan Dalam Rumah Tangga",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 56,
+   "angka": "10 bab",
+   "bpk_id": 40597,
+   "pdf": "https://peraturan.bpk.go.id/Details/40597",
+   "versi": 1,
+   "berkas": "uu-23-2004-v1.json.gz",
+   "ukuran": 9207,
+   "ukuran_asli": 42644,
+   "sha256": "cda6718dec88f7c124e76632aab3312e2113bb33700845531b17a839b3977209",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "uu-37-2004",
+   "jenis": "Undang-Undang",
+   "nomor": "37",
+   "tahun": 2004,
+   "singkatan": "UU Kepailitan dan PKPU",
+   "judul": "Kepailitan dan Penundaan Kewajiban Pembayaran Utang",
+   "status": "Berlaku, sebagian pasal dicabut",
+   "perubahan": "Sebagian dicabut UU 4/2023",
+   "pasal": 308,
+   "angka": "7 bab",
+   "bpk_id": 40784,
+   "pdf": "https://peraturan.bpk.go.id/Details/40784",
+   "versi": 1,
+   "berkas": "uu-37-2004-v1.json.gz",
+   "ukuran": 48967,
+   "ukuran_asli": 264911,
+   "sha256": "0323d7681fb99ea7c27f751e17d9baecb40eae027c7ec6705214806a217d3278",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "uu-16-2004",
+   "jenis": "Undang-Undang",
+   "nomor": "16",
+   "tahun": 2004,
+   "singkatan": "UU Kejaksaan",
+   "judul": "Kejaksaan Republik Indonesia",
+   "status": "Berlaku",
+   "perubahan": "Dikonsolidasi dengan UU 11/2021",
+   "pasal": 58,
+   "angka": "+16 pasal sisipan",
+   "bpk_id": 40511,
+   "pdf": "https://peraturan.bpk.go.id/Details/40511",
+   "versi": 1,
+   "berkas": "uu-16-2004-v1.json.gz",
+   "ukuran": 19764,
+   "ukuran_asli": 143735,
+   "sha256": "f1a4e3acb86c7aa1442fc1bd3ab94214943a231fed0738d96a61c0a19ba5bbc9",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-23"
