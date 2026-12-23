@@ -35,17 +35,17 @@ PAKET = [
  ("ciptakerja", "UU Cipta Kerja dan PP Turunannya", "UU Cipta Kerja beserta Peraturan Pemerintah pelaksananya, perubahannya, dan penggantinya.",
   "uu-6-2023 pp-5-2021 pp-6-2021 pp-7-2021 pp-8-2021 pp-9-2021 pp-10-2021 pp-11-2021 pp-12-2021 pp-13-2021 pp-14-2021 pp-15-2021 pp-16-2021 pp-17-2021 pp-18-2021 pp-19-2021 pp-20-2021 pp-21-2021 pp-22-2021 pp-23-2021 pp-24-2021 pp-25-2021 pp-26-2021 pp-27-2021 pp-28-2021 pp-29-2021 pp-30-2021 pp-31-2021 pp-32-2021 pp-33-2021 pp-34-2021 pp-35-2021 pp-36-2021 pp-37-2021 pp-38-2021 pp-39-2021 pp-40-2021 pp-41-2021 pp-42-2021 pp-43-2021 pp-44-2021 pp-45-2021 pp-46-2021 pp-47-2021 pp-48-2021 pp-49-2021 pp-64-2021 pp-44-2022 pp-50-2022 pp-55-2022 pp-11-2023 pp-35-2023 pp-39-2023 pp-40-2023 pp-46-2023 pp-51-2023 pp-52-2023 pp-23-2024 pp-28-2024 pp-30-2024 pp-42-2024 pp-6-2025 pp-25-2025 pp-28-2025 pp-45-2025 pp-48-2025 pp-49-2025 pp-3-2026 pp-8-2026 pp-20-2026 pp-23-2026 pp-34-2026 pp-40-2026"),
  ("ketenagakerjaan", "Ketenagakerjaan dan Jaminan Sosial", "Pelindungan Ketenagakerjaan, pekerja migran, BPJS, dan SJSN.",
-  "uu-27-2026 uu-13-2003 uu-18-2017 uu-24-2011 uu-40-2004 uu-6-2023 pp-34-2021 pp-35-2021 pp-36-2021 pp-51-2023 pp-49-2025 pp-37-2021 pp-6-2025"),
+  "uu-27-2026 uu-13-2003 uu-18-2017 uu-24-2011 uu-40-2004 uu-6-2023 pp-34-2021 pp-35-2021 pp-36-2021 pp-51-2023 pp-49-2025 pp-37-2021 pp-6-2025 perpres-117-2026"),
  ("pajak", "Perpajakan", "UU KUP, PPh, dan PPN beserta semua undang-undang pengubahnya.",
   "uu-6-1983 uu-7-1983 uu-8-1983 uu-7-1991 uu-10-1994 uu-17-2000 uu-36-2008 uu-9-1994 uu-16-2000 uu-28-2007 uu-16-2009 uu-11-1994 uu-18-2000 uu-42-2009 uu-7-2021 uu-11-2020 uu-6-2023 pp-9-2021 pp-49-2021 pp-44-2022 pp-50-2022 pp-55-2022 pp-20-2026 pp-10-2021 pp-35-2023"),
- ("keluarga", "Keluarga, Pendidikan, dan Kesehatan", "Perkawinan, Perlindungan Anak, Kesehatan, Rumah Sakit, Haji dan Umrah, serta Sistem Pendidikan Nasional.",
-  "uu-1-1974 uu-16-2019 uu-23-2002 uu-35-2014 uu-17-2016 uu-17-2023 uu-36-2009 uu-44-2009 uu-8-2019 uu-14-2025 pp-28-2024 pp-47-2021 pp-38-2021 uu-20-2003"),
+ ("keluarga", "Keluarga, Pendidikan, dan Kesehatan", "Perkawinan, Perlindungan Anak, Kesehatan, Jaminan Kesehatan, Rumah Sakit, Haji dan Umrah, serta Sistem Pendidikan Nasional.",
+  "uu-1-1974 uu-16-2019 uu-23-2002 uu-35-2014 uu-17-2016 uu-17-2023 uu-36-2009 uu-44-2009 uu-8-2019 uu-14-2025 pp-28-2024 pp-47-2021 pp-38-2021 uu-20-2003 perpres-13-2026 perpres-116-2026 perpres-117-2026"),
  ("digital", "Digital, Data, dan Media", "ITE, Pelindungan Data Pribadi, Telekomunikasi, Penyiaran, Pers, Perfilman, Pos, Hak Cipta, dan Keterbukaan Informasi Publik.",
   "uu-11-2008 uu-19-2016 uu-1-2024 uu-27-2022 uu-36-1999 uu-32-2002 uu-33-2009 uu-38-2009 pp-46-2021 uu-40-1999 uu-14-2008 uu-28-2014"),
- ("pemerintahan", "Pemerintahan dan Pemilu", "Pembentukan Peraturan, Pemilu, Pemerintahan Daerah, Desa, Administrasi Pemerintahan, ASN, Pelayanan Publik, Keterbukaan Informasi Publik, Polri, dan Keimigrasian.",
-  "uu-7-2017 uu-7-2023 uu-23-2014 uu-2-2015 uu-9-2015 uu-6-2014 uu-3-2024 uu-30-2014 uu-2-2002 uu-5-2026 uu-6-2011 uu-63-2024 uu-16-2012 pp-6-2021 pp-11-2021 pp-48-2021 pp-40-2023 uu-20-2023 uu-25-2009 uu-14-2008 uu-12-2011 uu-15-2019 uu-13-2022"),
- ("usaha", "Usaha dan Investasi", "Perseroan Terbatas, BUMN, Perbankan, UMKM, Merek, Paten, Hak Cipta, Penanaman Modal, Perdagangan, dan Perlindungan Konsumen.",
-  "uu-40-2007 uu-19-2003 uu-1-2025 uu-16-2025 uu-7-1992 uu-10-1998 uu-21-2008 uu-4-2023 uu-25-1992 uu-20-2008 uu-25-2007 uu-7-2014 uu-3-2014 uu-5-1999 uu-20-2016 uu-13-2016 uu-33-2014 uu-39-2009 uu-36-2000 uu-44-2007 uu-37-2000 uu-10-2009 uu-18-2025 uu-11-2019 uu-2-1981 uu-6-2023 pp-28-2025 pp-5-2021 pp-7-2021 pp-8-2021 pp-28-2021 pp-46-2023 pp-29-2021 pp-3-2026 pp-39-2021 pp-42-2024 pp-40-2026 pp-40-2021 pp-41-2021 pp-25-2025 pp-23-2026 pp-42-2021 pp-44-2021 uu-8-1999 uu-28-2014"),
+ ("pemerintahan", "Pemerintahan dan Pemilu", "Pembentukan Peraturan, Pemilu, Pemerintahan Daerah, Desa, Administrasi Pemerintahan, ASN, Pelayanan Publik, Keterbukaan Informasi Publik, Pengadaan Barang/Jasa, Polri, dan Keimigrasian.",
+  "uu-7-2017 uu-7-2023 uu-23-2014 uu-2-2015 uu-9-2015 uu-6-2014 uu-3-2024 uu-30-2014 uu-2-2002 uu-5-2026 uu-6-2011 uu-63-2024 uu-16-2012 pp-6-2021 pp-11-2021 pp-48-2021 pp-40-2023 uu-20-2023 uu-25-2009 uu-14-2008 uu-12-2011 uu-15-2019 uu-13-2022 perpres-16-2018 perpres-12-2021 perpres-46-2025 perpres-108-2025"),
+ ("usaha", "Usaha dan Investasi", "Perseroan Terbatas, BUMN, Perbankan, UMKM, Merek, Paten, Hak Cipta, Penanaman Modal, Perdagangan, Perlindungan Konsumen, dan Pengadaan Barang/Jasa.",
+  "uu-40-2007 uu-19-2003 uu-1-2025 uu-16-2025 uu-7-1992 uu-10-1998 uu-21-2008 uu-4-2023 uu-25-1992 uu-20-2008 uu-25-2007 uu-7-2014 uu-3-2014 uu-5-1999 uu-20-2016 uu-13-2016 uu-33-2014 uu-39-2009 uu-36-2000 uu-44-2007 uu-37-2000 uu-10-2009 uu-18-2025 uu-11-2019 uu-2-1981 uu-6-2023 pp-28-2025 pp-5-2021 pp-7-2021 pp-8-2021 pp-28-2021 pp-46-2023 pp-29-2021 pp-3-2026 pp-39-2021 pp-42-2024 pp-40-2026 pp-40-2021 pp-41-2021 pp-25-2025 pp-23-2026 pp-42-2021 pp-44-2021 uu-8-1999 uu-28-2014 perpres-16-2018 perpres-12-2021 perpres-46-2025"),
  ("tanah", "Pertanahan, Tata Ruang, dan Bangunan", "Reforma Agraria, Penataan Ruang, Pengadaan Tanah, Perumahan, dan Bangunan Gedung.",
   "uu-10-2026 uu-26-2007 pp-34-2026 uu-2-2012 uu-1-2011 uu-20-2011 uu-28-2002 uu-6-2017 uu-2-2017 uu-4-2011 uu-41-2009 pp-21-2021 pp-12-2021 pp-13-2021 pp-14-2021 pp-15-2021 pp-16-2021 pp-18-2021 pp-19-2021 pp-39-2023 pp-20-2021 pp-48-2025 pp-43-2021 pp-45-2021 pp-64-2021"),
  ("sda", "Lingkungan dan Sumber Daya Alam", "Lingkungan Hidup, Kehutanan, Minerba, Migas, Energi, Air, Kelautan, dan Perikanan.",
@@ -58,7 +58,7 @@ PAKET = [
 
 def sumber_uu(teks):
     """'UU 6/2023', 'Perppu 1/2007 (UU 44/2007)', 'UU No. 1 Tahun 2026', 'PP 51/2023' -> [(jenis, nomor, tahun)]"""
-    return re.findall(r"\b(UU|PP) (?:No\. )?(\d+)(?:/| Tahun )(\d{4})", teks or "")
+    return re.findall(r"\b(UU|PP|Perpres) (?:No\. )?(\d+)(?:/| Tahun )(\d{4})", teks or "")
 
 def kumpul_versi(n, out):
     if isinstance(n, dict):
@@ -80,7 +80,7 @@ def main():
     baca = lambda p: json.loads(p.read_text("utf-8"))
     daftar = baca(a.data / "daftar.json")
     dirk = baca(a.data / "direktori.json")
-    bpk = {(dirk["jenis"][r[0]]["singkat"], str(r[2]), r[3]): r[1] for r in dirk["rows"] if dirk["jenis"][r[0]]["singkat"] in ("UU", "PP")}
+    bpk = {(dirk["jenis"][r[0]]["singkat"], str(r[2]), r[3]): r[1] for r in dirk["rows"] if dirk["jenis"][r[0]]["singkat"] in ("UU", "PP", "Perpres")}
     lama = {p["slug"]: p for p in baca(a.sebelum)["peraturan"]} if a.sebelum else {}
     a.keluar.mkdir(parents=True, exist_ok=True)
 
@@ -115,10 +115,12 @@ def main():
         slug = r["slug"]
         d = baca(a.data.parent / r["file"])
         utama = r.get("bpk_id") or d.get("bpk_id") or BPK_KHUSUS.get(slug) or (r["jenis"] == "Undang-Undang" and bpk.get(("UU", str(r["nomor"]), r["tahun"])))
-        if not utama:
+        # Peraturan yang belum ada di JDIH BPK memakai salinan resmi di JDIH Kementerian Sekretariat Negara.
+        naskah = BPK % utama if utama else d.get("pdf_jdih")
+        if not naskah:
             galat.append(f"{slug}: tidak punya tautan PDF resmi"); continue
         nama = lambda j, n, t: f"{j} Nomor {n} Tahun {t}"
-        pdf = [{"judul": SINGKAT.get(r["jenis"], r["jenis"]) + f' Nomor {r["nomor"]} Tahun {r["tahun"]}' if r["nomor"] else r["singkatan"], "url": BPK % utama, "peran": "naskah"}]
+        pdf = [{"judul": SINGKAT.get(r["jenis"], r["jenis"]) + f' Nomor {r["nomor"]} Tahun {r["tahun"]}' if r["nomor"] else r["singkatan"], "url": naskah, "peran": "naskah"}]
         if not r["perubahan"] or not d.get("mengubah"):
             versi = {}; kumpul_versi(d["isi"], versi)
             for j, n, t in sorted(versi, key=lambda x: (int(x[2]), int(x[1]))):
@@ -129,7 +131,7 @@ def main():
         d.update(format=FORMAT, slug=slug, pdf_resmi=pdf)
         peraturan.append({
             **{k: r.get(k) for k in ("slug", "jenis", "nomor", "tahun", "singkatan", "judul", "status", "perubahan", "pasal", "angka")},
-            "bpk_id": utama, "pdf": BPK % utama, **tulis(d, lama.get(slug))})
+            "bpk_id": utama or None, "pdf": naskah, **tulis(d, lama.get(slug))})
         p, dulu = peraturan[-1], lama.get(slug) or {}
         # Tanggal pemeriksaan hanya maju kalau teks atau hasilnya berubah.
         p["bukti"] = bukti.tingkat(d, manusia, (dulu.get("bukti") or {}).get("tanggal", "") if dulu.get("versi") == p["versi"] else date.today().isoformat())
