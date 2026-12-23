@@ -11,7 +11,7 @@ def r(m,p,d=None):
     except urllib.error.HTTPError as e: raise SystemExit(e.read().decode()[:800])
 def mulai():
     global S
-    S=r('POST','/session',{'capabilities':{'alwaysMatch':{'tauri:options':{'application':str(AKAR/'src-tauri/target/debug/hukumapa')}}}})['sessionId']
+    S=r('POST','/session',{'capabilities':{'alwaysMatch':{'tauri:options':{'application':str(Path(os.environ.get('CARGO_TARGET_DIR',AKAR/'src-tauri/target'))/'debug/hukumapa')}}}})['sessionId']
 def js(c,*a): return r('POST',f'/session/{S}/execute/sync',{'script':c,'args':list(a)})
 def shot(n): open(SHOT/f'{n}.png','wb').write(base64.b64decode(r('GET',f'/session/{S}/screenshot')))
 def tutup(): r('DELETE',f'/session/{S}')

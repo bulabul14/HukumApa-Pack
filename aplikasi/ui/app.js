@@ -39,7 +39,7 @@
   let pasalEls = [], curSlug = null;
   const REGS = {};         // slug -> Promise<{data, PASAL}>
   /* ---------- Muat data & rute ---------- */
-  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #setelan; #penelitian dan #diskusi (prototipe);
+  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #setelan; #penelitian dan #diskusi (prototipe); #catatan; #kontribusi;
   // #<slug>[/<id>] = pembaca (mis. #kuhp/pasal-3, #uu-1-2026/pvii-1).
   let DAFTAR = [];     // peraturan yang sudah terpasang
   let PUTUSAN = [];    // putusan yang sudah terpasang
@@ -93,6 +93,7 @@
   }
   async function boot() {
     try { terima(await invoke('muat')); } catch (e) { pesan(e, true); return; }
+    await muatCatatan();
     route();
     periksa(); setInterval(periksa, 6 * 3600 * 1000);
     periksaAplikasi(false); setInterval(() => periksaAplikasi(false), 6 * 3600 * 1000);
@@ -119,7 +120,7 @@
   }
   const link = (slug, anchor) => '#' + slug + (anchor ? '/' + anchor : '');
   const href = anchor => link(curSlug, anchor);
-  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', penelitian: 'riset', diskusi: 'obrol', belum: 'belum', baca: 'reader' };
+  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', penelitian: 'riset', diskusi: 'obrol', catatan: 'catatan', kontribusi: 'kontribusi', belum: 'belum', baca: 'reader' };
   // Daftar yang tampil di halaman awal dan juga di halamannya sendiri; elemennya satu, jadi pencarian dan urutannya ikut terbawa.
   const RAK = { beranda: 'rak', 'putusan-mk': 'mkRak', 'putusan-pengadilan': 'pnRak' };
   function tampil(nama) {
@@ -127,6 +128,8 @@
     else if (RAK[nama]) $(HALAMAN[nama]).append($(RAK[nama]));
     // Urutan menurut riwayat baca berubah sesudah pembaca ditutup.
     if (nama === 'awal' || RAK[nama]) { renderRegs(); renderPutusan(); }
+    if (nama === 'catatan') renderCatatan();
+    tutupSorotBar();
     for (const [k, id] of Object.entries(HALAMAN)) $(id).hidden = k !== nama;
     $('kepala').hidden = nama === 'baca';
     $('hak').hidden = nama !== 'awal';
@@ -275,7 +278,7 @@
     h += '<div class="d-links">';
     const onSite = [...DAFTAR, ...KAT.peraturan].find(r => r.bpk_id === it.id);
     if (onSite) h += '<a href="' + link(onSite.slug) + '">' + (terpasang(onSite.slug) ? 'Baca teks lengkap' : 'Unduh teks lengkap') + '</a>';
-    h += '<a href="https://peraturan.bpk.go.id/Details/' + it.id + '">PDF resmi di JDIH BPK ↗</a></div></div>';
+    h += '<a href="https://peraturan.bpk.go.id/Details/' + it.id + '">PDF resmi di JDIH BPK ↗</a>' + (onSite ? '' : '<button class="tb" type="button" data-minta="' + it.id + '">Minta peraturan ini</button>') + '</div></div>';
     el.insertAdjacentHTML('beforeend', h);
   }
   $('dItems').addEventListener('click', e => {
@@ -543,21 +546,33 @@
   /* /baca-daftar */
   const kutip = t => esc(t).replace(/\[\[/g, '<mark>').replace(/\]\]/g, '</mark>');
   let cariKe = 0;
+  const HIT_ST = { diubah: ['Diubah', 'ubah'], disisipkan: ['Disisipkan', 'sisip'], dihapus: ['Dihapus', 'cabut'], dicabut: ['Dicabut', 'cabut'] };
+  // Status tiap hasil: status peraturannya, status pasalnya, lalu akibat putusan MK.
+  function hitStatus(x) {
+    const s = String(terpasang(x.slug)?.status || ''), c = [];
+    if (/^(Dicabut|Dibatalkan)/.test(s) && !/sebagian/i.test(s)) c.push(['Peraturan tidak berlaku', 'cabut']);
+    else if (/^Sudah masuk/.test(s)) c.push(['Naskah pengubah', '']);
+    if (HIT_ST[x.status]) c.push(HIT_ST[x.status]);
+    if (x.mk) c.push([MK[x.mk], x.mk === 'batal' ? 'cabut' : 'mk']);
+    if (!c.length) c.push(['Berlaku', 'ok']);
+    return '<span class="hit-st">' + c.map(([t, k]) => '<span class="tag' + (k ? ' st-' + k : '') + '">' + esc(t) + '</span>').join('') + '</span>';
+  }
   async function homeSearch(query, batas = 20) {
     const box = $('hResults'), ke = ++cariKe;
     query = query.trim();
     if (!query) { box.hidden = true; box.innerHTML = ''; return; }
     let r;
-    try { r = await invoke('cari', { teks: query, batas }); } catch (e) { pesan(e, true); return; }
+    try { r = await invoke('cari', { teks: query, batas, berlaku: $('hBerlaku').checked }); } catch (e) { pesan(e, true); return; }
     if (ke !== cariKe) return;   // sudah ada ketikan yang lebih baru
     box.hidden = false;
-    box.innerHTML = '<h3>' + (r.jumlah ? r.jumlah.toLocaleString('id-ID') + ' pasal cocok dengan “' + esc(query) + '”' : 'Tidak ada pasal yang cocok dengan “' + esc(query) + '” di peraturan yang sudah diunduh.') + '</h3>'
-      + r.temuan.map(x => '<a class="hit" href="' + esc(link(x.slug, x.anchor)) + '"><b>Pasal ' + esc(x.nomor) + ' · ' + esc(x.singkatan) + '</b><small>' + esc(x.letak) + '</small><p>' + kutip(x.kutipan) + '</p></a>').join('')
+    box.innerHTML = '<h3>' + (r.jumlah ? r.jumlah.toLocaleString('id-ID') + ' pasal cocok dengan “' + esc(query) + '”' : 'Tidak ada pasal yang cocok dengan “' + esc(query) + '” di peraturan yang sudah diunduh.' + ($('hBerlaku').checked ? ' Hilangkan centang “Hanya yang masih berlaku” untuk melihat yang sudah dicabut.' : '')) + '</h3>'
+      + r.temuan.map(x => '<a class="hit" href="' + esc(link(x.slug, x.anchor)) + '"><b>Pasal ' + esc(x.nomor) + ' · ' + esc(x.singkatan) + '</b>' + hitStatus(x) + '<small>' + esc(x.letak) + '</small><p>' + kutip(x.kutipan) + '</p></a>').join('')
       + (r.jumlah > r.temuan.length && batas < 200 ? '<button class="hit more" id="hMore">Tampilkan lebih banyak</button>' : '');
   }
   let hT;
   $('hq').addEventListener('input', () => { clearTimeout(hT); hT = setTimeout(() => homeSearch($('hq').value), 180); });
   $('hForm').addEventListener('submit', e => { e.preventDefault(); homeSearch($('hq').value); });
+  $('hBerlaku').addEventListener('change', () => homeSearch($('hq').value));
   $('hResults').addEventListener('click', e => { if (e.target.id === 'hMore') homeSearch($('hq').value, 200); });
 
   /* ---------- Paket unduhan ---------- */
@@ -647,7 +662,7 @@
     const r = diKatalog(slug);
     $('belumIsi').innerHTML = r
       ? '<h1>' + esc(r.singkatan) + ' belum diunduh</h1><p class="lead">' + esc(r.jenis_dokumen ? r.judul : r.jenis + (r.nomor ? ' Nomor ' + r.nomor + ' Tahun ' + r.tahun : '') + ' tentang ' + r.judul) + '. Setelah diunduh, teksnya bisa dibaca tanpa internet.</p><div class="pk-atas"><button class="ai-go" data-unduh="' + r.slug + '">Unduh (' + uk(r.ukuran) + ')</button><a class="tb" href="' + esc(r.pdf) + '">PDF resmi ↗</a></div>'
-      : '<h1>Peraturan ini tidak ada di katalog</h1><p class="lead">Cari di <a href="#direktori">direktori</a> untuk membuka PDF resminya.</p>';
+      : '<h1>Peraturan ini tidak ada di katalog</h1><p class="lead">Cari di <a href="#direktori">direktori</a> untuk membuka PDF resminya, atau <a href="#kontribusi">minta peraturannya</a>.</p>';
   }
 
   /* ---------- Setelan ---------- */
@@ -822,7 +837,7 @@
     for (const n of nodes) {
       if (n.jenis === 'pasal') {
         const lv = n.versi && n.versi.length ? n.versi[n.versi.length - 1] : null;
-        const sn = pengubah() ? '' : REG.status && REG.status.berlaku === false ? 'cabut' : lv ? (ST_VERSI[lv.status] === 'ok' ? '' : ST_VERSI[lv.status]) : n.riwayat && n.riwayat.length ? 'ubah' : '';
+        const sn = pengubah() ? '' : REG.status && REG.status.berlaku === false ? 'cabut' : akibatMK(n.riwayat || []) === 'batal' ? 'cabut' : lv && ST_VERSI[lv.status] !== 'ok' ? ST_VERSI[lv.status] : ['sebagian', 'syarat'].includes(akibatMK(n.riwayat || [])) ? 'mk' : !lv && (n.riwayat || []).some(x => !x.efek) ? 'ubah' : '';
         h += '<a class="pl' + (sn ? ' chg' + stCls(sn) : '') + '" href="' + href(pid(n)) + '" data-p="' + esc(pid(n)) + '">' + esc(sebut(n)) + (ubahUU(n) ? '<small class="mu">Mengubah ' + esc(ubahUU(n).teks) + '</small>' : '') + '</a>';
         const subs = (n.perubahan || []).filter(c => c.no).map(c => '<a class="pl sub" href="' + href(amdId(n, c)) + '">' + esc(c.no + '. ' + amdTarget(c)) + '</a>').join('');
         if (subs) { const i = h.lastIndexOf('<a class="pl'); h = h.slice(0, i) + '<div class="pgrp"><div class="prow">' + h.slice(i) + '<button class="tg" aria-expanded="false" aria-label="Butir perubahan Pasal ' + esc(n.nomor) + '"><span class="arr"></span></button></div><div class="pk">' + subs + '</div></div>'; }
@@ -833,6 +848,23 @@
       else h += navKids(n.isi || []);
     }
     return h;
+  }
+
+  /* ---------- Tingkat bukti ---------- */
+  const TINGKAT = { manusia: 'Diperiksa manusia', otomatis: 'Diperiksa otomatis', belum: 'Belum ditinjau' };
+  // Hasil pemeriksaan di katalog hanya berlaku untuk versi yang sama dengan yang terpasang.
+  function buktiReg() {
+    const t = terpasang(curSlug), k = diKatalog(curSlug);
+    return (k && (!t || k.versi === t.versi) && k.bukti) || (t && t.bukti) || { tingkat: 'belum' };
+  }
+  function renderBukti() {
+    const b = buktiReg(), tm = b.temuan || [], ada = b.tanggal ? ' pada ' + new Date(b.tanggal + 'T12:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    const ini = b.tingkat === 'manusia' ? 'Teks ini dibandingkan dengan PDF resmi oleh ' + b.oleh + ada + '. Cakupan: ' + b.lingkup + '.'
+      : b.tingkat === 'otomatis' ? 'Program memeriksa teks ini' + ada + ' dan tidak menemukan ayat, huruf, atau angka yang terlompat, butir kosong, atau tanda salah baca yang lazim. Kalimatnya belum dibandingkan satu per satu dengan PDF resmi oleh manusia.'
+      : tm.length ? 'Program menemukan ' + tm.length + ' tempat yang perlu dilihat manusia' + ada + '. Sebagian mungkin memang begitu di naskah aslinya, sebagian mungkin salah baca:' : 'Teks ini belum diperiksa.';
+    return '<details class="bukti ' + esc(b.tingkat) + '"><summary>' + TINGKAT[b.tingkat] + (tm.length ? ' · ' + tm.length + ' tempat perlu dilihat' : '') + '</summary><p>' + esc(ini) + '</p>'
+      + (tm.length ? '<ul>' + tm.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' : '')
+      + '<dl><dt>Diperiksa manusia</dt><dd>seseorang membandingkannya dengan PDF resmi.</dd><dt>Diperiksa otomatis</dt><dd>lolos pemeriksaan program saja.</dd><dt>Belum ditinjau</dt><dd>belum diperiksa, atau program menemukan hal yang belum dilihat manusia.</dd></dl></details>';
   }
 
   /* ---------- Isi ---------- */
@@ -848,7 +880,8 @@
     h += '<span class="chip">' + (REG.jumlah_pasal || PASAL.length) + ' pasal</span>';
     if (st.catatan) h += '<span class="chip">' + esc(st.catatan) + '</span>';
     h += '</div>';
-    if (!pengubah()) h += '<div class="legend" aria-label="Arti warna"><span class="lg st-ok">Berlaku</span><span class="lg st-ubah">Diubah</span><span class="lg st-sisip">Disisipkan</span><span class="lg st-cabut">Dicabut / dihapus</span></div>';
+    if (!pengubah()) h += '<div class="legend" aria-label="Arti warna"><span class="lg st-ok">Berlaku</span><span class="lg st-ubah">Diubah</span><span class="lg st-sisip">Disisipkan</span><span class="lg st-cabut">Dicabut / dihapus / dibatalkan MK</span><span class="lg st-mk">Sebagian dibatalkan atau dimaknai MK</span></div>';
+    h += renderBukti();
     }
     for (const u of st.perubahan || []) h += '<div class="amend"><b>Perubahan: </b>' + (u.slug && kenal(u.slug) ? '<a href="' + esc(link(u.slug)) + '">' + esc(u.peraturan) + '</a>' : esc(u.peraturan)) + (u.tanggal ? ' (' + esc(u.tanggal) + ')' : '') + '. ' + esc(u.catatan || '') + '</div>';
     if (REG.mengubah && REG.mengubah.length) {
@@ -898,6 +931,7 @@
     $('content').innerHTML = h;
     pasalEls = PASAL.map(x => document.getElementById(x.id));
     setupVersions();
+    pasangSemuaTanda();
   }
   $('content').addEventListener('click', e => {
     const b = e.target.closest('.pj-btn');
@@ -908,7 +942,7 @@
       return;
     }
     const cp = e.target.closest('.cp');
-    if (cp) { const f = COPY.get(cp.dataset.cp); if (f) salin(f(), cp); return; }
+    if (cp && cp.dataset.cp) { const f = COPY.get(cp.dataset.cp); if (f) salin(f(), cp); return; }
     const v = e.target.closest('.ver-btn');
     if (v) verGo(v.closest('.ver'), +v.dataset.d);
   });
@@ -1033,22 +1067,38 @@
     btn.textContent = ok ? 'Tersalin' : 'Gagal menyalin'; btn.classList.toggle('ok', ok);
     setTimeout(() => { btn.textContent = 'Salin'; btn.classList.remove('ok'); }, 1800);
   }
+  /* ---------- Putusan MK pada pasal ---------- */
+  // efek: batal | sebagian | syarat. usang = pasal diubah sesudah putusan, jadi bunyi sekarang belum tentu yang diuji.
+  const MK = { batal: 'Dibatalkan MK', sebagian: 'Sebagian dibatalkan MK', syarat: 'Dimaknai MK', usang: 'Pernah diuji MK' };
+  const MK_DASAR = {
+    putusan: 'Amar dibaca dari PDF putusan di situs MK.', ikhtisar: 'Amar dibaca dari ikhtisar putusan di situs MK.', risalah: 'Amar dibaca dari risalah sidang pengucapan putusan di situs MK.',
+    anotasi: 'Amar dibaca dari buku Anotasi undang-undang terbitan MK.', resmi: 'Dicatat dari sumber resmi; berkas putusannya belum ditautkan.', belum: 'Belum dicocokkan dengan naskah putusan.' };
+  const akibatMK = r => { const ada = r.filter(x => x.efek).map(x => x.usang ? 'usang' : x.efek); return Object.keys(MK).find(k => ada.includes(k)) || ''; };
+  const mkCls = k => k === 'batal' ? ' st-cabut' : ' st-mk';
+  function renderRiwayat(x) {
+    let h = '<div class="riwayat' + (x.efek ? mkCls(x.usang ? 'usang' : x.efek) : '') + '"><b>' + esc(x.efek ? MK[x.usang ? 'usang' : x.efek] : x.jenis) + '</b> ' + (x.efek ? 'lewat ' : 'oleh ') + esc(x.oleh) + (x.tanggal ? ' (' + esc(x.tanggal) + ')' : '') + (x.catatan ? '. ' + esc(x.catatan) : '');
+    if (x.usang) h += '<p>Pasal ini diubah sesudah putusan itu. Bunyi sekarang bisa berbeda dari yang diuji MK.</p>';
+    if (x.efek) h += '<small>' + (x.tautan ? '<a href="' + esc(x.tautan) + '">Buka ' + ({ risalah: 'risalah sidang', ikhtisar: 'ikhtisar putusan', anotasi: 'buku Anotasi' }[x.dasar] || 'putusan') + ' di situs MK ↗</a> ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small>';
+    return h + '</div>';
+  }
   function renderPasal(p) {
     const id = pid(p);
     if (p.blok) {
       COPY.set(id, () => REG.sebutan + ', ' + (p.nomor[0] === '[' ? 'paragraf ' : 'bagian ') + p.nomor + '\n\n' + pasalTeks(p));
       const url = REG.pdf_resmi[0].url + '#page=' + p.hal;
-      return '<article class="pasal putusan" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">' + esc(p.nomor) + '</a>' + cpBtn(id) + '<a class="hal" href="' + esc(url) + '" title="Buka halaman ini di PDF resmi (perlu internet)">PDF hlm. ' + p.hal + ' ↗</a></div>' + p.blok.map(renderBlok).join('') + '</article>';
+      return '<article class="pasal putusan" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id) + '<a class="hal" href="' + esc(url) + '" title="Buka halaman ini di PDF resmi (perlu internet)">PDF hlm. ' + p.hal + ' ↗</a></div>' + p.blok.map(renderBlok).join('') + '</article>';
     }
     COPY.set(id, () => 'Pasal ' + p.nomor + (p.id && p.id.startsWith('batang-') ? ' ' + rujukan().replace(/^Lampiran /, '') : ' ' + rujukan()) + '\n\n' + pasalTeks(p));
     const r = p.riwayat || [];
     const V = p.versi && p.versi.length > 1 ? p.versi : null;
     const last = p.versi && p.versi.length ? p.versi[p.versi.length - 1] : null;
-    const stP = pengubah() ? '' : REG.status && REG.status.berlaku === false ? 'cabut' : !last ? (r.length ? 'ubah' : 'ok') : ST_VERSI[last.status] || 'ok';
-    let h = '<article class="pasal' + stCls(stP) + '" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">Pasal ' + esc(p.nomor) + '</a>' + cpBtn(id);
+    const mk = akibatMK(r), stV = last ? ST_VERSI[last.status] || 'ok' : 'ok';
+    const stP = pengubah() ? '' : REG.status && REG.status.berlaku === false || mk === 'batal' ? 'cabut' : stV !== 'ok' ? stV : mk && mk !== 'usang' ? 'mk' : r.some(x => !x.efek) && !last ? 'ubah' : 'ok';
+    let h = '<article class="pasal' + stCls(stP) + '" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">Pasal ' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id);
     if (last && last.status !== 'asli') h += '<span class="tag' + stCls(stP) + '">' + esc(STATUS_VERSI[last.status] || last.status) + '</span>';
-    else if (r.length) h += '<span class="tag' + stCls(stP) + '">' + esc(r[r.length - 1].jenis || 'Diubah') + '</span>';
+    else if (r.some(x => !x.efek)) h += '<span class="tag' + stCls(stP) + '">' + esc(r.filter(x => !x.efek).pop().jenis || 'Diubah') + '</span>';
     else if (stP === 'ok') h += '<span class="tag st-ok">Berlaku</span>';
+    if (mk) h += '<span class="tag' + mkCls(mk) + '">' + MK[mk] + '</span>';
     if (stP === 'cabut' && REG.status && REG.status.berlaku === false) h += '<span class="tag st-cabut">' + (REG.jenis === 'Peraturan Pemerintah' ? 'PP' : REG.jenis === 'Peraturan Presiden' ? 'Perpres' : 'UU') + ' dicabut</span>';
     h += '</div>';
     if (V) {
@@ -1066,7 +1116,7 @@
         h += '</div>';
       });
       h += '</div><div class="ver-dots">' + V.map((v, i) => '<span' + (i === V.length - 1 ? ' class="on"' : '') + '></span>').join('') + '</div></div>';
-      for (const x of r) h += '<div class="riwayat"><b>' + esc(x.jenis) + '</b> oleh ' + esc(x.oleh) + (x.tanggal ? ' (' + esc(x.tanggal) + ')' : '') + (x.catatan ? '. ' + esc(x.catatan) : '') + '</div>';
+      h += r.map(renderRiwayat).join('');
       return h + '</article>';
     }
     if (last && last.catatan) h += '<div class="ver-note">' + esc(last.catatan) + (last.tautan ? ' <a href="#' + esc(last.tautan) + '">Lihat ketentuan pengubahnya →</a>' : '') + '</div>';
@@ -1076,7 +1126,7 @@
     for (const c of p.perubahan || []) h += renderPerubahan(p, c);
     h += renderAyat(p.ayat);
     if (p.ke) h += '<div class="amd-go"><a href="#' + esc(p.ke) + '">' + esc(p.ke_teks || 'Lihat ' + (p.ke.includes('/peralihan-') ? 'Aturan Peralihan ' : p.ke.includes('/tambahan-') ? 'Aturan Tambahan ' : '') + 'Pasal ' + (p.ke.split(/pasal-|peralihan-|tambahan-/)[1] || p.nomor) + ' dalam ' + regName(p.ke.split('/')[0])) + ' (semua versi) →</a></div>';
-    for (const x of r) h += '<div class="riwayat"><b>' + esc(x.jenis) + '</b> oleh ' + esc(x.oleh) + (x.tanggal ? ' (' + esc(x.tanggal) + ')' : '') + (x.catatan ? '. ' + esc(x.catatan) : '') + '</div>';
+    h += r.map(renderRiwayat).join('');
     if (p.penjelasan && p.penjelasan.length) h += renderPenjelasan(p.penjelasan, 'pj-' + id);
     return h + '</article>';
   }
@@ -1258,6 +1308,212 @@
 
   $('kembali').addEventListener('click', () => history.back());
   $('maju2').addEventListener('click', () => history.forward());
+
+  /* ---------- Catatan dan sorotan pengguna ---------- */
+  // Kunci: "<slug>/<id pasal>". Isi: {nama, catatan, sorotan:[{teks, tampil, awalan}], diubah}. Tersimpan di SQLite komputer ini saja.
+  const CATATAN = new Map();
+  const kunciT = (slug, id) => slug + '/' + id;
+  async function muatCatatan() {
+    try { for (const x of await invoke('catatan')) CATATAN.set(kunciT(x.slug, x.anchor), x); } catch (e) { pesan(e, true); }
+  }
+  const namaPasal = id => { const x = PASAL.find(y => y.id === id); return (x ? sebut(x.p) : id) + ', ' + regName(curSlug); };
+  // Simpan perubahan satu pasal; pasal tanpa catatan dan sorotan tidak disimpan.
+  async function simpanTanda(slug, id, ubah) {
+    const lama = CATATAN.get(kunciT(slug, id)), isi = { nama: lama ? lama.isi.nama : namaPasal(id), catatan: '', sorotan: [], ...(lama ? lama.isi : {}), ...ubah, diubah: new Date().toISOString() };
+    const ada = isi.catatan || isi.sorotan.length;
+    try { await invoke('simpan_catatan', { slug, anchor: id, isi: ada ? isi : null }); } catch (e) { pesan(e, true); return false; }
+    if (ada) CATATAN.set(kunciT(slug, id), { slug, anchor: id, isi }); else CATATAN.delete(kunciT(slug, id));
+    return true;
+  }
+  // Teks pasal yang bisa disorot: bunyi dan penjelasannya, tanpa tombol, label, dan keterangan HukumApa.
+  const BUKAN_BUNYI = '.no,button,.riwayat,.ver-bar,.ver-dots,.ver-note,.cttn,.isian,.mengubah,.amd-go';
+  function simpulTeks(art) {
+    const w = document.createTreeWalker(art, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeType === 3 ? NodeFilter.FILTER_ACCEPT : n.matches(BUKAN_BUNYI) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP });
+    const out = []; let at = 0;
+    while (w.nextNode()) { const n = w.currentNode; out.push({ n, at }); at += n.data.length; }
+    return out;
+  }
+  // Potongan teks untuk ditampilkan dan diekspor: butir yang berbeda dipisah spasi ("a. ... b. ...").
+  function kutipTeks(id, dari, sampai) {
+    let out = '', wadah = null;
+    for (const { n, at } of simpulTeks(document.getElementById(id))) {
+      const x = n.data.slice(Math.max(0, dari - at), Math.max(0, sampai - at)), w = n.parentElement.closest('span,p,div');
+      if (x) { out += (wadah && w !== wadah ? ' ' : '') + x; wadah = w; }
+    }
+    return rapi(out);
+  }
+  const PANJANG_AWALAN = 40;
+  // Letak sorotan di teks sekarang. Kalimat yang sama bisa muncul beberapa kali (mis. di tiap versi), jadi teks sebelumnya ikut dicocokkan.
+  function letakSorot(teks, s) {
+    let best = -1, nilai = -1;
+    for (let i = teks.indexOf(s.teks); i >= 0; i = teks.indexOf(s.teks, i + 1)) {
+      const a = teks.slice(Math.max(0, i - PANJANG_AWALAN), i); let n = 0;
+      while (n < a.length && n < s.awalan.length && a[a.length - 1 - n] === s.awalan[s.awalan.length - 1 - n]) n++;
+      if (n > nilai) { nilai = n; best = i; }
+    }
+    return best;
+  }
+  function pasangSorot(art, id) {
+    art.querySelectorAll('mark.sorot').forEach(m => { const p = m.parentNode; m.replaceWith(...m.childNodes); p.normalize(); });
+    const t = CATATAN.get(kunciT(curSlug, id));
+    if (!t) return;
+    t.isi.sorotan.forEach((s, i) => {
+      const xs = simpulTeks(art), dari = letakSorot(xs.map(x => x.n.data).join(''), s), sampai = dari + s.teks.length;
+      if (dari < 0) return;
+      for (const { n, at } of xs) {
+        const a = Math.max(0, dari - at), b = Math.min(n.data.length, sampai - at);
+        if (a >= b) continue;
+        const k = a ? n.splitText(a) : n;
+        if (b - a < k.data.length) k.splitText(b - a);
+        const m = document.createElement('mark'); m.className = 'sorot'; m.dataset.i = i;
+        k.replaceWith(m); m.append(k);
+      }
+    });
+  }
+  function pasangTanda(id) {
+    const art = document.getElementById(id);
+    if (!art) return;
+    const t = CATATAN.get(kunciT(curSlug, id)), teks = t ? t.isi.catatan : '';
+    pasangSorot(art, id);
+    art.querySelectorAll(':scope > .cttn').forEach(x => x.remove());
+    const b = art.querySelector('.no [data-catat]'); if (b) b.textContent = teks ? 'Ubah catatan' : 'Catatan';
+    if (teks) art.querySelector('.no').insertAdjacentHTML('afterend', '<div class="cttn"><b>Catatanmu</b><p>' + esc(teks) + '</p></div>');
+  }
+  const pasangSemuaTanda = () => { for (const t of CATATAN.values()) if (t.slug === curSlug) pasangTanda(t.anchor); };
+  const alatPasal = id => '<button class="cp" data-catat="' + esc(id) + '">Catatan</button><button class="cp" data-lapor="' + esc(id) + '">Laporkan</button>';
+  // Formulir di dalam pasal: catatan atau laporan. Hanya satu yang terbuka per pasal.
+  function bukaIsian(art, html, tutup) {
+    art.querySelectorAll(':scope > .isian').forEach(x => x.remove());
+    art.querySelector('.no').insertAdjacentHTML('afterend', html);
+    const f = art.querySelector(':scope > .isian');
+    f.querySelector('[data-batal]').addEventListener('click', () => { f.remove(); tutup.focus(); });
+    f.addEventListener('keydown', e => { if (e.key === 'Escape') { f.remove(); tutup.focus(); } });
+    return f;
+  }
+  function tulisCatatan(id, btn) {
+    const art = document.getElementById(id), t = CATATAN.get(kunciT(curSlug, id)), slug = curSlug;
+    const f = bukaIsian(art, '<form class="isian"><label>Catatan untuk ' + esc(namaPasal(id)) + '<textarea name="t" rows="4" maxlength="20000"></textarea></label><p class="isian-ket">Hanya tersimpan di komputer ini.</p><div class="ck-b"><button class="ai-go" type="submit">Simpan</button>' + (t && t.isi.catatan ? '<button class="tb" type="button" data-hapus-ct>Hapus catatan</button>' : '') + '<button class="tb" type="button" data-batal>Batal</button></div></form>', btn);
+    const kirim = async v => { if (await simpanTanda(slug, id, { catatan: v })) { f.remove(); pasangTanda(id); pesan(v ? 'Catatan disimpan.' : 'Catatan dihapus.'); btn.focus(); } };
+    f.t.value = t ? t.isi.catatan : ''; f.t.focus();
+    f.addEventListener('submit', e => { e.preventDefault(); kirim(f.t.value.trim()); });
+    const hp = f.querySelector('[data-hapus-ct]'); if (hp) hp.addEventListener('click', () => kirim(''));
+  }
+
+  /* Blok kalimat di dalam satu pasal, lalu tekan Sorot. Menekan sorotan menawarkan menghapusnya. */
+  let pilihan = null;   // {id, dari, sampai} atau {id, hapus}
+  function tampilSorotBar(kotak, teks) {
+    const b = $('sorotBar'); $('sorotBtn').textContent = teks; b.hidden = false;
+    b.style.left = Math.max(8, Math.min(innerWidth - b.offsetWidth - 8, kotak.left + kotak.width / 2 - b.offsetWidth / 2)) + 'px';
+    b.style.top = (kotak.top > b.offsetHeight + 70 ? kotak.top - b.offsetHeight - 8 : Math.min(innerHeight - b.offsetHeight - 8, kotak.bottom + 8)) + 'px';
+  }
+  const tutupSorotBar = () => { $('sorotBar').hidden = true; pilihan = null; };
+  function blokSekarang() {
+    const s = getSelection();
+    if (!s.rangeCount || s.isCollapsed) return null;
+    const r = s.getRangeAt(0), el = n => n.nodeType === 1 ? n : n.parentElement;
+    const art = el(r.startContainer).closest('.pasal');
+    if (!art || !$('content').contains(art) || !(art.contains(r.endContainer) || r.endOffset === 0)) return null;
+    let dari = -1, sampai = -1, teks = '';
+    for (const { n, at } of simpulTeks(art)) {
+      teks += n.data;
+      if (!r.intersectsNode(n)) continue;
+      const a = n === r.startContainer ? r.startOffset : 0, b = n === r.endContainer ? r.endOffset : n.data.length;
+      if (a < b) { if (dari < 0) dari = at + a; sampai = at + b; }
+    }
+    while (dari < sampai && /\s/.test(teks[dari])) dari++;
+    while (sampai > dari && /\s/.test(teks[sampai - 1])) sampai--;
+    return dari >= 0 && sampai - dari > 1 ? { id: art.id, dari, sampai, teks, kotak: r.getBoundingClientRect() } : null;
+  }
+  let sorotT;
+  document.addEventListener('selectionchange', () => {
+    clearTimeout(sorotT);
+    sorotT = setTimeout(() => {
+      const p = $('reader').hidden ? null : blokSekarang();
+      if (p) { pilihan = p; tampilSorotBar(p.kotak, 'Sorot'); } else if (pilihan && pilihan.hapus === undefined) tutupSorotBar();
+    }, 200);
+  });
+  addEventListener('scroll', () => { if (pilihan) tutupSorotBar(); }, { passive: true });
+  $('sorotBar').addEventListener('mousedown', e => e.preventDefault());   // jangan hilangkan bloknya
+  $('sorotBtn').addEventListener('click', async () => {
+    const p = pilihan, slug = curSlug; if (!p) return;
+    const lama = CATATAN.get(kunciT(slug, p.id)); let xs = lama ? lama.isi.sorotan : [];
+    if (p.hapus !== undefined) xs = xs.filter((_, i) => i !== p.hapus);
+    else {
+      // Sorotan yang bertumpuk dilebur menjadi satu.
+      let { dari, sampai } = p;
+      xs = xs.filter(s => { const a = letakSorot(p.teks, s), b = a + s.teks.length; if (a < 0 || b < dari || a > sampai) return true; dari = Math.min(dari, a); sampai = Math.max(sampai, b); return false; });
+      xs = [...xs, { teks: p.teks.slice(dari, sampai), tampil: kutipTeks(p.id, dari, sampai), awalan: p.teks.slice(Math.max(0, dari - PANJANG_AWALAN), dari) }];
+    }
+    if (await simpanTanda(slug, p.id, { sorotan: xs })) { getSelection().removeAllRanges(); tutupSorotBar(); if (slug === curSlug) pasangTanda(p.id); }
+  });
+  $('content').addEventListener('click', e => {
+    const c = e.target.closest('[data-catat]'), l = e.target.closest('[data-lapor]'), m = e.target.closest('mark.sorot');
+    if (c) tulisCatatan(c.dataset.catat, c);
+    else if (l) tulisLaporan(l.dataset.lapor, l);
+    else if (m && getSelection().isCollapsed) { pilihan = { id: m.closest('.pasal').id, hapus: +m.dataset.i }; tampilSorotBar(m.getBoundingClientRect(), 'Hapus sorotan'); }
+  });
+
+  /* Halaman #catatan */
+  const kelompokCatatan = () => { const g = new Map(); for (const t of CATATAN.values()) { if (!g.has(t.slug)) g.set(t.slug, []); g.get(t.slug).push(t); } return [...g]; };
+  const rapi = s => s.replace(/\s+/g, ' ').trim();
+  function renderCatatan() {
+    const g = kelompokCatatan();
+    $('ctAtas').hidden = !g.length;
+    $('ctIsi').innerHTML = g.length ? g.map(([slug, xs]) => '<div class="ct-g"><h3>' + esc(kenal(slug) ? regName(slug) : xs[0].isi.nama.split(', ').slice(1).join(', ')) + '</h3>' + xs.map(t =>
+      '<div class="ct"><a href="' + esc(link(slug, t.anchor)) + '">' + esc(t.isi.nama.split(', ')[0]) + '</a>' + (t.isi.catatan ? '<p class="ct-c">' + esc(t.isi.catatan) + '</p>' : '') + t.isi.sorotan.map(s => '<blockquote>' + esc(s.tampil) + '</blockquote>').join('')
+      + '<button class="tb" type="button" data-hapus-ct="' + esc(kunciT(slug, t.anchor)) + '">Hapus</button></div>').join('') + '</div>').join('') : '<p class="band-sub">Belum ada catatan atau sorotan.</p>';
+  }
+  // Klik pertama meminta kepastian, klik kedua menghapus.
+  function yakin(b, teks) {
+    if (b.classList.contains('yakin')) { b.classList.remove('yakin'); b.textContent = b.dataset.asal; return true; }
+    b.dataset.asal = b.textContent; b.classList.add('yakin'); b.textContent = teks;
+    setTimeout(() => { if (b.isConnected && b.classList.contains('yakin')) { b.classList.remove('yakin'); b.textContent = b.dataset.asal; } }, 4000);
+    return false;
+  }
+  $('ctIsi').addEventListener('click', async e => {
+    const b = e.target.closest('[data-hapus-ct]'); if (!b || !yakin(b, 'Yakin hapus?')) return;
+    const t = CATATAN.get(b.dataset.hapusCt);
+    if (await simpanTanda(t.slug, t.anchor, { catatan: '', sorotan: [] })) { if (t.slug === curSlug) pasangTanda(t.anchor); renderCatatan(); }
+  });
+  $('ctHapus').addEventListener('click', async e => {
+    if (!yakin(e.target, 'Yakin hapus semua catatan?')) return;
+    try { await invoke('hapus_semua_catatan'); } catch (x) { pesan(x, true); return; }
+    const xs = [...CATATAN.values()]; CATATAN.clear();
+    for (const t of xs) if (t.slug === curSlug) pasangTanda(t.anchor);
+    renderCatatan(); pesan('Semua catatan dan sorotan dihapus.');
+  });
+  $('ctEkspor').addEventListener('click', async () => {
+    const teks = 'Catatan dan sorotan HukumApa\nDiekspor ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '\n'
+      + kelompokCatatan().map(([, xs]) => xs.map(t => '\n' + t.isi.nama + '\n' + (t.isi.catatan ? 'Catatan: ' + t.isi.catatan + '\n' : '') + t.isi.sorotan.map(s => 'Sorotan: “' + s.tampil + '”\n').join('')).join('')).join('\n');
+    try { pesan('Disimpan di folder Unduhan: ' + await invoke('ekspor_catatan', { teks })); } catch (e) { pesan(e, true); }
+  });
+
+  /* ---------- Laporan, permintaan, dan kontribusi lewat GitHub ---------- */
+  // Aplikasi hanya membuka halaman GitHub yang sudah terisi. Nama pengguna di sambutan dan catatannya tidak pernah ikut.
+  const baris = xs => xs.filter(x => x[1]).map(([k, v]) => '**' + k + ':** ' + String(v).trim()).join('\n\n') + '\n\n<sub>Ditulis lewat HukumApa ' + $('versiApl').textContent + '</sub>';
+  const keGitHub = (judul, isi) => invoke('buka_laporan', { judul, isi }).then(() => { pesan('GitHub dibuka di peramban. Periksa isinya, lalu kirim di sana.'); return true; }, e => { pesan(e, true); return false; });
+  function tulisLaporan(id, btn) {
+    const art = document.getElementById(id), s = blokSekarang(), dipilih = s && s.id === id ? kutipTeks(id, s.dari, s.sampai).slice(0, 1200) : '';
+    const f = bukaIsian(art, '<form class="isian"><h3>Laporkan ' + esc(namaPasal(id)) + '</h3><label>Yang keliru<select name="jenis"><option>Salah ketik atau salah baca</option><option>Ada bagian yang hilang atau tertukar</option><option>Status atau riwayat perubahan</option><option>Keterangan putusan MK</option><option>Lainnya</option></select></label>'
+      + '<label>Yang tertulis di aplikasi<textarea name="tertulis" rows="2" maxlength="1200"></textarea></label><label>Seharusnya<textarea name="harus" rows="2" maxlength="1200" required></textarea></label><label>Halaman di PDF resmi (kalau tahu)<input name="hal" maxlength="40" autocomplete="off"></label>'
+      + '<p class="isian-ket">Tombol di bawah membuka GitHub di peramban dengan isian ini. Laporan baru terkirim sesudah kamu masuk ke akun GitHub-mu dan menekan kirim di sana. Laporan bisa dibaca semua orang, jadi jangan tulis data pribadi.</p><div class="ck-b"><button class="ai-go" type="submit">Lanjut di GitHub ↗</button><button class="tb" type="button" data-batal>Batal</button></div></form>', btn);
+    f.tertulis.value = dipilih; (dipilih ? f.harus : f.tertulis).focus();
+    f.addEventListener('submit', async e => {
+      e.preventDefault();
+      const r = terpasang(curSlug) || {};
+      if (await keGitHub('Koreksi: ' + namaPasal(id), baris([['Letak', namaPasal(id) + ' (`' + curSlug + '/' + id + '`, teks versi ' + (r.versi || '?') + ')'], ['Yang keliru', f.jenis.value], ['Tertulis', f.tertulis.value], ['Seharusnya', f.harus.value], ['PDF resmi', REG.pdf_resmi[0].url + (f.hal.value.trim() ? ', halaman ' + f.hal.value.trim() : '')]]))) f.remove();
+    });
+  }
+  function mintaPeraturan(nama, tautan) { $('fMinta').nama.value = nama; $('fMinta').tautan.value = tautan; $('mintaAda').hidden = true; location.hash = '#kontribusi'; }
+  $('dItems').addEventListener('click', e => { const b = e.target.closest('[data-minta]'); if (!b) return; const it = DIR.byId.get(+b.dataset.minta); mintaPeraturan(it.j.nama + ' Nomor ' + it.nomor + ' Tahun ' + it.tahun + ' tentang ' + it.tentang, 'https://peraturan.bpk.go.id/Details/' + it.id); });
+  // Peraturan yang diminta mungkin sudah ada; cocokkan jenis, nomor, dan tahunnya.
+  $('fMinta').nama.addEventListener('input', e => {
+    const m = e.target.value.match(/\b(uu|undang-undang|pp|peraturan pemerintah|perpres|peraturan presiden)\b\D*(\d+)(?:\s*\/\s*|\s+tahun\s+)(\d{4})/i), j = m && ({ uu: 'Undang-Undang', pp: 'Peraturan Pemerintah', perpres: 'Peraturan Presiden' }[m[1].toLowerCase()] || m[1]).toLowerCase();
+    const r = m && KAT.peraturan.find(x => String(x.nomor) === m[2] && String(x.tahun) === m[3] && x.jenis.toLowerCase() === j);
+    $('mintaAda').hidden = !r; if (r) $('mintaAda').innerHTML = 'Peraturan ini sudah ada: <a href="' + esc(link(r.slug)) + '">' + esc(r.singkatan) + '</a>.';
+  });
+  $('fMinta').addEventListener('submit', async e => { e.preventDefault(); const f = e.target; if (await keGitHub('Minta peraturan: ' + f.nama.value.trim().slice(0, 180), baris([['Peraturan', f.nama.value], ['Tautan resmi', f.tautan.value], ['Alasan', f.alasan.value]]))) f.reset(); });
+  $('fBantu').addEventListener('submit', async e => { e.preventDefault(); const f = e.target; if (await keGitHub(f.bentuk.value + (f.bagian.value.trim() ? ': ' + f.bagian.value.trim().slice(0, 150) : ''), baris([['Bentuk', f.bentuk.value], ['Bagian', f.bagian.value], ['Keterangan', f.cerita.value]]))) f.reset(); });
 
   boot();
 }

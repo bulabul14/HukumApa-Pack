@@ -456,7 +456,7 @@ impl Penyusun {
             self.tambah(Blok::baru(t, CATATAN, 3.0).tengah().tahan());
         }
         for r in larik(&p["riwayat"]) {
-            self.tambah(Blok::baru(format!("{} oleh {}. {}", str_(r, "jenis"), str_(r, "oleh"), str_(r, "catatan")), CATATAN, 3.0).tengah().tahan());
+            self.tambah(Blok::baru(format!("{} oleh {}. {}", str_(r, "jenis"), str_(r, "oleh"), str_(r, "catatan") + if r["usang"] == true { " Pasal ini diubah sesudah putusan itu." } else { "" }), CATATAN, 3.0).tengah().tahan());
         }
         let bertingkat = versi.len() > 1;
         let ayat = if bertingkat { &akhir.unwrap()["ayat"] } else { &p["ayat"] };
