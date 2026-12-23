@@ -1,0 +1,187 @@
+# Berkontribusi ke HukumApa
+
+Terima kasih sudah mau membantu. Repositori ini menyimpan teks peraturan perundang-undangan Indonesia yang dipakai aplikasi HukumApa. Tujuannya supaya peraturan bisa dibaca dan dicari sebagai teks, lengkap dengan riwayat perubahannya.
+
+Kamu tidak perlu bisa memprogram. Melaporkan satu salah ketik lewat issue sudah sangat membantu.
+
+| Yang ingin kamu lakukan | Caranya |
+| --- | --- |
+| Melaporkan salah ketik atau salah baca | [Buat issue](#melaporkan-kesalahan-teks) |
+| Meminta peraturan yang belum ada | [Buat issue](#mengusulkan-peraturan-baru) |
+| Membetulkan teks sendiri | [Kirim pull request](#membetulkan-teks-sendiri) |
+| Menyiapkan teks peraturan baru | [Kirim pull request](#menambah-peraturan-baru) |
+| Melaporkan masalah aplikasi | [Buat issue](https://github.com/bulabul14/HukumApa-Pack/issues/new), sebutkan versi aplikasi, sistem operasi, dan langkah sampai masalahnya muncul |
+
+## Bukan naskah resmi
+
+Teks di sini diolah dari PDF, sebagian lewat pengenalan huruf otomatis (OCR), lalu digabung dengan perubahannya. Naskah gabungan itu dibuat agar mudah dibaca dan **bukan naskah resmi**. Acuan setiap perbaikan adalah PDF resmi, bukan situs atau buku lain. Penjelasan lengkapnya ada di [SUMBER.md](SUMBER.md).
+
+## Melaporkan kesalahan teks
+
+[Buat issue baru](https://github.com/bulabul14/HukumApa-Pack/issues/new), satu issue untuk satu peraturan. Beberapa kesalahan dalam peraturan yang sama boleh digabung. Salin format ini:
+
+```text
+Judul: Salah teks: UU 27/2022 Pasal 2 ayat (1)
+
+Peraturan      : UU Nomor 27 Tahun 2022
+Letak          : Pasal 2 ayat (1) huruf b
+Tertulis       : ...
+Seharusnya     : ...
+Tautan PDF     : ...
+Halaman PDF    : ...
+```
+
+Tautan PDF resmi bisa dibuka dari tombol **PDF resmi** di aplikasi.
+
+Kadang kejanggalan memang ada di naskah resminya. Kalau PDF resmi berbunyi sama, teksnya tidak diubah.
+
+## Mengusulkan peraturan baru
+
+Periksa dulu [`paket/katalog.json`](paket/katalog.json) dan [daftar issue](https://github.com/bulabul14/HukumApa-Pack/issues) agar tidak dobel. Lalu buat issue berisi:
+
+- jenis, nomor, tahun, dan judul peraturan;
+- tautan halamannya di [JDIH BPK](https://peraturan.bpk.go.id), dan di [JDIH Setneg](https://jdih.setneg.go.id) bila ada;
+- peraturan yang diubah atau dicabutnya, bila ada;
+- alasan singkat mengapa peraturan itu perlu didahulukan.
+
+Kalau kamu mau mengerjakannya sendiri, tulis di issue itu supaya tidak ada dua orang mengerjakan hal yang sama.
+
+## Mengirim pull request
+
+1. Fork repositori ini, lalu clone fork milikmu.
+2. Buat branch baru dari `main`, misalnya `perbaiki-uu-27-2022` atau `tambah-pp-10-2026`.
+3. Kerjakan satu peraturan per pull request.
+4. Kirim pull request ke `main`. Sebutkan tautan PDF resmi, bagian yang diubah, dan nomor issue terkait.
+
+**Yang dikirim adalah teksnya, yaitu `data/<slug>.json`.** Folder `data/` belum ada di repositori ini, jadi buatlah di branch kamu. `<slug>` adalah nama pendek peraturan, misalnya `uu-27-2022` atau `pp-34-2026`.
+
+Jangan mengubah `paket/`, `semua.hukumapa`, dan `unduh/`. Isinya dibuat dengan alat oleh pengelola, termasuk nomor versi dan sidik SHA-256. Setelah usulanmu diperiksa, pengelola yang memasukkannya ke paket dan menerbitkannya.
+
+### Membetulkan teks sendiri
+
+Contoh untuk UU 27/2022, dijalankan dari folder repositori di Terminal atau Git Bash. Perlu Python 3.9 ke atas. Nama berkas versi terbarunya ada di kolom `berkas` di `paket/katalog.json`.
+
+1. Buka isi paket menjadi teks:
+
+   ```sh
+   mkdir -p data
+   gunzip -c paket/uu-27-2022-v1.json.gz | python3 -m json.tool --no-ensure-ascii --indent 1 > data/uu-27-2022.json
+   ```
+
+2. Commit berkas itu **sebelum** diubah, dengan pesan seperti "Teks awal UU 27/2022".
+3. Betulkan teksnya, lalu buat commit kedua. Dengan dua commit, pemeriksa bisa melihat tepat kata mana yang berubah.
+4. Pastikan JSON masih sah. Perintah ini tidak menampilkan galat bila berkasnya benar:
+
+   ```sh
+   python3 -m json.tool data/uu-27-2022.json > /dev/null
+   ```
+
+Jika pasalnya punya `versi`, betulkan juga versi yang bersangkutan. Lihat [riwayat perubahan](#riwayat-perubahan).
+
+### Menambah peraturan baru
+
+1. Unduh PDF resmi dari JDIH Setneg atau JDIH BPK.
+2. Catat nomor halamannya di JDIH BPK. Untuk `https://peraturan.bpk.go.id/Details/361779`, nomornya `361779`. Nomor ini wajib karena setiap peraturan harus menaut ke PDF resminya.
+3. Susun teksnya menjadi `data/<slug>.json` dengan [format di bawah](#format-data). Cara termudah adalah membuka paket peraturan sejenis seperti pada langkah sebelumnya, lalu mengikuti susunannya.
+4. Periksa hasilnya dengan [aturan kualitas](#aturan-kualitas).
+5. Di pull request, tulis keterangan untuk katalog: jenis, nomor, tahun, judul, singkatan, status, jumlah pasal, nomor BPK, dan paket yang cocok. Daftar paket ada di bagian `paket` pada `paket/katalog.json`, misalnya `pidana` atau `tanah`.
+
+PDF-nya sendiri tidak perlu dimasukkan ke repositori, cukup tautannya.
+
+## Format data
+
+Contoh ringkas satu peraturan:
+
+```json
+{
+ "id": "pp-10-2026",
+ "slug": "pp-10-2026",
+ "jenis": "Peraturan Pemerintah",
+ "nomor": "10",
+ "tahun": 2026,
+ "judul": "Judul Peraturan",
+ "singkatan": "PP Judul Pendek",
+ "bpk_id": 123456,
+ "lembaran_negara": "Lembaran Negara Republik Indonesia Tahun 2026 Nomor ...",
+ "sumber": "Diolah dari salinan resmi (PDF JDIH Kementerian Sekretariat Negara).",
+ "status": { "berlaku": true, "catatan": "Berlaku sejak ...", "perubahan": [] },
+ "konsideran": {
+  "pembuka": ["DENGAN RAHMAT TUHAN YANG MAHA ESA", "PRESIDEN REPUBLIK INDONESIA,"],
+  "menimbang": ["bahwa ...;"],
+  "mengingat": ["Pasal 5 ayat (2) ...;"],
+  "persetujuan": [],
+  "memutuskan": "PERATURAN PEMERINTAH TENTANG ..."
+ },
+ "isi": [
+  { "jenis": "bab", "nomor": "I", "judul": "KETENTUAN UMUM", "isi": [
+   { "jenis": "pasal", "nomor": "1",
+     "ayat": [
+      { "nomor": 1, "teks": "Kalimat pembuka ayat:",
+        "huruf": [
+         { "label": "a", "teks": "butir huruf a; dan" },
+         { "label": "b", "teks": "butir huruf b:",
+           "angka": [ { "label": "1", "teks": "butir angka 1." } ] }
+        ] }
+     ],
+     "penjelasan": [ { "label": "Ayat (1)", "isi": [ { "teks": "Cukup jelas." } ] } ],
+     "riwayat": [] }
+  ] }
+ ],
+ "penjelasan_umum": ["Paragraf pertama.", "Paragraf kedua."],
+ "penutup": "Agar setiap orang mengetahuinya, ...",
+ "pengesahan": {
+  "disahkan": { "tempat": "Jakarta", "tanggal": "...", "jabatan": "PRESIDEN REPUBLIK INDONESIA", "nama": "..." },
+  "diundangkan": { "tempat": "Jakarta", "tanggal": "...", "jabatan": "...", "nama": "..." }
+ }
+}
+```
+
+- `isi` bertingkat: `bab`, `bagian`, `paragraf`, lalu `pasal`. Tingkat yang tidak ada di naskah dilewati.
+- `"nomor": null` pada ayat berarti pasal itu tidak dibagi menjadi ayat bernomor.
+- Label ditulis tanpa tanda baca: `"a"`, bukan `"a."`.
+- Kalimat yang muncul setelah daftar huruf ditulis di `penutup` pada ayatnya.
+
+### Riwayat perubahan
+
+Pasal yang pernah berubah punya `versi`, urut dari yang paling lama ke yang paling baru:
+
+```json
+"versi": [
+ { "status": "asli", "sumber": "UU 1/2023", "berlaku": "2 Jan 2026", "ayat": [] },
+ { "status": "diubah", "sumber": "UU 1/2026", "berlaku": "2 Jan 2026", "catatan": "Diubah oleh Pasal ...", "ayat": [] }
+]
+```
+
+- Isi `ayat` di setiap versi dengan bunyi lengkap versi itu. Contoh di atas dikosongkan supaya pendek.
+- `status` berisi `asli`, `diubah`, `disisipkan`, `dihapus`, atau `dicabut`.
+- `ayat` di tingkat pasal harus sama persis dengan `ayat` pada versi terakhir.
+- Bunyi lama tidak dihapus, karena pembaca bisa membukanya sebagai riwayat.
+
+Peraturan yang mengubah peraturan lain punya susunan yang lebih rumit. Buat issue dulu supaya caranya bisa dibahas bersama.
+
+## Aturan kualitas
+
+Periksa ini sebelum mengirim:
+
+- [ ] Teks sudah dibandingkan dengan PDF resmi, termasuk penjelasannya.
+- [ ] Nomor pasal, ayat (1), (2), (3), huruf a, b, c, dan angka 1, 2, 3 urut tanpa celah. Label yang melompat biasanya berarti ada butir yang hilang atau menempel ke butir lain. Celah yang memang ada di naskah, misalnya karena pasal dihapus, disebutkan di pull request.
+- [ ] Salah baca OCR yang umum sudah dicari: `l`, `I`, dan `1` yang tertukar, `O` dan `0`, `fl.` untuk `f.`, serta `(S)` untuk `(5)`.
+- [ ] Angka dan persen cocok dengan bilangan yang ditulis dengan huruf, misalnya "20% (dua puluh persen)".
+- [ ] Rumus dan tabel dicek langsung ke gambar halaman PDF.
+- [ ] Tidak ada butir kosong di `menimbang` dan `mengingat`.
+- [ ] Kop halaman, nomor halaman, dan kata sambung di kaki halaman tidak ikut masuk.
+- [ ] Bunyi peraturan tidak diperbaiki menurut pendapat sendiri. Salah ketik di naskah resmi dibiarkan dan dicatat di pull request.
+
+### Yang tidak boleh dimuat
+
+- **Watermark, nama, logo, atau tautan situs pihak lain** yang menempel di salinan PDF. Pakailah PDF bersih dari JDIH.
+- **Ringkasan, anotasi, terjemahan, atau komentar milik orang lain.** Yang dimuat hanya naskah peraturan.
+- **Data pribadi**, baik milikmu maupun orang lain, di berkas, issue, maupun pull request. Nama pejabat yang memang tercantum di naskah peraturan boleh dimuat.
+
+Nama dan email di commit Git bisa dilihat semua orang. Kalau tidak ingin email aslimu tampil, pakai [alamat noreply dari GitHub](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address).
+
+## Hak cipta
+
+Menurut Pasal 42 huruf b UU Nomor 28 Tahun 2014 tentang Hak Cipta, tidak ada hak cipta atas peraturan perundang-undangan. Karena itu naskahnya boleh dimuat di sini. Hal itu tidak berlaku untuk tulisan pihak lain tentang peraturan, seperti anotasi dan komentar.
+
+Repositori ini belum mencantumkan lisensi untuk bagian selain naskah peraturan. Dengan mengirim kontribusi, kamu menyatakan berhak mengirimkannya dan setuju kontribusi itu dimuat serta disebarkan bersama HukumApa.
