@@ -1,15 +1,15 @@
 {
- "version": "0.4.4",
- "notes": "Sambutan HukumApa di halaman utama, dan kode aplikasinya kini terbuka dengan lisensi GPL-3.0.",
- "pub_date": "2026-12-23T20:13:14Z",
+ "version": "0.4.5",
+ "notes": "Halaman depan baru: jejaring lima ikon dan sambutan berdampingan. Penelitian dan diskusi masih prototipe. Isi bawaan kini 237 peraturan.",
+ "pub_date": "2026-12-23T20:42:57Z",
  "platforms": {
   "darwin-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1dRWE9sRERKTzlrTE1rTkR3dGpSNng4S1JLeWxtY2ZsUEE4Sm5lWExCZ2dhVXJBM1o3NCt1UnpBNGJTR0FqeXVFTk0rcUlTWEFaalgwMjloY25oRGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2Nzk1CWZpbGU6SHVrdW1BcGEtbWFjLWludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuNApvY0Q3MHJvRDF0bzVJakVwdkRWdU1QUE5Yd29RZXJJZFVraXMvNkZqRnkvaCtzVFI3OXRoWEc4VUV6YUZJaEJ0SW91TE5tcU1IZ1NYeEIyZWlmT0FEUT09Cg==",
-   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.4/HukumApa-mac-intel.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1V6NDF1ZmdQTVRlVE83OHpCdG5KNW1lZTNqK09lWFJOeUN3cXQxVjN4Mk5USXppTjJMQUV3ZVFXWHV1aThQdzJiT0lyQTFTUjRJbWE1MDl4bkJUOHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4NTc3CWZpbGU6SHVrdW1BcGEtbWFjLWludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuNQpkYjZQZ1QxeWJPVmFkM3V2cHZ2cXdnV0dOclgzQkJDNnZ1aVovYTVxd3JBcDF3d1J5TURzUEZTRWJGZ1p2dVM3RE9SQ1ZpTTlYeU9Qd21aOEg5eTZEQT09Cg==",
+   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.5/HukumApa-mac-intel.app.tar.gz"
   },
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1djdTFBMGMvUGRkYnYvRWI4Ynk4cEVpeTFJYzkwNm5hNTdpQ2IzMG9mLzFtMzlpL0xDZFNYZGhMYTE5QkZkdyt3VkRERk9BMks2RGJPSVh1eE5wcnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU2Nzk1CWZpbGU6SHVrdW1BcGEtd2luZG93cy1zZXR1cC5leGUJdmVyc2lvbjowLjQuNApNWVE3VzFNK21KQngwWW5tTG5WSnFxdTUwKzZOQUtlZGEvelFSTzJhWDd3a2RqdHFpWG1NTVJ1cGRQN3JlK3J4U3Z5WURBT2R5ZjQ5V3Erc3FRZTRCZz09Cg==",
-   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.4/HukumApa-windows-setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2IwdGMxUW1rdjVKMXBTYndDNC9abWhxZzRGazltOXJUZFMrWWNpdzFySXZBT21ZTmVBZEtWYnU5ZzhYSUQwNkpqbzB0YmlSVGJNRXJER010ZVdWK1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4NTc4CWZpbGU6SHVrdW1BcGEtd2luZG93cy1zZXR1cC5leGUJdmVyc2lvbjowLjQuNQpVamRqa2RZeWlYb2p0S3BqNzFzbnRPUjR6aHFqRWlJK3hHdmQ1dllVelBnRkxhV1JGUFM1ZVFkUTZLcms0MVBZcVJ3NkUxYlB3V2l2bnprcFZnVkNEQT09Cg==",
+   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.5/HukumApa-windows-setup.exe"
   }
  }
 }
