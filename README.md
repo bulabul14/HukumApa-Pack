@@ -9,7 +9,7 @@ Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya 
 | Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (13 MB) |
 | Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (15 MB) |
 
-Versi 0.4.2, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
+Versi 0.4.3, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
