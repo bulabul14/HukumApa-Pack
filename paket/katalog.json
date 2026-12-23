@@ -3161,5 +3161,25 @@
    "ukuran_asli": 46964,
    "sha256": "d9656236779c8f310f49f66fc178bf9f1ae36b00c024d3651e6430ebf85e6708"
   }
+ ],
+ "putusan": [
+  {
+   "slug": "mk-238-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "238/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 238/PUU-XXIII/2025",
+   "judul": "Pengujian Materiil Undang-Undang Nomor 3 Tahun 2025 tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Jabatan sipil yang boleh diduduki prajurit TNI aktif: Pasal 47 ayat (1) dan ayat (2) UU 3/2025.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15468_1797921129.pdf",
+   "versi": 1,
+   "berkas": "mk-238-puu-xxiii-2025-v1.json.gz",
+   "ukuran": 380894,
+   "ukuran_asli": 1652014,
+   "sha256": "0fa1ec2bed817a9bce107b2f200e17438b2d67682a2681b168857c7c9cd86419"
+  }
  ]
 }

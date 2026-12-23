@@ -1,15 +1,15 @@
 {
- "version": "0.3.0",
- "notes": "Aplikasi kini bisa memperbarui dirinya sendiri dengan persetujuanmu.",
- "pub_date": "2026-12-23T16:02:38Z",
+ "version": "0.4.0",
+ "notes": "Yang baru: halaman awal dengan tiga pilihan, dan putusan MK pertama, yaitu Nomor 238/PUU-XXIII/2025 tentang UU TNI.",
+ "pub_date": "2026-12-23T16:46:37Z",
  "platforms": {
   "darwin-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1kzTW1DZ0QwY3RXcVBPTWN2VUFtbFBiTmlTTVVQQnFXZGNaQkxhVi9iRjVDLzAxeXpvb2Z6VVFFbzB0ZWcxMGZxUGN4cW81dkpOdnlPbzA5aXI1NEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQxNzU4CWZpbGU6SHVrdW1BcGEtbWFjLWludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMApudGg0TUsveUZWVzZHWkZ2bXB6L0xiN2R2VllEeXZNek1WbkdTQjRpaHJocnBlTDB2SHNEcW03RkRJdVJLazlmbHhDRk50M25TYXd5cDFnK3MxbHlBUT09Cg==",
-   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.3.0/HukumApa-mac-intel.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1pQNkpFRDlCZnlQSExXUGxwY0VWMytESEtEMlhPLzM4NzQvd2FIWiszUHoxdGlqR3ByQnUyYU50WmRtQ0RCeW9NNmVmcFJSU2R6WG5EdlduZFVPOFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ0Mzk3CWZpbGU6SHVrdW1BcGEtbWFjLWludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMAo5WEMrT2xaRDVmVHNKdHhremN5U3BOOXZ5cDRGTUt4TnJiOGFyZ0xxSzB2RWE4eTlBaFBzS1lkTi81WlR2aDhXUTR6Ym84dXVLM0dXcFdzTGJhSXlDdz09Cg==",
+   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.0/HukumApa-mac-intel.app.tar.gz"
   },
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1NoS3RwUHRMS2xkWmQ3SnZxTHNzYWRaRy9TRTAwSm10dENHN1FOM0ttZmxMQzdGTzdlRHI2UWwrZHRVaXFyOXNlRG5UdGlSTXNqWlV0QWc1MHl4VVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQxNzU4CWZpbGU6SHVrdW1BcGEtd2luZG93cy1zZXR1cC5leGUJdmVyc2lvbjowLjMuMApYNVFsVWFHRFpPTytIU0ZVNmxTN2VPVVFyMkJMRHVKWklRa24rd1Y0UzkrbVlJZVZEdVFPSEF6MUlHVjVFOXRjRXdWbnZFOW1PV2J3YXVxb0t3SklCUT09Cg==",
-   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.3.0/HukumApa-windows-setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2MxbGROMzg5VzFIUUlwZTFxT25SdnZNRjFkTS83S2xMLzcrcWV1L3FrTHZmTGpOaGJkSjRLSGx0WW1Ca0FWRjlOOUZBZGhkcHhFY2JPaElWNmk3UVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ0Mzk3CWZpbGU6SHVrdW1BcGEtd2luZG93cy1zZXR1cC5leGUJdmVyc2lvbjowLjQuMApDMExOL1VsSnlTNC9mSk9yQUZNQlh3SGpEemx3dTNxd05lNDU4eXprQXBXOVZxSUhpQU1IOUtzMjRaUnNYTE0rUDRrMGN2WVMreEppcTdHeUJQYytCZz09Cg==",
+   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.0/HukumApa-windows-setup.exe"
   }
  }
 }
