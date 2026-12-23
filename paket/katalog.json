@@ -157,7 +157,8 @@
     "pp-51-2023",
     "pp-49-2025",
     "pp-37-2021",
-    "pp-6-2025"
+    "pp-6-2025",
+    "perpres-117-2026"
    ]
   },
   {
@@ -195,7 +196,7 @@
   {
    "id": "keluarga",
    "nama": "Keluarga, Pendidikan, dan Kesehatan",
-   "deskripsi": "Perkawinan, Perlindungan Anak, Kesehatan, Rumah Sakit, Haji dan Umrah, serta Sistem Pendidikan Nasional.",
+   "deskripsi": "Perkawinan, Perlindungan Anak, Kesehatan, Jaminan Kesehatan, Rumah Sakit, Haji dan Umrah, serta Sistem Pendidikan Nasional.",
    "isi": [
     "uu-1-1974",
     "uu-16-2019",
@@ -210,7 +211,10 @@
     "pp-28-2024",
     "pp-47-2021",
     "pp-38-2021",
-    "uu-20-2003"
+    "uu-20-2003",
+    "perpres-13-2026",
+    "perpres-116-2026",
+    "perpres-117-2026"
    ]
   },
   {
@@ -235,7 +239,7 @@
   {
    "id": "pemerintahan",
    "nama": "Pemerintahan dan Pemilu",
-   "deskripsi": "Pembentukan Peraturan, Pemilu, Pemerintahan Daerah, Desa, Administrasi Pemerintahan, ASN, Pelayanan Publik, Keterbukaan Informasi Publik, Polri, dan Keimigrasian.",
+   "deskripsi": "Pembentukan Peraturan, Pemilu, Pemerintahan Daerah, Desa, Administrasi Pemerintahan, ASN, Pelayanan Publik, Keterbukaan Informasi Publik, Pengadaan Barang/Jasa, Polri, dan Keimigrasian.",
    "isi": [
     "uu-7-2017",
     "uu-7-2023",
@@ -259,13 +263,17 @@
     "uu-14-2008",
     "uu-12-2011",
     "uu-15-2019",
-    "uu-13-2022"
+    "uu-13-2022",
+    "perpres-16-2018",
+    "perpres-12-2021",
+    "perpres-46-2025",
+    "perpres-108-2025"
    ]
   },
   {
    "id": "usaha",
    "nama": "Usaha dan Investasi",
-   "deskripsi": "Perseroan Terbatas, BUMN, Perbankan, UMKM, Merek, Paten, Hak Cipta, Penanaman Modal, Perdagangan, dan Perlindungan Konsumen.",
+   "deskripsi": "Perseroan Terbatas, BUMN, Perbankan, UMKM, Merek, Paten, Hak Cipta, Penanaman Modal, Perdagangan, Perlindungan Konsumen, dan Pengadaan Barang/Jasa.",
    "isi": [
     "uu-40-2007",
     "uu-19-2003",
@@ -311,7 +319,10 @@
     "pp-42-2021",
     "pp-44-2021",
     "uu-8-1999",
-    "uu-28-2014"
+    "uu-28-2014",
+    "perpres-16-2018",
+    "perpres-12-2021",
+    "perpres-46-2025"
    ]
   },
   {
@@ -6439,6 +6450,167 @@
     "temuan": [
      "Pasal I ayat 1 lalu 3"
     ]
+   }
+  },
+  {
+   "slug": "perpres-16-2018",
+   "jenis": "Peraturan Presiden",
+   "nomor": "16",
+   "tahun": 2018,
+   "singkatan": "Perpres Pengadaan Barang/Jasa",
+   "judul": "Pengadaan Barang/Jasa Pemerintah",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan Perpres 12/2021 dan Perpres 46/2025",
+   "pasal": 109,
+   "angka": "15 bab",
+   "bpk_id": 73586,
+   "pdf": "https://peraturan.bpk.go.id/Details/73586",
+   "versi": 1,
+   "berkas": "perpres-16-2018-v1.json.gz",
+   "ukuran": 44994,
+   "ukuran_asli": 463367,
+   "sha256": "b15f3b7eddd379152adb4a38ec9108e71c4b8639e16628ed2786ad91f270efc7",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "perpres-12-2021",
+   "jenis": "Peraturan Presiden",
+   "nomor": "12",
+   "tahun": 2021,
+   "singkatan": "Perpres 12/2021 (Perubahan Pengadaan Barang/Jasa)",
+   "judul": "Perubahan atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah",
+   "status": "Sudah masuk ke Perpres yang diubah",
+   "perubahan": "Mengubah Perpres 16/2018",
+   "pasal": 2,
+   "angka": "38 butir perubahan",
+   "bpk_id": 161828,
+   "pdf": "https://peraturan.bpk.go.id/Details/161828",
+   "versi": 1,
+   "berkas": "perpres-12-2021-v1.json.gz",
+   "ukuran": 16594,
+   "ukuran_asli": 87012,
+   "sha256": "f66ac47451f36844de3c73b91b50e67eee923b0c24ca7a5b4da2d46e37e26bd3",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "perpres-46-2025",
+   "jenis": "Peraturan Presiden",
+   "nomor": "46",
+   "tahun": 2025,
+   "singkatan": "Perpres 46/2025 (Perubahan Kedua Pengadaan Barang/Jasa)",
+   "judul": "Perubahan Kedua atas Peraturan Presiden Nomor 16 Tahun 2018 tentang Pengadaan Barang/Jasa Pemerintah",
+   "status": "Sudah masuk ke Perpres yang diubah",
+   "perubahan": "Mengubah Perpres 16/2018",
+   "pasal": 2,
+   "angka": "61 butir perubahan",
+   "bpk_id": 318647,
+   "pdf": "https://peraturan.bpk.go.id/Details/318647",
+   "versi": 1,
+   "berkas": "perpres-46-2025-v1.json.gz",
+   "ukuran": 26409,
+   "ukuran_asli": 145639,
+   "sha256": "a11eb01ccb15a9934ccddc6c81bc0f32bf92ba4c4b2d22b612ca206a40a5bd9c",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "perpres-108-2025",
+   "jenis": "Peraturan Presiden",
+   "nomor": "108",
+   "tahun": 2025,
+   "singkatan": "Perpres Pengadaan Barang/Jasa di Papua",
+   "judul": "Pengadaan Barang/Jasa Pemerintah dalam Rangka Percepatan Pembangunan di Papua",
+   "status": "Berlaku",
+   "perubahan": "Mencabut Perpres 17/2019",
+   "pasal": 27,
+   "angka": "8 bab",
+   "bpk_id": 338403,
+   "pdf": "https://peraturan.bpk.go.id/Details/338403",
+   "versi": 1,
+   "berkas": "perpres-108-2025-v1.json.gz",
+   "ukuran": 7189,
+   "ukuran_asli": 37538,
+   "sha256": "043935b7664be5fcc2d65b78b4f55548670d351020c99b0406dcfd7f2c910bce",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "perpres-13-2026",
+   "jenis": "Peraturan Presiden",
+   "nomor": "13",
+   "tahun": 2026,
+   "singkatan": "Perpres Pengelolaan Kesehatan",
+   "judul": "Pengelolaan Kesehatan",
+   "status": "Berlaku",
+   "perubahan": "Mencabut Perpres 72/2012",
+   "pasal": 29,
+   "angka": "5 bab",
+   "bpk_id": 348120,
+   "pdf": "https://peraturan.bpk.go.id/Details/348120",
+   "versi": 1,
+   "berkas": "perpres-13-2026-v1.json.gz",
+   "ukuran": 5327,
+   "ukuran_asli": 24288,
+   "sha256": "60c8ce30a1c9b507bb8e191fd8c6c537748ed942959e855316c4642bd3bab2b8",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "perpres-116-2026",
+   "jenis": "Peraturan Presiden",
+   "nomor": "116",
+   "tahun": 2026,
+   "singkatan": "Perpres Rencana Induk Bidang Kesehatan",
+   "judul": "Rencana Induk Bidang Kesehatan Tahun 2026-2029",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 9,
+   "angka": "9 pasal",
+   "bpk_id": null,
+   "pdf": "https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=1.%20Salinan%20Perpres%20Nomor%20116%20Tahun%202026.pdf&fl=P20673",
+   "versi": 1,
+   "berkas": "perpres-116-2026-v1.json.gz",
+   "ukuran": 2957,
+   "ukuran_asli": 12428,
+   "sha256": "d21aab752d4263a43fc2bb9649f8707c77147db506a9be6d11430cc762d2dac5",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
+   }
+  },
+  {
+   "slug": "perpres-117-2026",
+   "jenis": "Peraturan Presiden",
+   "nomor": "117",
+   "tahun": 2026,
+   "singkatan": "Perpres Jaminan Kesehatan",
+   "judul": "Jaminan Kesehatan",
+   "status": "Berlaku",
+   "perubahan": "Mencabut Perpres 82/2018, Perpres 75/2019, Perpres 64/2020, Perpres 59/2024",
+   "pasal": 137,
+   "angka": "14 bab",
+   "bpk_id": null,
+   "pdf": "https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=Salinan%20Perpres%20Nomor%20117%20Tahun%202026.pdf&fl=P20672",
+   "versi": 1,
+   "berkas": "perpres-117-2026-v1.json.gz",
+   "ukuran": 25124,
+   "ukuran_asli": 146784,
+   "sha256": "326170d2530098cf1a174c10f4a9cae9d0541278b8bd4b1bc01a99d6a1e9e450",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-23"
    }
   }
  ],
