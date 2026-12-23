@@ -6,7 +6,7 @@ B="document.querySelector('[data-hapus-semua]')"
 print('kosong, tombol ada:',js(f"return !!{B}"))
 d=base64.b64encode(open(SEMUA,'rb').read()).decode()
 js("const b=Uint8Array.from(atob(arguments[0]),c=>c.charCodeAt(0));const t=new DataTransfer();t.items.add(new File([b],'semua.hukumapa'));const i=document.getElementById('pkBerkas');i.files=t.files;i.dispatchEvent(new Event('change',{bubbles:true}))",d)
-tunggu("document.getElementById('rbCount').textContent.includes('dari 22')",85);print(js("return document.getElementById('pesan').textContent"),U(),'KB')
+tunggu("document.getElementById('rbCount').textContent.includes('dari 23')",85);print(js("return document.getElementById('pesan').textContent"),U(),'KB')
 js("location.hash='paket'");time.sleep(.3);js(B+".click()");time.sleep(.3);print(js(f"return {B}.textContent"));shot('e1')
 time.sleep(4.2);print('sesudah 4 detik:',js(f"return [{B}.textContent,document.getElementById('pkRingkas').textContent]"))
 js(B+".click()");js(B+".click()");t0=time.time();tunggu("document.getElementById('pkRingkas').textContent.startsWith('0 ')",60)

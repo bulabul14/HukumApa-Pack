@@ -188,7 +188,7 @@
     <div class="d-count" id="dCount"></div>
     <div id="dItems"></div>
     <button class="d-more" id="dMore" hidden>Tampilkan lebih banyak</button>
-    <p class="d-note">Sumber: Database Peraturan JDIH BPK (peraturan.bpk.go.id). Status dihitung dari catatan relasi di sumber itu (dicabut, diubah, ditetapkan). Peraturan yang tidak punya catatan pencabutan ditampilkan sebagai berlaku, padahal bisa saja sudah tidak relevan.</p>
+    <p class="d-note">Sumber: Database Peraturan JDIH BPK (peraturan.bpk.go.id). Status dihitung dari catatan relasi di sumber itu (dicabut, diubah, ditetapkan). Peraturan yang tidak punya catatan pencabutan ditampilkan sebagai berlaku, padahal bisa saja sudah tidak relevan. Jumlah aturan turunan dari peraturan.go.id dan konsideran peraturan yang ada di HukumApa, bisa belum lengkap.</p>
   </section>
 </div>
 
@@ -279,6 +279,8 @@
   </section>
 </div>
 
+<div id="rinci" class="home" hidden><section class="band rc" id="rinciIsi"></section></div>
+
 <div id="belum" class="home" hidden><section class="band" id="belumIsi"></section></div>
 
 <div id="reader" hidden>
@@ -289,6 +291,7 @@
     <a class="brand" id="balik" href="#beranda">← Perpustakaan</a>
     <div class="reg-title" id="regTitle">KUHP</div>
     <div class="reg-sub" id="regSub">Memuat…</div>
+    <a class="reg-rinci" id="regRinci" href="#beranda">Rincian dan aturan turunan</a>
   </div>
   <div class="search">
     <input type="search" id="q" placeholder="Cari pasal atau kata kunci…" autocomplete="off" aria-label="Cari pasal atau kata kunci">
