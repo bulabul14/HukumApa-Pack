@@ -39,7 +39,7 @@
   let pasalEls = [], curSlug = null;
   const REGS = {};         // slug -> Promise<{data, PASAL}>
   /* ---------- Muat data & rute ---------- */
-  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #setelan;
+  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #setelan; #penelitian dan #diskusi (prototipe);
   // #<slug>[/<id>] = pembaca (mis. #kuhp/pasal-3, #uu-1-2026/pvii-1).
   let DAFTAR = [];     // peraturan yang sudah terpasang
   let PUTUSAN = [];    // putusan yang sudah terpasang
@@ -119,7 +119,7 @@
   }
   const link = (slug, anchor) => '#' + slug + (anchor ? '/' + anchor : '');
   const href = anchor => link(curSlug, anchor);
-  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', belum: 'belum', baca: 'reader' };
+  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', penelitian: 'riset', diskusi: 'obrol', belum: 'belum', baca: 'reader' };
   // Daftar yang tampil di halaman awal dan juga di halamannya sendiri; elemennya satu, jadi pencarian dan urutannya ikut terbawa.
   const RAK = { beranda: 'rak', 'putusan-mk': 'mkRak', 'putusan-pengadilan': 'pnRak' };
   function tampil(nama) {
