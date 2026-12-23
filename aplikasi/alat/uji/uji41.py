@@ -1,0 +1,30 @@
+import wd;from wd import *
+mulai();tunggu("document.querySelectorAll('.pk').length")
+r_('x') if 0 else None
+print('kosong',js("return [document.getElementById('rbCount').textContent,document.querySelector('#regs').innerText,document.getElementById('awMk').textContent,document.getElementById('awPn').textContent]"))
+js("document.querySelector('.pk[data-p=digital] [data-unduh]').click()");tunggu("document.getElementById('pkRingkas').textContent[0]!='0'&&document.getElementById('maju').hidden",60)
+js("document.querySelector('#mkRak [data-unduh]').click()");tunggu("document.querySelector('#mkRak [data-hapus]')",60)
+print('urutan',js("return [...document.querySelectorAll('#awal h1,#awal h2')].map(x=>x.innerText)"))
+time.sleep(.4);shot('a1')
+for i,q in enumerate(['UU TNI','putusan tentang UU TNI','238/PUU','tentara','3/2025','UU ITE','pencurian']):
+    js("const i=document.querySelector('#mkRak input');i.value=arguments[0];i.dispatchEvent(new Event('input'))",q);time.sleep(.3)
+    print(q,js("return document.querySelectorAll('#mkRak .mk-k').length"))
+js("document.querySelector('#mkRak .rb-reset').click();const i=document.querySelector('#pnRak input');i.value='jual beli';i.dispatchEvent(new Event('input'))");time.sleep(.3)
+print('pn',js("return [document.querySelector('#pnRak .pt-isi').innerText,document.querySelector('#pnRak .pt-isi a').href]"))
+js("document.getElementById('mkRak').scrollIntoView()");time.sleep(.3);shot('a2')
+js("document.querySelector('#mkRak [data-v=daftar]').click()");time.sleep(.2);shot('a3')
+# riwayat dan urutan
+def pilih(s,v): js("const s=document.querySelector(arguments[0]);s.value=arguments[1];s.dispatchEvent(new Event('change'))",s,v)
+pilih('#rbSort','sering');print('belum ada:',js("return document.getElementById('rbLokal').textContent"))
+s=js("return [...document.querySelectorAll('#regs a.reg')].at(-1).getAttribute('href')");print('buka',s)
+js("location.hash=arguments[0]",s);tunggu("!document.getElementById('reader').hidden&&document.querySelectorAll('.pasal').length>3");js("location.hash='awal'");time.sleep(.5)
+print('sering pertama',js("return [document.querySelector('#regs a.reg').getAttribute('href'),localStorage.getItem('hukumapa-riwayat'),document.getElementById('rbLokal').textContent]"))
+for v in('hangat','unduh','baru'): pilih('#rbSort',v);print(v,js("return document.querySelector('#regs a.reg').getAttribute('href')"))
+pilih('#mkRak select','hangat')
+for h in('beranda','putusan-mk','putusan-pengadilan','awal'):
+    js("location.hash=arguments[0]",h);time.sleep(.3);print(h,js("return [...document.querySelectorAll('.home:not([hidden]) h1,.home:not([hidden]) h2')].map(x=>x.innerText)"))
+    if h=='putusan-pengadilan': shot('a4')
+js("location.hash='putusan-mk'");time.sleep(.3);js("location.hash=document.querySelector('#mkRak [data-hapus]').dataset.hapus");tunggu("document.getElementById('balik').textContent.includes('Putusan MK')",30);print('putusan terbaca')
+js("location.hash='setelan'");time.sleep(.3);js("document.getElementById('stRiwayat').click()");print(js("return localStorage.getItem('hukumapa-riwayat')"));shot('a5')
+js("location.hash='awal';const s=document.querySelector('.theme-sel');s.value='gelap';s.dispatchEvent(new Event('change',{bubbles:true}))");time.sleep(.4);shot('a6')
+tutup()

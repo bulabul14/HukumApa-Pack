@@ -9,7 +9,7 @@ Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya 
 | Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (13 MB) |
 | Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (15 MB) |
 
-Versi 0.4.3, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
+Versi 0.4.4, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
@@ -36,6 +36,12 @@ Teks di sini diolah dari PDF, sebagian lewat pengenalan huruf otomatis, dan diga
 - [`semua.hukumapa`](semua.hukumapa?raw=true): semuanya dalam satu berkas, untuk dipasang tanpa internet lewat **Pasang dari berkas**.
 
 Bila isi peraturan berubah, nomor versinya naik dan berkas barunya ditambahkan di samping yang lama. Berkas lama jangan dihapus atau ditimpa, karena aplikasi yang belum memuat katalog terbaru masih memakainya.
+
+## Kode aplikasi
+
+HukumApa open source. Kode programnya ada di folder [`aplikasi/`](aplikasi/) dan berlisensi [GPL-3.0](aplikasi/LICENSE): siapa pun boleh memakai, mempelajari, dan mengubahnya, dan versi ubahan yang disebarkan wajib tetap terbuka dengan lisensi yang sama. Cara membangunnya ada di [README kode](aplikasi/README.md).
+
+Lisensi itu berlaku untuk isi folder `aplikasi/`. Huruf di dalamnya berlisensi SIL Open Font License.
 
 ## Hak cipta
 

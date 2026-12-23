@@ -1,0 +1,22 @@
+# HukumApa desktop
+
+Aplikasi Tauri 2: `ui/` (tampilan, tanpa framework), `src-tauri/` (Rust, SQLite FTS5), `alat/` (pembuat paket).
+Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, AKL Aby, dan AGAM. Huruf di `ui/font/` dan `src-tauri/font/` berlisensi SIL OFL.
+
+- Buat paket: `python3 alat/buat_paket.py <folder prototipe>/data src-tauri/paket [--sebelum katalog-lama.json] [--satu-berkas semua.hukumapa]`. Paket tidak ikut disimpan di folder ini. Di klon HukumApa-Pack, cukup salin yang sudah terbit sebelum membangun: `mkdir -p src-tauri/paket && cp ../paket/* src-tauri/paket/`. Peraturan baru harus dimasukkan ke daftar `PAKET`.
+- Tes: `cargo test` di `src-tauri`.
+- Bangun di Mac: `cargo tauri build`. 
+- Bangun untuk Mac dari Linux (dipakai untuk prototipe 0.1.0): `ziglang` (pip) sebagai linker, target x86_64-apple-darwin, kerangka macOS diwakili berkas .tbd buatan sendiri di `alat/mac-dari-linux/`, lalu `alat/bungkus_mac.sh` dan `rcodesign sign`. Hanya untuk prototipe; rilis sungguhan lewat Mac atau GitHub Actions.
+- Data situs: `ui/data/direktori.json` disalin dari prototipe web.
+- Bangun untuk Windows dari Linux: apt `mingw-w64 nsis`, target `x86_64-pc-windows-gnu`, lalu `tauri build --target x86_64-pc-windows-gnu --bundles nsis` (npm `@tauri-apps/cli`). Uji: `wine` + `wine32:i386`, dijalankan lewat `env -i` (variabel lingkungan container membuat wine crash). Jendela aplikasinya butuh WebView2, tidak bisa diuji di wine.
+- Paket dan pemasang terbit sebagai berkas biasa di repositori github.com/bulabul14/HukumApa-Pack. Terbitkan: `buat_paket.py <data> paket --sebelum paket/katalog.json --satu-berkas semua.hukumapa` di klon repositori itu, commit, push ke main. Jangan hapus berkas versi lama.
+- Tes unduhan sungguhan: `cargo test -- --ignored`.
+- PDF untuk unduh dan cetak: `src-tauri/src/cetak.rs` (krilla; huruf TTF di `src-tauri/font/`). Lihat hasilnya: `HUKUMAPA_PDF=<folder> cargo test cetak`. Label tiap halaman memakai tetapan `SITUS`.
+- Pembaruan aplikasi (`src-tauri/src/pembaruan.rs`, tauri-plugin-updater): aplikasi membaca `pembaruan/terbaru.json` di repositori HukumApa-Pack dan memasang hanya sesudah pengguna menekan Perbarui. Rilis baru: naikkan versi di `tauri.conf.json` dan `Cargo.toml`, bangun kedua aplikasi, jalankan `alat/terbitkan_aplikasi.py`, ubah nomor versi di README repositori, commit, push. Berkas di `pembaruan/<versi>/` tidak boleh diganti sesudah terbit.
+- Kunci tanda tangan pembaruan hanya dipegang pengelola dan tidak boleh masuk GitHub. Salinan yang kamu bangun sendiri tidak bisa menerbitkan pembaruan untuk pengguna HukumApa.
+- Sambutan di halaman awal (0.4.4): nama pengguna diisi sendiri dan hanya tersimpan di localStorage `hukumapa-nama`.
+- Uji tampilan di Linux: `Xvfb :9 &`, `cargo install tauri-driver`, `cargo build`, lalu `bash alat/uji/jalan.sh alat/uji/uji41.py`.
+- Putusan (0.4.0): daftar `putusan` di katalog, terpisah dari `peraturan` supaya aplikasi lama mengabaikannya. Bentuk isinya sama dengan peraturan: simpul `aturan`/`kelompok` lalu butir berjenis `pasal` yang bernomor "[3.14]" dan memuat `blok` (alinea atau tabel). Halaman awal ada di `#awal`, daftar putusan MK di `#putusan-mk`.
+- Menambah putusan MK: tulis `info.json` (contoh: `<folder prototipe>/alat/mk-238-puu-xxiii-2025/info.json`), lalu `python3 alat/putusan_mk.py <putusan.pdf> info.json <folder prototipe>/data-putusan/<slug>.json`. Hanya untuk PDF berlapis teks. Bandingkan kata-katanya dengan `pdftotext` sebelum terbit. `buat_paket.py` memungut semua berkas di `data-putusan`.
+- Halaman awal (0.4.1): tiga pilihan, lalu galeri peraturan (`#rak`), putusan MK (`#mkRak`), dan putusan pengadilan (`#pnRak`). Elemennya satu; `tampil()` memindahkannya ke halamannya sendiri. "Sedang hangat" dan "paling sering" dihitung dari localStorage `hukumapa-riwayat` di komputer pengguna, tidak ada angka dari pengguna lain.
+- Putusan pengadilan selain MK: `jenis_dokumen` apa pun selain `putusan-mk`, ditambah `kategori` `yurisprudensi` atau `penting`. Belum ada isinya. `alat/uji/uji41.py` menguji halaman awal.

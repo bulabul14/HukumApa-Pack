@@ -1,0 +1,27 @@
+[package]
+name = "hukumapa"
+version = "0.4.4"
+description = "Perpustakaan hukum Indonesia yang bekerja tanpa internet"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+ureq = "3"
+url = "2"
+sha2 = "0.10"
+flate2 = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+krilla = { version = "0.8", default-features = false, features = ["simple-text"] }
+ttf-parser = "0.25.1"
+tauri-plugin-updater = { version = "2", default-features = false, features = ["rustls-tls", "system-proxy"] }
+
+[profile.release]
+strip = true
+lto = "thin"

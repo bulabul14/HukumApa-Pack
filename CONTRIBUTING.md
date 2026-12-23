@@ -184,4 +184,4 @@ Nama dan email di commit Git bisa dilihat semua orang. Kalau tidak ingin email a
 
 Menurut Pasal 42 huruf b UU Nomor 28 Tahun 2014 tentang Hak Cipta, tidak ada hak cipta atas peraturan perundang-undangan. Karena itu naskahnya boleh dimuat di sini. Hal itu tidak berlaku untuk tulisan pihak lain tentang peraturan, seperti anotasi dan komentar.
 
-Repositori ini belum mencantumkan lisensi untuk bagian selain naskah peraturan. Dengan mengirim kontribusi, kamu menyatakan berhak mengirimkannya dan setuju kontribusi itu dimuat serta disebarkan bersama HukumApa.
+Kode di folder `aplikasi/` berlisensi [GPL-3.0](aplikasi/LICENSE), dan perubahan yang kamu kirim ke folder itu memakai lisensi yang sama. Bagian lain selain naskah peraturan belum mencantumkan lisensi. Dengan mengirim kontribusi, kamu menyatakan berhak mengirimkannya dan setuju kontribusi itu dimuat serta disebarkan bersama HukumApa.

@@ -1,0 +1,6 @@
+{
+  "identifier": "utama",
+  "description": "Jendela utama hanya memakai perintah aplikasi sendiri",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

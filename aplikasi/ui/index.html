@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HukumApa</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="aplikasi.css">
+</head>
+<body>
+<header class="h-top" id="kepala">
+  <a class="h-brand" href="#awal">HukumApa</a>
+  <nav class="h-links"><a href="#awal" data-h="awal">Beranda</a><a href="#beranda" data-h="beranda">Perpustakaan</a><a href="#paket" data-h="paket">Unduh paket<span class="kabar" id="kabar" hidden></span></a><a href="#direktori" data-h="direktori">Direktori</a><a href="#setelan" data-h="setelan">Setelan</a></nav>
+  <label class="warna-pick"><input type="checkbox" class="warna-chk" checked><span>Warna status</span></label><label class="theme-pick"><span>Tema</span><select class="theme-sel" aria-label="Pilih tema tampilan"><option value="">Terang</option><option value="gelap">Gelap</option></select></label>
+</header>
+
+<div id="awal" class="home" hidden>
+  <section class="band sambut">
+    <div class="sb-isi">
+      <div class="sb-kiri">
+        <h1>Selamat datang<span id="sbNama"></span> di HukumApa</h1>
+        <p class="sb-inti">Perpustakaan hukum pribadimu.</p>
+        <button class="sb-ubah" id="sbUbah" type="button"></button>
+        <form class="sb-form" id="sbForm" hidden>
+          <label for="sbIsi">Namamu</label>
+          <div><input id="sbIsi" type="text" maxlength="40" autocomplete="off" spellcheck="false"><button class="tb" type="submit">Simpan</button></div>
+          <small>Nama ini hanya disimpan di komputer ini. Kosongkan untuk menghapusnya.</small>
+        </form>
+      </div>
+      <div class="sb-teks">
+        <p>HukumApa adalah platform dokumentasi hukum yang open source dan gratis untuk semua orang.</p>
+        <p>Aplikasi ini dibangun oleh KP-Alternatif, organisasi massa pemuda antikapitalis, dan membawa semangat yang sama: melawan penggunaan teknologi untuk mengomersialkan pengetahuan hukum. Pengetahuan hukum seharusnya menjadi hak masyarakat.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band aw">
+    <h2>Mau mencari apa?</h2>
+    <div class="aw-pilih">
+      <a class="aw-k" id="awPutusanPn" href="#putusan-pengadilan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 4 6 6M11 7l6 6M12.5 5.5l-4 4 6 6 4-4M11.5 12.5 4 20M13 21h8"/></svg><b>Yurisprudensi dan putusan pengadilan</b><span>Yurisprudensi Mahkamah Agung dan putusan pengadilan yang penting atau menarik.</span><small id="awPn"></small></a>
+      <a class="aw-k" id="awPeraturan" href="#beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><b>Peraturan perundang-undangan</b><span>UUD 1945, undang-undang, dan peraturan lain, lengkap dengan riwayat perubahannya.</span><small id="awJumlah"></small></a>
+      <a class="aw-k" id="awPutusanMk" href="#putusan-mk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5zM5.5 10v7M10 10v7M14 10v7M18.5 10v7M3 20h18"/></svg><b>Putusan MK</b><span>Putusan Mahkamah Konstitusi, termasuk pengujian undang-undang terhadap UUD 1945.</span><small id="awMk"></small></a>
+    </div>
+  </section>
+  <!-- Tiga daftar di bawah ini juga dipakai halaman Perpustakaan, Putusan MK, dan Putusan pengadilan; tampil() memindahkannya. -->
+  <section class="band" id="rak">
+    <h2>Peraturan yang sudah diunduh</h2>
+    <p class="band-sub">Peraturan yang tersimpan di komputer ini dan bisa dibaca tanpa internet.</p>
+    <!-- baca-daftar -->
+    <div class="rb-bar">
+      <form class="rb-search" id="rbForm" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="rbQ" placeholder="Cari judul, singkatan, nomor, atau tahun" autocomplete="off" aria-label="Cari peraturan yang bisa dibaca">
+      </form>
+      <div class="rb-row">
+        <div class="rb-chips" id="rbJenis" role="group" aria-label="Saring jenis peraturan"></div>
+        <label class="rb-sel">Tahun
+          <select id="rbTahun"></select>
+        </label>
+      </div>
+      <div class="rb-row">
+        <div class="rb-chips" id="rbStatus" role="group" aria-label="Saring status"></div>
+        <div class="rb-opts">
+          <label class="rb-sel">Urutkan
+            <select id="rbSort"><option value="urut">Pilihan kami</option><option value="baru">Terbaru</option><option value="lama">Terlama</option><option value="judul">Judul A–Z</option><optgroup label="Di komputer ini"><option value="hangat">Sedang hangat dibaca</option><option value="sering">Paling sering dibaca</option><option value="unduh">Terakhir diunduh</option></optgroup></select>
+          </label>
+          <label class="rb-sel">Per halaman
+            <select id="rbPer"><option value="6">6</option><option value="12">12</option><option value="24">24</option><option value="48">48</option><option value="0">Semua</option></select>
+          </label>
+          <div class="rb-view" id="rbView" role="group" aria-label="Jenis tampilan">
+            <button type="button" data-v="galeri" title="Tampilan galeri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg><span>Galeri</span></button>
+            <button type="button" data-v="daftar" title="Tampilan daftar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1.2"/><circle cx="3.5" cy="12" r="1.2"/><circle cx="3.5" cy="18" r="1.2"/></svg><span>Daftar</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rb-count" id="rbCount" aria-live="polite"></div>
+    <p class="rb-lokal" id="rbLokal" hidden></p>
+    <div class="regs" id="regs"></div>
+    <nav class="rb-pager" id="rbPager" aria-label="Halaman daftar peraturan"></nav>
+  </section>
+  <section class="band" id="mkRak">
+    <h2>Putusan MK</h2>
+    <p class="band-sub">Putusan Mahkamah Konstitusi sebagai teks yang bisa dicari. Putusan yang belum ada di sini bisa dicari di <a href="https://www.mkri.id/perkara/persidangan/putusan">situs MK ↗</a>.</p>
+    <div class="rb-bar">
+      <form class="rb-search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Cari putusan, misalnya: UU TNI, atau 238/PUU-XXIII/2025" autocomplete="off" aria-label="Cari di Putusan MK">
+      </form>
+      <div class="rb-row">
+        <div class="rb-chips" role="group" aria-label="Saring"></div>
+        <div class="rb-opts">
+          <label class="rb-sel">Urutkan
+            <select><option value="baru">Terbaru</option><option value="lama">Terlama</option><optgroup label="Di komputer ini"><option value="hangat">Sedang hangat dibaca</option><option value="sering">Paling sering dibaca</option><option value="unduh">Terakhir diunduh</option></optgroup></select>
+          </label>
+          <div class="rb-view" role="group" aria-label="Jenis tampilan">
+            <button type="button" data-v="galeri" title="Tampilan galeri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg><span>Galeri</span></button>
+            <button type="button" data-v="daftar" title="Tampilan daftar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1.2"/><circle cx="3.5" cy="12" r="1.2"/><circle cx="3.5" cy="18" r="1.2"/></svg><span>Daftar</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rb-count" aria-live="polite"></div>
+    <p class="rb-lokal" hidden></p>
+    <div class="pt-isi"></div>
+    <button type="button" class="d-more" hidden>Tampilkan lebih banyak</button>
+  </section>
+  <section class="band" id="pnRak">
+    <h2>Yurisprudensi dan putusan pengadilan penting</h2>
+    <p class="band-sub">Yurisprudensi Mahkamah Agung dan putusan pengadilan yang penting atau menarik.</p>
+    <div class="rb-bar">
+      <form class="rb-search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Cari pokok perkara, nomor, atau pengadilan" autocomplete="off" aria-label="Cari di Yurisprudensi dan putusan pengadilan penting">
+      </form>
+      <div class="rb-row">
+        <div class="rb-chips" role="group" aria-label="Saring"></div>
+        <div class="rb-opts">
+          <label class="rb-sel">Urutkan
+            <select><option value="baru">Terbaru</option><option value="lama">Terlama</option><optgroup label="Di komputer ini"><option value="hangat">Sedang hangat dibaca</option><option value="sering">Paling sering dibaca</option><option value="unduh">Terakhir diunduh</option></optgroup></select>
+          </label>
+          <div class="rb-view" role="group" aria-label="Jenis tampilan">
+            <button type="button" data-v="galeri" title="Tampilan galeri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg><span>Galeri</span></button>
+            <button type="button" data-v="daftar" title="Tampilan daftar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1.2"/><circle cx="3.5" cy="12" r="1.2"/><circle cx="3.5" cy="18" r="1.2"/></svg><span>Daftar</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rb-count" aria-live="polite"></div>
+    <p class="rb-lokal" hidden></p>
+    <div class="pt-isi"></div>
+    <button type="button" class="d-more" hidden>Tampilkan lebih banyak</button>
+  </section>
+</div>
+
+<footer class="hak" id="hak" hidden>© 2026 KP-Alternatif, AKL Aby, dan AGAM. <a href="#setelan">Kredit</a></footer>
+
+<div id="mk" class="home" hidden></div>
+
+<div id="pengadilan" class="home" hidden></div>
+
+<div id="home" class="home" hidden>
+  <section class="cari-atas">
+    <form class="h-search" id="hForm" role="search">
+      <input type="search" id="hq" placeholder="Cari di semua pasal, misalnya: pencurian, atau pasal 28E" autocomplete="off" aria-label="Cari di semua pasal">
+      <button type="submit">Cari</button>
+    </form>
+  </section>
+  <section class="h-results" id="hResults" hidden></section>
+</div>
+
+<div id="paket" class="home" hidden>
+  <section class="band">
+    <h2>Unduh paket</h2>
+    <p class="band-sub">Pilih per paket, atau buka paketnya untuk memilih satu per satu. <span id="pkRingkas"></span></p>
+    <div class="pk-atas" id="pkAtas"></div>
+    <div class="pk-baru" id="pkBaru"></div>
+    <div id="pkIsi"></div>
+  </section>
+</div>
+
+<div id="dir" class="home" hidden>
+  <section class="d-head">
+    <div class="d-in">
+      <h1>Direktori peraturan</h1>
+      <p class="lead" id="dSum">Memuat daftar peraturan…</p>
+      <form class="h-search" id="dForm" role="search">
+        <input type="search" id="dq" placeholder="Cari judul, nomor, atau tahun" autocomplete="off" aria-label="Cari peraturan">
+      </form>
+      <div class="d-filters">
+        <div class="chips" id="dJenis" role="group" aria-label="Jenis"></div>
+        <div class="d-row">
+          <div class="chips" id="dStatus" role="group" aria-label="Status"></div>
+          <label class="d-sel">Tahun
+            <select id="dTahun"><option value="">Semua</option></select>
+          </label>
+          <label class="d-sel">Urutkan
+            <select id="dSort"><option value="baru">Terbaru</option><option value="lama">Terlama</option></select>
+          </label>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="d-list">
+    <div class="d-count" id="dCount"></div>
+    <div id="dItems"></div>
+    <button class="d-more" id="dMore" hidden>Tampilkan lebih banyak</button>
+    <p class="d-note">Sumber: Database Peraturan JDIH BPK (peraturan.bpk.go.id). Status dihitung dari catatan relasi di sumber itu (dicabut, diubah, ditetapkan). Peraturan yang tidak punya catatan pencabutan ditampilkan sebagai berlaku, padahal bisa saja sudah tidak relevan.</p>
+  </section>
+</div>
+
+<div id="setelan" class="home" hidden>
+  <section class="band">
+    <h2>Setelan</h2>
+    <label class="st-oto"><input type="checkbox" id="stOto"><span><b>Perbarui otomatis</b><small>Saat ada internet, peraturan yang sudah kamu unduh langsung diganti dengan versi terbarunya. Bila dimatikan, kamu hanya diberi tahu.</small></span></label>
+    <form id="stForm" class="st-form">
+      <label for="stAlamat">Alamat katalog paket</label>
+      <input id="stAlamat" type="url" placeholder="https://…/katalog.json" autocomplete="off" spellcheck="false">
+      <p class="st-ket" id="stKini"></p>
+      <div class="pk-atas"><button class="ai-go" id="stSimpan" type="submit">Simpan</button><button class="tb" id="stBawaan" type="button">Pakai alamat utama</button></div>
+    </form>
+    <div class="pk-atas st-apl"><span>HukumApa versi <span id="versiApl"></span></span><button class="tb" id="aplPeriksa" type="button">Periksa versi baru</button></div>
+    <div class="pk-atas st-apl"><span>Riwayat baca dipakai untuk urutan “Sedang hangat dibaca” dan “Paling sering dibaca”. Riwayat ini hanya ada di komputer ini.</span><button class="tb" id="stRiwayat" type="button">Hapus riwayat baca</button></div>
+    <div class="st-kredit" id="kredit">
+      <h3>Kredit dan hak cipta</h3>
+      <p><b>© 2026 KP-Alternatif, AKL Aby, dan AGAM</b></p>
+      <p>Hak cipta ini untuk aplikasi HukumApa: program, rancangan tampilan, dan ringkasan yang kami tulis. Naskah peraturan dan putusan adalah dokumen resmi negara dan bukan milik HukumApa.</p>
+      <p>HukumApa open source: kode programnya berlisensi GPL-3.0 dan bisa dilihat, dipakai, dan diubah siapa saja. <a href="https://github.com/bulabul14/HukumApa-Pack/tree/main/aplikasi">Lihat kodenya di GitHub</a>.</p>
+      <p>Naskah bersumber dari JDIH BPK, JDIH Kementerian Sekretariat Negara, dan Mahkamah Konstitusi. Huruf: Newsreader, DM Sans, dan Noto Serif, berlisensi SIL Open Font License.</p>
+    </div>
+    <p class="st-ket">Informasi umum, bukan nasihat hukum.</p>
+  </section>
+</div>
+
+<div id="belum" class="home" hidden><section class="band" id="belumIsi"></section></div>
+
+<div id="reader" hidden>
+<div class="overlay" id="overlay"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="side-head">
+    <a class="brand" id="balik" href="#beranda">← Perpustakaan</a>
+    <div class="reg-title" id="regTitle">KUHP</div>
+    <div class="reg-sub" id="regSub">Memuat…</div>
+  </div>
+  <div class="search">
+    <input type="search" id="q" placeholder="Cari pasal atau kata kunci…" autocomplete="off" aria-label="Cari pasal atau kata kunci">
+  </div>
+  <nav class="nav" id="nav" aria-label="Daftar isi"></nav>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Buka daftar isi">☰</button>
+    <span class="nav-b"><button id="kembali" aria-label="Kembali" title="Kembali">‹</button><button id="maju2" aria-label="Maju" title="Maju">›</button></span>
+    <div class="crumb" id="crumb">KUHP</div>
+    <label class="warna-pick"><input type="checkbox" class="warna-chk" checked><span>Warna status</span></label><label class="theme-pick"><span>Tema</span><select class="theme-sel" aria-label="Pilih tema tampilan"><option value="">Terang</option><option value="gelap">Gelap</option></select></label>
+    <button class="tb" id="unduhBtn" aria-expanded="false" aria-controls="cetakPanel">Unduh / Cetak</button>
+    <a class="ask-btn" id="pdfBtn" href="#">PDF resmi ↗</a>
+    <form class="cetak" id="cetakPanel" hidden aria-label="Unduh atau cetak peraturan">
+      <label><input type="radio" name="isi" value="semua" checked><span id="ckSemua">Seluruh peraturan</span></label>
+      <label id="ckPasal"><input type="radio" name="isi" value="pasal"><span id="ckPasalTeks"></span></label>
+      <label class="ck-pj" id="ckPjL"><input type="checkbox" id="ckPj" checked><span>Sertakan penjelasan</span></label>
+      <div class="ck-b"><button type="submit" class="ai-go" data-c="unduh">Unduh PDF</button><button type="submit" class="tb" data-c="cetak">Cetak</button></div>
+      <p>Tiap halaman diberi label kecil berisi asal unduhan dan alamat GitHub HukumApa.</p>
+    </form>
+  </div>
+  <div class="results" id="results" hidden></div>
+  <div class="content" id="content"><p class="loading" id="loading">Memuat teks peraturan…</p></div>
+</main>
+
+<button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+</div>
+
+
+<section class="apl" id="apl" hidden aria-label="Versi baru aplikasi">
+  <b id="aplJudul"></b>
+  <p id="aplCatatan"></p>
+  <progress id="aplBar" hidden></progress>
+  <div class="ck-b" id="aplTombol"><button class="ai-go" id="aplPasang" type="button">Perbarui</button><button class="tb" id="aplNanti" type="button">Nanti</button></div>
+</section>
+<div class="maju" id="maju" hidden role="status"><span id="majuTeks"></span><progress id="majuBar"></progress></div>
+<div class="pesan" id="pesan" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
