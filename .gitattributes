@@ -1,3 +1,5 @@
+*.exe binary
 *.gz binary
 *.hukumapa binary
 *.json -text
+*.zip binary
