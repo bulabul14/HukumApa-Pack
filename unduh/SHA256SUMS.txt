@@ -1,2 +1,2 @@
-ff7798ebbb988474c2f195eb704806cbb361b21353b1c5b5cc4516509ba70a39  HukumApa-windows-setup.exe
-c9917d61d58132b94f173e0843c41a7e20cc2780a619230b2b26a21f3879decc  HukumApa-mac-intel.zip
+61b8c35a1bcadafed6624ba0cd2e438c166ecf0ab6f7a5d902231382ca615968  HukumApa-windows-setup.exe
+c898264e9a49c2abb806a127e1449cb7a1d3368a1d9c77fa1497a4a2de5016c1  HukumApa-mac-intel.zip
