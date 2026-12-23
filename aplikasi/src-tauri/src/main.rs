@@ -1,0 +1,301 @@
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+//! HukumApa: perpustakaan hukum Indonesia yang bekerja tanpa internet.
+mod cetak;
+mod katalog;
+mod pembaruan;
+mod perpus;
+
+use katalog::{Hasil, Katalog, Sumber};
+use perpus::{HasilCari, Perpus};
+use serde::Serialize;
+use serde_json::Value;
+use std::io::{Cursor, Read};
+use std::path::PathBuf;
+use std::sync::Mutex;
+use tauri::{ipc::InvokeBody, Emitter, Manager, State};
+
+/// Halaman kode sumber; satu-satunya alamat di luar sumber resmi yang boleh dibuka dari aplikasi.
+const KODE_SUMBER: &str = "https://github.com/bulabul14/HukumApa-Pack/tree/main/aplikasi";
+/// Alamat katalog utama di GitHub. Pengguna bisa menggantinya di Setelan.
+const SUMBER_UTAMA: &str = "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/paket/katalog.json";
+
+struct Aplikasi {
+    perpus: Mutex<Perpus>,
+    bawaan: PathBuf,
+}
+
+impl Aplikasi {
+    fn perpus(&self) -> std::sync::MutexGuard<'_, Perpus> {
+        // Transaksi SQLite yang batal sudah dikembalikan, jadi kunci yang teracuni tetap aman dipakai.
+        self.perpus.lock().unwrap_or_else(|x| x.into_inner())
+    }
+
+    fn alamat(&self) -> Hasil<String> {
+        Ok(self.perpus().setelan("sumber")?.unwrap_or_else(|| SUMBER_UTAMA.into()))
+    }
+
+    fn sumber(&self) -> Hasil<Sumber> {
+        Sumber::web(&self.alamat()?)
+    }
+
+    fn bawaan(&self) -> Sumber {
+        Sumber::Folder(self.bawaan.clone())
+    }
+
+    /// Katalog terakhir yang tersimpan; bila belum ada, katalog bawaan aplikasi.
+    fn katalog(&self) -> Hasil<Katalog> {
+        if let Some(k) = self.perpus().setelan("katalog")? {
+            return Katalog::urai(k.as_bytes());
+        }
+        Katalog::urai(&self.bawaan().katalog()?)
+    }
+}
+
+#[derive(Serialize)]
+struct Keadaan {
+    katalog: Katalog,
+    terpasang: Vec<Value>,
+    sumber: String,
+    sumber_utama: bool,
+    versi: &'static str,
+}
+
+fn keadaan(a: &Aplikasi) -> Hasil<Keadaan> {
+    // Tiap baris memegang lalu melepas kunci perpus; jangan digabung dalam satu ekspresi (saling menunggu).
+    let katalog = a.katalog()?;
+    let terpasang = a.perpus().terpasang()?;
+    let sumber = a.alamat()?;
+    let sumber_utama = sumber == SUMBER_UTAMA;
+    Ok(Keadaan { katalog, terpasang, sumber, sumber_utama, versi: env!("CARGO_PKG_VERSION") })
+}
+
+#[tauri::command(async)]
+fn muat(a: State<Aplikasi>) -> Hasil<Keadaan> {
+    keadaan(&a)
+}
+
+/// Ambil katalog terbaru dari sumber unduhan.
+#[tauri::command(async)]
+fn segarkan(a: State<Aplikasi>) -> Hasil<Keadaan> {
+    let teks = a.sumber()?.katalog()?;
+    Katalog::urai(&teks)?;
+    a.perpus().simpan_setelan("katalog", Some(&String::from_utf8_lossy(&teks)))?;
+    keadaan(&a)
+}
+
+/// Ganti alamat katalog; kosong = kembali ke alamat utama. Alamat baru hanya disimpan bila katalognya terbaca.
+#[tauri::command(async)]
+fn atur_sumber(a: State<Aplikasi>, alamat: String) -> Hasil<Keadaan> {
+    let alamat = alamat.trim();
+    if alamat.is_empty() || alamat == SUMBER_UTAMA {
+        a.perpus().simpan_setelan("sumber", None)?;
+        a.perpus().simpan_setelan("katalog", None)?;
+    } else {
+        let teks = Sumber::web(alamat)?.katalog()?;
+        Katalog::urai(&teks)?;
+        let p = a.perpus();
+        p.simpan_setelan("sumber", Some(alamat))?;
+        p.simpan_setelan("katalog", Some(&String::from_utf8_lossy(&teks)))?;
+    }
+    keadaan(&a)
+}
+
+#[derive(Clone, Serialize)]
+struct Kemajuan<'a> {
+    selesai: usize,
+    jumlah: usize,
+    slug: &'a str,
+}
+
+/// Unduh dan pasang beberapa peraturan. Yang sudah berhasil tetap terpasang walau yang berikutnya gagal.
+#[tauri::command(async)]
+fn unduh(app: tauri::AppHandle, a: State<Aplikasi>, slug: Vec<String>) -> Hasil<Keadaan> {
+    let (sumber, bawaan, kat) = (a.sumber()?, a.bawaan(), a.katalog()?);
+    for (i, s) in slug.iter().enumerate() {
+        let _ = app.emit("kemajuan", Kemajuan { selesai: i, jumlah: slug.len(), slug: s });
+        let e = kat.cari(s).ok_or_else(|| format!("{s} tidak ada di katalog."))?;
+        // Tanpa internet, pakai salinan yang ikut di aplikasi bila isinya sama persis dengan katalog.
+        let isi = sumber.berkas(e).or_else(|galat| bawaan.berkas(e).map_err(|_| galat))?;
+        a.perpus().pasang(e, &isi)?;
+    }
+    keadaan(&a)
+}
+
+#[tauri::command(async)]
+fn hapus(a: State<Aplikasi>, slug: Vec<String>) -> Hasil<Keadaan> {
+    {
+        let mut p = a.perpus();
+        for s in &slug {
+            p.hapus(s)?;
+        }
+        if p.terpasang()?.is_empty() {
+            p.padatkan()?;
+        }
+    }
+    keadaan(&a)
+}
+
+/// Pasang dari berkas .hukumapa (zip berisi katalog.json + berkas peraturan), misalnya dari flashdisk.
+#[tauri::command(async)]
+fn pasang_berkas(a: State<Aplikasi>, request: tauri::ipc::Request) -> Hasil<usize> {
+    let InvokeBody::Raw(data) = request.body() else {
+        return Err("Berkas tidak terkirim.".into());
+    };
+    let mut z = zip::ZipArchive::new(Cursor::new(data.as_slice()))
+        .map_err(|_| "Berkas ini bukan paket .hukumapa.".to_string())?;
+    let mut ambil = |nama: &str, maks: u64| -> Hasil<Vec<u8>> {
+        let f = z.by_name(nama).map_err(|_| format!("Paket tidak memuat {nama}."))?;
+        let mut b = Vec::new();
+        f.take(maks + 1).read_to_end(&mut b).map_err(|x| x.to_string())?;
+        Ok(b)
+    };
+    let kat = Katalog::urai(&ambil("katalog.json", 16 << 20)?)?;
+    for e in kat.semua() {
+        let b = ambil(&e.berkas, e.ukuran)?;
+        katalog::periksa(e, &b)?;
+        a.perpus().pasang(e, &katalog::buka_gzip(&b)?)?;
+    }
+    Ok(kat.semua().count())
+}
+
+#[tauri::command(async)]
+fn baca(a: State<Aplikasi>, slug: String) -> Hasil<tauri::ipc::Response> {
+    // Dikirim sebagai teks JSON mentah supaya peraturan besar tidak diurai dua kali.
+    Ok(tauri::ipc::Response::new(a.perpus().baca(&slug)?))
+}
+
+#[tauri::command(async)]
+fn cari(a: State<Aplikasi>, teks: String, batas: u32) -> Hasil<HasilCari> {
+    a.perpus().cari(&teks, batas.min(200))
+}
+
+/// Buka PDF resmi di peramban pengguna. Hanya alamat situs resmi yang diterima.
+#[tauri::command(async)]
+fn buka_resmi(alamat: String) -> Hasil<()> {
+    if alamat != KODE_SUMBER && !katalog::tautan_resmi(&alamat) {
+        return Err("Alamat ini bukan situs sumber resmi.".into());
+    }
+    buka(alamat.as_ref()).map_err(|x| format!("Peramban tidak bisa dibuka: {x}"))
+}
+
+/// Buka alamat atau berkas dengan aplikasi bawaan komputer.
+fn buka(apa: &std::ffi::OsStr) -> std::io::Result<()> {
+    #[cfg(target_os = "macos")]
+    let mut c = std::process::Command::new("/usr/bin/open");
+    #[cfg(target_os = "windows")]
+    let mut c = {
+        let mut c = std::process::Command::new("rundll32");
+        c.arg("url.dll,FileProtocolHandler");
+        c
+    };
+    #[cfg(target_os = "linux")]
+    let mut c = std::process::Command::new("xdg-open");
+    c.arg(apa).spawn().map(|_| ())
+}
+
+/// Tunjukkan berkas di Finder atau File Explorer. Gagal di sini tidak penting: berkasnya sudah tersimpan.
+fn tunjukkan(berkas: &std::path::Path) {
+    #[cfg(target_os = "macos")]
+    let _ = std::process::Command::new("/usr/bin/open").arg("-R").arg(berkas).spawn();
+    #[cfg(target_os = "windows")]
+    {
+        use std::os::windows::process::CommandExt;
+        // explorer membaca tanda kutipnya sendiri, jadi argumennya tidak boleh dikutip ulang oleh Rust.
+        let _ = std::process::Command::new("explorer").raw_arg(format!("/select,\"{}\"", berkas.display())).spawn();
+    }
+    #[cfg(target_os = "linux")]
+    let _ = buka(berkas.parent().unwrap_or(berkas).as_os_str());
+}
+
+#[derive(Serialize)]
+struct Berkas {
+    nama: String,
+    halaman: usize,
+}
+
+/// Jadikan peraturan yang terpasang PDF. Unduh: disimpan ke folder Unduhan. Cetak: dibuka di aplikasi PDF komputer.
+#[tauri::command(async)]
+fn buat_pdf(app: tauri::AppHandle, a: State<Aplikasi>, slug: String, pasal: Option<String>, penjelasan: bool, tanggal: String, cetak: bool) -> Hasil<Berkas> {
+    let teks = a.perpus().baca(&slug)?;
+    let d: Value = serde_json::from_str(&teks).map_err(|x| x.to_string())?;
+    let nama = cetak::nama_berkas(&d, pasal.as_deref());
+    let (isi, halaman) = cetak::pdf(&d, &cetak::Pilihan { pasal, penjelasan, tanggal })?;
+    let folder = if cetak { app.path().app_cache_dir().map(|f| f.join("cetak")) } else { app.path().download_dir() };
+    let folder = folder.map_err(|x| x.to_string())?;
+    let gagal = |x: std::io::Error| format!("PDF tidak bisa disimpan di {}: {x}", folder.display());
+    std::fs::create_dir_all(&folder).map_err(gagal)?;
+    if cetak {
+        // Berkas sementara dari pencetakan sebelumnya; yang masih dibuka aplikasi lain dibiarkan.
+        for f in std::fs::read_dir(&folder).map_err(gagal)?.flatten() {
+            let _ = std::fs::remove_file(f.path());
+        }
+    }
+    let berkas = simpan_baru(&folder, &nama, &isi).map_err(gagal)?;
+    if cetak {
+        buka(berkas.as_os_str()).map_err(|x| format!("Aplikasi PDF tidak bisa dibuka: {x}"))?;
+    } else {
+        tunjukkan(&berkas);
+    }
+    Ok(Berkas { nama: berkas.file_name().unwrap_or_default().to_string_lossy().into_owned(), halaman })
+}
+
+/// Simpan tanpa menimpa berkas yang sudah ada: "nama.pdf", "nama (2).pdf", dan seterusnya.
+fn simpan_baru(folder: &std::path::Path, nama: &str, isi: &[u8]) -> std::io::Result<PathBuf> {
+    let dasar = nama.trim_end_matches(".pdf");
+    let mut n = 1;
+    loop {
+        let berkas = folder.join(if n == 1 { nama.to_string() } else { format!("{dasar} ({n}).pdf") });
+        match std::fs::File::create_new(&berkas) {
+            Ok(mut f) => {
+                std::io::Write::write_all(&mut f, isi)?;
+                return Ok(berkas);
+            }
+            Err(x) if x.kind() == std::io::ErrorKind::AlreadyExists => n += 1,
+            Err(x) => return Err(x),
+        }
+    }
+}
+
+fn main() {
+    tauri::Builder::default()
+        .plugin(tauri_plugin_updater::Builder::new().build())
+        .manage(pembaruan::Tersedia::default())
+        .setup(|app| {
+            let folder = app.path().app_data_dir()?;
+            std::fs::create_dir_all(&folder)?;
+            app.manage(Aplikasi {
+                perpus: Mutex::new(Perpus::buka(&folder.join("perpustakaan.sqlite"))?),
+                bawaan: app.path().resource_dir()?.join("paket"),
+            });
+            Ok(())
+        })
+        .invoke_handler(tauri::generate_handler![
+            muat, segarkan, atur_sumber, unduh, hapus, pasang_berkas, baca, cari, buka_resmi, buat_pdf,
+            pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
+        ])
+        .run(tauri::generate_context!())
+        .expect("HukumApa gagal dijalankan");
+}
+
+#[cfg(test)]
+mod uji {
+    use super::*;
+
+    /// Butuh internet: `cargo test -- --ignored`.
+    #[test]
+    #[ignore]
+    fn unduh_dari_github() {
+        let s = Sumber::web(SUMBER_UTAMA).unwrap();
+        let k = Katalog::urai(&s.katalog().unwrap()).unwrap();
+        let berkas = std::env::temp_dir().join(format!("hukumapa-uji-{}.sqlite", std::process::id()));
+        let mut p = Perpus::buka(&berkas).unwrap();
+        for e in k.semua() {
+            p.pasang(e, &s.berkas(e).unwrap()).unwrap();
+        }
+        println!("{} peraturan dari GitHub, {} pasal memuat 'pencurian'", k.peraturan.len(), p.cari("pencurian", 1).unwrap().jumlah);
+        drop(p);
+        for akhiran in ["", "-wal", "-shm"] {
+            let _ = std::fs::remove_file(format!("{}{akhiran}", berkas.display()));
+        }
+    }
+}
