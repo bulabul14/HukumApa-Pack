@@ -3164,6 +3164,24 @@
  ],
  "putusan": [
   {
+   "slug": "mk-197-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "197/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 197/PUU-XXIII/2025",
+   "judul": "Pengujian Materiil Undang-Undang Nomor 3 Tahun 2025 tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia dan Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Operasi militer selain perang, jabatan sipil bagi prajurit aktif, usia pensiun prajurit, dan peradilan militer: Pasal 7, Pasal 47, dan Pasal 53 UU 3/2025 serta Pasal 74 UU 34/2004.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15467_1797920834.pdf",
+   "versi": 1,
+   "berkas": "mk-197-puu-xxiii-2025-v1.json.gz",
+   "ukuran": 455079,
+   "ukuran_asli": 1777841,
+   "sha256": "2538b33f95613b15f4f4822c007030277e8414c7232ac86b19624d8f248f31c3"
+  },
+  {
    "slug": "mk-238-puu-xxiii-2025",
    "jenis_dokumen": "putusan-mk",
    "jenis": "Putusan Mahkamah Konstitusi",
