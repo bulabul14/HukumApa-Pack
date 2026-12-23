@@ -186,6 +186,7 @@
    "isi": [
     "uu-10-2026",
     "uu-26-2007",
+    "pp-34-2026",
     "uu-2-2012",
     "uu-1-2011",
     "uu-20-2011",
@@ -765,6 +766,25 @@
    "ukuran": 35782,
    "ukuran_asli": 283329,
    "sha256": "231328000db540b50b5d094eeeaf68c61e8c1ab1c1eea3ae0d6a52dbcbd882ee"
+  },
+  {
+   "slug": "pp-34-2026",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "34",
+   "tahun": 2026,
+   "singkatan": "PP Penyelenggaraan Penataan Ruang",
+   "judul": "Penyelenggaraan Penataan Ruang",
+   "status": "Berlaku",
+   "perubahan": "Mencabut PP 21/2021",
+   "pasal": 291,
+   "angka": "11 bab",
+   "bpk_id": 361779,
+   "pdf": "https://peraturan.bpk.go.id/Details/361779",
+   "versi": 1,
+   "berkas": "pp-34-2026-v1.json.gz",
+   "ukuran": 51536,
+   "ukuran_asli": 438149,
+   "sha256": "56783f4780e146fcb4c8418c441d54b5decb2ad3b557048db020b93e6af6005f"
   },
   {
    "slug": "uu-27-2007",
@@ -2850,11 +2870,11 @@
    "angka": "+22 pasal sisipan",
    "bpk_id": 46914,
    "pdf": "https://peraturan.bpk.go.id/Details/46914",
-   "versi": 1,
-   "berkas": "uu-5-1986-v1.json.gz",
+   "versi": 2,
+   "berkas": "uu-5-1986-v2.json.gz",
    "ukuran": 44580,
-   "ukuran_asli": 299350,
-   "sha256": "ccc3ed46699992dc8e136fe02426d4714e7e7a2139c16bcd97ab9ef842f86232"
+   "ukuran_asli": 299364,
+   "sha256": "3c3ab73a545aeae24cd57cee58681e498a280e5ccb3d037e8a9cb6a38f56a9d7"
   },
   {
    "slug": "uu-7-1989",
