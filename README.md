@@ -6,10 +6,10 @@ Perpustakaan peraturan perundang-undangan Indonesia untuk komputer. Peraturan di
 
 | Komputer | Berkas |
 | --- | --- |
-| Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (9 MB) |
-| Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (10 MB) |
+| Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (10 MB) |
+| Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (11 MB) |
 
-Versi 0.1.1, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
+Versi 0.2.0, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
@@ -17,6 +17,8 @@ Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan
 - **Mac:** buka berkas zip, coba buka HukumApa sekali, lalu masuk ke **System Settings > Privacy & Security** dan klik **Open Anyway**.
 
 Di dalam aplikasi, buka **Unduh paket** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
+
+Peraturan yang sedang dibaca bisa disimpan sebagai PDF atau dicetak lewat **Unduh / Cetak**, seluruhnya atau satu pasal saja. Tiap halamannya diberi label kecil berisi asal unduhan dan tautan ke PDF resmi.
 
 ## Bukan naskah resmi
 
