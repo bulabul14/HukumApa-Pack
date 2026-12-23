@@ -10,7 +10,17 @@ Kamu tidak perlu bisa memprogram. Melaporkan satu salah ketik lewat issue sudah 
 | Meminta peraturan yang belum ada | [Buat issue](#mengusulkan-peraturan-baru) |
 | Membetulkan teks sendiri | [Kirim pull request](#membetulkan-teks-sendiri) |
 | Menyiapkan teks peraturan baru | [Kirim pull request](#menambah-peraturan-baru) |
+| Membandingkan teks dengan PDF resmi | [Periksa satu peraturan](#memeriksa-peraturan) |
 | Melaporkan masalah aplikasi | [Buat issue](https://github.com/bulabul14/HukumApa-Pack/issues/new), sebutkan versi aplikasi, sistem operasi, dan langkah sampai masalahnya muncul |
+
+## Lewat aplikasi
+
+Sejak versi 0.4.6, isian issue bisa disiapkan dari aplikasi HukumApa:
+
+- **Laporkan**, di sebelah nomor pasal: laporan salah teks. Blok dulu kalimat yang keliru supaya ikut terisi.
+- **Minta peraturan atau ikut berkontribusi**, di Perpustakaan dan Setelan: permintaan peraturan dan tawaran bantuan. Di Direktori, buka rincian peraturan yang belum ada teksnya, lalu tekan **Minta peraturan ini**.
+
+Aplikasi hanya membuka halaman issue yang sudah terisi di peramban. Tidak ada yang terkirim sebelum kamu masuk dengan akun GitHub-mu sendiri dan mengirimnya di sana. Namamu di sambutan, catatan, dan sorotan di aplikasi tidak ikut dikirim.
 
 ## Bukan naskah resmi
 
@@ -45,6 +55,24 @@ Periksa dulu [`paket/katalog.json`](paket/katalog.json) dan [daftar issue](https
 - alasan singkat mengapa peraturan itu perlu didahulukan.
 
 Kalau kamu mau mengerjakannya sendiri, tulis di issue itu supaya tidak ada dua orang mengerjakan hal yang sama.
+
+## Memeriksa peraturan
+
+Di halaman baca, tiap peraturan punya tingkat bukti:
+
+| Tingkat | Artinya |
+| --- | --- |
+| Diperiksa manusia | Seseorang membandingkan teksnya dengan PDF resmi |
+| Diperiksa otomatis | Lolos pemeriksaan program: ayat, huruf, dan angka berurutan, tidak ada butir kosong atau tanda salah baca yang lazim. Kalimatnya belum dibandingkan oleh manusia |
+| Belum ditinjau | Program menemukan tempat yang perlu dilihat manusia. Daftarnya tampil bila keterangannya dibuka |
+
+Saat ini belum ada peraturan yang seluruhnya diperiksa manusia. Untuk membantu:
+
+1. Pilih satu peraturan dan buat issue supaya tidak dikerjakan dua orang. Peraturan yang belum ditinjau paling membutuhkan bantuan.
+2. Bandingkan semua pasal dan penjelasannya dengan PDF resmi. Memeriksa sebagian juga berguna, asal bagiannya disebut.
+3. Tulis di issue: tanggal, versi teks (kolom `versi` di `paket/katalog.json`), bagian yang diperiksa, kesalahan yang ditemukan, dan nama atau nama pengguna GitHub yang boleh ditampilkan.
+
+Pengelola mencatatnya di `aplikasi/alat/bukti-manusia.json`. Catatan itu gugur bila teks peraturannya berubah, supaya tingkatnya tetap jujur.
 
 ## Mengirim pull request
 
@@ -140,6 +168,21 @@ Contoh ringkas satu peraturan:
 - `"nomor": null` pada ayat berarti pasal itu tidak dibagi menjadi ayat bernomor.
 - Label ditulis tanpa tanda baca: `"a"`, bukan `"a."`.
 - Kalimat yang muncul setelah daftar huruf ditulis di `penutup` pada ayatnya.
+
+### Putusan MK pada pasal
+
+Pasal yang amarnya disebut dalam putusan MK diberi catatan di `riwayat`:
+
+```json
+"riwayat": [
+ { "jenis": "Diuji MK", "oleh": "Putusan MK No. 62/PUU-XXII/2024", "tanggal": "2 Januari 2025",
+   "catatan": "Ringkasan amar.", "efek": "batal", "dasar": "putusan", "tautan": "https://s.mkri.id/..." }
+]
+```
+
+- `efek`: `batal` (seluruh pasal), `sebagian` (ayat, huruf, atau frasa), atau `syarat` (dimaknai MK).
+- `dasar`: berkas MK yang benar-benar dibaca, yaitu `putusan`, `ikhtisar`, `risalah`, atau `anotasi`. Berita dan ingatan bukan dasar.
+- `"usang": true` bila pasalnya diubah sesudah putusan itu.
 
 ### Riwayat perubahan
 

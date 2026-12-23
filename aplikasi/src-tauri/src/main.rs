@@ -6,7 +6,7 @@ mod pembaruan;
 mod perpus;
 
 use katalog::{Hasil, Katalog, Sumber};
-use perpus::{HasilCari, Perpus};
+use perpus::{Catatan, HasilCari, Perpus};
 use serde::Serialize;
 use serde_json::Value;
 use std::io::{Cursor, Read};
@@ -14,8 +14,10 @@ use std::path::PathBuf;
 use std::sync::Mutex;
 use tauri::{ipc::InvokeBody, Emitter, Manager, State};
 
-/// Halaman kode sumber; satu-satunya alamat di luar sumber resmi yang boleh dibuka dari aplikasi.
+/// Halaman kode sumber dan panduan kontribusi. Selain sumber resmi, hanya ini dan isian laporan yang boleh dibuka.
 const KODE_SUMBER: &str = "https://github.com/bulabul14/HukumApa-Pack/tree/main/aplikasi";
+const PANDUAN: &str = "https://github.com/bulabul14/HukumApa-Pack/blob/main/CONTRIBUTING.md";
+const LAPORAN_BARU: &str = "https://github.com/bulabul14/HukumApa-Pack/issues/new";
 /// Alamat katalog utama di GitHub. Pengguna bisa menggantinya di Setelan.
 const SUMBER_UTAMA: &str = "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/paket/katalog.json";
 
@@ -165,17 +167,59 @@ fn baca(a: State<Aplikasi>, slug: String) -> Hasil<tauri::ipc::Response> {
 }
 
 #[tauri::command(async)]
-fn cari(a: State<Aplikasi>, teks: String, batas: u32) -> Hasil<HasilCari> {
-    a.perpus().cari(&teks, batas.min(200))
+fn cari(a: State<Aplikasi>, teks: String, batas: u32, berlaku: bool) -> Hasil<HasilCari> {
+    a.perpus().cari(&teks, batas.min(200), berlaku)
 }
 
 /// Buka PDF resmi di peramban pengguna. Hanya alamat situs resmi yang diterima.
 #[tauri::command(async)]
 fn buka_resmi(alamat: String) -> Hasil<()> {
-    if alamat != KODE_SUMBER && !katalog::tautan_resmi(&alamat) {
+    if alamat != KODE_SUMBER && alamat != PANDUAN && !katalog::tautan_resmi(&alamat) {
         return Err("Alamat ini bukan situs sumber resmi.".into());
     }
     buka(alamat.as_ref()).map_err(|x| format!("Peramban tidak bisa dibuka: {x}"))
+}
+
+/// Buka halaman laporan baru di GitHub yang sudah terisi. Tidak ada yang terkirim dari sini: pengguna memeriksa isinya
+/// lalu mengirimnya sendiri dengan akun GitHub-nya.
+#[tauri::command(async)]
+fn buka_laporan(judul: String, isi: String) -> Hasil<()> {
+    buka(alamat_laporan(&judul, &isi)?.as_ref()).map_err(|x| format!("Peramban tidak bisa dibuka: {x}"))
+}
+
+fn alamat_laporan(judul: &str, isi: &str) -> Hasil<String> {
+    let u = url::Url::parse_with_params(LAPORAN_BARU, [("title", judul), ("body", isi)]).map_err(|x| x.to_string())?;
+    // GitHub menolak alamat yang terlalu panjang.
+    if u.as_str().len() > 7500 {
+        return Err("Isiannya terlalu panjang untuk dibuka di GitHub. Ringkas dulu, sisanya bisa ditambahkan di sana.".into());
+    }
+    Ok(u.into())
+}
+
+#[tauri::command(async)]
+fn catatan(a: State<Aplikasi>) -> Hasil<Vec<Catatan>> {
+    a.perpus().catatan()
+}
+
+#[tauri::command(async)]
+fn simpan_catatan(a: State<Aplikasi>, slug: String, anchor: String, isi: Option<Value>) -> Hasil<()> {
+    a.perpus().simpan_catatan(&slug, &anchor, isi.as_ref())
+}
+
+#[tauri::command(async)]
+fn hapus_semua_catatan(a: State<Aplikasi>) -> Hasil<()> {
+    a.perpus().hapus_semua_catatan()
+}
+
+/// Simpan catatan pengguna sebagai berkas teks di folder Unduhan.
+#[tauri::command(async)]
+fn ekspor_catatan(app: tauri::AppHandle, teks: String) -> Hasil<String> {
+    let folder = app.path().download_dir().map_err(|x| x.to_string())?;
+    let gagal = |x: std::io::Error| format!("Catatan tidak bisa disimpan di {}: {x}", folder.display());
+    std::fs::create_dir_all(&folder).map_err(gagal)?;
+    let berkas = simpan_baru(&folder, "Catatan HukumApa.txt", teks.as_bytes()).map_err(gagal)?;
+    tunjukkan(&berkas);
+    Ok(berkas.file_name().unwrap_or_default().to_string_lossy().into_owned())
 }
 
 /// Buka alamat atau berkas dengan aplikasi bawaan komputer.
@@ -241,10 +285,10 @@ fn buat_pdf(app: tauri::AppHandle, a: State<Aplikasi>, slug: String, pasal: Opti
 
 /// Simpan tanpa menimpa berkas yang sudah ada: "nama.pdf", "nama (2).pdf", dan seterusnya.
 fn simpan_baru(folder: &std::path::Path, nama: &str, isi: &[u8]) -> std::io::Result<PathBuf> {
-    let dasar = nama.trim_end_matches(".pdf");
+    let (dasar, akhiran) = nama.rsplit_once('.').unwrap_or((nama, ""));
     let mut n = 1;
     loop {
-        let berkas = folder.join(if n == 1 { nama.to_string() } else { format!("{dasar} ({n}).pdf") });
+        let berkas = folder.join(if n == 1 { nama.to_string() } else { format!("{dasar} ({n}).{akhiran}") });
         match std::fs::File::create_new(&berkas) {
             Ok(mut f) => {
                 std::io::Write::write_all(&mut f, isi)?;
@@ -271,6 +315,7 @@ fn main() {
         })
         .invoke_handler(tauri::generate_handler![
             muat, segarkan, atur_sumber, unduh, hapus, pasang_berkas, baca, cari, buka_resmi, buat_pdf,
+            buka_laporan, catatan, simpan_catatan, hapus_semua_catatan, ekspor_catatan,
             pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
         ])
         .run(tauri::generate_context!())
@@ -280,6 +325,15 @@ fn main() {
 #[cfg(test)]
 mod uji {
     use super::*;
+
+    #[test]
+    fn laporan_hanya_ke_github_hukumapa() {
+        let a = alamat_laporan("Salah teks & \"x\"", "baris 1\nbaris 2 #1").unwrap();
+        let u = url::Url::parse(&a).unwrap();
+        assert!(a.starts_with(LAPORAN_BARU) && !a.contains(['"', ' ', '\n']));
+        assert_eq!(u.query_pairs().map(|(_, v)| v.into_owned()).collect::<Vec<_>>(), ["Salah teks & \"x\"", "baris 1\nbaris 2 #1"]);
+        assert!(alamat_laporan("x", &"y".repeat(8000)).is_err());
+    }
 
     /// Butuh internet: `cargo test -- --ignored`.
     #[test]
@@ -292,7 +346,7 @@ mod uji {
         for e in k.semua() {
             p.pasang(e, &s.berkas(e).unwrap()).unwrap();
         }
-        println!("{} peraturan dari GitHub, {} pasal memuat 'pencurian'", k.peraturan.len(), p.cari("pencurian", 1).unwrap().jumlah);
+        println!("{} peraturan dari GitHub, {} pasal memuat 'pencurian'", k.peraturan.len(), p.cari("pencurian", 1, false).unwrap().jumlah);
         drop(p);
         for akhiran in ["", "-wal", "-shm"] {
             let _ = std::fs::remove_file(format!("{}{akhiran}", berkas.display()));

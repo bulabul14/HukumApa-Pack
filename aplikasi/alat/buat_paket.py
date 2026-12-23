@@ -11,6 +11,8 @@ import argparse, gzip, hashlib, json, re, sys, zipfile
 from datetime import date
 from pathlib import Path
 
+import bukti
+
 FORMAT = 1
 # Nama yang tidak boleh ikut terbit, satu per baris. Berkasnya hanya ada di komputer pengelola, tidak di GitHub.
 BERKAS_NAMA = Path(__file__).with_name("nama-pribadi.txt")
@@ -85,6 +87,7 @@ def main():
     lama_putusan = {p["slug"]: p for p in baca(a.sebelum).get("putusan", [])} if a.sebelum else {}
 
     galat, peraturan = [], []
+    manusia = baca(Path(__file__).with_name("bukti-manusia.json"))
 
     def tulis(d, old):
         """Tulis satu berkas paket; hasilnya kolom katalog tentang berkas itu."""
@@ -127,6 +130,11 @@ def main():
         peraturan.append({
             **{k: r.get(k) for k in ("slug", "jenis", "nomor", "tahun", "singkatan", "judul", "status", "perubahan", "pasal", "angka")},
             "bpk_id": utama, "pdf": BPK % utama, **tulis(d, lama.get(slug))})
+        p, dulu = peraturan[-1], lama.get(slug) or {}
+        # Tanggal pemeriksaan hanya maju kalau teks atau hasilnya berubah.
+        p["bukti"] = bukti.tingkat(d, manusia, (dulu.get("bukti") or {}).get("tanggal", "") if dulu.get("versi") == p["versi"] else date.today().isoformat())
+        if not p["bukti"]["tanggal"] or {**p["bukti"], "tanggal": ""} != {**(dulu.get("bukti") or {}), "tanggal": ""}:
+            p["bukti"]["tanggal"] = p["bukti"]["tanggal"] if p["bukti"]["tingkat"] == "manusia" else date.today().isoformat()
     # Putusan: data-putusan/*.json di sebelah folder data. Daftarnya terpisah supaya aplikasi lama mengabaikannya.
     putusan = []
     for f in sorted((a.data.parent / "data-putusan").glob("*.json")):

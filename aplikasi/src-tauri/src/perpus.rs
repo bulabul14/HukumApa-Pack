@@ -19,6 +19,10 @@ pub struct Temuan {
     nomor: String,
     letak: String,
     kutipan: String,
+    /// Status bunyi terakhir: "" (asli), "diubah", "disisipkan", "dihapus", atau "dicabut".
+    status: String,
+    /// Akibat putusan MK: "" (tidak ada), "batal", "sebagian", "syarat", atau "usang".
+    mk: String,
 }
 
 #[derive(Serialize)]
@@ -33,6 +37,16 @@ const BUKAN_PUTUSAN: &str = "json_extract(u.info,'$.jenis_dokumen') IS NULL";
 /// Peraturan pengubah yang isinya sudah masuk ke peraturan induk: tampil di bawah naskah induknya.
 const PENGUBAH: &str = "coalesce(json_extract(u.info,'$.status') LIKE 'Sudah masuk%', 0)";
 
+#[derive(Serialize)]
+pub struct Catatan {
+    slug: String,
+    anchor: String,
+    isi: Value,
+}
+
+/// Peraturan yang tidak berlaku lagi: dicabut, dibatalkan, atau sudah masuk ke naskah induknya.
+const MATI: &str = "(coalesce(json_extract(u.info,'$.status') LIKE 'Dicabut%' OR json_extract(u.info,'$.status') LIKE 'Dibatalkan%', 0))";
+
 fn e(x: rusqlite::Error) -> String {
     format!("Perpustakaan di komputer ini bermasalah: {x}")
 }
@@ -45,7 +59,7 @@ impl Perpus {
     fn siapkan(db: Connection) -> Hasil<Self> {
         db.pragma_update(None, "journal_mode", "WAL").map_err(e)?;
         let versi: i64 = db.query_row("PRAGMA user_version", [], |r| r.get(0)).map_err(e)?;
-        if versi > 1 {
+        if versi > 2 {
             return Err("Perpustakaan ini dibuat oleh HukumApa versi lebih baru. Perbarui aplikasinya.".into());
         }
         if versi == 0 {
@@ -64,7 +78,41 @@ impl Perpus {
             )
             .map_err(e)?;
         }
-        Ok(Perpus { db })
+        let mut p = Perpus { db };
+        if versi < 2 {
+            p.isi_status()?;
+        }
+        Ok(p)
+    }
+
+    /// Versi 2: status dan akibat putusan MK disimpan per pasal, supaya hasil pencarian bisa menyebutnya.
+    /// Pasal yang sudah terpasang dihitung ulang dari teksnya, dalam satu transaksi.
+    fn isi_status(&mut self) -> Hasil<()> {
+        let slug: Vec<String> = {
+            let mut q = self.db.prepare("SELECT slug FROM peraturan").map_err(e)?;
+            let r = q.query_map([], |r| r.get(0)).map_err(e)?.collect::<Result<_, _>>().map_err(e)?;
+            r
+        };
+        let mut semua = Vec::new();
+        for s in slug {
+            let d: Value = serde_json::from_str(&self.baca(&s)?).map_err(|x| x.to_string())?;
+            semua.push((s, semua_pasal(&d)));
+        }
+        let tx = self.db.transaction().map_err(e)?;
+        tx.execute_batch(
+            "CREATE TABLE IF NOT EXISTS catatan(slug TEXT, anchor TEXT, isi TEXT NOT NULL, PRIMARY KEY(slug, anchor));
+             ALTER TABLE pasal ADD COLUMN status TEXT NOT NULL DEFAULT '';
+             ALTER TABLE pasal ADD COLUMN mk TEXT NOT NULL DEFAULT '';",
+        )
+        .map_err(e)?;
+        for (s, pasal) in &semua {
+            let mut q = tx.prepare_cached("UPDATE pasal SET status=?, mk=? WHERE slug=? AND anchor=?").map_err(e)?;
+            for p in pasal.iter().filter(|p| !p.status.is_empty() || !p.mk.is_empty()) {
+                q.execute(params![p.status, p.mk, s, p.anchor]).map_err(e)?;
+            }
+        }
+        tx.execute_batch("PRAGMA user_version=2;").map_err(e)?;
+        tx.commit().map_err(e)
     }
 
     pub fn setelan(&self, kunci: &str) -> Hasil<Option<String>> {
@@ -103,11 +151,7 @@ impl Perpus {
         if d["slug"] != entri.slug.as_str() {
             return Err(format!("Isi berkas tidak cocok dengan {}.", entri.slug));
         }
-        let mut pasal = Vec::new();
-        for p in larik(&d["batang"]) {
-            pasal.push(baris_pasal(p, &["Batang tubuh".to_string()]));
-        }
-        kumpulkan(&d["isi"], &mut Vec::new(), &mut pasal);
+        let pasal = semua_pasal(&d);
         if pasal.is_empty() {
             return Err(format!("{} tidak memuat satu pasal pun.", entri.slug));
         }
@@ -124,12 +168,12 @@ impl Perpus {
         )
         .map_err(e)?;
         {
-            let mut a = tx.prepare_cached("INSERT INTO pasal(slug,anchor,nomor,letak) VALUES(?,?,?,?)").map_err(e)?;
+            let mut a = tx.prepare_cached("INSERT INTO pasal(slug,anchor,nomor,letak,status,mk) VALUES(?,?,?,?,?,?)").map_err(e)?;
             let mut b = tx
                 .prepare_cached("INSERT INTO pasal_cari(rowid,teks,letak,penjelasan) VALUES(?,?,?,?)")
                 .map_err(e)?;
             for p in &pasal {
-                a.execute(params![entri.slug, p.anchor, p.nomor, p.letak]).map_err(e)?;
+                a.execute(params![entri.slug, p.anchor, p.nomor, p.letak, p.status, p.mk]).map_err(e)?;
                 b.execute(params![tx.last_insert_rowid(), p.teks, p.letak, p.penjelasan]).map_err(e)?;
             }
         }
@@ -140,6 +184,36 @@ impl Perpus {
         let tx = self.db.transaction().map_err(e)?;
         hapus_dalam(&tx, slug).map_err(e)?;
         tx.commit().map_err(e)
+    }
+
+    /// Catatan dan sorotan pengguna, per pasal. Tidak terikat pada peraturan yang terpasang: menghapus atau
+    /// memperbarui peraturan tidak menghapus catatannya.
+    pub fn catatan(&self) -> Hasil<Vec<Catatan>> {
+        let mut q = self.db.prepare_cached("SELECT slug, anchor, isi FROM catatan ORDER BY slug, rowid").map_err(e)?;
+        let baris = q.query_map([], |r| Ok((r.get(0)?, r.get(1)?, r.get::<_, String>(2)?))).map_err(e)?;
+        baris
+            .map(|b| {
+                let (slug, anchor, isi) = b.map_err(e)?;
+                Ok(Catatan { slug, anchor, isi: serde_json::from_str(&isi).map_err(|x| x.to_string())? })
+            })
+            .collect()
+    }
+
+    /// `isi` kosong = hapus catatan pasal itu.
+    pub fn simpan_catatan(&self, slug: &str, anchor: &str, isi: Option<&Value>) -> Hasil<()> {
+        match isi {
+            Some(v) => self.db.execute(
+                "INSERT INTO catatan VALUES(?1,?2,?3) ON CONFLICT(slug, anchor) DO UPDATE SET isi=?3",
+                params![slug, anchor, v.to_string()],
+            ),
+            None => self.db.execute("DELETE FROM catatan WHERE slug=? AND anchor=?", [slug, anchor]),
+        }
+        .map(|_| ())
+        .map_err(e)
+    }
+
+    pub fn hapus_semua_catatan(&self) -> Hasil<()> {
+        self.db.execute("DELETE FROM catatan", []).map(|_| ()).map_err(e)
     }
 
     /// Kembalikan ruang bekas peraturan yang sudah dihapus ke komputer. Indeks FTS5 masih menyimpan kata yang
@@ -161,7 +235,13 @@ impl Perpus {
     }
 
     /// Cari di semua pasal yang terpasang. Tanda [[ dan ]] di kutipan mengapit kata yang cocok.
-    pub fn cari(&self, teks: &str, batas: u32) -> Hasil<HasilCari> {
+    /// `berlaku`: lewati peraturan dan pasal yang tidak berlaku lagi.
+    pub fn cari(&self, teks: &str, batas: u32, berlaku: bool) -> Hasil<HasilCari> {
+        let saring = if berlaku {
+            format!("AND NOT {MATI} AND NOT {PENGUBAH} AND p.status NOT IN ('dihapus','dicabut') AND p.mk <> 'batal'")
+        } else {
+            String::new()
+        };
         let (nomor, sisa) = pisah_nomor(teks);
         let fts = kueri_fts(&sisa);
         if fts.is_empty() && nomor.is_none() {
@@ -174,16 +254,19 @@ impl Perpus {
                 anchor: r.get(2)?,
                 nomor: r.get(3)?,
                 letak: r.get(4)?,
-                kutipan: r.get(5)?,
+                status: r.get(5)?,
+                mk: r.get(6)?,
+                kutipan: r.get(7)?,
             })
         };
-        let kolom = "p.slug, json_extract(u.info,'$.singkatan'), p.anchor, p.nomor, p.letak";
+        let kolom = "p.slug, json_extract(u.info,'$.singkatan'), p.anchor, p.nomor, p.letak, p.status, p.mk";
         // "pasal 28E" = nomor; kata selain itu dicari di nama peraturannya ("pasal 5 kuhp").
         if let Some(n) = nomor {
             let nama = format!("%{}%", sisa.trim().replace(['%', '_'], ""));
             let syarat = "json_extract(u.info,'$.jenis_dokumen') IS NULL AND p.nomor = ?1 COLLATE NOCASE AND (json_extract(u.info,'$.singkatan') || ' ' ||
                 json_extract(u.info,'$.judul') || ' uu ' || coalesce(json_extract(u.info,'$.nomor'),'') || '/' ||
                 json_extract(u.info,'$.tahun')) LIKE ?2";
+            let syarat = format!("{syarat} {saring}");
             let jumlah = self
                 .db
                 .query_row(
@@ -197,7 +280,7 @@ impl Perpus {
                 .prepare(&format!(
                     "SELECT {kolom}, substr(c.teks,1,240) FROM pasal p JOIN peraturan u USING(slug)
                      JOIN pasal_cari c ON c.rowid=p.id WHERE {syarat}
-                     ORDER BY {PENGUBAH}, CAST(json_extract(u.info,'$.tahun') AS INTEGER) DESC, p.id LIMIT ?3"
+                     ORDER BY {MATI} OR {PENGUBAH}, CAST(json_extract(u.info,'$.tahun') AS INTEGER) DESC, p.id LIMIT ?3"
                 ))
                 .map_err(e)?;
             let temuan = q
@@ -212,7 +295,7 @@ impl Perpus {
             .query_row(
                 &format!(
                     "SELECT count(*) FROM pasal_cari JOIN pasal p ON p.id=pasal_cari.rowid JOIN peraturan u USING(slug)
-                     WHERE pasal_cari MATCH ? AND {BUKAN_PUTUSAN}"
+                     WHERE pasal_cari MATCH ? AND {BUKAN_PUTUSAN} {saring}"
                 ),
                 [&fts],
                 |r| r.get(0),
@@ -223,7 +306,7 @@ impl Perpus {
             .prepare(&format!(
                 "SELECT {kolom}, snippet(pasal_cari,-1,'[[',']]','…',32)
                  FROM pasal_cari JOIN pasal p ON p.id=pasal_cari.rowid JOIN peraturan u USING(slug)
-                 WHERE pasal_cari MATCH ? AND {BUKAN_PUTUSAN} ORDER BY bm25(pasal_cari,4.0,6.0,1.0) * (CASE WHEN {PENGUBAH} THEN 0.5 ELSE 1 END) LIMIT ?"
+                 WHERE pasal_cari MATCH ? AND {BUKAN_PUTUSAN} {saring} ORDER BY bm25(pasal_cari,4.0,6.0,1.0) * (CASE WHEN {PENGUBAH} OR {MATI} THEN 0.5 ELSE 1 END) LIMIT ?"
             ))
             .map_err(e)?;
         let temuan = q
@@ -284,6 +367,23 @@ struct BarisPasal {
     letak: String,
     teks: String,
     penjelasan: String,
+    status: String,
+    mk: String,
+}
+
+fn semua_pasal(d: &Value) -> Vec<BarisPasal> {
+    let mut pasal: Vec<_> = larik(&d["batang"]).iter().map(|p| baris_pasal(p, &["Batang tubuh".to_string()])).collect();
+    kumpulkan(&d["isi"], &mut Vec::new(), &mut pasal);
+    pasal
+}
+
+/// Akibat putusan MK yang paling berat untuk satu pasal. Putusan atas bunyi lama hanya tercatat sebagai "usang".
+fn akibat_mk(p: &Value) -> String {
+    let ada: Vec<&str> = larik(&p["riwayat"])
+        .iter()
+        .filter_map(|r| r["efek"].as_str().map(|x| if r["usang"] == true { "usang" } else { x }))
+        .collect();
+    ["batal", "sebagian", "syarat", "usang"].into_iter().find(|x| ada.contains(x)).unwrap_or("").to_string()
 }
 
 fn larik(v: &Value) -> &[Value] {
@@ -325,7 +425,10 @@ fn baris_pasal(p: &Value, jalur: &[String]) -> BarisPasal {
     // Penjelasan versi terakhir menggantikan penjelasan asli.
     let akhir = larik(&p["versi"]).iter().rev().find_map(|v| v.get("penjelasan").filter(|x| !larik(x).is_empty()));
     kata_kata(akhir.unwrap_or(&p["penjelasan"]), &mut penjelasan);
+    let status = larik(&p["versi"]).last().map(|v| str_(v, "status")).filter(|s| s != "asli").unwrap_or_default();
     BarisPasal {
+        status,
+        mk: akibat_mk(p),
         anchor: if id.is_empty() { format!("pasal-{nomor}") } else { id },
         nomor,
         letak: jalur.join(" › "),
@@ -415,16 +518,53 @@ mod uji {
         assert_eq!(ada.len(), k.semua().count());
         assert!(ada.iter().all(|r| r["dipasang"].as_str().unwrap().len() == 19));
         // Putusan terpasang tetapi tidak ikut di pencarian pasal.
-        assert!(p.cari("dissenting", 50).unwrap().temuan.iter().all(|t| !t.slug.starts_with("mk-")));
-        assert!(p.cari("pencurian", 10).unwrap().jumlah > 3);
-        let r = p.cari("pasal 28E", 10).unwrap();
+        assert!(p.cari("dissenting", 50, false).unwrap().temuan.iter().all(|t| !t.slug.starts_with("mk-")));
+        assert!(p.cari("pencurian", 10, false).unwrap().jumlah > 3);
+        let r = p.cari("pasal 28E", 10, false).unwrap();
         assert_eq!(r.temuan[0].slug, "uud-1945");
-        let r = p.cari("pasal 476 kuhp", 10).unwrap();
+        let r = p.cari("pasal 476 kuhp", 10, false).unwrap();
         assert_eq!((r.jumlah, r.temuan[0].anchor.as_str()), (1, "pasal-476"));
+        // Status dan akibat putusan MK ikut di hasil; saringan membuang yang tidak berlaku.
+        let r = p.cari("pasal 222 pemilihan umum", 10, false).unwrap();
+        assert_eq!((r.temuan[0].slug.as_str(), r.temuan[0].mk.as_str()), ("uu-7-2017", "batal"));
+        assert!(p.cari("pasal 222 pemilihan umum", 10, true).unwrap().temuan.iter().all(|t| t.slug != "uu-7-2017"));
+        assert!(p.cari("pesangon", 200, true).unwrap().temuan.iter().all(|t| t.slug != "uu-13-2003"));
+        assert!(p.cari("pesangon", 200, false).unwrap().temuan.iter().any(|t| t.slug == "uu-13-2003"));
         // Masukan aneh tidak boleh menjadi galat sintaks FTS.
         for t in ["\"", "a OR", "*", "NEAR(", "pasal", "pasal pasal 1", "'; --", "\"pidana mati"] {
-            p.cari(t, 5).unwrap();
+            p.cari(t, 5, false).unwrap();
         }
+    }
+
+    #[test]
+    fn catatan_pengguna() {
+        let (s, k, mut p) = siap();
+        let e = k.cari("uu-7-2017").unwrap();
+        p.pasang(e, &s.berkas(e).unwrap()).unwrap();
+        let isi = serde_json::json!({"catatan": "ingat \"ini\"", "sorotan": []});
+        p.simpan_catatan("uu-7-2017", "pasal-222", Some(&isi)).unwrap();
+        p.simpan_catatan("uu-7-2017", "pasal-222", Some(&isi)).unwrap();
+        p.simpan_catatan("uu-7-2017", "pasal-1", Some(&isi)).unwrap();
+        // Menghapus peraturan tidak menghapus catatannya.
+        p.hapus("uu-7-2017").unwrap();
+        p.padatkan().unwrap();
+        assert_eq!(p.catatan().unwrap().len(), 2);
+        assert_eq!(p.catatan().unwrap()[0].isi, isi);
+        p.simpan_catatan("uu-7-2017", "pasal-1", None).unwrap();
+        assert_eq!(p.catatan().unwrap().len(), 1);
+        p.hapus_semua_catatan().unwrap();
+        assert!(p.catatan().unwrap().is_empty());
+    }
+
+    #[test]
+    fn perpustakaan_versi_lama_dihitung_ulang() {
+        let (s, k, mut p) = siap();
+        let e = k.cari("uu-7-2017").unwrap();
+        p.pasang(e, &s.berkas(e).unwrap()).unwrap();
+        // Kembalikan ke susunan versi 1, seperti di komputer yang memasang 0.4.5.
+        p.db.execute_batch("ALTER TABLE pasal DROP COLUMN status; ALTER TABLE pasal DROP COLUMN mk; PRAGMA user_version=1;").unwrap();
+        let p = Perpus::siapkan(p.db).unwrap();
+        assert_eq!(p.cari("pasal 222", 5, false).unwrap().temuan[0].mk, "batal");
     }
 
     #[test]
@@ -433,15 +573,15 @@ mod uji {
         let e = k.cari("uu-27-2022").unwrap();
         let isi = s.berkas(e).unwrap();
         p.pasang(e, &isi).unwrap();
-        let n = p.cari("data pribadi", 5).unwrap().jumlah;
+        let n = p.cari("data pribadi", 5, false).unwrap().jumlah;
         p.pasang(e, &isi).unwrap();
-        assert_eq!(p.cari("data pribadi", 5).unwrap().jumlah, n);
+        assert_eq!(p.cari("data pribadi", 5, false).unwrap().jumlah, n);
         p.hapus(&e.slug).unwrap();
-        assert_eq!(p.cari("data pribadi", 5).unwrap().jumlah, 0);
+        assert_eq!(p.cari("data pribadi", 5, false).unwrap().jumlah, 0);
         assert!(p.baca(&e.slug).is_err());
         p.padatkan().unwrap();
         p.pasang(e, &isi).unwrap();
-        assert_eq!(p.cari("data pribadi", 5).unwrap().jumlah, n);
+        assert_eq!(p.cari("data pribadi", 5, false).unwrap().jumlah, n);
     }
 
     #[test]

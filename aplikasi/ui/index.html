@@ -146,6 +146,8 @@
       <input type="search" id="hq" placeholder="Cari di semua pasal, misalnya: pencurian, atau pasal 28E" autocomplete="off" aria-label="Cari di semua pasal">
       <button type="submit">Cari</button>
     </form>
+    <label class="hanya"><input type="checkbox" id="hBerlaku"> Hanya yang masih berlaku</label>
+    <p class="lain"><a href="#catatan">Catatan dan sorotanku</a><a href="#kontribusi">Minta peraturan atau ikut berkontribusi</a></p>
   </section>
   <section class="h-results" id="hResults" hidden></section>
 </div>
@@ -202,6 +204,8 @@
     </form>
     <div class="pk-atas st-apl"><span>HukumApa versi <span id="versiApl"></span></span><button class="tb" id="aplPeriksa" type="button">Periksa versi baru</button></div>
     <div class="pk-atas st-apl"><span>Riwayat baca dipakai untuk urutan “Sedang hangat dibaca” dan “Paling sering dibaca”. Riwayat ini hanya ada di komputer ini.</span><button class="tb" id="stRiwayat" type="button">Hapus riwayat baca</button></div>
+    <div class="pk-atas st-apl"><span>Catatan dan sorotan yang kamu buat di pasal. Hanya ada di komputer ini.</span><a class="tb" href="#catatan">Buka catatan</a></div>
+    <div class="pk-atas st-apl"><span>Ada peraturan yang belum ada, atau ingin membantu?</span><a class="tb" href="#kontribusi">Minta atau berkontribusi</a></div>
     <div class="st-kredit" id="kredit">
       <h3>Kredit dan hak cipta</h3>
       <p><b>© 2026 KP-Alternatif, AKL Aby, dan AGAM</b></p>
@@ -233,6 +237,45 @@
     <div class="pt-baris"><input id="ptTanya" type="text" placeholder="Belum bisa diisi" disabled><button class="tb" type="button" disabled>Kirim</button></div>
     <div class="pt-kartu"><small>Contoh · Pertanyaan</small><b>Judul pertanyaan dari pengguna</b><span>Nama penanya</span><p class="pt-balas">Contoh jawaban dari pengguna lain.</p></div>
     <p><a href="#awal">Kembali ke Beranda</a></p>
+  </section>
+</div>
+
+<div id="catatan" class="home" hidden>
+  <section class="band">
+    <h2>Catatan dan sorotan</h2>
+    <p class="band-sub">Hanya tersimpan di komputer ini dan tidak dikirim ke mana pun. Untuk menambah, buka sebuah pasal, lalu tekan Catatan, atau blok kalimatnya dan tekan Sorot.</p>
+    <div class="pk-atas" id="ctAtas"><button class="ai-go" id="ctEkspor" type="button">Ekspor ke berkas teks</button><button class="tb" id="ctHapus" type="button">Hapus semua</button></div>
+    <div id="ctIsi"></div>
+  </section>
+</div>
+
+<div id="kontribusi" class="home" hidden>
+  <section class="band">
+    <h2>Minta peraturan dan ikut berkontribusi</h2>
+    <p class="band-sub">Isian di bawah membuka GitHub di peramban. Tidak ada yang terkirim sebelum kamu masuk ke akun GitHub-mu dan menekan kirim di sana. Kirimanmu bisa dibaca semua orang, jadi jangan tulis data pribadi.</p>
+    <form class="isian" id="fMinta">
+      <h3>Minta peraturan</h3>
+      <label>Peraturan yang diminta<input name="nama" required maxlength="250" placeholder="Misalnya: UU Nomor 5 Tahun 1960 tentang Pokok-Pokok Agraria" autocomplete="off"></label>
+      <label>Tautan ke naskah resminya (kalau ada)<input name="tautan" maxlength="300" placeholder="https://peraturan.bpk.go.id/Details/…" autocomplete="off" spellcheck="false"></label>
+      <label>Kenapa perlu didahulukan? (boleh kosong)<textarea name="alasan" rows="3" maxlength="1000"></textarea></label>
+      <p class="isian-ket" id="mintaAda" hidden></p>
+      <button class="ai-go" type="submit">Lanjut di GitHub ↗</button>
+    </form>
+    <form class="isian" id="fBantu">
+      <h3>Ikut berkontribusi</h3>
+      <label>Yang ingin kamu lakukan<select name="bentuk">
+        <option>Membandingkan teks dengan PDF resmi</option>
+        <option>Membetulkan teks peraturan</option>
+        <option>Menyiapkan teks peraturan baru</option>
+        <option>Mengembangkan aplikasinya</option>
+        <option>Melaporkan masalah aplikasi</option>
+        <option>Memberi saran lain</option>
+      </select></label>
+      <label>Peraturan atau bagian yang dimaksud (boleh kosong)<input name="bagian" maxlength="250" autocomplete="off"></label>
+      <label>Ceritakan singkat<textarea name="cerita" rows="4" maxlength="1500" required></textarea></label>
+      <button class="ai-go" type="submit">Lanjut di GitHub ↗</button>
+    </form>
+    <p class="st-ket">Menemukan salah ketik di satu pasal? Buka pasalnya, lalu tekan Laporkan di sebelah nomornya. Tata cara lengkap ada di <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/CONTRIBUTING.md">panduan kontribusi ↗</a>.</p>
   </section>
 </div>
 
@@ -273,6 +316,7 @@
   <div class="content" id="content"><p class="loading" id="loading">Memuat teks peraturan…</p></div>
 </main>
 
+<div id="sorotBar" class="sorot-bar" hidden role="toolbar" aria-label="Sorotan"><button type="button" id="sorotBtn">Sorot</button></div>
 <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
 </div>
 
