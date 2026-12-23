@@ -16,7 +16,7 @@ js("document.querySelector('#mkRak [data-v=daftar]').click()");time.sleep(.2);sh
 # riwayat dan urutan
 def pilih(s,v): js("const s=document.querySelector(arguments[0]);s.value=arguments[1];s.dispatchEvent(new Event('change'))",s,v)
 pilih('#rbSort','sering');print('belum ada:',js("return document.getElementById('rbLokal').textContent"))
-s=js("return [...document.querySelectorAll('#regs a.reg')].at(-1).getAttribute('href')");print('buka',s)
+s=js("return [...document.querySelectorAll('#regs a.reg')].at(-1).getAttribute('href').replace('rincian/','')");print('buka',s)
 js("location.hash=arguments[0]",s);tunggu("!document.getElementById('reader').hidden&&document.querySelectorAll('.pasal').length>3");js("location.hash='awal'");time.sleep(.5)
 print('sering pertama',js("return [document.querySelector('#regs a.reg').getAttribute('href'),localStorage.getItem('hukumapa-riwayat'),document.getElementById('rbLokal').textContent]"))
 for v in('hangat','unduh','baru'): pilih('#rbSort',v);print(v,js("return document.querySelector('#regs a.reg').getAttribute('href')"))

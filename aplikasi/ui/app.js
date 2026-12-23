@@ -39,7 +39,7 @@
   let pasalEls = [], curSlug = null;
   const REGS = {};         // slug -> Promise<{data, PASAL}>
   /* ---------- Muat data & rute ---------- */
-  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #setelan; #penelitian dan #diskusi (prototipe); #catatan; #kontribusi;
+  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #rincian/<slug atau id BPK> = rincian peraturan dan aturan turunannya; #setelan; #penelitian dan #diskusi (prototipe); #catatan; #kontribusi;
   // #<slug>[/<id>] = pembaca (mis. #kuhp/pasal-3, #uu-1-2026/pvii-1).
   let DAFTAR = [];     // peraturan yang sudah terpasang
   let PUTUSAN = [];    // putusan yang sudah terpasang
@@ -120,7 +120,7 @@
   }
   const link = (slug, anchor) => '#' + slug + (anchor ? '/' + anchor : '');
   const href = anchor => link(curSlug, anchor);
-  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', penelitian: 'riset', diskusi: 'obrol', catatan: 'catatan', kontribusi: 'kontribusi', belum: 'belum', baca: 'reader' };
+  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', penelitian: 'riset', diskusi: 'obrol', catatan: 'catatan', kontribusi: 'kontribusi', rincian: 'rinci', belum: 'belum', baca: 'reader' };
   // Daftar yang tampil di halaman awal dan juga di halamannya sendiri; elemennya satu, jadi pencarian dan urutannya ikut terbawa.
   const RAK = { beranda: 'rak', 'putusan-mk': 'mkRak', 'putusan-pengadilan': 'pnRak' };
   function tampil(nama) {
@@ -165,6 +165,7 @@
       if (anchor && DIR) dirGo(+anchor);
       return;
     }
+    if (awal === 'rincian') { tampil('rincian'); scrollTo(0, 0); await renderRinci(anchor || ''); return; }
     if (awal in HALAMAN && !['baca', 'belum'].includes(awal)) { tampil(awal); scrollTo(0, 0); return; }
     const slug = awal;
     if (!terpasang(slug)) { tampil('belum'); renderBelum(slug); scrollTo(0, 0); return; }
@@ -200,15 +201,84 @@
         return it;
       });
       for (const it of items) for (const x of it.rel) if (!x.label) x.label = byId.has(x.id) ? byId.get(x.id).label : 'Peraturan ' + x.id;
-      DIR = { ...d, items, byId };
+      DIR = { ...d, items, byId, byKunci: new Map(items.map(it => [kunci(it.j.nama, it.nomor, it.tahun), it]).filter(x => x[0])) };
       return DIR;
     });
     return dirPromise;
   }
+  /* ---------- Rincian peraturan dan aturan turunan ---------- */
+  // data/hubungan.json (alat/susun_hubungan.py): {diambil, P: [[sebutan, tentang, kode]], R: {kode: {i: [ditetapkan, diundangkan, lembaran negara], t: aturan turunan, d: dasar hukum, m: yang dilaksanakan, w: aturan turunan warisan}}}
+  // Kodenya sama dengan alamat di peraturan.go.id, misalnya "uu-no-7-tahun-2021".
+  let HUB = null, hubPromise = null;
+  const loadHub = () => hubPromise = hubPromise || fetch('data/hubungan.json').then(r => r.json()).then(d => HUB = d);
+  const KODE_JENIS = { 'Undang-Undang': 'uu', 'Peraturan Pemerintah Pengganti Undang-Undang': 'perpu', 'Peraturan Pemerintah': 'pp', 'Peraturan Presiden': 'perpres' };
+  const kunci = (jenis, nomor, tahun) => KODE_JENIS[jenis] && nomor ? KODE_JENIS[jenis] + '-no-' + String(nomor).toLowerCase() + '-tahun-' + tahun : '';
+  const kunciReg = r => kunci(r.jenis, r.nomor, r.tahun);
+  const regKunci = k => k && [...KAT.peraturan, ...DAFTAR].find(r => kunciReg(r) === k);
+  const jmlTurunan = k => ((HUB && HUB.R[k] || {}).t || []).length;
+  // Alamat rincian: slug bila teksnya ada di HukumApa, selain itu id di direktori.
+  function rinciKe(k, it = DIR.byKunci.get(k)) { const r = regKunci(k); return r ? '#rincian/' + r.slug : it ? '#rincian/' + it.id : ''; }
+  function statusKunci(k, it = DIR.byKunci.get(k)) {
+    const r = regKunci(k);
+    if (it && it.dicabut || r && rbKelas(r.status) === 'dicabut') return '<span class="badge b-off">Dicabut</span>';
+    if (it && it.ditetapkan) return '<span class="badge b-set">Ditetapkan jadi UU</span>';
+    return it || r ? '<span class="badge b-ok">Berlaku</span>' : '';
+  }
+  // it = barisnya di direktori; perlu untuk jenis tanpa kode, misalnya UU Darurat.
+  function rcButir(sebutan, tentang, k, ket, it) {
+    const ke = rinciKe(k, it), r = regKunci(k);
+    return '<li><div><a href="' + esc(ke || 'https://peraturan.go.id/id/' + encodeURIComponent(k)) + '">' + esc(sebutan) + (ke ? '' : ' ↗') + '</a> tentang ' + esc(tentang)
+      + (ket ? '<small>' + esc(ket) + '</small>' : '') + '</div><div class="rc-st">' + (r ? '<a class="rc-baca" href="' + esc(link(r.slug)) + '">' + (terpasang(r.slug) ? 'Baca teks' : 'Unduh teks') + '</a>' : '') + statusKunci(k, it) + '</div></li>';
+  }
+  const dariP = x => { const [n, ket] = [x].flat(), [s, t, k] = HUB.P[n]; return rcButir(s, t, k.replace(/-+/g, '-') in HUB.R || DIR.byKunci.has(k) ? k.replace(/-+/g, '-') : k, ket && 'Melaksanakan ' + ket); };
+  const dariKode = (k, ket) => { const it = DIR.byKunci.get(k), r = regKunci(k); return it || r ? rcButir((it ? it.j.nama : r.jenis) + ' Nomor ' + (it || r).nomor + ' Tahun ' + (it || r).tahun, it ? it.tentang : r.judul, k, ket) : ''; };
+  // Aturan turunan dikelompokkan menurut jenisnya: PP, Perpres, lalu peraturan menteri dan lembaga.
+  const jenisTurunan = s => (s.match(/^(Undang-Undang|Peraturan Pemerintah Pengganti Undang-Undang|Peraturan Pemerintah|Peraturan Presiden|Keputusan Presiden|Instruksi Presiden|Peraturan Menteri|Keputusan Menteri|Peraturan Daerah)/) || [])[1] || 'Peraturan lembaga lain';
+  function rcTurunan(t) {
+    const g = new Map();
+    for (const x of t) { const j = jenisTurunan(HUB.P[[x].flat()[0]][0]); g.set(j, [...(g.get(j) || []), x]); }
+    return [...g].map(([j, xs]) => '<details class="rc-g"' + (xs.length <= 15 || g.size === 1 ? ' open' : '') + '><summary>' + esc(j) + ' <small>' + xs.length + '</small></summary><ol>' + xs.map(dariP).join('') + '</ol></details>').join('');
+  }
+  let rinciNo = 0;
+  async function renderRinci(id) {
+    const ke = ++rinciNo;
+    if (!DIR || !HUB) $('rinciIsi').innerHTML = '<p class="loading">Memuat rincian…</p>';
+    try { await Promise.all([loadDir(), loadHub()]); } catch (e) { $('rinciIsi').innerHTML = '<p class="loading">Rincian tidak bisa dimuat.</p>'; return; }
+    if (ke !== rinciNo) return;
+    let r = kenal(id), it = /^\d+$/.test(id) ? DIR.byId.get(+id) : null;
+    // Naskah tanpa nomor (UUD 1945 dan perubahannya) tidak ada di direktori.
+    if (r) it = DIR.byKunci.get(kunciReg(r)) || null;
+    else if (it) r = [...DAFTAR, ...KAT.peraturan].find(x => x.bpk_id === it.id) || regKunci(kunci(it.j.nama, it.nomor, it.tahun));
+    if (!r && !it) { $('rinciIsi').innerHTML = '<h2>Peraturan ini tidak ditemukan</h2><p class="band-sub">Cari di <a href="#direktori">direktori</a>.</p>'; return; }
+    const jenis = it ? it.j.nama : r.jenis, nomor = it ? it.nomor : r.nomor, tahun = it ? it.tahun : r.tahun;
+    const k = kunci(jenis, nomor, tahun), h = HUB.R[k] || {}, i = h.i || [];
+    const sebutan = nomor ? jenis + ' Nomor ' + nomor + ' Tahun ' + tahun : r.singkatan;
+    const pasang = r && terpasang(r.slug);
+    const resmi = it ? 'https://peraturan.bpk.go.id/Details/' + it.id : r.pdf;
+    let o = '<p class="rc-no">' + esc(sebutan) + '</p><h2>' + esc(r ? r.judul : it.tentang) + '</h2><div class="rc-chip">' + (it ? badges(it) : '') + (it ? '' : statusKunci(k) || '<span class="badge b-ok">' + esc(r.status) + '</span>') + '</div><div class="pk-atas">'
+      + (pasang ? '<a class="ai-go" href="' + esc(link(r.slug)) + '">Baca peraturannya</a>' : r ? '<button class="ai-go" data-unduh="' + esc(r.slug) + '">Unduh teksnya (' + uk(r.ukuran) + ')</button>' : '<button class="ai-go" type="button" data-minta="' + it.id + '">Minta teks peraturan ini</button>')
+      + '<a class="tb" href="' + esc(resmi) + '">PDF resmi ↗</a></div>';
+    const baris = [['Singkatan', r && r.singkatan !== sebutan ? r.singkatan : ''], ['Ditetapkan', i[0]], ['Diundangkan', i[1]], ['Pengundangan', i[2]], ['Bidang', it ? it.subjek.join(', ') : ''], ['Isi', r ? r.pasal + ' pasal' + (r.angka ? ', ' + r.angka : '') : ''], ['Catatan', r && r.perubahan]];
+    o += '<dl class="rc-info">' + baris.filter(b => b[1]).map(([a, b]) => '<dt>' + a + '</dt><dd>' + esc(b) + '</dd>').join('') + '</dl>';
+    const bagian = (judul, isi, n, ket) => isi ? '<section class="rc-b"><h3>' + esc(judul) + (n ? ' <small>' + n + '</small>' : '') + '</h3>' + (ket ? '<p class="rc-ket">' + ket + '</p>' : '') + isi + '</section>' : '';
+    const ol = xs => { xs = xs.filter(Boolean); return xs.length ? '<ol>' + xs.join('') + '</ol>' : ''; };
+    const rel = (...t) => (it ? it.rel : []).filter(x => t.includes(x.tipe)).map(x => { const y = DIR.byId.get(x.id); return y ? rcButir(y.j.nama + ' Nomor ' + y.nomor + ' Tahun ' + y.tahun, y.tentang, kunci(y.j.nama, y.nomor, y.tahun) || '', /sebagian/.test(x.tipe) ? 'Sebagian' : '', y) : '<li><div>' + esc(x.label) + '</div></li>'; });
+    const t = h.t || [];
+    if (KODE_JENIS[jenis]) o += bagian('Aturan turunan', t.length ? rcTurunan(t) : '<p class="rc-ket">Belum ada aturan turunan yang tercatat untuk peraturan ini.</p>', t.length, t.length ? 'Peraturan yang dibuat untuk melaksanakan ' + esc(sebutan) + '.' : '');
+    for (const [lama, pasal] of h.w || []) {
+      const xs = (HUB.R[lama] || {}).t || [];
+      if (xs.length) o += bagian('Aturan turunan dari undang-undang sebelumnya', rcTurunan(xs), xs.length, 'Dibuat untuk ' + esc(lama.replace(/^uu-no-(.*)-tahun-(.*)$/, 'UU Nomor $1 Tahun $2')) + '. ' + (pasang ? '<a href="' + esc(link(r.slug, 'pasal-' + pasal)) + '">Pasal ' + esc(pasal) + '</a>' : 'Pasal ' + esc(pasal)) + ' menyatakan peraturan pelaksananya tetap berlaku dengan syarat yang disebut di pasal itu.');
+    }
+    const daftar = [['Melaksanakan', (h.m || []).map(x => dariKode([x].flat()[0], [x].flat()[1]))], ['Dicabut dengan', rel('Dicabut dengan', 'Dicabut sebagian dengan')], ['Diubah dengan', rel('Diubah dengan', 'Diubah sebagian dengan')], ['Ditetapkan dengan', rel('Ditetapkan dengan')], ['Mengubah', rel('Mengubah', 'Mengubah sebagian')], ['Mencabut', rel('Mencabut', 'Mencabut sebagian')], ['Menetapkan', rel('Menetapkan')], ['Dasar hukum', (h.d || []).map(dariP)]];
+    for (const [j, xs] of daftar) o += bagian(j, ol(xs), xs.filter(Boolean).length);
+    if (KODE_JENIS[jenis]) o += '<p class="rc-sumber">Aturan turunan dan dasar hukum: <a href="https://peraturan.go.id/id/' + esc(k) + '">peraturan.go.id</a> (dibaca ' + esc(tgl(HUB.diambil)) + '), ditambah konsideran peraturan yang teksnya ada di HukumApa. Perubahan dan pencabutan: JDIH BPK. Catatan di kedua sumber itu bisa belum lengkap atau keliru. “Berlaku” berarti tidak ada catatan pencabutannya di JDIH BPK; peraturan tanpa tanda status belum kami ketahui masih berlaku atau tidak.</p>';
+    $('rinciIsi').innerHTML = o;
+  }
+  const tgl = t => new Date(t + 'T12:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
   let dirReady = false;
   async function openDir() {
     if (dirReady) return;
-    try { await loadDir(); } catch (e) { $('dSum').textContent = 'Gagal memuat direktori.'; return; }
+    try { await Promise.all([loadDir(), loadHub()]); } catch (e) { $('dSum').textContent = 'Gagal memuat direktori.'; return; }
     dirReady = true;
     const n = DIR.items.length, off = DIR.items.filter(x => x.dicabut).length, on = DIR.items.filter(x => !x.dicabut && !x.ditetapkan).length;
     $('dSum').textContent = n.toLocaleString('id-ID') + ' peraturan pusat. ' + on.toLocaleString('id-ID') + ' tercatat masih berlaku, ' + off.toLocaleString('id-ID') + ' sudah dicabut.';
@@ -225,6 +295,8 @@
     else h += '<span class="badge b-ok">Berlaku</span>';
     if (it.diubah) h += '<span class="badge b-chg">Diubah ' + it.diubah + '×</span>';
     if (it.cabutSebagian && !it.dicabut) h += '<span class="badge b-chg">Dicabut sebagian</span>';
+    const n = jmlTurunan(kunci(it.j.nama, it.nomor, it.tahun));
+    if (n) h += '<span class="badge b-set">' + n + ' aturan turunan</span>';
     return h;
   }
   function dirFilter() {
@@ -275,7 +347,8 @@
         return '<li>' + (DIR.byId.has(x.id) ? '<a href="#direktori" data-go="' + x.id + '">' + esc(x.label) + '</a> ' + esc(DIR.byId.get(x.id).tentang) : esc(x.label)) + (site ? ' · <a href="' + esc(link(site.slug)) + '">baca teksnya</a>' : '') + '</li>';
       }).join('') + '</ul>';
     }
-    h += '<div class="d-links">';
+    const nT = jmlTurunan(kunci(it.j.nama, it.nomor, it.tahun));
+    h += '<div class="d-links"><a href="#rincian/' + it.id + '">' + (nT ? 'Rincian dan ' + nT + ' aturan turunan' : 'Rincian lengkap') + '</a>';
     const onSite = [...DAFTAR, ...KAT.peraturan].find(r => r.bpk_id === it.id);
     if (onSite) h += '<a href="' + link(onSite.slug) + '">' + (terpasang(onSite.slug) ? 'Baca teks lengkap' : 'Unduh teks lengkap') + '</a>';
     h += '<a href="https://peraturan.bpk.go.id/Details/' + it.id + '">PDF resmi di JDIH BPK ↗</a>' + (onSite ? '' : '<button class="tb" type="button" data-minta="' + it.id + '">Minta peraturan ini</button>') + '</div></div>';
@@ -484,7 +557,7 @@
     const k = rbKelas(r.status);
     const cls = k === 'dicabut' ? ' off' : /sebagian/i.test(r.status) || k === 'pengubah' ? '' : ' ok';
     const meta = r.nomor ? r.jenis + ' Nomor ' + r.nomor + ' Tahun ' + r.tahun : r.jenis + ' · ' + r.tahun;
-    return '<a class="reg" href="' + esc(link(r.slug)) + '"><div class="ab">' + rbHi(r.singkatan, toks) + '</div><div class="tx"><div class="ti">' + rbHi(r.judul, toks) + '</div><div class="me">' + rbHi(meta, toks) + '</div></div>'
+    return '<a class="reg" href="#rincian/' + esc(r.slug) + '"><div class="ab">' + rbHi(r.singkatan, toks) + '</div><div class="tx"><div class="ti">' + rbHi(r.judul, toks) + '</div><div class="me">' + rbHi(meta, toks) + '</div></div>'
       + '<div class="st"><span class="chip' + cls + '">' + esc(r.status) + '</span><span class="chip">' + esc(r.pasal + ' pasal' + (r.angka ? ' · ' + r.angka : '')) + '</span>' + (r.perubahan ? '<span class="chip ex">' + rbHi(r.perubahan, toks) + '</span>' : '') + '</div></a>';
   }
   function renderRegs(scroll) {
@@ -628,7 +701,7 @@
     const b = e.target.closest('[data-unduh],[data-hapus],[data-hapus-paket],[data-hapus-semua]');
     if (!b) return;
     e.preventDefault();
-    if (b.dataset.unduh) { if (await unduh(b.dataset.unduh.split(' ')) && !$('belum').hidden) route(); return; }
+    if (b.dataset.unduh) { if (await unduh(b.dataset.unduh.split(' ')) && (!$('belum').hidden || !$('rinci').hidden)) route(); return; }
     // Klik pertama meminta kepastian, klik kedua menghapus.
     if (!b.classList.contains('yakin')) { const asal = b.textContent; b.classList.add('yakin'); b.textContent = b.dataset.hapusSemua ? 'Yakin hapus ' + (DAFTAR.length + PUTUSAN.length) + ' dokumen?' : 'Yakin hapus?'; setTimeout(() => { if (b.isConnected) { b.classList.remove('yakin'); b.textContent = asal; } }, 4000); return; }
     if (b.dataset.hapusSemua) {
@@ -761,6 +834,7 @@
     $('balik').textContent = !putusan ? '← Perpustakaan' : mk ? '← Putusan MK' : '← Putusan pengadilan'; $('balik').href = !putusan ? '#beranda' : mk ? '#putusan-mk' : '#putusan-pengadilan';
     $('ckSemua').textContent = putusan ? 'Seluruh putusan' : 'Seluruh peraturan'; $('ckPjL').hidden = putusan;
     $('crumb').textContent = REG.singkatan;
+    $('regRinci').hidden = putusan; $('regRinci').href = '#rincian/' + curSlug;
   }
 
   /* ---------- Unduh & cetak ---------- */
@@ -1505,7 +1579,7 @@
     });
   }
   function mintaPeraturan(nama, tautan) { $('fMinta').nama.value = nama; $('fMinta').tautan.value = tautan; $('mintaAda').hidden = true; location.hash = '#kontribusi'; }
-  $('dItems').addEventListener('click', e => { const b = e.target.closest('[data-minta]'); if (!b) return; const it = DIR.byId.get(+b.dataset.minta); mintaPeraturan(it.j.nama + ' Nomor ' + it.nomor + ' Tahun ' + it.tahun + ' tentang ' + it.tentang, 'https://peraturan.bpk.go.id/Details/' + it.id); });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-minta]'); if (!b) return; const it = DIR.byId.get(+b.dataset.minta); mintaPeraturan(it.j.nama + ' Nomor ' + it.nomor + ' Tahun ' + it.tahun + ' tentang ' + it.tentang, 'https://peraturan.bpk.go.id/Details/' + it.id); });
   // Peraturan yang diminta mungkin sudah ada; cocokkan jenis, nomor, dan tahunnya.
   $('fMinta').nama.addEventListener('input', e => {
     const m = e.target.value.match(/\b(uu|undang-undang|pp|peraturan pemerintah|perpres|peraturan presiden)\b\D*(\d+)(?:\s*\/\s*|\s+tahun\s+)(\d{4})/i), j = m && ({ uu: 'Undang-Undang', pp: 'Peraturan Pemerintah', perpres: 'Peraturan Presiden' }[m[1].toLowerCase()] || m[1]).toLowerCase();

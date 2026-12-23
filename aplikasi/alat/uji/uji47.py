@@ -3,7 +3,7 @@ import wd,base64;from wd import *
 mulai();tunggu("document.querySelectorAll('.pk').length");time.sleep(2)
 d=base64.b64encode(open(SEMUA,'rb').read()).decode()
 js("const b=Uint8Array.from(atob(arguments[0]),c=>c.charCodeAt(0));const t=new DataTransfer();t.items.add(new File([b],'semua.hukumapa'));const i=document.getElementById('pkBerkas');i.files=t.files;i.dispatchEvent(new Event('change',{bubbles:true}))",d)
-tunggu("document.getElementById('rbCount').textContent.includes('dari 22')",85)
+tunggu("document.getElementById('rbCount').textContent.includes('dari 23')",85)
 R="return [document.getElementById('rbCount').textContent,document.getElementById('rbJenis').innerText.replace(/\\n/g,' '),document.getElementById('rbStatus').innerText.replace(/\\n/g,' '),document.getElementById('rbTahun').selectedOptions[0].text,document.getElementById('rbTahun').options.length,[...document.querySelectorAll('#regs .me')].slice(0,3).map(x=>x.textContent)]"
 def jenis(k): js("document.querySelector('#rbJenis [data-j=\"'+arguments[0]+'\"]').click()",k)
 def tahun(y): js("const s=document.getElementById('rbTahun');s.value=arguments[0];s.dispatchEvent(new Event('change'))",str(y))
