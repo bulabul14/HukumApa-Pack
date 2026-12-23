@@ -1,19 +1,31 @@
-# Paket Hukum
+# HukumApa
 
-Teks peraturan perundang-undangan Indonesia dalam bentuk data (bukan PDF), untuk dibaca lewat aplikasi HukumApa.
+Perpustakaan peraturan perundang-undangan Indonesia untuk komputer. Peraturan dibaca sebagai teks, bisa dicari di semua pasal, dan tetap terbuka tanpa internet.
 
-Isi repositori:
+## Unduh aplikasi
+
+| Komputer | Berkas |
+| --- | --- |
+| Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (9 MB) |
+| Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (10 MB) |
+
+Versi 0.1.1, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
+
+Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
+
+- **Windows:** klik **More info**, lalu **Run anyway**. Pasang saat ada internet, karena pemasang mengunduh Microsoft WebView2 bila belum ada.
+- **Mac:** buka berkas zip, coba buka HukumApa sekali, lalu masuk ke **System Settings > Privacy & Security** dan klik **Open Anyway**.
+
+Di dalam aplikasi, buka **Unduh paket** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
+
+## Bukan naskah resmi
+
+Teks di sini diolah dari PDF, sebagian lewat pengenalan huruf otomatis, dan digabung dengan perubahannya agar mudah dibaca. Isinya bisa memuat kesalahan. Untuk keperluan hukum, periksa PDF resmi yang ditautkan di setiap peraturan. Asal teksnya dijelaskan di [Sumber dan cara pengolahan](SUMBER.md).
+
+## Data paket
 
 - `paket/katalog.json`: daftar paket dan peraturan, nomor versi, ukuran, sidik SHA-256, dan tautan PDF resmi.
 - `paket/<nama>-v<versi>.json.gz`: teks satu peraturan per pasal, penjelasan, dan riwayat perubahannya.
-- `semua.hukumapa`: semuanya dalam satu berkas, untuk dipasang tanpa internet lewat "Pasang dari berkas".
-
-Alamat katalog untuk aplikasi:
-
-```
-https://raw.githubusercontent.com/bulabul14/paket-hukum/main/paket/katalog.json
-```
+- [`semua.hukumapa`](semua.hukumapa?raw=true): semuanya dalam satu berkas, untuk dipasang tanpa internet lewat **Pasang dari berkas**.
 
 Bila isi peraturan berubah, nomor versinya naik dan berkas barunya ditambahkan di samping yang lama. Berkas lama jangan dihapus atau ditimpa, karena aplikasi yang belum memuat katalog terbaru masih memakainya.
-
-**Ini bukan naskah resmi.** Teks diolah dari PDF, sebagian lewat pengenalan huruf otomatis, dan digabung dengan perubahannya agar mudah dibaca, jadi bisa memuat kesalahan. Untuk keperluan hukum, periksa PDF resmi yang ditautkan di setiap peraturan.
