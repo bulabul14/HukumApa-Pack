@@ -36,3 +36,7 @@ Teks di sini diolah dari PDF, sebagian lewat pengenalan huruf otomatis, dan diga
 - [`semua.hukumapa`](semua.hukumapa?raw=true): semuanya dalam satu berkas, untuk dipasang tanpa internet lewat **Pasang dari berkas**.
 
 Bila isi peraturan berubah, nomor versinya naik dan berkas barunya ditambahkan di samping yang lama. Berkas lama jangan dihapus atau ditimpa, karena aplikasi yang belum memuat katalog terbaru masih memakainya.
+
+## Hak cipta
+
+© 2026 KP-Alternatif, AKL Aby, dan AGAM, untuk aplikasi HukumApa: program, rancangan tampilan, dan ringkasan yang kami tulis. Naskah peraturan dan putusan adalah dokumen resmi negara dan bukan milik HukumApa.
