@@ -4,7 +4,7 @@ use krilla::action::{Action, LinkAction};
 use krilla::annotation::{LinkAnnotation, Target};
 use krilla::color::rgb;
 use krilla::destination::XyzDestination;
-use krilla::geom::{Point, Rect};
+use krilla::geom::{PathBuilder, Point, Rect};
 use krilla::metadata::Metadata;
 use krilla::outline::{Outline, OutlineNode};
 use krilla::page::PageSettings;
@@ -54,6 +54,7 @@ const NO_PASAL: Gaya = Gaya { huruf: SERIF_TEBAL, ukuran: 12.0, baris: 16.0, war
 const CATATAN: Gaya = Gaya { huruf: SERIF_MIRING, ukuran: 9.5, baris: 12.5, warna: ABU };
 const JELAS: Gaya = Gaya { huruf: SANS, ukuran: 8.5, baris: 12.0, warna: ABU };
 const JELAS_TEBAL: Gaya = Gaya { huruf: SANS_TEBAL, ..JELAS };
+const SEL: Gaya = Gaya { huruf: SERIF, ukuran: 8.5, baris: 10.5, warna: HITAM };
 const LABEL: Gaya = Gaya { huruf: SANS, ukuran: 6.8, baris: 8.6, warna: ABU };
 
 static BERKAS_HURUF: [&[u8]; 5] = [
@@ -123,7 +124,7 @@ fn rapikan(s: &str) -> String {
     s.chars()
         .map(|c| match c {
             '‟' => '“',
-            '→' => '»',
+            '→' | '➢' => '»',
             '\u{37e}' => ';',
             '\u{a0}' | '\t' => ' ',
             c => c,
@@ -148,7 +149,84 @@ struct Blok {
     url: Option<String>,
     /// Tingkat di daftar isi PDF.
     tanda: Option<(usize, String)>,
+    tabel: Option<Tabel>,
 }
+
+/// Sel gabungan memakai `kolom` dan `baris` lebih dari 1; letaknya sudah dihitung di `di`.
+#[derive(Clone)]
+struct Sel {
+    teks: String,
+    di: usize,
+    kolom: usize,
+    baris: usize,
+}
+
+#[derive(Clone)]
+struct Tabel {
+    baris: Vec<Vec<Sel>>,
+    /// Jumlah baris judul kolom, diulang di tiap halaman.
+    kepala: usize,
+    kolom: usize,
+}
+
+impl Tabel {
+    /// Sel di JSON: teks saja, atau {t, k: jumlah kolom, b: jumlah baris}.
+    fn urai(b: &Value) -> Self {
+        let mut tertutup: Vec<usize> = Vec::new();
+        let mut baris = Vec::new();
+        for r in larik(&b["tabel"]) {
+            let (mut isi, mut di) = (Vec::new(), 0);
+            for c in larik(r) {
+                while tertutup.get(di).is_some_and(|&n| n > 0) {
+                    di += 1;
+                }
+                let n = |k: &str| c[k].as_u64().unwrap_or(1).max(1) as usize;
+                let sel = Sel { teks: c.as_str().or(c["t"].as_str()).unwrap_or_default().trim().to_string(), di, kolom: n("k"), baris: n("b") };
+                di += sel.kolom;
+                if tertutup.len() < di {
+                    tertutup.resize(di, 0);
+                }
+                tertutup[sel.di..di].fill(sel.baris);
+                isi.push(sel);
+            }
+            tertutup.iter_mut().for_each(|n| *n = n.saturating_sub(1));
+            baris.push(isi);
+        }
+        Tabel { baris, kepala: b["kepala"].as_u64().unwrap_or(0) as usize, kolom: tertutup.len() }
+    }
+
+    /// Lebar kolom: secukupnya bila muat; kalau tidak, ruang yang tersisa dibagi menurut panjang isinya.
+    fn lebar_kolom(&self, h: &[Huruf], g: Gaya, lebar: f32) -> Vec<f32> {
+        let (mut paling, mut minim) = (vec![0.0f32; self.kolom], vec![0.0f32; self.kolom]);
+        for (i, r) in self.baris.iter().enumerate() {
+            let huruf = &h[if i < self.kepala { SERIF_TEBAL } else { g.huruf }];
+            for c in r.iter().filter(|c| c.kolom == 1) {
+                for l in c.teks.lines() {
+                    paling[c.di] = paling[c.di].max(huruf.lebar(&rapikan(l), g.ukuran) + 1.0);
+                }
+                for k in c.teks.split_whitespace() {
+                    minim[c.di] = minim[c.di].max(huruf.lebar(&rapikan(k), g.ukuran) + 1.0);
+                }
+            }
+        }
+        let ruang = lebar - SELA * (self.kolom.saturating_sub(1)) as f32;
+        let (jp, jm): (f32, f32) = (paling.iter().sum(), minim.iter().sum());
+        if jp <= ruang {
+            let tambah = if jp > 0.0 { ruang / jp } else { 1.0 };
+            return paling.iter().map(|w| w * tambah.min(1.6)).collect();
+        }
+        if jm >= ruang {
+            return minim.iter().map(|w| w * ruang / jm).collect();
+        }
+        // Akar supaya satu kolom yang sangat panjang tidak menghabiskan semua ruang.
+        let bobot: Vec<f32> = paling.iter().zip(&minim).map(|(p, m)| (p - m).max(0.0).sqrt()).collect();
+        let jb: f32 = bobot.iter().sum::<f32>().max(0.01);
+        minim.iter().zip(&bobot).map(|(m, b)| m + (ruang - jm) * b / jb).collect()
+    }
+}
+
+/// Jarak antarkolom tabel.
+const SELA: f32 = 8.0;
 
 impl Blok {
     fn baru(teks: impl Into<String>, gaya: Gaya, atas: f32) -> Self {
@@ -163,6 +241,7 @@ impl Blok {
             tahan: false,
             url: None,
             tanda: None,
+            tabel: None,
         }
     }
     fn tengah(mut self) -> Self {
@@ -226,7 +305,7 @@ struct Penyusun {
 
 impl Penyusun {
     fn tambah(&mut self, b: Blok) {
-        if !b.teks.trim().is_empty() || !b.label.is_empty() {
+        if !b.teks.trim().is_empty() || !b.label.is_empty() || b.tabel.is_some() {
             self.blok.push(b);
         }
     }
@@ -332,10 +411,7 @@ impl Penyusun {
         self.tambah(Blok::baru(str_(d, "penutup"), ISI, 16.0));
         if !larik(&d["lampiran"]).is_empty() {
             self.seksi("Lampiran");
-            self.tambah(Blok::baru("Lampiran belum diubah menjadi teks. Lihat PDF resmi untuk isinya.", CATATAN, 4.0));
-            for l in larik(&d["lampiran"]) {
-                self.tambah(Blok::baru(format!("{}. {}", str_(l, "judul"), str_(l, "isi")), ISI, 4.0));
-            }
+            larik(&d["lampiran"]).iter().for_each(|l| self.lampiran(l, d));
         }
         let s = &d["pengesahan"];
         if s.is_object() {
@@ -358,11 +434,52 @@ impl Penyusun {
         self.tambah(Blok::baru(str_(d, "sumber"), CATATAN, 24.0));
     }
 
+    fn lampiran(&mut self, l: &Value, d: &Value) {
+        let judul = str_(l, "judul");
+        self.tambah(Blok::baru(judul.clone(), NO_PASAL, 16.0).tengah().tahan().tanda(1, judul.clone()));
+        self.tambah(Blok::baru(str_(l, "isi"), ISI, 3.0).tengah());
+        self.tambah(Blok::baru(str_(l, "catatan"), CATATAN, 4.0).tengah());
+        let bagian = larik(&l["bagian"]);
+        if bagian.is_empty() {
+            self.tambah(Blok::baru("Isi lampiran ini belum diubah menjadi teks. Baca di PDF resminya:", CATATAN, 4.0).tahan());
+        }
+        let utama = [serde_json::json!({ "nama": "PDF resmi peraturan ini", "url": d["pdf_resmi"][0]["url"] })];
+        let sendiri = [serde_json::json!({ "nama": format!("PDF resmi {judul}"), "url": l["pdf"] })];
+        let berkas = match (l["pdf"].is_string(), larik(&l["berkas"])) {
+            (true, _) => &sendiri[..],
+            (_, []) => &utama[..],
+            (_, b) => b,
+        };
+        for b in berkas {
+            self.tautan(&str_(b, "nama"), str_(b, "url"), JELAS);
+        }
+        let mut kelompok = String::new();
+        for p in bagian {
+            let k = str_(p, "kelompok");
+            if !k.is_empty() && k != kelompok {
+                let g = Gaya { huruf: SERIF_TEBAL, ukuran: 13.0, baris: 17.0, warna: HITAM };
+                self.tambah(Blok::baru(k.clone(), g, 24.0).tengah().tahan().tanda(2, k.clone()));
+                kelompok = k;
+            }
+            self.butir_blok(p, 3);
+        }
+    }
+
+    fn tautan(&mut self, nama: &str, url: String, gaya: Gaya) {
+        let mut b = Blok::baru(format!("{nama} (tautan)"), gaya, 2.0).label("•".into(), 10.0);
+        b.url = Some(url);
+        self.tambah(b);
+    }
+
     /// Satu pasal saja, dengan letaknya di peraturan. false = pasalnya tidak ada.
     fn satu_pasal(&mut self, d: &Value, id: &str) -> bool {
         let mut jalur = Vec::new();
         let batang = larik(&d["batang"]).iter().find(|p| id_pasal(p) == id);
-        let Some(p) = batang.or_else(|| temukan(&d["isi"], id, &mut jalur)) else {
+        let lampiran = larik(&d["lampiran"]).iter().find_map(|l| larik(&l["bagian"]).iter().find(|p| str_(p, "id") == id).map(|p| (l, p)));
+        if let Some((l, _)) = lampiran {
+            jalur.push(str_(l, "judul"));
+        }
+        let Some(p) = batang.or(lampiran.map(|x| x.1)).or_else(|| temukan(&d["isi"], id, &mut jalur)) else {
             return false;
         };
         let abu = Gaya { huruf: SANS, ukuran: 9.5, baris: 13.0, warna: ABU };
@@ -411,14 +528,22 @@ impl Penyusun {
         }
     }
 
-    /// Satu butir putusan ("[3.14]"): alinea bertingkat dan tabel.
-    fn butir_putusan(&mut self, p: &Value, tingkat: usize) {
+    /// Satu butir putusan ("[3.14]") atau satu bagian lampiran: alinea bertingkat, tabel, dan tautan gambar.
+    fn butir_blok(&mut self, p: &Value, tingkat: usize) {
         let nama = str_(p, "nomor");
         self.tambah(Blok::baru(nama.clone(), NO_PASAL, 14.0).tahan().tanda(tingkat, nama));
         for b in larik(&p["blok"]) {
-            for r in larik(&b["tabel"]) {
-                let sel: Vec<&str> = larik(r).iter().filter_map(Value::as_str).filter(|s| !s.is_empty()).collect();
-                self.tambah(Blok::baru(sel.join(" | "), JELAS, 3.0));
+            if b["tabel"].is_array() {
+                self.tambah(Blok::baru(str_(b, "judul"), Gaya { huruf: SERIF_TEBAL, ..ISI }, 10.0).tahan());
+                let mut x = Blok::baru("", SEL, 5.0);
+                x.tabel = Some(Tabel::urai(b));
+                self.tambah(x);
+                continue;
+            }
+            if b["gambar"].is_string() {
+                self.tambah(Blok::baru(str_(b, "gambar"), Gaya { huruf: SERIF_TEBAL, ..ISI }, 10.0).tahan());
+                self.tautan(&format!("Gambarnya ada di PDF resmi, halaman {}", str_(b, "hal")), str_(b, "url"), JELAS);
+                continue;
             }
             let tebal = b["tebal"] == true;
             let mut x = Blok::baru(str_(b, "teks"), if tebal { Gaya { huruf: SERIF_TEBAL, ..ISI } } else { ISI }, 5.0);
@@ -433,7 +558,7 @@ impl Penyusun {
 
     fn pasal(&mut self, p: &Value, tingkat: usize) {
         if p["blok"].is_array() {
-            return self.butir_putusan(p, tingkat);
+            return self.butir_blok(p, tingkat);
         }
         let nama = format!("Pasal {}", str_(p, "nomor"));
         self.tambah(Blok::baru(nama.clone(), NO_PASAL, 16.0).tengah().tahan().tanda(tingkat, nama));
@@ -609,6 +734,111 @@ struct Baris {
     teks: String,
     gaya: Gaya,
     url: Option<String>,
+    /// Garis datar selebar ini, bukan teks.
+    garis: Option<f32>,
+}
+
+impl Baris {
+    fn teks(x: f32, y: f32, teks: String, gaya: Gaya) -> Self {
+        Baris { x, y, teks, gaya, url: None, garis: None }
+    }
+}
+
+/// Tulis tabel mulai dari `y`; hasilnya letak sesudah tabel. Baris yang tidak muat pindah ke halaman berikutnya,
+/// dan baris yang lebih tinggi dari separuh halaman boleh terpotong. Judul kolom diulang di tiap halaman.
+fn tata_tabel(t: &Tabel, huruf: &[Huruf], halaman: &mut Vec<Vec<Baris>>, mut y: f32) -> f32 {
+    // Tabel berkolom banyak memakai huruf yang lebih kecil.
+    let g = if t.kolom > 6 { Gaya { ukuran: 7.2, baris: 9.0, ..SEL } } else { SEL };
+    let lebar = LEBAR - 2.0 * TEPI;
+    let kolom = t.lebar_kolom(huruf, g, lebar);
+    let x: Vec<f32> = kolom.iter().scan(TEPI, |a, w| { let x = *a; *a += w + SELA; Some(x) }).collect();
+    let selebar = |c: &Sel| kolom[c.di..c.di + c.kolom].iter().sum::<f32>() + SELA * (c.kolom - 1) as f32;
+    let habis = x[t.kolom - 1] + kolom[t.kolom - 1];
+    let gaya = |i: usize, c: &Sel| if i < t.kepala || (c.kolom == t.kolom && t.kolom > 1) { Gaya { huruf: SERIF_TEBAL, ..g } } else { g };
+    let isi: Vec<Vec<Vec<String>>> = t.baris.iter().enumerate()
+        .map(|(i, r)| r.iter().map(|c| { let s = gaya(i, c); pecah(&rapikan(&c.teks), &huruf[s.huruf], s.ukuran, selebar(c)) }).collect())
+        .collect();
+    // Isi sel yang menutup beberapa baris boleh turun ke baris-baris di bawahnya, asalkan jumlah tingginya cukup.
+    let mut tinggi: Vec<usize> = t.baris.iter().zip(&isi).map(|(r, s)| r.iter().zip(s).filter(|(c, _)| c.baris == 1).map(|(_, l)| l.len()).max().unwrap_or(1).max(1)).collect();
+    for (i, r) in t.baris.iter().enumerate() {
+        for (c, l) in r.iter().zip(&isi[i]).filter(|(c, _)| c.baris > 1) {
+            let akhir = (i + c.baris).min(tinggi.len());
+            let ada: usize = tinggi[i..akhir].iter().sum();
+            tinggi[akhir - 1] += l.len().saturating_sub(ada);
+        }
+    }
+    const PAD: f32 = 5.0;
+    let kepala: f32 = tinggi[..t.kepala].iter().map(|n| *n as f32 * g.baris + PAD).sum();
+    // Sel gabungan ditulis turun melewati baris-baris yang ditutupnya; sisanya diteruskan di halaman berikutnya.
+    // Isinya: (indeks baris, sel, baris teks yang belum tertulis).
+    let mut sisa: Vec<(usize, usize, usize)> = Vec::new();
+    let sambung = |hal: &mut Vec<Baris>, sisa: &mut [(usize, usize, usize)], y: f32| {
+        for (bi, n, j) in sisa {
+            let (c, mut y) = (&t.baris[*bi][*n], y + PAD / 2.0);
+            while let Some(k) = isi[*bi][*n].get(*j).filter(|_| y + g.baris <= BAWAH) {
+                hal.push(Baris::teks(x[c.di], y + 0.8 * g.baris, k.clone(), gaya(*bi, c)));
+                *j += 1;
+                y += g.baris;
+            }
+        }
+    };
+    let garis = |hal: &mut Vec<Baris>, x: f32, y: f32, w: f32| hal.push(Baris { garis: Some(w), ..Baris::teks(x, y, String::new(), g) });
+    let judul = |halaman: &mut Vec<Vec<Baris>>, y: &mut f32| {
+        let hal = halaman.last_mut().unwrap();
+        for (i, r) in t.baris[..t.kepala].iter().enumerate() {
+            for (c, l) in r.iter().zip(&isi[i]) {
+                garis(hal, x[c.di], *y, selebar(c));
+                for (j, k) in l.iter().enumerate() {
+                    hal.push(Baris::teks(x[c.di], *y + PAD / 2.0 + (j as f32 + 0.8) * g.baris, k.clone(), gaya(i, c)));
+                }
+            }
+            *y += tinggi[i] as f32 * g.baris + PAD;
+        }
+    };
+    if y + kepala + 3.0 * g.baris > BAWAH {
+        halaman.push(Vec::new());
+        y = ATAS;
+    }
+    judul(halaman, &mut y);
+    for i in t.kepala..t.baris.len() {
+        let t_baris = tinggi[i] as f32 * g.baris + PAD;
+        let baru = |halaman: &mut Vec<Vec<Baris>>, y: &mut f32| {
+            garis(halaman.last_mut().unwrap(), TEPI, *y, habis - TEPI);
+            halaman.push(Vec::new());
+            *y = ATAS;
+            judul(halaman, y);
+        };
+        // Judul kelompok baris tidak ditinggal sendirian di dasar halaman.
+        let perlu = t_baris + if t.baris[i].len() == 1 && i + 1 < tinggi.len() { tinggi[i + 1].min(4) as f32 * g.baris + PAD } else { 0.0 };
+        if y + perlu > BAWAH && (t_baris < (BAWAH - ATAS) / 2.0 || y + 3.0 * g.baris > BAWAH) {
+            baru(halaman, &mut y);
+            sambung(halaman.last_mut().unwrap(), &mut sisa, y);
+        }
+        for c in &t.baris[i] {
+            garis(halaman.last_mut().unwrap(), x[c.di], y, selebar(c));
+        }
+        let mulai = sisa.len();
+        sisa.extend(t.baris[i].iter().enumerate().filter(|(_, c)| c.baris > 1).map(|(n, _)| (i, n, 0)));
+        sambung(halaman.last_mut().unwrap(), &mut sisa[mulai..], y);
+        y += PAD / 2.0;
+        for j in 0..tinggi[i] {
+            if y + g.baris > BAWAH {
+                baru(halaman, &mut y);
+                sambung(halaman.last_mut().unwrap(), &mut sisa, y);
+                y += PAD / 2.0;
+            }
+            let hal = halaman.last_mut().unwrap();
+            for (c, l) in t.baris[i].iter().zip(&isi[i]).filter(|(c, _)| c.baris == 1) {
+                if let Some(k) = l.get(j) {
+                    hal.push(Baris::teks(x[c.di], y + 0.8 * g.baris, k.clone(), gaya(i, c)));
+                }
+            }
+            y += g.baris;
+        }
+        y += PAD / 2.0;
+    }
+    garis(halaman.last_mut().unwrap(), TEPI, y, habis - TEPI);
+    y + 4.0
 }
 
 fn pecah(teks: &str, h: &Huruf, ukuran: f32, lebar: f32) -> Vec<String> {
@@ -669,6 +899,8 @@ fn tata(blok: &[Blok], huruf: &[Huruf]) -> (Vec<Vec<Baris>>, Vec<Tanda>) {
         let mut perlu = 0.0;
         for (b, l) in blok[i..].iter().zip(&baris[i..]) {
             let n = if b.tahan { l.len() } else { l.len().min(2) };
+            // Tabel: judul kolom dan dua baris pertamanya.
+            let n = if b.tabel.is_some() { 6 } else { n };
             perlu += b.atas + n as f32 * b.gaya.baris;
             if !b.tahan {
                 break;
@@ -684,6 +916,10 @@ fn tata(blok: &[Blok], huruf: &[Huruf]) -> (Vec<Vec<Baris>>, Vec<Tanda>) {
         if let Some((tingkat, judul)) = &b.tanda {
             tanda.push(Tanda { tingkat: *tingkat, judul: judul.clone(), halaman: halaman.len() - 1, y });
         }
+        if let Some(t) = b.tabel.as_ref().filter(|t| t.kolom > 0) {
+            y = tata_tabel(t, huruf, &mut halaman, y);
+            continue;
+        }
         let kosong = [String::new()];
         let isi: &[String] = if baris[i].is_empty() { &kosong } else { &baris[i] };
         for (j, t) in isi.iter().enumerate() {
@@ -694,10 +930,10 @@ fn tata(blok: &[Blok], huruf: &[Huruf]) -> (Vec<Vec<Baris>>, Vec<Tanda>) {
             let dasar = y + b.gaya.baris * 0.75;
             let hal = halaman.last_mut().unwrap();
             if j == 0 && !b.label.is_empty() {
-                hal.push(Baris { x: TEPI + b.x, y: dasar, teks: rapikan(&b.label), gaya: b.gaya, url: None });
+                hal.push(Baris::teks(TEPI + b.x, dasar, rapikan(&b.label), b.gaya));
             }
             let geser = if b.tengah { (lebar - huruf[b.gaya.huruf].lebar(t, b.gaya.ukuran)) / 2.0 } else { b.x + b.gantung };
-            hal.push(Baris { x: TEPI + geser, y: dasar, teks: t.clone(), gaya: b.gaya, url: b.url.clone() });
+            hal.push(Baris { x: TEPI + geser, y: dasar, teks: t.clone(), gaya: b.gaya, url: b.url.clone(), garis: None });
             y += b.gaya.baris;
         }
     }
@@ -743,18 +979,24 @@ pub fn pdf(d: &Value, pilihan: &Pilihan) -> Hasil<(Vec<u8>, usize)> {
     for (i, mut baris) in halaman.into_iter().enumerate() {
         for (j, (teks, url)) in label.iter().enumerate() {
             let y = TINGGI - 44.0 + j as f32 * LABEL.baris;
-            baris.push(Baris { x: TEPI, y, teks: teks.clone(), gaya: LABEL, url: url.clone() });
+            baris.push(Baris { x: TEPI, y, teks: teks.clone(), gaya: LABEL, url: url.clone(), garis: None });
         }
         let nomor = format!("{} · {} / {jumlah}", str_(d, "singkatan"), i + 1);
         let nomor = rapikan(&nomor);
         let x = LEBAR - TEPI - huruf[SANS].lebar(&nomor, 8.0);
-        baris.push(Baris { x, y: TINGGI - 44.0, teks: nomor, gaya: Gaya { ukuran: 8.0, ..LABEL }, url: None });
+        baris.push(Baris::teks(x, TINGGI - 44.0, nomor, Gaya { ukuran: 8.0, ..LABEL }));
 
         let mut hal = dok.start_page_with(PageSettings::from_wh(LEBAR, TINGGI).unwrap());
         let mut kanvas = hal.surface();
         for b in &baris {
             let (r, g, bl) = b.gaya.warna;
             kanvas.set_fill(Some(Fill { paint: rgb::Color::new(r, g, bl).into(), ..Default::default() }));
+            if let Some(kotak) = b.garis.and_then(|w| Rect::from_ltrb(b.x, b.y, b.x + w, b.y + 0.4)) {
+                let mut p = PathBuilder::new();
+                p.push_rect(kotak);
+                kanvas.draw_path(&p.finish().expect("garis"));
+                continue;
+            }
             let h = &huruf[b.gaya.huruf];
             let mut x = b.x;
             for (cadangan, teks) in h.potong(&b.teks) {
@@ -780,12 +1022,22 @@ pub fn pdf(d: &Value, pilihan: &Pilihan) -> Hasil<(Vec<u8>, usize)> {
     Ok((b, jumlah))
 }
 
+/// "Lampiran I 1.1.1. Peningkatan Masyarakat Sehat…", dipotong supaya nama berkasnya tidak kepanjangan.
+fn nama_bagian(d: &Value, id: &str) -> String {
+    let ada = larik(&d["lampiran"]).iter().find_map(|l| {
+        let p = larik(&l["bagian"]).iter().find(|p| str_(p, "id") == id)?;
+        Some(format!("{} {}", str_(l, "judul"), str_(p, "nomor")))
+    });
+    ada.unwrap_or_default().chars().take(70).collect::<String>().trim().to_string()
+}
+
 /// "KUHP Pasal 476.pdf", tanpa huruf yang dilarang di nama berkas Windows dan Mac.
 pub fn nama_berkas(d: &Value, pasal: Option<&str>) -> String {
     let mut n = str_(d, "singkatan");
     if let Some(id) = pasal {
         n += &match id.strip_prefix("p-") {
             Some(no) if putusan(d) => format!(" paragraf {}", no.replace('-', ".")),
+            _ if id.starts_with("lampiran-") => format!(" {}", nama_bagian(d, id)),
             _ => format!(" {}", kapital(&id.replace('-', " "))),
         };
     }
@@ -814,7 +1066,8 @@ mod uji {
             let mut p = Penyusun { blok: Vec::new(), penjelasan: true };
             p.seluruhnya(&d);
             for b in &p.blok {
-                for c in rapikan(&format!("{}{}", b.label, b.teks)).chars().filter(|c| !c.is_whitespace()) {
+                let sel: String = b.tabel.iter().flat_map(|t| &t.baris).flatten().map(|c| c.teks.as_str()).collect();
+                for c in rapikan(&format!("{}{}{sel}", b.label, b.teks)).chars().filter(|c| !c.is_whitespace()) {
                     // Beberapa kata Korea di kutipan putusan belum ada di fon: di PDF tampil sebagai kotak.
                     let korea = e.slug.starts_with("mk-") && matches!(c, '\u{ac00}'..='\u{d7a3}');
                     let h = &huruf[b.gaya.huruf];
@@ -827,6 +1080,33 @@ mod uji {
                 std::fs::write(PathBuf::from(f).join(format!("{}.pdf", e.slug)), &b).unwrap();
             }
         }
+    }
+
+    #[test]
+    fn lampiran_dengan_tabel() {
+        let s = Sumber::Folder(PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("paket"));
+        let k = Katalog::urai(&s.katalog().unwrap()).unwrap();
+        let d: Value = serde_json::from_slice(&s.berkas(k.cari("perpres-116-2026").unwrap()).unwrap()).unwrap();
+        // Semua kata di sel tabel ikut tercetak, tidak ada baris yang melewati tepi halaman.
+        let mut p = Penyusun { blok: Vec::new(), penjelasan: true };
+        p.seluruhnya(&d);
+        let huruf = Huruf::semua();
+        let (halaman, _) = tata(&p.blok, &huruf);
+        let rapat = |s: &str| s.chars().filter(|c| !c.is_whitespace()).count();
+        let harus: usize = p.blok.iter().flat_map(|b| &b.tabel).map(|t| t.baris[t.kepala..].iter().flatten().map(|c| rapat(&c.teks)).sum::<usize>()).sum();
+        let ada: usize = halaman.iter().flatten().filter(|b| b.gaya.ukuran < 8.6 && b.gaya.warna == HITAM).map(|b| rapat(&b.teks)).sum();
+        assert!(harus > 60_000 && ada >= harus, "{ada} dari {harus}");
+        for b in halaman.iter().flatten() {
+            let w = b.garis.unwrap_or_else(|| huruf[b.gaya.huruf].lebar(&b.teks, b.gaya.ukuran));
+            assert!(b.y <= BAWAH + 3.0 && b.x + w <= LEBAR - TEPI + 2.0, "{} {} {:?}", b.y, b.x + w, b.teks);
+        }
+        let (b, n) = pdf(&d, &pilihan(Some("lampiran-3-7"))).unwrap();
+        if let Ok(f) = std::env::var("HUKUMAPA_PDF") {
+            std::fs::write(PathBuf::from(&f).join("lampiran-bagian.pdf"), &b).unwrap();
+            std::fs::write(PathBuf::from(&f).join("lampiran.pdf"), pdf(&d, &pilihan(None)).unwrap().0).unwrap();
+        }
+        assert!(n <= 2);
+        assert_eq!(nama_berkas(&d, Some("lampiran-3-7")), "HukumApa - Perpres Rencana Induk Bidang Kesehatan Lampiran III Aceh.pdf");
     }
 
     #[test]

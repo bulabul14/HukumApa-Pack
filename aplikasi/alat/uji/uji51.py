@@ -6,7 +6,7 @@ def bagian(): return js("return Object.fromEntries([...document.querySelectorAll
 mulai();tunggu("document.querySelectorAll('.pk').length");time.sleep(1)
 d=base64.b64encode(open(SEMUA,'rb').read()).decode()
 js("const b=Uint8Array.from(atob(arguments[0]),c=>c.charCodeAt(0));const t=new DataTransfer();t.items.add(new File([b],'semua.hukumapa'));const i=document.getElementById('pkBerkas');i.files=t.files;i.dispatchEvent(new Event('change',{bubbles:true}))",d)
-tunggu("document.getElementById('rbCount').textContent.includes('dari 23')",80)
+tunggu("/dari 2\\d\\d/.test(document.getElementById('rbCount').textContent)",80)
 # 1. Kartu di perpustakaan membuka rincian dulu, lalu tombolnya membuka teks
 buka('beranda');js("const q=document.getElementById('rbQ');q.value='7 2021';q.dispatchEvent(new Event('input'))");time.sleep(.5)
 js("document.querySelector('#regs a[href=\"#rincian/uu-7-2021\"]').click()");tunggu(isi+".querySelector('.rc-b')")
