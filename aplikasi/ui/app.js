@@ -30,6 +30,32 @@
     pasangTema(e.target.value);
     try { localStorage.setItem('hukumapa-tema', e.target.value); } catch (err) { /* abaikan */ }
   });
+  /* ---------- Ukuran huruf dan kontras ---------- */
+  // Ukuran memakai pembesaran halaman bawaan jendela, jadi tata letaknya ikut menyesuaikan seperti di peramban.
+  const UKURAN = [90, 100, 115, 130, 150, 175];
+  const ingatan = (k, v) => { try { if (v === undefined) return localStorage.getItem(k) || ''; localStorage.setItem(k, v); } catch (e) { /* penyimpanan tidak tersedia */ } return ''; };
+  let ukuran = 100;
+  function pasangUkuran(n) {
+    ukuran = UKURAN.includes(n) ? n : 100;
+    $('stUkuran').value = ukuran;
+    window.__TAURI__.core.invoke('perbesar', { faktor: ukuran / 100 }).catch(() => { document.body.style.zoom = ukuran / 100; });
+  }
+  function pasangKontras(tinggi) {
+    if (tinggi) document.documentElement.dataset.kontras = 'tinggi'; else delete document.documentElement.dataset.kontras;
+    $('stKontras').value = tinggi ? 'tinggi' : '';
+  }
+  pasangUkuran(+ingatan('hukumapa-ukuran') || 100);
+  pasangKontras(ingatan('hukumapa-kontras') === 'tinggi');
+  const ubahUkuran = n => { pasangUkuran(n); ingatan('hukumapa-ukuran', String(ukuran)); };
+  $('stUkuran').addEventListener('change', e => ubahUkuran(+e.target.value));
+  $('stKontras').addEventListener('change', e => { pasangKontras(e.target.value === 'tinggi'); ingatan('hukumapa-kontras', e.target.value); });
+  document.addEventListener('keydown', e => {
+    if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+    const arah = e.key === '+' || e.key === '=' ? 1 : e.key === '-' || e.key === '_' ? -1 : 0;
+    if (!arah && e.key !== '0') return;
+    e.preventDefault();
+    ubahUkuran(arah ? UKURAN[Math.max(0, Math.min(UKURAN.length - 1, UKURAN.indexOf(ukuran) + arah))] : 100);
+  });
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const NAMA = { buku: 'Buku', bab: 'BAB', bagian: 'Bagian', paragraf: 'Paragraf' };
 
@@ -50,7 +76,7 @@
   // Putusan memakai pembaca yang sama dengan peraturan; satuannya butir putusan ("[3.14]"), bukan pasal.
   // Peraturan yang hanya mencabut peraturan lain bukan peraturan pengubah; pasalnya tetap berwarna status.
   const pengubah = () => REG.mengubah && !/ini mencabut/.test(REG.label_mengubah || '');
-  const sebut = p => REG.jenis_dokumen ? p.nomor : 'Pasal ' + p.nomor;
+  const sebut = p => REG.jenis_dokumen || p.lampiran ? p.nomor : 'Pasal ' + p.nomor;
   const kenal = slug => terpasang(slug) || diKatalog(slug);
   function terima(k) {
     // Peraturan yang isinya berganti harus dibaca ulang, bukan dari ingatan.
@@ -105,7 +131,7 @@
     clearTimeout(pesanT); pesanT = setTimeout(() => { p.hidden = true; }, galat ? 9000 : 4000);
   }
   function loadReg(slug) {
-    if (!REGS[slug]) REGS[slug] = invoke('baca', { slug }).then(t => { const d = typeof t === 'string' ? JSON.parse(t) : t; const P = []; index(d.isi, [], P); return { data: d, PASAL: P, slug }; });
+    if (!REGS[slug]) REGS[slug] = invoke('baca', { slug }).then(t => { const d = typeof t === 'string' ? JSON.parse(t) : t; const P = []; index(d.isi, [], P); indexLampiran(d, P); return { data: d, PASAL: P, slug }; });
     REGS[slug].catch(() => { delete REGS[slug]; });
     return REGS[slug];
   }
@@ -639,7 +665,7 @@
     if (ke !== cariKe) return;   // sudah ada ketikan yang lebih baru
     box.hidden = false;
     box.innerHTML = '<h3>' + (r.jumlah ? r.jumlah.toLocaleString('id-ID') + ' pasal cocok dengan “' + esc(query) + '”' : 'Tidak ada pasal yang cocok dengan “' + esc(query) + '” di peraturan yang sudah diunduh.' + ($('hBerlaku').checked ? ' Hilangkan centang “Hanya yang masih berlaku” untuk melihat yang sudah dicabut.' : '')) + '</h3>'
-      + r.temuan.map(x => '<a class="hit" href="' + esc(link(x.slug, x.anchor)) + '"><b>Pasal ' + esc(x.nomor) + ' · ' + esc(x.singkatan) + '</b>' + hitStatus(x) + '<small>' + esc(x.letak) + '</small><p>' + kutip(x.kutipan) + '</p></a>').join('')
+      + r.temuan.map(x => '<a class="hit" href="' + esc(link(x.slug, x.anchor)) + '"><b>' + (x.anchor.startsWith('lampiran-') ? '' : 'Pasal ') + esc(x.nomor) + ' · ' + esc(x.singkatan) + '</b>' + hitStatus(x) + '<small>' + esc(x.letak) + '</small><p>' + kutip(x.kutipan) + '</p></a>').join('')
       + (r.jumlah > r.temuan.length && batas < 200 ? '<button class="hit more" id="hMore">Tampilkan lebih banyak</button>' : '');
   }
   let hT;
@@ -793,12 +819,21 @@
       else index(n.isi || [], path.concat([{ jenis: n.jenis, nomor: n.nomor, judul: n.judul }]), out);
     }
   }
+  // Lampiran yang sudah menjadi teks: l.bagian = butir berisi blok, seperti butir putusan. p.lampiran dan p.pdf hanya ada di ingatan.
+  function indexLampiran(d, out) {
+    for (const l of d.lampiran || []) for (const p of l.bagian || []) {
+      p.lampiran = l.judul; p.pdf = l.pdf;
+      out.push({ p, path: [{ jenis: 'lampiran', judul: l.judul }].concat(p.kelompok && p.kelompok !== p.nomor ? [{ jenis: 'lampiran', judul: p.kelompok }] : []), id: p.id, teks: pasalTeks(p) });
+    }
+  }
   const pid = p => p.id || 'pasal-' + p.nomor;
   // Letak pasal untuk hasil cari: BAB, Aturan Peralihan/Tambahan, atau naskah perubahan.
-  const letak = x => x.path.filter(p => p.jenis === 'bab' || p.jenis === 'aturan' || p.jenis === 'perubahan').map(p => p.jenis === 'bab' && p.nomor ? 'BAB ' + p.nomor + ' · ' + p.judul : judulKapital(p.judul)).join(' · ');
+  const letak = x => x.path.filter(p => ['bab', 'aturan', 'perubahan', 'lampiran'].includes(p.jenis)).map(p => p.jenis === 'lampiran' ? p.judul : p.jenis === 'bab' && p.nomor ? 'BAB ' + p.nomor + ' · ' + p.judul : judulKapital(p.judul)).join(' · ');
   const judulKapital = t => String(t || '').toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase());
+  // Sel tabel: teks saja, atau {t, k: jumlah kolom, b: jumlah baris} untuk sel gabungan.
+  const selTeks = c => typeof c === 'string' ? c : c.t;
   function pasalTeks(p) {
-    if (p.blok) return p.blok.map(b => b.tabel ? b.tabel.map(r => r.filter(Boolean).join(' | ')).join('\n') : '  '.repeat(b.inden || 0) + (b.label ? b.label + ' ' : '') + b.teks).join('\n');
+    if (p.blok) return p.blok.map(b => b.gambar ? b.gambar + ' (gambar, lihat PDF resmi)' : b.tabel ? (b.judul ? b.judul + '\n' : '') + b.tabel.map(r => r.map(selTeks).filter(Boolean).join(' | ')).join('\n') : '  '.repeat(b.inden || 0) + (b.label ? b.label + ' ' : '') + b.teks).join('\n');
     const out = [];
     if (p.pembuka) out.push(p.pembuka);
     for (const c of p.perubahan || []) {
@@ -886,11 +921,24 @@
       else if (n.jenis === 'pasal') h += navKids([n]);   // UU pengubah: Pasal I, II tanpa BAB
       else h += babNav(n);
     });
-    if (REG.lampiran && REG.lampiran.length) h += '<a class="sec" href="' + href('lampiran') + '">Lampiran</a>';
+    if (REG.lampiran && REG.lampiran.length) h += '<a class="sec" href="' + href('lampiran') + '">Lampiran</a>' + REG.lampiran.filter(l => l.bagian).map(l => '<div class="buku">' + esc(l.judul.toUpperCase()) + '</div>' + kelompokLampiran(l).map(k => {
+      const [, no, judul] = k.judul.match(/^(BAB [IVX]+|Sasaran Strategis \d+)\.? (.*)$/) || [0, k.judul, ''];
+      return '<div class="bab"><button aria-expanded="false"><span class="arr"></span><span><b>' + esc(no) + '</b><small>' + esc(judul) + '</small></span></button><div class="kids">' + navKids(k.isi) + '</div></div>';
+    }).join('')).join('');
     if (REG.pengesahan) h += '<a class="sec" href="' + href('pengesahan') + '">Pengesahan</a>';
     if (REG.penjelasan_umum && REG.penjelasan_umum.length) h += '<a class="sec" href="' + href('penjelasan-umum') + '">Penjelasan Umum</a>';
     if (REG.lampiran_utama && REG.lampiran_utama.penjelasan_umum) h += '<a class="sec" href="' + href('penjelasan-umum-lampiran') + '">Penjelasan Umum ' + esc(REG.lampiran_utama.singkat) + '</a>';
     $('nav').innerHTML = h;
+  }
+  // Bagian lampiran yang berurutan dengan kelompok yang sama (BAB, Sasaran Strategis, tabel per daerah).
+  function kelompokLampiran(l) {
+    const out = [];
+    for (const p of l.bagian) {
+      const k = p.kelompok || l.judul;
+      if (!out.length || out[out.length - 1].judul !== k) out.push({ judul: k, isi: [] });
+      out[out.length - 1].isi.push(p);
+    }
+    return out;
   }
   $('nav').addEventListener('click', e => {
     const tg = e.target.closest('.pgrp .tg');
@@ -951,7 +999,7 @@
     if (putusan) h += '<div class="ln">Diucapkan ' + esc(REG.tanggal) + '</div><div class="card amar"><div class="lbl">' + esc(REG.hasil) + '</div>' + REG.ringkas.map(t => '<p>' + esc(t) + '</p>').join('') + '<p><a href="' + esc(href('amar')) + '">Baca bunyi amar lengkap →</a></p><small>Ringkasan ini dibuat HukumApa, bukan bagian dari putusan.</small></div>';
     else {
     h += '<div class="status"><span class="chip ' + (st.berlaku ? 'ok' : '') + '">' + (st.berlaku ? 'Berlaku' : 'Tidak berlaku') + '</span>';
-    h += '<span class="chip">' + (REG.jumlah_pasal || PASAL.length) + ' pasal</span>';
+    h += '<span class="chip">' + (REG.jumlah_pasal || PASAL.filter(x => !x.p.lampiran).length) + ' pasal</span>';
     if (st.catatan) h += '<span class="chip">' + esc(st.catatan) + '</span>';
     h += '</div>';
     if (!pengubah()) h += '<div class="legend" aria-label="Arti warna"><span class="lg st-ok">Berlaku</span><span class="lg st-ubah">Diubah</span><span class="lg st-sisip">Disisipkan</span><span class="lg st-cabut">Dicabut / dihapus / dibatalkan MK</span><span class="lg st-mk">Sebagian dibatalkan atau dimaknai MK</span></div>';
@@ -989,7 +1037,7 @@
 
     if (REG.penutup) h += '<div class="card"><div class="ay"><span class="n"></span><span>' + esc(REG.penutup) + '</span></div></div>';
     if (REG.lampiran && REG.lampiran.length) {
-      h += '<section id="lampiran"><div class="sec-t">Lampiran</div><div class="sec-s">Lampiran belum diubah menjadi teks di aplikasi ini. Lihat PDF resmi untuk isinya.</div><div class="card">' + REG.lampiran.map(l => '<div class="ay"><span class="n"></span><span><b>' + esc(l.judul) + '.</b> ' + esc(l.isi) + '</span></div>').join('') + '</div></section>';
+      h += '<section id="lampiran"><div class="sec-t">Lampiran</div>' + REG.lampiran.map(renderLampiran).join('') + '</section>';
     }
     const s = REG.pengesahan;
     if (s) {
@@ -1021,6 +1069,16 @@
     if (v) verGo(v.closest('.ver'), +v.dataset.d);
   });
 
+  // l.bagian = teksnya, l.berkas = [{nama, url}] PDF resminya. Tanpa keduanya, tautannya ke PDF utama.
+  function renderLampiran(l) {
+    const berkas = l.pdf ? [{ nama: 'Buka PDF resmi ' + l.judul, url: l.pdf }] : l.berkas || [{ nama: 'Buka PDF resmi peraturan ini', url: REG.pdf_resmi[0].url }];
+    const tautan = '<p class="lp-b">' + berkas.map(b => '<a href="' + esc(b.url) + '">' + esc(b.nama) + ' ↗</a>').join('') + '</p>';
+    const gambar = (l.bagian || []).some(p => p.blok.some(b => b.gambar));
+    let h = '<div class="card lp"><p><b>' + esc(l.judul) + '.</b> ' + esc(l.isi) + '</p>' + (l.catatan ? '<p class="lp-k">' + esc(l.catatan) + '</p>' : '')
+      + (l.bagian ? (gambar ? '<p class="lp-k">Gambar tidak disalin. Tautannya membuka halaman aslinya di PDF resmi.</p>' : '') : '<p class="lp-k">Isi lampiran ini belum diubah menjadi teks. Baca di PDF resminya (perlu internet):</p>') + tautan + '</div>';
+    if (l.bagian) h += kelompokLampiran(l).map(k => '<div class="bab-h"><div class="k">' + esc(l.judul.toUpperCase()) + '</div><h2>' + esc(k.judul) + '</h2></div>' + k.isi.map(renderPasal).join('')).join('');
+    return h;
+  }
   function renderNodes(nodes) {
     return nodes.map(n => {
       if (n.jenis === 'pasal') return renderPasal(n);
@@ -1125,9 +1183,22 @@
     if (/Dasar/.test(REG.jenis || '') && REG.judul) return REG.judul;
     return (REG.lampiran_utama ? 'Lampiran ' : '') + REG.jenis + (REG.nomor ? ' Nomor ' + REG.nomor + ' Tahun ' + REG.tahun : ' Tahun ' + REG.tahun) + (REG.judul ? ' tentang ' + REG.judul : '');
   }
+  // b.kepala = jumlah baris judul kolom. Sel yang memenuhi semua kolom adalah judul kelompok baris.
+  function renderTabel(b) {
+    const lebar = Math.max(...b.tabel.map(r => r.reduce((n, c) => n + (c.k || 1), 0))), kepala = b.kepala || 0;
+    const baris = (r, i) => '<tr>' + r.map((c, j) => {
+      const t = selTeks(c), tag = i < kepala ? 'th' : 'td';
+      const cls = i < kepala ? '' : c.k === lebar ? 'jd' : j && /^[<≥≤(]?\d[\d.,]*\)?$/.test(t) ? 'ang' : '';
+      const isi = t.includes('\n') ? t.split('\n').map(x => '<span class="br' + (/^(•|\w{1,2}\.) /.test(x) ? ' bt' : '') + '">' + esc(x) + '</span>').join('') : esc(t);
+      return '<' + tag + (cls ? ' class="' + cls + '"' : '') + (c.k > 1 ? ' colspan="' + c.k + '"' : '') + (c.b > 1 ? ' rowspan="' + c.b + '"' : '') + '>' + isi + '</' + tag + '>';
+    }).join('') + '</tr>';
+    return (b.judul ? '<p class="tb-j">' + esc(b.judul) + '</p>' : '') + '<div class="tb-w" tabindex="0"><table class="tb-p">'
+      + (kepala ? '<thead>' + b.tabel.slice(0, kepala).map(baris).join('') + '</thead>' : '') + '<tbody>' + b.tabel.slice(kepala).map((r, i) => baris(r, i + kepala)).join('') + '</tbody></table></div>';
+  }
   // Isi satu butir putusan: alinea berlabel atau tidak, dan tabel.
   function renderBlok(b) {
-    if (b.tabel) return '<div class="tb-w"><table class="tb-p">' + b.tabel.map(r => '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table></div>';
+    if (b.tabel) return renderTabel(b);
+    if (b.gambar) return '<p class="bl gbr"><span>' + esc(b.gambar) + '</span><a href="' + esc(b.url) + '">Lihat gambarnya di PDF resmi, hlm. ' + b.hal + ' ↗</a></p>';
     return '<p class="bl' + (b.label ? ' lb' : '') + (b.tengah ? ' tg' : '') + (b.tebal ? ' tb-l' : '') + '"' + (b.inden ? ' style="--i:' + b.inden + '"' : '') + '>' + (b.label ? '<span class="n">' + esc(b.label) + '</span><span>' + esc(b.teks) + '</span>' : esc(b.teks)) + '</p>';
   }
   const cpBtn = key => '<button class="cp" data-cp="' + esc(key) + '" aria-label="Salin untuk dikutip">Salin</button>';
@@ -1158,9 +1229,9 @@
   function renderPasal(p) {
     const id = pid(p);
     if (p.blok) {
-      COPY.set(id, () => REG.sebutan + ', ' + (p.nomor[0] === '[' ? 'paragraf ' : 'bagian ') + p.nomor + '\n\n' + pasalTeks(p));
-      const url = REG.pdf_resmi[0].url + '#page=' + p.hal;
-      return '<article class="pasal putusan" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id) + '<a class="hal" href="' + esc(url) + '" title="Buka halaman ini di PDF resmi (perlu internet)">PDF hlm. ' + p.hal + ' ↗</a></div>' + p.blok.map(renderBlok).join('') + '</article>';
+      COPY.set(id, () => p.lampiran ? p.lampiran + ' ' + rujukan().replace(/^Lampiran /, '') + ', ' + p.nomor + '\n\n' + pasalTeks(p) : REG.sebutan + ', ' + (p.nomor[0] === '[' ? 'paragraf ' : 'bagian ') + p.nomor + '\n\n' + pasalTeks(p));
+      const url = (p.pdf || REG.pdf_resmi[0].url) + '#page=' + p.hal;
+      return '<article class="pasal putusan' + (p.blok.some(b => b.tabel && b.tabel[0].reduce((n, c) => n + (c.k || 1), 0) > 6) ? ' lebar' : '') + '" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id) + '<a class="hal" href="' + esc(url) + '" title="Buka halaman ini di PDF resmi (perlu internet)">PDF hlm. ' + p.hal + ' ↗</a></div>' + p.blok.map(renderBlok).join('') + '</article>';
     }
     COPY.set(id, () => 'Pasal ' + p.nomor + (p.id && p.id.startsWith('batang-') ? ' ' + rujukan().replace(/^Lampiran /, '') : ' ' + rujukan()) + '\n\n' + pasalTeks(p));
     const r = p.riwayat || [];
@@ -1233,7 +1304,7 @@
   }
 
   /* ---------- Geser versi pasal ---------- */
-  function verIndex(track) { return Math.round(track.scrollLeft / track.clientWidth); }
+  function verIndex(track) { return Math.round(track.scrollLeft / track.clientWidth) || 0; }
   function verUpdate(ver) {
     const track = ver.querySelector('.ver-track'), slides = track.children, i = Math.min(slides.length - 1, Math.max(0, verIndex(track)));
     ver.querySelector('.ver-lbl').textContent = slides[i].dataset.lbl;
@@ -1284,7 +1355,7 @@
     if (idx < 0) { c.textContent = REG.singkatan; markNav(null); return; }
     const x = PASAL[idx];
     // Jalur diambil dari data pasal itu sendiri, jadi BAB yang tampil selalu milik pasal ini.
-    const parts = [REG.singkatan].concat(x.path.filter(s => ['bab', 'bagian', 'aturan', 'perubahan'].includes(s.jenis)).map(s => s.jenis === 'bab' && s.nomor ? 'BAB ' + s.nomor + ' — ' + s.judul : s.jenis === 'bagian' ? s.judul : judulKapital(s.judul)));
+    const parts = [REG.singkatan].concat(x.path.filter(s => ['bab', 'bagian', 'aturan', 'perubahan', 'lampiran'].includes(s.jenis)).map(s => s.jenis === 'lampiran' ? s.judul : s.jenis === 'bab' && s.nomor ? 'BAB ' + s.nomor + ' — ' + s.judul : s.jenis === 'bagian' ? s.judul : judulKapital(s.judul)));
     c.innerHTML = '<span>' + parts.map(esc).join('<i>›</i>') + '<i>›</i></span><b>' + esc(sebut(x.p)) + '</b>';
     c.title = parts.join(' › ') + ' › ' + sebut(x.p);
     markNav(x.id);

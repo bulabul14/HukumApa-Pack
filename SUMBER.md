@@ -22,6 +22,6 @@ Sumber tiap peraturan ditulis di bagian paling bawah halaman bacanya. Setiap per
 
 - Sebagian peraturan hanya memuat kutipan pasal tertentu. Keterangannya ada di judul peraturan itu.
 - Belum semua putusan Mahkamah Konstitusi ditandai.
-- Sebagian lampiran belum diubah menjadi teks.
+- Lampiran Perpres 116/2026 sudah menjadi teks dan tabel. Bagan dan gambar di dalamnya ditautkan ke halaman PDF-nya. Lampiran 22 peraturan lain masih berupa tautan ke PDF resmi.
 
 Informasi di sini bersifat umum dan bukan nasihat hukum.

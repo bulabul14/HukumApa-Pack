@@ -180,6 +180,12 @@ fn buka_resmi(alamat: String) -> Hasil<()> {
     buka(alamat.as_ref()).map_err(|x| format!("Peramban tidak bisa dibuka: {x}"))
 }
 
+/// Pembesaran seluruh halaman, dari Setelan "Ukuran huruf".
+#[tauri::command]
+fn perbesar(jendela: tauri::WebviewWindow, faktor: f64) -> Hasil<()> {
+    jendela.set_zoom(faktor.clamp(0.5, 3.0)).map_err(|x| x.to_string())
+}
+
 /// Buka halaman laporan baru di GitHub yang sudah terisi. Tidak ada yang terkirim dari sini: pengguna memeriksa isinya
 /// lalu mengirimnya sendiri dengan akun GitHub-nya.
 #[tauri::command(async)]
@@ -314,7 +320,7 @@ fn main() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
-            muat, segarkan, atur_sumber, unduh, hapus, pasang_berkas, baca, cari, buka_resmi, buat_pdf,
+            muat, segarkan, atur_sumber, unduh, hapus, pasang_berkas, baca, cari, buka_resmi, perbesar, buat_pdf,
             buka_laporan, catatan, simpan_catatan, hapus_semua_catatan, ekspor_catatan,
             pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
         ])

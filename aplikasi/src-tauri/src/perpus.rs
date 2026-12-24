@@ -59,7 +59,7 @@ impl Perpus {
     fn siapkan(db: Connection) -> Hasil<Self> {
         db.pragma_update(None, "journal_mode", "WAL").map_err(e)?;
         let versi: i64 = db.query_row("PRAGMA user_version", [], |r| r.get(0)).map_err(e)?;
-        if versi > 2 {
+        if versi > 3 {
             return Err("Perpustakaan ini dibuat oleh HukumApa versi lebih baru. Perbarui aplikasinya.".into());
         }
         if versi == 0 {
@@ -81,6 +81,9 @@ impl Perpus {
         let mut p = Perpus { db };
         if versi < 2 {
             p.isi_status()?;
+        }
+        if versi < 3 {
+            p.isi_lampiran()?;
         }
         Ok(p)
     }
@@ -112,6 +115,32 @@ impl Perpus {
             }
         }
         tx.execute_batch("PRAGMA user_version=2;").map_err(e)?;
+        tx.commit().map_err(e)
+    }
+
+    /// Versi 3: teks lampiran ikut dicari. Peraturan yang sudah terpasang dan punya teks lampiran diindeks ulang.
+    fn isi_lampiran(&mut self) -> Hasil<()> {
+        let slug: Vec<String> = {
+            let mut q = self.db.prepare("SELECT slug FROM peraturan").map_err(e)?;
+            let r = q.query_map([], |r| r.get(0)).map_err(e)?.collect::<Result<_, _>>().map_err(e)?;
+            r
+        };
+        let mut semua = Vec::new();
+        for s in slug {
+            let isi = self.baca(&s)?;
+            if !isi.contains("\"bagian\":[") {
+                continue;
+            }
+            let d: Value = serde_json::from_str(&isi).map_err(|x| x.to_string())?;
+            let mut pasal = Vec::new();
+            bagian_lampiran(&d, &mut pasal);
+            semua.push((s, pasal));
+        }
+        let tx = self.db.transaction().map_err(e)?;
+        for (s, pasal) in &semua {
+            masukkan(&tx, s, pasal)?;
+        }
+        tx.execute_batch("PRAGMA user_version=3;").map_err(e)?;
         tx.commit().map_err(e)
     }
 
@@ -167,16 +196,7 @@ impl Perpus {
             params![entri.slug, entri.versi, entri.sha256, info, gz],
         )
         .map_err(e)?;
-        {
-            let mut a = tx.prepare_cached("INSERT INTO pasal(slug,anchor,nomor,letak,status,mk) VALUES(?,?,?,?,?,?)").map_err(e)?;
-            let mut b = tx
-                .prepare_cached("INSERT INTO pasal_cari(rowid,teks,letak,penjelasan) VALUES(?,?,?,?)")
-                .map_err(e)?;
-            for p in &pasal {
-                a.execute(params![entri.slug, p.anchor, p.nomor, p.letak, p.status, p.mk]).map_err(e)?;
-                b.execute(params![tx.last_insert_rowid(), p.teks, p.letak, p.penjelasan]).map_err(e)?;
-            }
-        }
+        masukkan(&tx, &entri.slug, &pasal)?;
         tx.commit().map_err(e)
     }
 
@@ -371,10 +391,33 @@ struct BarisPasal {
     mk: String,
 }
 
+/// Simpan pasal ke tabel dan indeks pencarian.
+fn masukkan(tx: &Connection, slug: &str, pasal: &[BarisPasal]) -> Hasil<()> {
+    let mut a = tx.prepare_cached("INSERT INTO pasal(slug,anchor,nomor,letak,status,mk) VALUES(?,?,?,?,?,?)").map_err(e)?;
+    let mut b = tx.prepare_cached("INSERT INTO pasal_cari(rowid,teks,letak,penjelasan) VALUES(?,?,?,?)").map_err(e)?;
+    for p in pasal {
+        a.execute(params![slug, p.anchor, p.nomor, p.letak, p.status, p.mk]).map_err(e)?;
+        b.execute(params![tx.last_insert_rowid(), p.teks, p.letak, p.penjelasan]).map_err(e)?;
+    }
+    Ok(())
+}
+
 fn semua_pasal(d: &Value) -> Vec<BarisPasal> {
     let mut pasal: Vec<_> = larik(&d["batang"]).iter().map(|p| baris_pasal(p, &["Batang tubuh".to_string()])).collect();
     kumpulkan(&d["isi"], &mut Vec::new(), &mut pasal);
+    bagian_lampiran(d, &mut pasal);
     pasal
+}
+
+/// Lampiran yang sudah menjadi teks. Id bagiannya selalu berawalan "lampiran-".
+fn bagian_lampiran(d: &Value, out: &mut Vec<BarisPasal>) {
+    for l in larik(&d["lampiran"]) {
+        for p in larik(&l["bagian"]) {
+            let mut jalur = vec![str_(l, "judul")];
+            jalur.extend(Some(str_(p, "kelompok")).filter(|k| !k.is_empty() && *k != str_(p, "nomor")));
+            out.push(baris_pasal(p, &jalur));
+        }
+    }
 }
 
 /// Akibat putusan MK yang paling berat untuk satu pasal. Putusan atas bunyi lama hanya tercatat sebagai "usang".
@@ -451,8 +494,10 @@ fn teks_pasal(p: &Value, out: &mut String) {
     // Butir putusan: alinea dan tabel.
     for b in larik(&p["blok"]) {
         tambah(out, &str_(b, "teks"));
-        for sel in larik(&b["tabel"]).iter().flat_map(larik).filter_map(Value::as_str) {
-            tambah(out, sel);
+        tambah(out, &str_(b, "gambar"));
+        tambah(out, &str_(b, "judul"));
+        for sel in larik(&b["tabel"]).iter().flat_map(larik) {
+            tambah(out, sel.as_str().or(sel["t"].as_str()).unwrap_or_default());
         }
     }
 }
@@ -565,6 +610,30 @@ mod uji {
         p.db.execute_batch("ALTER TABLE pasal DROP COLUMN status; ALTER TABLE pasal DROP COLUMN mk; PRAGMA user_version=1;").unwrap();
         let p = Perpus::siapkan(p.db).unwrap();
         assert_eq!(p.cari("pasal 222", 5, false).unwrap().temuan[0].mk, "batal");
+    }
+
+    #[test]
+    fn teks_lampiran_ikut_dicari() {
+        let (s, k, mut p) = siap();
+        let e = k.cari("perpres-116-2026").unwrap();
+        p.pasang(e, &s.berkas(e).unwrap()).unwrap();
+        let ada = |p: &Perpus| {
+            let h = p.cari("schistosomiasis", 20, false).unwrap().temuan;
+            assert!(h.iter().any(|t| t.anchor.starts_with("lampiran-") && t.letak.starts_with("Lampiran I")));
+            let h = p.cari("Kabupaten Tojo Una-Una", 5, false).unwrap().temuan;
+            assert_eq!((h[0].nomor.as_str(), h[0].letak.starts_with("Lampiran III")), ("Sulawesi Tengah", true));
+            p.cari("schistosomiasis", 20, false).unwrap().jumlah
+        };
+        let n = ada(&p);
+        // 0.4.7 memasang paketnya tanpa mengindeks lampiran.
+        p.db.execute_batch(
+            "DELETE FROM pasal_cari WHERE rowid IN (SELECT id FROM pasal WHERE anchor LIKE 'lampiran-%');
+             DELETE FROM pasal WHERE anchor LIKE 'lampiran-%'; PRAGMA user_version=2;",
+        )
+        .unwrap();
+        assert!(p.cari("schistosomiasis", 20, false).unwrap().jumlah < n);
+        let p = Perpus::siapkan(p.db).unwrap();
+        assert_eq!(ada(&p), n);
     }
 
     #[test]

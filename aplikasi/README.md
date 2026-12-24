@@ -1,7 +1,7 @@
 # HukumApa desktop
 
 Aplikasi Tauri 2: `ui/` (tampilan, tanpa framework), `src-tauri/` (Rust, SQLite FTS5), `alat/` (pembuat paket).
-Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, AKL Aby, dan AGAM. Huruf di `ui/font/` dan `src-tauri/font/` berlisensi SIL OFL.
+Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, AKL Aby, AGAM, dan Novalino. Huruf di `ui/font/` dan `src-tauri/font/` berlisensi SIL OFL.
 
 - Buat paket: `python3 alat/buat_paket.py <folder prototipe>/data src-tauri/paket [--sebelum katalog-lama.json] [--satu-berkas semua.hukumapa]`. Paket tidak ikut disimpan di folder ini. Di klon HukumApa-Pack, cukup salin yang sudah terbit sebelum membangun: `mkdir -p src-tauri/paket && cp ../paket/* src-tauri/paket/`. Peraturan baru harus dimasukkan ke daftar `PAKET`.
 - Tes: `cargo test` di `src-tauri`.
@@ -22,6 +22,8 @@ Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, 
 - Catatan dan sorotan (0.4.6): tabel `catatan` di SQLite komputer pengguna, terpisah dari peraturan. Laporan, permintaan, dan kontribusi hanya membuka isian issue GitHub (`buka_laporan`). Uji: `alat/uji/uji50.py`.
 - Rincian peraturan (0.4.7): kartu di perpustakaan membuka `#rincian/<slug>` dulu (`renderRinci` di `ui/app.js`), lalu tombol "Baca peraturannya" membuka teksnya. Peraturan yang teksnya belum ada memakai id direktori, `#rincian/<id BPK>`. Hasil pencarian pasal dan tautan antarperaturan tetap langsung ke teks.
 - Aturan turunan (0.4.7): `ui/data/hubungan.json`, disusun `alat/susun_hubungan.py` dari halaman peraturan.go.id dan dari konsideran serta pasal penutup naskah di folder prototipe. Jalankan lagi sesudah menambah peraturan; `mentah.json` ada di `<folder prototipe>/alat/hubungan/`. Uji: `alat/uji/uji51.py`.
+- Lampiran (0.4.8): tiap butir di kolom `lampiran` berisi `judul`, `isi` (keterangan singkat), dan salah satu dari `berkas` (`[{nama, url}]`, PDF resminya) atau `pdf` + `bagian`. `bagian` adalah teksnya: butir berjenis `pasal` dengan id berawalan `lampiran-`, `nomor` (judul bagian), `kelompok` (BAB atau kelompok di daftar isi), `hal` (halaman PDF), dan `blok`. Selain alinea, blok bisa berupa tabel (`judul`, `kepala` = jumlah baris judul kolom, `tabel`; sel gabungan ditulis `{t, k: kolom, b: baris}`) atau gambar yang tidak bisa dijadikan teks (`gambar` = keterangannya, `url`, `hal`). Aplikasi lama hanya menampilkan `judul` dan `isi`. Teks lampiran ikut dicari (`user_version` 3) dan dicetak (`tata_tabel` di `cetak.rs`). Uji: `alat/uji/uji52.py`.
+- Ukuran huruf dan kontras (0.4.8): di Setelan, tersimpan di localStorage `hukumapa-ukuran` dan `hukumapa-kontras`. Ukuran memakai pembesaran bawaan jendela (perintah `perbesar`).
 - Uji tampilan di Linux: `Xvfb :9 &`, `cargo install tauri-driver`, `cargo build`, lalu `bash alat/uji/jalan.sh alat/uji/uji41.py`.
 - Putusan (0.4.0): daftar `putusan` di katalog, terpisah dari `peraturan` supaya aplikasi lama mengabaikannya. Bentuk isinya sama dengan peraturan: simpul `aturan`/`kelompok` lalu butir berjenis `pasal` yang bernomor "[3.14]" dan memuat `blok` (alinea atau tabel). Halaman awal ada di `#awal`, daftar putusan MK di `#putusan-mk`.
 - Menambah putusan MK: tulis `info.json` (contoh: `<folder prototipe>/alat/mk-238-puu-xxiii-2025/info.json`), lalu `python3 alat/putusan_mk.py <putusan.pdf> info.json <folder prototipe>/data-putusan/<slug>.json`. Hanya untuk PDF berlapis teks. Bandingkan kata-katanya dengan `pdftotext` sebelum terbit. `buat_paket.py` memungut semua berkas di `data-putusan`.
