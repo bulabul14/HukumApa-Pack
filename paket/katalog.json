@@ -1,6 +1,6 @@
 {
  "format": 1,
- "terbit": "2026-12-24",
+ "terbit": "2026-12-25",
  "paket": [
   {
    "id": "dasar",
@@ -936,14 +936,14 @@
    "angka": "1.161 butir perubahan atas 66 UU",
    "bpk_id": 246523,
    "pdf": "https://peraturan.bpk.go.id/Details/246523",
-   "versi": 2,
-   "berkas": "uu-6-2023-v2.json.gz",
-   "ukuran": 273594,
-   "ukuran_asli": 2074975,
-   "sha256": "a111c68d2087df653d17120c5ad9017fbb74fdbb87f5b8a4e8ffbd7ed42f3057",
+   "versi": 3,
+   "berkas": "uu-6-2023-v3.json.gz",
+   "ukuran": 275466,
+   "ukuran_asli": 2081034,
+   "sha256": "efad06ae1214922e0a8e9b9c40c0524577b526025456a53c8423f84fd8f185ca",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-25"
    }
   },
   {
@@ -1412,14 +1412,14 @@
    "angka": "+2 pasal sisipan",
    "bpk_id": 39908,
    "pdf": "https://peraturan.bpk.go.id/Details/39908",
-   "versi": 2,
-   "berkas": "uu-26-2007-v2.json.gz",
-   "ukuran": 35777,
-   "ukuran_asli": 283329,
-   "sha256": "32859eadb8c6b1b2a3102ba2d18197f72c535f1b4a9370abf31fd2c0769e902d",
+   "versi": 3,
+   "berkas": "uu-26-2007-v3.json.gz",
+   "ukuran": 36098,
+   "ukuran_asli": 284167,
+   "sha256": "58f799c69e8686ff389cf3010faf9eb8f8a6fb023209a7f62ac8169b6e75036c",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-25"
    }
   },
   {
@@ -1458,14 +1458,14 @@
    "angka": "+15 pasal sisipan",
    "bpk_id": 39911,
    "pdf": "https://peraturan.bpk.go.id/Details/39911",
-   "versi": 2,
-   "berkas": "uu-27-2007-v2.json.gz",
-   "ukuran": 33710,
-   "ukuran_asli": 232992,
-   "sha256": "775bf78e2b05be60e59210d82c139533e0d9f1f1bf3bce186a5058217af535eb",
+   "versi": 3,
+   "berkas": "uu-27-2007-v3.json.gz",
+   "ukuran": 34026,
+   "ukuran_asli": 233729,
+   "sha256": "a8519baef2b0a5e3611316c8801b666852077355a4b920be91ede2740e5f92f8",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-25",
     "temuan": [
      "Pasal 35 huruf f lalu i"
     ]
@@ -1693,14 +1693,14 @@
    "angka": null,
    "bpk_id": 123688,
    "pdf": "https://peraturan.bpk.go.id/Details/123688",
-   "versi": 2,
-   "berkas": "uu-22-2019-v2.json.gz",
-   "ukuran": 19490,
-   "ukuran_asli": 127064,
-   "sha256": "4868d7f6d83147ebcc1ea7ee33f175994b7afc8569b64eb47d08a19f732ec1b6",
+   "versi": 3,
+   "berkas": "uu-22-2019-v3.json.gz",
+   "ukuran": 19808,
+   "ukuran_asli": 127889,
+   "sha256": "3334cb0b500d6a38357088edc24b21419c8607b385df2c243101e5a08e9027fe",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-25",
     "temuan": [
      "Pasal 2 huruf a lalu c",
      "Pasal 6 huruf b lalu e"
@@ -1793,14 +1793,14 @@
    "angka": "+5 pasal sisipan",
    "bpk_id": 45373,
    "pdf": "https://peraturan.bpk.go.id/Details/45373",
-   "versi": 1,
-   "berkas": "uu-41-1999-v1.json.gz",
-   "ukuran": 30657,
-   "ukuran_asli": 170526,
-   "sha256": "f9c013ef4a2f2b995d762f61279f862817b527c74764ddf92fe5751fb0b26464",
+   "versi": 2,
+   "berkas": "uu-41-1999-v2.json.gz",
+   "ukuran": 30900,
+   "ukuran_asli": 171059,
+   "sha256": "7cf8ff069a4bcbb3f0d18d16565657f67dbb8aff57d0f2d100b742953db626e6",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-25"
    }
   },
   {
@@ -2234,14 +2234,14 @@
    "angka": "+3 pasal sisipan",
    "bpk_id": 39012,
    "pdf": "https://peraturan.bpk.go.id/Details/39012",
-   "versi": 2,
-   "berkas": "uu-2-2012-v2.json.gz",
-   "ukuran": 15072,
-   "ukuran_asli": 101012,
-   "sha256": "0a6138210f6799b9b4586f89666458d187fc2e89919df26416e3ec0d48d7a869",
+   "versi": 3,
+   "berkas": "uu-2-2012-v3.json.gz",
+   "ukuran": 15329,
+   "ukuran_asli": 101650,
+   "sha256": "927904c637c92a367fbfc8a0389541c31ca0e799c334dd77e4cedc74b95158eb",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-25"
    }
   },
   {
@@ -2257,14 +2257,14 @@
    "angka": null,
    "bpk_id": 38786,
    "pdf": "https://peraturan.bpk.go.id/Details/38786",
-   "versi": 2,
-   "berkas": "uu-41-2009-v2.json.gz",
-   "ukuran": 20011,
-   "ukuran_asli": 104719,
-   "sha256": "97f108fa3bd595dc5f897c72f20f7ebed532c9beafdece5800bd19c9c33ecd9a",
+   "versi": 3,
+   "berkas": "uu-41-2009-v3.json.gz",
+   "ukuran": 20330,
+   "ukuran_asli": 105545,
+   "sha256": "4d7c57dc7d1c76642ee6bdfcf3d5a015ae3c3e6d25b06422e7cac29928002d33",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-25",
     "temuan": [
      "Pasal 28 huruf b lalu d",
      "Pasal 63 huruf b lalu e",
@@ -14402,6 +14402,24 @@
   }
  ],
  "putusan": [
+  {
+   "slug": "mk-112-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "112/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 112/PUU-XXIII/2025",
+   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Proyek strategis nasional (PSN) dalam UU Cipta Kerja: kemudahan dan percepatan PSN, pengadaan tanah, alih fungsi lahan pertanian, kawasan hutan, dan tata ruang. Yang diuji Pasal 3, Pasal 17, Pasal 18, Pasal 31, Pasal 36, Pasal 123, Pasal 124, dan Pasal 173 UU 6/2023.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15463_1797908718.pdf",
+   "versi": 1,
+   "berkas": "mk-112-puu-xxiii-2025-v1.json.gz",
+   "ukuran": 449518,
+   "ukuran_asli": 1786680,
+   "sha256": "7c38201280daed361e3fee84a1e0d9d9dd39c5d487255f2b64b79ccaf48b8eaa"
+  },
   {
    "slug": "mk-197-puu-xxiii-2025",
    "jenis_dokumen": "putusan-mk",
