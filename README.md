@@ -2,6 +2,8 @@
 
 Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya dibaca sebagai teks, bisa dicari, dan tetap terbuka tanpa internet.
 
+> **About HukumApa (English):** HukumApa is a free, open-source (GPL-3.0), offline-first desktop reader for Indonesian legislation (UUD 1945, Undang-Undang, PP, Perpres) and Constitutional Court (*Mahkamah Konstitusi*) decisions, built with Rust and Tauri. It provides fast full-text search, article version history, cross-reference previews, local notes, PDF export, and an optional read-only local MCP server (`hukumapa --mcp`) with zero telemetry.
+
 ## Unduh aplikasi
 
 | Komputer | Berkas |
@@ -9,7 +11,7 @@ Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya 
 | Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (13 MB) |
 | Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (15 MB) |
 
-Versi 0.4.8, masih prototipe. Sidik berkas ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
+Versi 0.4.9, masih prototipe. Rilis installer Windows (`.exe`) dan macOS (`.dmg`) tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases), dan sidik berkas lama ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
