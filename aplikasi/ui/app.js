@@ -1433,7 +1433,8 @@
   // p.perubahan = [{no, aksi: ubah|hapus|sisip|penjelasan, instruksi, target:{peraturan (slug)|null, bpk, judul, pasal}, pasal:[{nomor, ayat}], penjelasan}]
   const amdId = (p, c) => 'p' + String(p.nomor).toLowerCase() + '-' + (c.no ?? 'x');
   const regName = slug => (kenal(slug) || {}).singkatan || slug;
-  function amdTarget(c) { return 'Pasal ' + c.target.pasal + ' ' + (c.target.peraturan ? regName(c.target.peraturan) : ''); }
+  // Butir yang mengubah judul bab atau tanpa sasaran tercatat tidak punya nomor pasal.
+  function amdTarget(c) { const t = c.target || {}; return [t.pasal ? 'Pasal ' + t.pasal : '', t.peraturan ? regName(t.peraturan) : ''].filter(Boolean).join(' ') || 'Butir perubahan'; }
   function targetLink(slug, bpk, judul, anchor, text) {
     if (slug && kenal(slug)) return '<a href="' + esc(link(slug, anchor)) + '">' + esc(text || judul) + '</a>';
     if (bpk) return '<a href="#direktori/' + esc(bpk) + '">' + esc(text || judul) + '</a> <small>(teks belum tersedia, lihat di direktori)</small>';
