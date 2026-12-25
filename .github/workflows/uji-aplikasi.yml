@@ -2,14 +2,17 @@ name: Uji Aplikasi HukumApa
 
 on:
   pull_request:
+    branches:
+      - main
     paths:
       - "aplikasi/**"
-      - ".github/workflows/uji-aplikasi.yml"
-  push:
-    paths:
-      - "aplikasi/**"
+      - "!aplikasi/ui/data/**"
       - ".github/workflows/uji-aplikasi.yml"
   workflow_dispatch:
+
+concurrency:
+  group: uji-aplikasi-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   cargo-test:
