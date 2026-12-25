@@ -1,15 +1,31 @@
 {
- "version": "0.4.8",
- "notes": "Yang baru: lampiran Perpres 116/2026 (Rencana Induk Bidang Kesehatan) bisa dibaca, dicari, dan dicetak sebagai teks dan tabel, tautan ke berkas lampiran di 22 peraturan lain, serta pengaturan ukuran huruf dan kontras di Setelan.",
- "pub_date": "2026-12-24T00:10:46Z",
- "platforms": {
-  "darwin-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY1NFaVlKcDVYblo2TEdpMkw5WHEvV2lGRXczNlZYVUNzbHhMdWFtaUtZODRGd2xGMk5iQm9Sc0FoL2xZWE4vM1V6b0Q1R2EyRmRESkN2UGE2WFIvVUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcxMDQ2CWZpbGU6SHVrdW1BcGEtbWFjLWludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuOApXQXFsUHBVRVVTNFYxRStkVkdUdmpGQy9Rbk0zTjllVlVJU2JXc01XTTdFT3dRcVNhOXNzVWp1N0t6RTVXUUt4RGRMRUNhNU9GQjR4WjYzamVqVjRBdz09Cg==",
-   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.8/HukumApa-mac-intel.app.tar.gz"
-  },
-  "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2MvRjVFbS9PNEh6Z1BNZG0xWFJSc2NKeHdjN1hNWFEzbis3cXRtelpoSzJ6WXplZ1AwZjZTT2ZQUGNEQ0VBOFQ3eGZZVzR5UWZKTXFqLzZRSkRTSVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcxMDQ2CWZpbGU6SHVrdW1BcGEtd2luZG93cy1zZXR1cC5leGUJdmVyc2lvbjowLjQuOApvdG5Rb1M3OWxHS1lTN1hkejQyeFFvdy9mNm9ab0p2VVgrYkVzQ1ZmN2hiTzQ2b3l4VFNYYlBJWHFpVTU2U2dCNkl1akx3bCtTRVZiS0xkOU5jZVhEUT09Cg==",
-   "url": "https://raw.githubusercontent.com/bulabul14/HukumApa-Pack/main/pembaruan/0.4.8/HukumApa-windows-setup.exe"
+  "version": "0.4.9",
+  "notes": "Yang baru: saringan pencarian lintas pasal (jenis & tahun) + Quick Jump Ctrl+K, tautan silang antar-pasal dengan pratinjau melayang, tombol Bandingkan (diff kata) pada riwayat pasal, label catatan lokal, saringan Putusan MK + tampilan Per UU, serta server MCP lokal (hukumapa --mcp) untuk integrasi AI luring.",
+  "pub_date": "2026-12-25T14:52:01.713Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2FBMDBmOVk1bnZNdWNIaWo2bjNMUXBSL25BUnRWY0lHczFJcnBHVVZ0b0ZlT2k1djJxODYxRmM3Y00yb040SmtKbFBkQm5vL2dEVXF6Nzk4bWo5VFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4OTU0CWZpbGU6SHVrdW1BcGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45ClRoZ3RTa3ZDTnIwZldRalhBbkh3QVBnd0pWS3l0Zy9WZTRiaTY1YWIwc2p2ZjVwb2VoejJ4L3M3UTBoU1o0dEpGN3hVaXhySUxnNCsybzR0YjZTTEF3PT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2FBMDBmOVk1bnZNdWNIaWo2bjNMUXBSL25BUnRWY0lHczFJcnBHVVZ0b0ZlT2k1djJxODYxRmM3Y00yb040SmtKbFBkQm5vL2dEVXF6Nzk4bWo5VFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4OTU0CWZpbGU6SHVrdW1BcGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45ClRoZ3RTa3ZDTnIwZldRalhBbkh3QVBnd0pWS3l0Zy9WZTRiaTY1YWIwc2p2ZjVwb2VoejJ4L3M3UTBoU1o0dEpGN3hVaXhySUxnNCsybzR0YjZTTEF3PT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+    }
   }
- }
 }

@@ -6,23 +6,24 @@ Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya 
 
 ## Unduh aplikasi
 
-| Komputer | Berkas |
+| Komputer | Berkas (v0.4.9) |
 | --- | --- |
-| Windows 64-bit | [HukumApa-windows-setup.exe](unduh/HukumApa-windows-setup.exe?raw=true) (13 MB) |
-| Mac Intel, macOS 11 ke atas | [HukumApa-mac-intel.zip](unduh/HukumApa-mac-intel.zip?raw=true) (15 MB) |
+| Windows 64-bit | [HukumApa_0.4.9_x64-setup.exe](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe) |
+| Mac (Intel & Apple Silicon, macOS 11 ke atas) | [HukumApa_0.4.9_universal.dmg](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_universal.dmg) |
+| Paket data luring (semua peraturan & putusan) | [semua.hukumapa](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/semua.hukumapa) |
 
-Versi 0.4.9, masih prototipe. Rilis installer Windows (`.exe`) dan macOS (`.dmg`) tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases), dan sidik berkas lama ada di [SHA256SUMS.txt](unduh/SHA256SUMS.txt).
+Versi 0.4.9, masih prototipe. Semua berkas rilis, sidik SHA-256, dan catatan rilis tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases/tag/v0.4.9).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
 - **Windows:** klik **More info**, lalu **Run anyway**. Pasang saat ada internet, karena pemasang mengunduh Microsoft WebView2 bila belum ada.
-- **Mac:** buka berkas zip, coba buka HukumApa sekali, lalu masuk ke **System Settings > Privacy & Security** dan klik **Open Anyway**.
+- **Mac:** buka berkas `.dmg`, pindahkan HukumApa ke folder **Applications**, coba buka sekali, lalu masuk ke **System Settings > Privacy & Security** dan klik **Open Anyway**.
 
 Mulai versi 0.3.0, aplikasi memeriksa versi baru sendiri dan menawarkan tombol **Perbarui**. Tidak ada yang diunduh sebelum tombol itu ditekan, dan pembaruan yang tanda tangannya tidak cocok ditolak. Versi yang lebih lama perlu dipasang ulang sekali dari halaman ini. Di Mac, pindahkan HukumApa ke folder **Applications** dulu supaya bisa diperbarui.
 
 Di dalam aplikasi, buka **Unduh paket** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
 
-Putusan MK ada di bagian **Putusan MK** di halaman awal. Yang sudah dimuat: Nomor 112/PUU-XXIII/2025 tentang proyek strategis nasional dalam UU Cipta Kerja, serta Nomor 197/PUU-XXIII/2025 dan Nomor 238/PUU-XXIII/2025 tentang UU TNI.
+Putusan MK ada di bagian **Putusan MK** di halaman awal. Katalog saat ini memuat **1.274 peraturan** (termasuk seluruh Undang-Undang tahun 2000 sampai 2026) dan **120 Putusan MK** yang terhubung langsung ke pasal-pasal undang-undang yang diuji.
 
 Peraturan yang sedang dibaca bisa disimpan sebagai PDF atau dicetak lewat **Unduh / Cetak**, seluruhnya atau satu pasal saja. Tiap halamannya diberi label kecil berisi asal unduhan dan tautan ke PDF resmi.
 
