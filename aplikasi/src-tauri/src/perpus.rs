@@ -256,6 +256,7 @@ impl Perpus {
 
     /// Cari di semua pasal yang terpasang. Tanda [[ dan ]] di kutipan mengapit kata yang cocok.
     /// `berlaku`: lewati peraturan dan pasal yang tidak berlaku lagi.
+    #[cfg(test)]
     pub fn cari(&self, teks: &str, batas: u32, berlaku: bool) -> Hasil<HasilCari> {
         self.cari_saring(teks, batas, berlaku, None, None)
     }
