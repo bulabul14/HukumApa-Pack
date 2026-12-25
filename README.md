@@ -55,6 +55,11 @@ HukumApa open source. Kode programnya ada di folder [`aplikasi/`](aplikasi/) dan
 
 Lisensi itu berlaku untuk isi folder `aplikasi/`. Huruf di dalamnya berlisensi SIL Open Font License.
 
+## Keamanan, privasi, dan tanda tangan kode
+
+- **Privasi:** HukumApa bekerja luring (*offline-first*) tanpa telemetri atau pelacakan. Program ini tidak mengirimkan informasi apa pun ke sistem jaringan lain kecuali diminta langsung oleh pengguna (misalnya mengunduh paket peraturan, memeriksa pembaruan, atau membuka tautan PDF resmi).
+- **Tanda tangan kode:** Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/). Rincian kebijakan penandatanganan kode dan privasi ada di [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md), dan pelaporan kerentanan ada di [SECURITY.md](SECURITY.md).
+
 ## Hak cipta
 
 © 2026 KP-Alternatif, AKL Aby, ibnuasyi, dan Novalino, untuk aplikasi HukumApa: program, rancangan tampilan, dan ringkasan yang kami tulis. Naskah peraturan dan putusan adalah dokumen resmi negara dan bukan milik HukumApa.

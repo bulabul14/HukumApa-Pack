@@ -69,14 +69,18 @@ jobs:
         shell: bash
         env:
           HAS_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY != '' }}
+          HAS_SIGNPATH: ${{ secrets.SIGNPATH_API_TOKEN != '' && vars.SIGNPATH_ORGANIZATION_ID != '' && vars.SIGNPATH_PROJECT_SLUG != '' }}
           INPUT_TAG: ${{ github.event.inputs.tag_name }}
         run: |
           ARGS="${{ matrix.extra_args }}"
-          if [ "$HAS_KEY" = "true" ]; then
+          # Jika SignPath aktif di Windows, tanda tangan Tauri (.sig) dibuat SETELAH .exe ditandatangani SignPath
+          # supaya hash berkas cocok 100% saat pengguna melakukan auto-update.
+          if [ "$HAS_KEY" = "true" ] && ! { [ "${{ matrix.os }}" = "windows-latest" ] && [ "$HAS_SIGNPATH" = "true" ]; }; then
             echo '{"bundle":{"createUpdaterArtifacts":true}}' > aplikasi/src-tauri/tauri.updater.conf.json
             ARGS="$ARGS --config src-tauri/tauri.updater.conf.json"
           fi
           echo "args=$ARGS" >> "$GITHUB_OUTPUT"
+          echo "use_signpath=$([ "${{ matrix.os }}" = "windows-latest" ] && [ "$HAS_SIGNPATH" = "true" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
           if [ -n "$INPUT_TAG" ]; then
             echo "tag=$INPUT_TAG" >> "$GITHUB_OUTPUT"
           else
@@ -109,9 +113,48 @@ jobs:
             - **macOS (Intel & Apple Silicon):** unduh berkas `*.dmg`.
             - **Paket data offline:** unduh `semua.hukumapa` dan pasang melalui **Unduh paket → Pasang dari berkas**.
 
-            > Jika aplikasi belum memakai sertifikat kode Apple/Microsoft, buka di Windows lewat **More info → Run anyway** atau di macOS lewat **System Settings → Privacy & Security → Open Anyway**.
+            > Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) (kebijakan: `CODE_SIGNING_POLICY.md`). Jika rilis belum ditandatangani sertifikat OS, buka di Windows lewat **More info → Run anyway** atau di macOS lewat **System Settings → Privacy & Security → Open Anyway**.
           releaseDraft: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.draft == true }}
           prerelease: false
+
+      - name: Unggah installer Windows untuk ditandatangani SignPath
+        id: upload_unsigned_win
+        if: steps.opts.outputs.use_signpath == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: hukumapa-windows-unsigned
+          path: aplikasi/src-tauri/target/release/bundle/nsis/*-setup.exe
+          if-no-files-found: error
+
+      - name: Tanda tangani installer Windows lewat SignPath Foundation
+        if: steps.opts.outputs.use_signpath == 'true'
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ vars.SIGNPATH_SIGNING_POLICY_SLUG || 'release-signing' }}
+          github-artifact-id: ${{ steps.upload_unsigned_win.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed-windows
+
+      - name: Buat ulang tanda tangan Tauri updater & unggah installer Windows bertanda tangan SignPath
+        if: steps.opts.outputs.use_signpath == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.opts.outputs.tag }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          for exe in signed-windows/*-setup.exe; do
+            echo "Mengunggah installer bertanda tangan SignPath: $exe"
+            gh release upload "$TAG" "$exe" --clobber --repo "${{ github.repository }}"
+            if [ -n "$TAURI_SIGNING_PRIVATE_KEY" ]; then
+              tauri signer sign "$exe"
+              gh release upload "$TAG" "${exe}.sig" --clobber --repo "${{ github.repository }}"
+            fi
+          done
 
       - name: Unggah bundel semua.hukumapa ke Release
         if: matrix.os == 'windows-latest' && hashFiles('semua.hukumapa') != ''
