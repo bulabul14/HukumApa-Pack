@@ -591,8 +591,8 @@
   const RB_STATUS = [['semua', 'Semua'], ['berlaku', 'Berlaku'], ['pengubah', 'Pengubah'], ['dicabut', 'Dicabut']];
   const RB_TIP = { pengubah: 'Peraturan pengubah yang isinya sudah masuk ke peraturan yang diubah' };
   // Jenis menurut tata urutan peraturan. Jenis yang tidak ada di sini tetap tampil dengan nama lengkapnya, di urutan akhir.
-  const RB_JENIS = { 'Undang-Undang Dasar': 'UUD', 'Perubahan UUD': 'UUD', 'Undang-Undang': 'UU', 'Peraturan Pemerintah Pengganti Undang-Undang': 'Perppu', 'Peraturan Pemerintah': 'PP', 'Peraturan Presiden': 'Perpres' };
-  const RB_URUT_JENIS = ['UUD', 'UU', 'Perppu', 'PP', 'Perpres'];
+  const RB_JENIS = { 'Undang-Undang Dasar': 'UUD', 'Perubahan UUD': 'UUD', 'Undang-Undang': 'UU', 'Peraturan Pemerintah Pengganti Undang-Undang': 'Perppu', 'Peraturan Pemerintah': 'PP', 'Peraturan Presiden': 'Perpres', 'Peraturan Mahkamah Konstitusi': 'Peraturan MK' };
+  const RB_URUT_JENIS = ['UUD', 'UU', 'Perppu', 'PP', 'Perpres', 'Peraturan MK'];
   const rbJenis = r => RB_JENIS[r.jenis] || r.jenis;
   // Naskah gabungan bertahun "1999–2002" masuk ke setiap tahun di rentangnya.
   function rbTahun(r) {
@@ -611,7 +611,7 @@
     for (const r of dasar) for (const v of [nilai(r)].flat()) n.set(v, (n.get(v) || 0) + 1);
     return { n, semua: dasar.length };
   }
-  const RB_SINGKAT = { 'Undang-Undang': 'uu', 'Peraturan Pemerintah': 'pp', 'Peraturan Presiden': 'perpres' };
+  const RB_SINGKAT = { 'Undang-Undang': 'uu', 'Peraturan Pemerintah': 'pp', 'Peraturan Presiden': 'perpres', 'Peraturan Mahkamah Konstitusi': 'pmk' };
   function rbHay(r) {
     if (!r._hay) r._hay = rbNorm([r.singkatan, r.judul, r.jenis, r.status, r.perubahan, r.angka,
       r.nomor ? 'nomor ' + r.nomor + ' tahun ' + r.tahun + ' ' + r.nomor + '/' + r.tahun + ' no ' + r.nomor : r.tahun,
@@ -628,8 +628,8 @@
     const q = rbNorm(rb.q).trim();
     const toks = q.split(/\s+/).filter(Boolean);
     // "6 2023", "6/2023", "uu no 6 tahun 2023" = cari nomor dan tahun persis
-    const nt = q.match(/^(uu|undang-undang|perpu|perppu|pp|peraturan pemerintah|perpres|peraturan presiden)?\s*(?:no(?:mor)?\.?)?\s*(\d+[a-z]?)\s*(?:\/|\s|tahun)\s*(?:tahun\s*)?(\d{4})$/);
-    const ntJenis = nt && { uu: 'Undang-Undang', 'undang-undang': 'Undang-Undang', pp: 'Peraturan Pemerintah', 'peraturan pemerintah': 'Peraturan Pemerintah', perpres: 'Peraturan Presiden', 'peraturan presiden': 'Peraturan Presiden' }[nt[1]];
+    const nt = q.match(/^(uu|undang-undang|perpu|perppu|pp|peraturan pemerintah|perpres|peraturan presiden|pmk|peraturan mk|peraturan mahkamah konstitusi)?\s*(?:no(?:mor)?\.?)?\s*(\d+[a-z]?)\s*(?:\/|\s|tahun)\s*(?:tahun\s*)?(\d{4})$/);
+    const ntJenis = nt && { uu: 'Undang-Undang', 'undang-undang': 'Undang-Undang', pp: 'Peraturan Pemerintah', 'peraturan pemerintah': 'Peraturan Pemerintah', perpres: 'Peraturan Presiden', 'peraturan presiden': 'Peraturan Presiden', pmk: 'Peraturan Mahkamah Konstitusi', 'peraturan mk': 'Peraturan Mahkamah Konstitusi', 'peraturan mahkamah konstitusi': 'Peraturan Mahkamah Konstitusi' }[nt[1]];
     const core = r => rbNorm([r.singkatan, r.judul, r.nomor, r.tahun].join(' '));
     let list = rbDasar().filter(r => (nt ? String(r.nomor).toLowerCase() === nt[2] && String(r.tahun) === nt[3] && (!ntJenis || ntJenis === r.jenis) : toks.every(t => rbHay(r).includes(t))));
     // yang cocok di judul/singkatan didahulukan dari yang cocok di catatan perubahan

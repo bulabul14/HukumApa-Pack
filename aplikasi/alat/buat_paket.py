@@ -23,7 +23,7 @@ if not NAMA_PRIBADI:
 BPK = "https://peraturan.bpk.go.id/Details/%d"
 BPK_KHUSUS = {"uud-1945": 101646, "perubahan-uud-1945": 101646}
 
-SINGKAT = {"Undang-Undang": "UU", "Peraturan Pemerintah": "PP", "Peraturan Presiden": "Perpres"}
+SINGKAT = {"Undang-Undang": "UU", "Peraturan Pemerintah": "PP", "Peraturan Presiden": "Perpres", "Peraturan Mahkamah Konstitusi": "Peraturan MK"}
 
 PAKET = [
  ("dasar", "Konstitusi", "UUD 1945 dalam satu naskah beserta empat naskah perubahannya.",
@@ -31,7 +31,7 @@ PAKET = [
  ("pidana", "Hukum Pidana", "KUHP, KUHAP, Tipikor, KPK, Narkotika, Psikotropika, TPKS, PKDRT, dan Perlindungan Anak.",
   "kuhp uu-1-2026 uu-20-2025 uu-8-1981 uu-31-1999 uu-20-2001 uu-30-2002 uu-10-2015 uu-19-2019 uu-35-2009 uu-5-1997 uu-12-2022 uu-23-2004 uu-23-2002 uu-35-2014 uu-17-2016 pp-44-2010 pp-25-2011 pp-40-2013 pp-43-2017 pp-5-2023"),
  ("peradilan", "Peradilan dan Kehakiman", "Mahkamah Agung, Mahkamah Konstitusi, Peradilan Umum, Agama, Tata Usaha Negara, Kejaksaan, Advokat, dan Notaris.",
-  "uu-48-2009 uu-14-1985 uu-5-2004 uu-3-2009 uu-24-2003 uu-8-2011 uu-4-2014 uu-7-2020 uu-2-1986 uu-8-2004 uu-49-2009 uu-7-1989 uu-3-2006 uu-50-2009 uu-5-1986 uu-9-2004 uu-51-2009 uu-18-2003 uu-16-2004 uu-11-2021 uu-2-2014 pp-83-2008 pp-36-2011 pp-94-2012 pp-74-2016 pp-40-2022 pp-44-2024"),
+  "uu-48-2009 uu-14-1985 uu-5-2004 uu-3-2009 uu-24-2003 uu-8-2011 uu-4-2014 uu-7-2020 peraturan-mk-7-2025 uu-2-1986 uu-8-2004 uu-49-2009 uu-7-1989 uu-3-2006 uu-50-2009 uu-5-1986 uu-9-2004 uu-51-2009 uu-18-2003 uu-16-2004 uu-11-2021 uu-2-2014 pp-83-2008 pp-36-2011 pp-94-2012 pp-74-2016 pp-40-2022 pp-44-2024"),
  ("ciptakerja", "UU Cipta Kerja dan PP Turunannya", "UU Cipta Kerja beserta Peraturan Pemerintah pelaksananya, perubahannya, dan penggantinya.",
   "uu-6-2023 pp-5-2021 pp-6-2021 pp-7-2021 pp-8-2021 pp-9-2021 pp-10-2021 pp-11-2021 pp-12-2021 pp-13-2021 pp-14-2021 pp-15-2021 pp-16-2021 pp-17-2021 pp-18-2021 pp-19-2021 pp-20-2021 pp-21-2021 pp-22-2021 pp-23-2021 pp-24-2021 pp-25-2021 pp-26-2021 pp-27-2021 pp-28-2021 pp-29-2021 pp-30-2021 pp-31-2021 pp-32-2021 pp-33-2021 pp-34-2021 pp-35-2021 pp-36-2021 pp-37-2021 pp-38-2021 pp-39-2021 pp-40-2021 pp-41-2021 pp-42-2021 pp-43-2021 pp-44-2021 pp-45-2021 pp-46-2021 pp-47-2021 pp-48-2021 pp-49-2021 pp-64-2021 pp-44-2022 pp-50-2022 pp-55-2022 pp-11-2023 pp-35-2023 pp-39-2023 pp-40-2023 pp-46-2023 pp-51-2023 pp-52-2023 pp-23-2024 pp-28-2024 pp-30-2024 pp-42-2024 pp-6-2025 pp-25-2025 pp-28-2025 pp-45-2025 pp-48-2025 pp-49-2025 pp-3-2026 pp-8-2026 pp-20-2026 pp-23-2026 pp-34-2026 pp-40-2026"),
  ("ketenagakerjaan", "Ketenagakerjaan dan Jaminan Sosial", "Pelindungan Ketenagakerjaan, pekerja migran, BPJS, dan SJSN.",
