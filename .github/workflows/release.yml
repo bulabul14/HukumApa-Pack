@@ -109,7 +109,7 @@ jobs:
             - **Paket data offline:** unduh `semua.hukumapa` dan pasang melalui **Unduh paket → Pasang dari berkas**.
 
             > Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) (kebijakan: `CODE_SIGNING_POLICY.md`). Jika rilis belum ditandatangani sertifikat OS, buka di Windows lewat **More info → Run anyway** atau di macOS lewat **System Settings → Privacy & Security → Open Anyway**.
-          releaseDraft: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.draft == true }}
+          releaseDraft: ${{ github.event_name == 'workflow_dispatch' && inputs.draft }}
           prerelease: false
 
       - name: Unggah installer Windows untuk ditandatangani SignPath
