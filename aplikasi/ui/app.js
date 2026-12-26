@@ -1236,6 +1236,18 @@
     REG._pmap = m;
     return m;
   }
+  // "Pasal 46 Undang-Undang Nomor 40 Tahun 2004" adalah pasal peraturan lain, jadi tidak boleh ditautkan ke pasal di sini.
+  // `sisa`: teks sesudah "Pasal X". Rincian dan pasal lain dalam deretan yang sama dilewati dulu.
+  const RINCIAN = '(?:(?:ayat|huruf|angka|butir)\\s+)?(?:\\(\\d+[a-z]?\\)|\\d+[a-z]?|[a-z])(?![A-Za-z0-9])';
+  const PASAL_LAIN = new RegExp('^(?:\\s+(?:ayat|huruf|angka|butir)\\s+(?:\\(\\d+[a-z]?\\)|\\d+[a-z]?|[a-z])(?![A-Za-z0-9])'
+    + '|(?:\\s*,\\s*(?:(?:dan\\/atau|dan|atau)\\s+)?|\\s+(?:dan\\/atau|dan|atau|sampai\\s+dengan|juncto|jo\\.?)\\s+)(?:Pasal\\s+\\d+[A-Za-z]?(?![A-Za-z0-9])|' + RINCIAN + '))*'
+    + '\\s+(?:(?:dalam|pada|dari)\\s+)?(?:<a\\b[^>]*>)?(?:(?:Undang-Undang|Peraturan|Keputusan|Kitab|Ordonansi|Konvensi|UU|PP|Perppu|Perpu|Perpres)(?:\\s+(?!ini\\b)|$)|KUH[A-Z])', 'i');
+  function milikPeraturanLain(sisa) {
+    if (!PASAL_LAIN.test(sisa)) return false;
+    const m = sisa.match(/(?:Nomor|No\.?)\s+(\d+)\s+Tahun\s+(\d{4})/i);
+    // Peraturan yang sedang dibaca kadang menyebut dirinya sendiri dengan nomor lengkap.
+    return !(m && m[1] === String(REG.nomor) && m[2] === String(REG.tahun) && !/<a\b/.test(sisa.slice(0, m.index)));
+  }
   // Ubah rujukan "Pasal X" dan "UU/PP/Perpres Nomor X Tahun Y" di teks yang sudah di-escape menjadi tautan halus.
   function tautanSilang(escapedHtml) {
     if (!REG || REG.jenis_dokumen) return escapedHtml;
@@ -1246,8 +1258,9 @@
       if (!target || target.slug === curSlug) return all;
       return '<a class="xref" href="' + esc(link(target.slug)) + '" data-xslug="' + esc(target.slug) + '">' + all + '</a>';
     });
-    out = out.replace(/(<a\b[^>]*>.*?<\/a>)|\b(Pasal\s+(\d+[A-Za-z]?)(?:\s+ayat\s+\(\d+\))?)\b/g, (all, tag, frasa, no) => {
+    out = out.replace(/(<a\b[^>]*>.*?<\/a>)|\b(Pasal\s+(\d+[A-Za-z]?)(?:\s+ayat\s+\(\d+\))?)(?![A-Za-z0-9])/g, (all, tag, frasa, no, letak, utuh) => {
       if (tag) return tag;
+      if (milikPeraturanLain(utuh.slice(letak + all.length, letak + all.length + 600))) return all;
       const target = pmap.get(no.toLowerCase());
       if (!target) return all;
       return '<a class="xref" href="' + esc(href(target.id)) + '" data-xslug="' + esc(curSlug) + '" data-xpasal="' + esc(target.id) + '">' + frasa + '</a>';
