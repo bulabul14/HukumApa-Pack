@@ -1,6 +1,6 @@
 {
  "format": 1,
- "terbit": "2026-12-25",
+ "terbit": "2026-12-26",
  "paket": [
   {
    "id": "dasar",
@@ -93,6 +93,7 @@
     "uu-8-2011",
     "uu-4-2014",
     "uu-7-2020",
+    "peraturan-mk-7-2025",
     "uu-2-1986",
     "uu-8-2004",
     "uu-49-2009",
@@ -31457,6 +31458,32 @@
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-25"
+   }
+  },
+  {
+   "slug": "peraturan-mk-7-2025",
+   "jenis": "Peraturan Mahkamah Konstitusi",
+   "nomor": "7",
+   "tahun": 2025,
+   "singkatan": "PMK Pengujian Undang-Undang",
+   "judul": "Tata Beracara dalam Perkara Pengujian Undang-Undang",
+   "status": "Berlaku",
+   "perubahan": "Mencabut Peraturan MK 2/2021",
+   "pasal": 79,
+   "angka": "8 bab",
+   "bpk_id": 353574,
+   "pdf": "https://peraturan.bpk.go.id/Details/353574",
+   "versi": 1,
+   "berkas": "peraturan-mk-7-2025-v1.json.gz",
+   "ukuran": 12686,
+   "ukuran_asli": 73078,
+   "sha256": "3834e7e50479abc68b2733e74ff44b7158d1f689e2a3e524c08f610be65379af",
+   "bukti": {
+    "tingkat": "belum",
+    "tanggal": "2026-12-26",
+    "temuan": [
+     "Pasal 44 ayat 3 lalu 3"
+    ]
    }
   }
  ],

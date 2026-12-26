@@ -23,7 +23,7 @@ Mulai versi 0.3.0, aplikasi memeriksa versi baru sendiri dan menawarkan tombol *
 
 Di dalam aplikasi, buka **Unduh paket** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
 
-Putusan MK ada di bagian **Putusan MK** di halaman awal. Katalog saat ini memuat **1.274 peraturan** (termasuk seluruh Undang-Undang tahun 2000 sampai 2026) dan **120 Putusan MK** yang terhubung langsung ke pasal-pasal undang-undang yang diuji.
+Putusan MK ada di bagian **Putusan MK** di halaman awal. Katalog saat ini memuat **1.275 peraturan** (termasuk seluruh Undang-Undang tahun 2000 sampai 2026) dan **120 Putusan MK** yang terhubung langsung ke pasal-pasal undang-undang yang diuji.
 
 Peraturan yang sedang dibaca bisa disimpan sebagai PDF atau dicetak lewat **Unduh / Cetak**, seluruhnya atau satu pasal saja. Tiap halamannya diberi label kecil berisi asal unduhan dan tautan ke PDF resmi.
 
