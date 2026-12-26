@@ -218,7 +218,8 @@ def main():
 
     # Bagian yang tata letaknya bukan alinea (daftar pemohon, tanda tangan) ditulis di info.json.
     awal = isi[0]["isi"][0]["blok"]
-    sisa_awal = next(i for i, b in enumerate(awal) if b["teks"].startswith("Berdasarkan Surat Kuasa"))
+    # Pemohon tanpa kuasa hukum: daftarnya diakhiri "Selanjutnya Pemohon I sampai dengan …".
+    sisa_awal = next(i for i, b in enumerate(awal) if re.match(r"Berdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai", b["teks"]))
     mulai = 1 + next(i for i, b in enumerate(awal) if b["teks"].startswith("Yang mengadili"))
     awal[mulai:sisa_awal] = [{"label": f"{i}.", "teks": t} for i, t in enumerate(info["pemohon"], 1)] + [{"teks": "(Alamat para pemohon tidak dimuat di sini. Lihat PDF resmi.)"}]
     isi[-1]["isi"][0]["blok"][1:] = [{"teks": t} for t in info["tanda_tangan"]]
