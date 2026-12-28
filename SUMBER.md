@@ -16,7 +16,7 @@ Sumber tiap peraturan ditulis di bagian paling bawah halaman bacanya. Setiap per
 1. Teks diambil dari PDF. PDF hasil pindai dibaca dengan pengenalan huruf otomatis (OCR), jadi salah huruf atau tanda baca masih mungkin ada.
 2. Teks disusun per pasal, ayat, huruf, dan angka, beserta penjelasannya.
 3. Perubahan dari undang-undang pengubah digabungkan ke undang-undang yang diubah. Bunyi lama tetap disimpan sebagai riwayat versi pasal.
-4. Putusan MK disalin utuh per paragraf bernomor. Alamat rumah para pemohon tidak dimuat, gambar tidak ikut, dan tabel disederhanakan. Ringkasan di bagian atas dibuat oleh HukumApa.
+4. Putusan MK disalin utuh per paragraf bernomor. Pada sebagian putusan, alamat para pemohon tidak dimuat. Gambar tidak ikut, dan tabel disederhanakan. Ringkasan di bagian atas dibuat oleh HukumApa.
 
 ## Yang belum lengkap
 
