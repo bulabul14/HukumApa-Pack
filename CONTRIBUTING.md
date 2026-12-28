@@ -197,6 +197,7 @@ Pasal yang pernah berubah punya `versi`, urut dari yang paling lama ke yang pali
 
 - Isi `ayat` di setiap versi dengan bunyi lengkap versi itu. Contoh di atas dikosongkan supaya pendek.
 - `status` berisi `asli`, `diubah`, `disisipkan`, `dihapus`, atau `dicabut`.
+- Putusan MK yang mengubah bunyi pasal juga menjadi satu versi (aplikasi 0.4.10): `status` `dimaknai`, `sebagian`, atau `dibatalkan`, `sumber` sama persis dengan `oleh` di `riwayat`, dan `berlaku` berisi tanggal putusan diucapkan. Tulis bunyi sesudah amar. Ayat atau huruf yang dibatalkan diisi `(dibatalkan MK)`; pemaknaan yang tidak bisa disisipkan ke kalimatnya ditulis `[dimaknai MK: “...”]` di akhir ayat; pasal yang dibatalkan seluruhnya memakai `ayat` kosong.
 - `ayat` di tingkat pasal harus sama persis dengan `ayat` pada versi terakhir.
 - Bunyi lama tidak dihapus, karena pembaca bisa membukanya sebagai riwayat.
 

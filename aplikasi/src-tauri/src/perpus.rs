@@ -468,6 +468,11 @@ fn akibat_mk(p: &Value) -> String {
     ["batal", "sebagian", "syarat", "usang"].into_iter().find(|x| ada.contains(x)).unwrap_or("").to_string()
 }
 
+/// Versi pasal yang lahir dari putusan MK, bukan dari undang-undang pengubah.
+pub fn versi_mk(v: &Value) -> bool {
+    matches!(v["status"].as_str(), Some("dimaknai" | "sebagian" | "dibatalkan"))
+}
+
 fn larik(v: &Value) -> &[Value] {
     v.as_array().map(Vec::as_slice).unwrap_or(&[])
 }
@@ -507,7 +512,9 @@ fn baris_pasal(p: &Value, jalur: &[String]) -> BarisPasal {
     // Penjelasan versi terakhir menggantikan penjelasan asli.
     let akhir = larik(&p["versi"]).iter().rev().find_map(|v| v.get("penjelasan").filter(|x| !larik(x).is_empty()));
     kata_kata(akhir.unwrap_or(&p["penjelasan"]), &mut penjelasan);
-    let status = larik(&p["versi"]).last().map(|v| str_(v, "status")).filter(|s| s != "asli").unwrap_or_default();
+    // Versi hasil putusan MK tidak menggantikan status dari undang-undang; akibatnya sudah ada di kolom mk.
+    let dari_uu = larik(&p["versi"]).iter().rev().find(|v| !versi_mk(v));
+    let status = dari_uu.map(|v| str_(v, "status")).filter(|s| s != "asli").unwrap_or_default();
     BarisPasal {
         status,
         mk: akibat_mk(p),
