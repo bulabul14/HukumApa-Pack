@@ -122,6 +122,10 @@ impl Huruf {
 
 /// Huruf yang tidak ada di fon bawaan diganti padanannya.
 fn rapikan(s: &str) -> String {
+    // Sel tabel yang hanya berisi "√" adalah tanda centang, bukan akar.
+    if s.trim() == "√" {
+        return "v".into();
+    }
     let mut out = String::with_capacity(s.len());
     for c in s.chars() {
         match c {
@@ -130,6 +134,12 @@ fn rapikan(s: &str) -> String {
             '\u{37e}' => out.push(';'),
             '\u{a0}' | '\t' => out.push(' '),
             '√' => out.push_str("akar "),
+            // Salah ketik di naskah putusan: dimaksud alfa dan gama.
+            '∝' => out.push('α'),
+            '૪' => out.push('γ'),
+            '∧' => out.push('^'),
+            '∨' => out.push('v'),
+            'ḥ' => out.push('h'),
             c => out.push(c),
         }
     }
@@ -1083,10 +1093,10 @@ mod uji {
             for b in &p.blok {
                 let sel: String = b.tabel.iter().flat_map(|t| &t.baris).flatten().map(|c| c.teks.as_str()).collect();
                 for c in rapikan(&format!("{}{}{sel}", b.label, b.teks)).chars().filter(|c| !c.is_whitespace()) {
-                    // Beberapa kata Korea di kutipan putusan belum ada di fon: di PDF tampil sebagai kotak.
-                    let korea = e.slug.starts_with("mk-") && matches!(c, '\u{ac00}'..='\u{d7a3}');
+                    // Kutipan hukum Korea, Tiongkok, dan Jepang di putusan belum ada di fon: di PDF tampil sebagai kotak.
+                    let asia = e.slug.starts_with("mk-") && matches!(c, '\u{ac00}'..='\u{d7a3}' | '\u{3000}'..='\u{30ff}' | '\u{4e00}'..='\u{9fff}' | '\u{ff00}'..='\u{ffef}');
                     let h = &huruf[b.gaya.huruf];
-                    assert!(korea || h.muka.glyph_index(c).is_some() || h.perlu_cadangan(c), "{}: {c:?} tidak ada di fon", e.slug);
+                    assert!(asia || h.muka.glyph_index(c).is_some() || h.perlu_cadangan(c), "{}: {c:?} tidak ada di fon", e.slug);
                 }
             }
             let (b, n) = pdf(&d, &pilihan(None)).unwrap();

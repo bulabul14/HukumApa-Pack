@@ -7,7 +7,8 @@ info.json memuat keterangan yang ditulis dan diperiksa manusia: slug, nomor, jud
 Tiap paragraf bernomor "[3.14]" menjadi satu butir. Duduk perkara yang panjang dibagi per beberapa halaman PDF,
 supaya hasil pencarian menunjuk ke halaman yang bisa dicocokkan. Daftar pemohon ditulis di info.json: satu kalimat (tanpa alamat),
 atau daftar baris seperti di naskah (nama, jabatan, alamat).
-Pilihan di info.json: "gambar" [{"hal", "teks"}] menaruh keterangan di tempat halaman PDF yang hanya berupa gambar.
+Pilihan di info.json: "gambar" [{"hal", "teks"}] menaruh keterangan di tempat halaman PDF yang hanya berupa gambar;
+"batas_pemohon" pola awal kalimat sesudah daftar pemohon, bila bukan "Berdasarkan Surat Kuasa …".
 """
 import json, re, sys
 import pymupdf
@@ -226,12 +227,14 @@ def main():
     # Bagian yang tata letaknya bukan alinea (daftar pemohon, tanda tangan) ditulis di info.json.
     awal = isi[0]["isi"][0]["blok"]
     # Pemohon tanpa kuasa hukum: daftarnya diakhiri "Selanjutnya Pemohon I sampai dengan …".
-    sisa_awal = next(i for i, b in enumerate(awal) if re.match(r"(Dalam hal ini b|B)erdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai", b["teks"]))
+    # Bila kalimat sesudahnya lain, tulis awalnya di "batas_pemohon"; "" berarti daftar pemohon sampai akhir butir [1.1].
+    batas_pemohon = info.get("batas_pemohon", r"(Dalam hal ini b|B)erdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai")
+    sisa_awal = next(i for i, b in enumerate(awal) if re.match(batas_pemohon, b["teks"])) if batas_pemohon else len(awal)
     mulai = 1 + next(i for i, b in enumerate(awal) if b["teks"].startswith("Yang mengadili"))
     daftar = []
     for i, t in enumerate(info["pemohon"], 1):
         baris = [t] if isinstance(t, str) else t
-        daftar += [{"label": f"{i}.", "teks": baris[0]}] + [{"teks": x, "inden": 2} for x in baris[1:]]
+        daftar += [{"label": f"{i}.", "teks": baris[0]} if len(info["pemohon"]) > 1 else {"teks": baris[0], "inden": 2}] + [{"teks": x, "inden": 2} for x in baris[1:]]
     if any(isinstance(t, str) for t in info["pemohon"]):
         daftar.append({"teks": "(Alamat para pemohon tidak dimuat di sini. Lihat PDF resmi.)"})
     awal[mulai:sisa_awal] = daftar
@@ -252,7 +255,7 @@ def main():
         if re.fullmatch(r"(Para )?Pemohon;", awal[i]["teks"]) and "disebut sebagai" in awal[i - 1]["teks"][-40:]:
             awal[i - 1]["teks"] += " " + awal.pop(i)["teks"]
 
-    keluar_data = {**{k: v for k, v in info.items() if k not in ("sub", "pemohon", "tanda_tangan", "gambar")}, "isi": isi, "halaman_pdf": len(d)}
+    keluar_data = {**{k: v for k, v in info.items() if k not in ("sub", "pemohon", "tanda_tangan", "gambar", "batas_pemohon")}, "isi": isi, "halaman_pdf": len(d)}
     json.dump(keluar_data, open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
