@@ -20,7 +20,8 @@ LABEL = re.compile(r"^(\(?(?:\d{1,3}|[a-zA-Z]|[ivxIVX]{1,5})[.)]|\d+(?:\.\d+)+\.
 AWALAN = re.compile(r"^(\(?(?:\d{1,3}|[a-zA-Z]|[ivxIVX]{1,5})[.)]|\d+(?:\.\d+)+\.?|[•●➢▪])\s+(?=\S)")
 RUJUKAN = re.compile(r"\b(ayat|ayat \([0-9a-z]+\)|Pasal|angka|huruf|Nomor|No\.|butir|poin|hlm\.|dan|atau|dengan|sampai)[,]?$", re.I)
 SIMBOL = {"\uf0b7": "•", "\uf0a7": "•", "\uf0d8": "•", "\uf0fc": "•", "\uf02d": "–", "o": "•", "➢": "•", "✓": "•", "▪": "•", "●": "•"}
-GANTI = {"\uf0b7": "•", "\uf0a7": "•", "\uf0d8": "•", "\uf0fc": "•", "\uf02d": "–", "●": "•", "\u00ad": "", "\u200b": "", "\ufeff": "", "\u00a0": " ", "\t": " "}
+GANTI = {"\uf0b7": "•", "\uf0a7": "•", "\uf0d8": "•", "\uf0fc": "•", "\uf02d": "–", "●": "•", "\u00ad": "", "\u200b": "", "\ufeff": "", "\u00a0": " ", "\t": " ",
+         "\uf0b1": "±", "\uf0e0": "→", "ﬁ": "fi", "ﬂ": "fl"}
 rapi = lambda s: re.sub(r"\s+", " ", "".join(GANTI.get(c, c) for c in s)).strip()
 
 
