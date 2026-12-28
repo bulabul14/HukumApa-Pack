@@ -77,7 +77,9 @@
     "uu-16-2003",
     "uu-25-2003",
     "uu-15-2002",
-    "uu-22-2002"
+    "uu-22-2002",
+    "uu-11-1980",
+    "uu-5-1998"
    ]
   },
   {
@@ -137,7 +139,8 @@
     "uu-30-2004",
     "uu-14-2002",
     "uu-26-2000",
-    "uu-31-1997"
+    "uu-31-1997",
+    "uu-20-1947"
    ]
   },
   {
@@ -271,7 +274,11 @@
     "uu-21-2000",
     "uu-28-2000",
     "uu-1-1970",
-    "uu-15-1997"
+    "uu-15-1997",
+    "uu-19-1999",
+    "uu-20-1999",
+    "uu-21-1999",
+    "uu-11-1969"
    ]
   },
   {
@@ -419,6 +426,7 @@
     "uu-13-1998",
     "uu-4-1979",
     "uu-22-1946",
+    "uu-7-1984",
     "uu-9-1961",
     "uu-8-1990"
    ]
@@ -556,6 +564,7 @@
     "uu-24-2000",
     "uu-25-2000",
     "uu-16-1997",
+    "uu-11-1969",
     "uu-7-1978",
     "uu-12-1980"
    ]
@@ -877,7 +886,9 @@
     "pp-61-2016",
     "uu-21-2025",
     "uu-21-2013",
-    "uu-16-2002"
+    "uu-16-2002",
+    "uu-33-1964",
+    "uu-34-1964"
    ]
   },
   {
@@ -1066,7 +1077,8 @@
     "uu-10-1995",
     "uu-8-1995",
     "uu-32-1997",
-    "uu-24-1999"
+    "uu-24-1999",
+    "uu-34-1964"
    ]
   },
   {
@@ -16112,14 +16124,14 @@
    "status": "Berlaku",
    "perubahan": "Mengubah UU 4/2023",
    "pasal": 2,
-   "angka": 93,
+   "angka": 95,
    "bpk_id": 350166,
    "pdf": "https://peraturan.bpk.go.id/Details/350166",
-   "versi": 3,
-   "berkas": "uu-4-2026-v3.json.gz",
-   "ukuran": 73639,
-   "ukuran_asli": 464489,
-   "sha256": "4a63cdc2be2a5c7bd46952c8b0ef33c8758b87b44e914dda177583b3a13fd039",
+   "versi": 4,
+   "berkas": "uu-4-2026-v4.json.gz",
+   "ukuran": 73616,
+   "ukuran_asli": 464903,
+   "sha256": "f1a0130a20e3770913cc71b0c71bd482c9081f4765ecb6f61d27c9a3e4ac8474",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
@@ -31970,6 +31982,236 @@
    "ukuran": 6482,
    "ukuran_asli": 24141,
    "sha256": "3b849fc275c6dc4a53f8289e09b854b3113ea04ff653d2e6abe66072ec0eb4a1",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-33-1964",
+   "jenis": "Undang-Undang",
+   "nomor": "33",
+   "tahun": 1964,
+   "singkatan": "UU Dana Kecelakaan Penumpang",
+   "judul": "Dana Pertanggungan Wajib Kecelakaan Penumpang",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 10,
+   "angka": "",
+   "bpk_id": 50393,
+   "pdf": "https://peraturan.bpk.go.id/Details/50393",
+   "versi": 1,
+   "berkas": "uu-33-1964-v1.json.gz",
+   "ukuran": 4067,
+   "ukuran_asli": 12162,
+   "sha256": "4b02056bcbec22a0258f76ba39288612d9a01e21d75afa52e16caf65c0cadc90",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-34-1964",
+   "jenis": "Undang-Undang",
+   "nomor": "34",
+   "tahun": 1964,
+   "singkatan": "UU Dana Kecelakaan Lalu Lintas Jalan",
+   "judul": "Dana Kecelakaan Lalu-Lintas Jalan",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan UU 4/2026",
+   "pasal": 9,
+   "angka": "",
+   "bpk_id": 50395,
+   "pdf": "https://peraturan.bpk.go.id/Details/50395",
+   "versi": 1,
+   "berkas": "uu-34-1964-v1.json.gz",
+   "ukuran": 4131,
+   "ukuran_asli": 13671,
+   "sha256": "45003e2ba0ca8a3495283bef0df2fe9424b1c18570f15911498612d186c2f92a",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-11-1969",
+   "jenis": "Undang-Undang",
+   "nomor": "11",
+   "tahun": 1969,
+   "singkatan": "UU Pensiun Pegawai",
+   "judul": "Pensiun Pegawai dan Pensiun Janda/Duda Pegawai",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 35,
+   "angka": "",
+   "bpk_id": 49112,
+   "pdf": "https://peraturan.bpk.go.id/Details/49112",
+   "versi": 1,
+   "berkas": "uu-11-1969-v1.json.gz",
+   "ukuran": 12311,
+   "ukuran_asli": 55090,
+   "sha256": "201e79284518c62ff927feaa485074c629e9520750d701859165100f60a7ed34",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-11-1980",
+   "jenis": "Undang-Undang",
+   "nomor": "11",
+   "tahun": 1980,
+   "singkatan": "UU Tindak Pidana Suap",
+   "judul": "Tindak Pidana Suap",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 6,
+   "angka": "",
+   "bpk_id": 47142,
+   "pdf": "https://peraturan.bpk.go.id/Details/47142",
+   "versi": 1,
+   "berkas": "uu-11-1980-v1.json.gz",
+   "ukuran": 2488,
+   "ukuran_asli": 7643,
+   "sha256": "72d222b8447dbfa77f1be4b8cdb3674cf3e2b0a2b1685ec7cf8c74852dd66af4",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-20-1947",
+   "jenis": "Undang-Undang",
+   "nomor": "20",
+   "tahun": 1947,
+   "singkatan": "UU Peradilan Ulangan (Banding) Jawa dan Madura",
+   "judul": "Peraturan Peradilan Ulangan di Jawa dan Madura",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 31,
+   "angka": "",
+   "bpk_id": 25274,
+   "pdf": "https://peraturan.bpk.go.id/Details/25274",
+   "versi": 1,
+   "berkas": "uu-20-1947-v1.json.gz",
+   "ukuran": 5434,
+   "ukuran_asli": 22397,
+   "sha256": "1e8df6e664c727650f2999c041c4faa1fa8f115636a77cec183e31b546cb7507",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-19-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "19",
+   "tahun": 1999,
+   "singkatan": "UU Pengesahan Konvensi ILO 105 (Kerja Paksa)",
+   "judul": "Pengesahan ILO Convention No. 105 concerning the Abolition of Forced Labour (Konvensi ILO mengenai Penghapusan Kerja Paksa)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 45317,
+   "pdf": "https://peraturan.bpk.go.id/Details/45317",
+   "versi": 1,
+   "berkas": "uu-19-1999-v1.json.gz",
+   "ukuran": 3605,
+   "ukuran_asli": 10050,
+   "sha256": "e3aa9df4bfb73d36d1e80a5eacf8cc74d6bf5b9fc87c4c231ca0966b7cc3bcb0",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-20-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "20",
+   "tahun": 1999,
+   "singkatan": "UU Pengesahan Konvensi ILO 138 (Usia Minimum Bekerja)",
+   "judul": "Pengesahan ILO Convention No. 138 concerning Minimum Age for Admission to Employment (Konvensi ILO mengenai Usia Minimum untuk Diperbolehkan Bekerja)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 45322,
+   "pdf": "https://peraturan.bpk.go.id/Details/45322",
+   "versi": 1,
+   "berkas": "uu-20-1999-v1.json.gz",
+   "ukuran": 7882,
+   "ukuran_asli": 30674,
+   "sha256": "bc322d5ed01cafe481d3843a6dd70ef8e75c235d1e5b531e399ab7830f5a9910",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-21-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "21",
+   "tahun": 1999,
+   "singkatan": "UU Pengesahan Konvensi ILO 111 (Diskriminasi Kerja)",
+   "judul": "Pengesahan ILO Convention No. 111 concerning Discrimination in Respect of Employment and Occupation (Konvensi ILO mengenai Diskriminasi dalam Pekerjaan dan Jabatan)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 45326,
+   "pdf": "https://peraturan.bpk.go.id/Details/45326",
+   "versi": 1,
+   "berkas": "uu-21-1999-v1.json.gz",
+   "ukuran": 5649,
+   "ukuran_asli": 19561,
+   "sha256": "f616261e6cada1a10d4759135686a1b4c3268a82d67d0133023c39a63b46224b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-7-1984",
+   "jenis": "Undang-Undang",
+   "nomor": "7",
+   "tahun": 1984,
+   "singkatan": "UU Pengesahan Konvensi Perempuan (CEDAW)",
+   "judul": "Pengesahan Konvensi mengenai Penghapusan Segala Bentuk Diskriminasi terhadap Wanita (Convention on the Elimination of All Forms of Discrimination Against Women)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 46978,
+   "pdf": "https://peraturan.bpk.go.id/Details/46978",
+   "versi": 1,
+   "berkas": "uu-7-1984-v1.json.gz",
+   "ukuran": 2488,
+   "ukuran_asli": 6968,
+   "sha256": "ce9697810f700e3e826e99b8d1bfac19b6958530c2f2db482b47c2622fabb97e",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-5-1998",
+   "jenis": "Undang-Undang",
+   "nomor": "5",
+   "tahun": 1998,
+   "singkatan": "UU Pengesahan Konvensi Antipenyiksaan",
+   "judul": "Pengesahan Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (Konvensi Menentang Penyiksaan dan Perlakuan atau Penghukuman Lain yang Kejam, Tidak Manusiawi, atau Merendahkan Martabat Manusia)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 45437,
+   "pdf": "https://peraturan.bpk.go.id/Details/45437",
+   "versi": 1,
+   "berkas": "uu-5-1998-v1.json.gz",
+   "ukuran": 6310,
+   "ukuran_asli": 20913,
+   "sha256": "efb0037e39d7b43f02af0ff0a82b8dce6eaf1be1f99bbe94be4b23028baeb534",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
