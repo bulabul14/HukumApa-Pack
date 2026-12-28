@@ -1619,14 +1619,14 @@
    "angka": null,
    "bpk_id": 234935,
    "pdf": "https://peraturan.bpk.go.id/Details/234935",
-   "versi": 2,
-   "berkas": "kuhp-v2.json.gz",
-   "ukuran": 112586,
-   "ukuran_asli": 742685,
-   "sha256": "468c7aba863b841e3f971d817187a67cd9245777948ab20d0e279f1eb27131e4",
+   "versi": 3,
+   "berkas": "kuhp-v3.json.gz",
+   "ukuran": 112763,
+   "ukuran_asli": 746694,
+   "sha256": "c33e35041da5f4495cf08c7c7630f4566b06f0be1ea170867b493c443ad75cd7",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -1711,11 +1711,11 @@
    "angka": "1.161 butir perubahan atas 66 UU",
    "bpk_id": 246523,
    "pdf": "https://peraturan.bpk.go.id/Details/246523",
-   "versi": 5,
-   "berkas": "uu-6-2023-v5.json.gz",
-   "ukuran": 281923,
-   "ukuran_asli": 2112361,
-   "sha256": "33e38990aff93d486b1b074a84b47e842166b94883b0955057d8dc1c520945dd",
+   "versi": 6,
+   "berkas": "uu-6-2023-v6.json.gz",
+   "ukuran": 276911,
+   "ukuran_asli": 2104952,
+   "sha256": "b087f424a93488a247900506ca2fe80f05c6f40e01b52b9bf7c34bcba842ada2",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
@@ -1734,14 +1734,14 @@
    "angka": "+14 pasal sisipan",
    "bpk_id": 43013,
    "pdf": "https://peraturan.bpk.go.id/Details/43013",
-   "versi": 2,
-   "berkas": "uu-13-2003-v2.json.gz",
-   "ukuran": 48302,
-   "ukuran_asli": 343012,
-   "sha256": "726df13bcdbe29535f3b52a4973dd4676003cbff2370bd42f5d48b4b7806bf62",
+   "versi": 3,
+   "berkas": "uu-13-2003-v3.json.gz",
+   "ukuran": 50694,
+   "ukuran_asli": 401537,
+   "sha256": "325a27e528d2bfffc2d92d6e85dc9dba98c7656219d0eee1890f2f13437900ae",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -1757,14 +1757,14 @@
    "angka": null,
    "bpk_id": 39268,
    "pdf": "https://peraturan.bpk.go.id/Details/39268",
-   "versi": 2,
-   "berkas": "uu-24-2011-v2.json.gz",
-   "ukuran": 16746,
-   "ukuran_asli": 95073,
-   "sha256": "408eaba6b38ec2316b7425ef778af2a713135fb8589a842cf20be705e454322a",
+   "versi": 3,
+   "berkas": "uu-24-2011-v3.json.gz",
+   "ukuran": 17119,
+   "ukuran_asli": 108869,
+   "sha256": "fc6a8ef0f4e95de72223483de9313c3533468ef9c141a0c2353bc54cfae17e11",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -2187,14 +2187,14 @@
    "angka": "+2 pasal sisipan",
    "bpk_id": 39908,
    "pdf": "https://peraturan.bpk.go.id/Details/39908",
-   "versi": 3,
-   "berkas": "uu-26-2007-v3.json.gz",
-   "ukuran": 36098,
-   "ukuran_asli": 284167,
-   "sha256": "58f799c69e8686ff389cf3010faf9eb8f8a6fb023209a7f62ac8169b6e75036c",
+   "versi": 4,
+   "berkas": "uu-26-2007-v4.json.gz",
+   "ukuran": 36185,
+   "ukuran_asli": 285460,
+   "sha256": "c3e9851ef9c6dc7c7d30df4639f7e6cc8be1aefe58367f6735aba77684411e9b",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -2233,11 +2233,11 @@
    "angka": "+15 pasal sisipan",
    "bpk_id": 39911,
    "pdf": "https://peraturan.bpk.go.id/Details/39911",
-   "versi": 4,
-   "berkas": "uu-27-2007-v4.json.gz",
-   "ukuran": 34126,
-   "ukuran_asli": 234370,
-   "sha256": "db80584bb392960a44805fade5f4205d90e3a3f26568a9a0f32aef88281607a6",
+   "versi": 5,
+   "berkas": "uu-27-2007-v5.json.gz",
+   "ukuran": 34355,
+   "ukuran_asli": 239450,
+   "sha256": "506b1c95fe14df57cc83ab4dfe781aae20ba3b4984644be20b3e267bc3c7e9b0",
    "bukti": {
     "tingkat": "belum",
     "tanggal": "2026-12-28",
@@ -2259,14 +2259,14 @@
    "angka": "+4 pasal sisipan",
    "bpk_id": 38710,
    "pdf": "https://peraturan.bpk.go.id/Details/38710",
-   "versi": 2,
-   "berkas": "uu-32-2014-v2.json.gz",
-   "ukuran": 18031,
-   "ukuran_asli": 113387,
-   "sha256": "a3d92a35971408ace908dd692af0218346479b0078740833df68aadcdc82dc59",
+   "versi": 3,
+   "berkas": "uu-32-2014-v3.json.gz",
+   "ukuran": 18319,
+   "ukuran_asli": 121889,
+   "sha256": "d718a3e7102393bd79a9c8e3b50634c3319dbcff445858934b337e446db51576",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 2 huruf d lalu c",
      "Pasal 2 huruf c lalu h",
@@ -2313,14 +2313,14 @@
    "angka": "+4 pasal sisipan",
    "bpk_id": 38771,
    "pdf": "https://peraturan.bpk.go.id/Details/38771",
-   "versi": 3,
-   "berkas": "uu-32-2009-v3.json.gz",
-   "ukuran": 33405,
-   "ukuran_asli": 242225,
-   "sha256": "152a5c443d2e31be874165e6a92aae455ab881ccb1e7c2a3829108689013804c",
+   "versi": 4,
+   "berkas": "uu-32-2009-v4.json.gz",
+   "ukuran": 33422,
+   "ukuran_asli": 243707,
+   "sha256": "28918fd2a2fef0c44da31572ef8b726b2ebc3403ea11cd982cb77fc1bcd17e36",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 4 huruf c lalu e",
      "Pasal 10 huruf a lalu e",
@@ -2419,11 +2419,11 @@
    "angka": null,
    "bpk_id": 38807,
    "pdf": "https://peraturan.bpk.go.id/Details/38807",
-   "versi": 3,
-   "berkas": "uu-39-2014-v3.json.gz",
-   "ukuran": 21513,
-   "ukuran_asli": 147317,
-   "sha256": "21ac7e702b8c6740b1ac5d683899eba9209de14b7a792b6a4ddd2b5a4179ee30",
+   "versi": 4,
+   "berkas": "uu-39-2014-v4.json.gz",
+   "ukuran": 22055,
+   "ukuran_asli": 156180,
+   "sha256": "ef48a429859506afc45f4e105fe5ce5f0298a286c68d4a8c291f23bd413647e1",
    "bukti": {
     "tingkat": "belum",
     "tanggal": "2026-12-28",
@@ -2468,14 +2468,14 @@
    "angka": null,
    "bpk_id": 123688,
    "pdf": "https://peraturan.bpk.go.id/Details/123688",
-   "versi": 3,
-   "berkas": "uu-22-2019-v3.json.gz",
-   "ukuran": 19808,
-   "ukuran_asli": 127889,
-   "sha256": "3334cb0b500d6a38357088edc24b21419c8607b385df2c243101e5a08e9027fe",
+   "versi": 4,
+   "berkas": "uu-22-2019-v4.json.gz",
+   "ukuran": 19906,
+   "ukuran_asli": 130123,
+   "sha256": "cdd5770f2951f7d4865acf10ce665af92ad472929c46de32c9d6289aedccccf3",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-25",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 2 huruf a lalu c",
      "Pasal 6 huruf b lalu e"
@@ -2495,14 +2495,14 @@
    "angka": null,
    "bpk_id": 38893,
    "pdf": "https://peraturan.bpk.go.id/Details/38893",
-   "versi": 2,
-   "berkas": "uu-19-2013-v2.json.gz",
-   "ukuran": 18859,
-   "ukuran_asli": 102472,
-   "sha256": "15feb2d4ee657af1b7c43bc9d5527ab68d82a772761eb67c9924dfd84c047d1e",
+   "versi": 3,
+   "berkas": "uu-19-2013-v3.json.gz",
+   "ukuran": 18965,
+   "ukuran_asli": 103971,
+   "sha256": "ed2c5852c3787d86e756a1f6af881665e75fe977679d73cd7b2ba703c8b66ae5",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -2518,11 +2518,11 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 38555,
    "pdf": "https://peraturan.bpk.go.id/Details/38555",
-   "versi": 2,
-   "berkas": "uu-13-2010-v2.json.gz",
-   "ukuran": 27226,
-   "ukuran_asli": 167939,
-   "sha256": "7848ea90633603cbf1b642911884b7b56d2a3c1ebc05a6b499d802a0601b3951",
+   "versi": 3,
+   "berkas": "uu-13-2010-v3.json.gz",
+   "ukuran": 27314,
+   "ukuran_asli": 168779,
+   "sha256": "bd9db5830074293d79d58684a1ce02c72f01b2763d1ed9d02e596342edc67c74",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
@@ -2568,11 +2568,11 @@
    "angka": "+5 pasal sisipan",
    "bpk_id": 45373,
    "pdf": "https://peraturan.bpk.go.id/Details/45373",
-   "versi": 3,
-   "berkas": "uu-41-1999-v3.json.gz",
-   "ukuran": 31146,
-   "ukuran_asli": 171535,
-   "sha256": "82247f318370587917b28890a8798bdc801fcc01695ad8f83be2c0e637ac936a",
+   "versi": 4,
+   "berkas": "uu-41-1999-v4.json.gz",
+   "ukuran": 31327,
+   "ukuran_asli": 173865,
+   "sha256": "d3bbdcd34072c1852c3337bd1d8a7dd86b6cd4fca96bde48f219b734329d7973",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
@@ -2591,14 +2591,14 @@
    "angka": "+4 pasal sisipan",
    "bpk_id": 38884,
    "pdf": "https://peraturan.bpk.go.id/Details/38884",
-   "versi": 2,
-   "berkas": "uu-18-2013-v2.json.gz",
-   "ukuran": 29528,
-   "ukuran_asli": 232154,
-   "sha256": "c89be88c5f888a884f2b658b4175a94851de5c75180f86613132f54c047d4155",
+   "versi": 3,
+   "berkas": "uu-18-2013-v3.json.gz",
+   "ukuran": 29791,
+   "ukuran_asli": 239938,
+   "sha256": "131c99b9fd11fc7ae44a2a4017d1bf8af78314b761c49a1af2cd506640bf47c4",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 49 ayat 3 lalu 5",
      "Pasal 58 huruf c lalu e"
@@ -2618,14 +2618,14 @@
    "angka": "+61 pasal sisipan",
    "bpk_id": 38578,
    "pdf": "https://peraturan.bpk.go.id/Details/38578",
-   "versi": 3,
-   "berkas": "uu-4-2009-v3.json.gz",
-   "ukuran": 46797,
-   "ukuran_asli": 458614,
-   "sha256": "be9c8024f993dd5149cc6a03b2028c0686a052ac8a7b618d4f470093808b5ea9",
+   "versi": 4,
+   "berkas": "uu-4-2009-v4.json.gz",
+   "ukuran": 47610,
+   "ukuran_asli": 484252,
+   "sha256": "ae59e791727913e514a9e2973367ba994e20f3ed3feb46fa24e08fa92c1918bf",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 6 huruf k lalu n",
      "Pasal 39 huruf i lalu k",
@@ -2649,14 +2649,14 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 44903,
    "pdf": "https://peraturan.bpk.go.id/Details/44903",
-   "versi": 2,
-   "berkas": "uu-22-2001-v2.json.gz",
-   "ukuran": 20930,
-   "ukuran_asli": 120943,
-   "sha256": "01436bbecb0dd647d5243c4fecb3706c57b73c2b0eb59b44d55934891d52e441",
+   "versi": 3,
+   "berkas": "uu-22-2001-v3.json.gz",
+   "ukuran": 22062,
+   "ukuran_asli": 151577,
+   "sha256": "4115783840c2ad2d3f3064fe71d9fdd834cea52abc65f631a7e8ac63992c655b",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -2695,14 +2695,14 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 38767,
    "pdf": "https://peraturan.bpk.go.id/Details/38767",
-   "versi": 2,
-   "berkas": "uu-30-2009-v2.json.gz",
-   "ukuran": 16420,
-   "ukuran_asli": 153081,
-   "sha256": "288d3b1ff38198063f1ba9d34a98bb6d7b278576a140fb4727ad91f304907154",
+   "versi": 3,
+   "berkas": "uu-30-2009-v3.json.gz",
+   "ukuran": 16604,
+   "ukuran_asli": 155595,
+   "sha256": "f9eddd3442eaeed3eb23cc0a73b59716e56a83708d864f5528c6c5810fa9e7f2",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 2 huruf g lalu i",
      "Pasal 57 ayat 4 lalu 2"
@@ -3009,14 +3009,14 @@
    "angka": "+3 pasal sisipan",
    "bpk_id": 39012,
    "pdf": "https://peraturan.bpk.go.id/Details/39012",
-   "versi": 3,
-   "berkas": "uu-2-2012-v3.json.gz",
-   "ukuran": 15329,
-   "ukuran_asli": 101650,
-   "sha256": "927904c637c92a367fbfc8a0389541c31ca0e799c334dd77e4cedc74b95158eb",
+   "versi": 4,
+   "berkas": "uu-2-2012-v4.json.gz",
+   "ukuran": 15602,
+   "ukuran_asli": 108867,
+   "sha256": "c7fec4e3538b239719760fc2e5dee7700f0a4ee4f734def35c3c44c3260dd3a3",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -3032,14 +3032,14 @@
    "angka": null,
    "bpk_id": 38786,
    "pdf": "https://peraturan.bpk.go.id/Details/38786",
-   "versi": 3,
-   "berkas": "uu-41-2009-v3.json.gz",
-   "ukuran": 20330,
-   "ukuran_asli": 105545,
-   "sha256": "4d7c57dc7d1c76642ee6bdfcf3d5a015ae3c3e6d25b06422e7cac29928002d33",
+   "versi": 4,
+   "berkas": "uu-41-2009-v4.json.gz",
+   "ukuran": 20485,
+   "ukuran_asli": 108805,
+   "sha256": "8a42cf0b6c09b4827fdf57f3be91e55150f42b601aff2e6768b369cc11095786",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-25",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 28 huruf b lalu d",
      "Pasal 63 huruf b lalu e",
@@ -3434,14 +3434,14 @@
    "angka": "",
    "bpk_id": 37536,
    "pdf": "https://peraturan.bpk.go.id/Details/37536",
-   "versi": 3,
-   "berkas": "uu-13-2016-v3.json.gz",
-   "ukuran": 36608,
-   "ukuran_asli": 202752,
-   "sha256": "0d44d3373e7d07f3523bc520850a3aeda035709d6bffdb30d415c049335183a2",
+   "versi": 4,
+   "berkas": "uu-13-2016-v4.json.gz",
+   "ukuran": 36578,
+   "ukuran_asli": 201871,
+   "sha256": "20a84478bff6826b71a41b116b315ad2bfff3973a4ffbb10950fac072479785e",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 1 huruf 7 lalu 9",
      "Pasal 16 ayat 1 lalu 3",
@@ -3576,14 +3576,14 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 39100,
    "pdf": "https://peraturan.bpk.go.id/Details/39100",
-   "versi": 2,
-   "berkas": "uu-18-2012-v2.json.gz",
-   "ukuran": 25544,
-   "ukuran_asli": 184512,
-   "sha256": "430cd8e81f71e5366e21194444394c5e867510a07a1fd12749cc7eba02069565",
+   "versi": 3,
+   "berkas": "uu-18-2012-v3.json.gz",
+   "ukuran": 25638,
+   "ukuran_asli": 185518,
+   "sha256": "e823a3b1e8c0fa540cbb42d1314d98af3b832ee64aaa5cd5ae33f742ba6b712d",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -3721,14 +3721,14 @@
    "angka": "",
    "bpk_id": 39256,
    "pdf": "https://peraturan.bpk.go.id/Details/39256",
-   "versi": 2,
-   "berkas": "uu-20-2011-v2.json.gz",
-   "ukuran": 23802,
-   "ukuran_asli": 160202,
-   "sha256": "f4985b3cd6cf6299a971ca0e9fcc0db1f0b17056fd6f3dbda31d3f76fc52329d",
+   "versi": 3,
+   "berkas": "uu-20-2011-v3.json.gz",
+   "ukuran": 23927,
+   "ukuran_asli": 161617,
+   "sha256": "e49da6eb9d8aa34e39e8af411ac1f1966c090663c8afacb03d1b04affb911771",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -3798,14 +3798,14 @@
    "angka": "+22 pasal sisipan",
    "bpk_id": 39655,
    "pdf": "https://peraturan.bpk.go.id/Details/39655",
-   "versi": 2,
-   "berkas": "uu-21-2008-v2.json.gz",
-   "ukuran": 36255,
-   "ukuran_asli": 326414,
-   "sha256": "37855cd1dd63cb75dfe59edea32b5c4bed23bf91557fcec8ec22eb3c0edf3428",
+   "versi": 3,
+   "berkas": "uu-21-2008-v3.json.gz",
+   "ukuran": 36345,
+   "ukuran_asli": 328170,
+   "sha256": "1876db55baf3eb1a1f5d439798c474ae488e0b0a3f1553ead97a958e86683b0b",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 1 huruf 6 lalu 8",
      "Pasal 5 ayat 6 lalu 8",
@@ -3828,14 +3828,14 @@
    "angka": "+2 pasal sisipan",
    "bpk_id": 38685,
    "pdf": "https://peraturan.bpk.go.id/Details/38685",
-   "versi": 2,
-   "berkas": "uu-23-2014-v2.json.gz",
-   "ukuran": 87928,
-   "ukuran_asli": 582807,
-   "sha256": "ec7aa4fe911d200805efa26cad3027a9ff7631baabc7b92c17e9d0038030219f",
+   "versi": 3,
+   "berkas": "uu-23-2014-v3.json.gz",
+   "ukuran": 88719,
+   "ukuran_asli": 599840,
+   "sha256": "6b0c5af0d5462d5f370267943b4884e029f9d3459fe58e644199857412071512",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 12 huruf b lalu d",
      "Pasal 12 huruf e lalu t",
@@ -4016,14 +4016,14 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 38695,
    "pdf": "https://peraturan.bpk.go.id/Details/38695",
-   "versi": 2,
-   "berkas": "uu-30-2014-v2.json.gz",
-   "ukuran": 23779,
-   "ukuran_asli": 150730,
-   "sha256": "baea3b2f77fb28bb1636b1a84e207c25a20a6f44f127aee18b7512ee5d498c1a",
+   "versi": 3,
+   "berkas": "uu-30-2014-v3.json.gz",
+   "ukuran": 23930,
+   "ukuran_asli": 154508,
+   "sha256": "394e4a711a13bbe21f166e117ed321a25bc45e7ef6787d0493c869d20f01ed02",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 6 huruf a lalu h",
      "Pasal 6 huruf i lalu k",
@@ -4116,14 +4116,14 @@
    "angka": "+2 pasal sisipan",
    "bpk_id": 45357,
    "pdf": "https://peraturan.bpk.go.id/Details/45357",
-   "versi": 2,
-   "berkas": "uu-36-1999-v2.json.gz",
-   "ukuran": 16929,
-   "ukuran_asli": 98229,
-   "sha256": "d0a92b6f3085f4ad7605743dadf42231168e00887810e0ff85496a49ae516533",
+   "versi": 3,
+   "berkas": "uu-36-1999-v3.json.gz",
+   "ukuran": 17025,
+   "ukuran_asli": 99717,
+   "sha256": "0d31aa537ae787f25cafe666d6e17ca254681974d3e76d15dba9db164c4e4f12",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -4267,11 +4267,11 @@
    "angka": "171 butir perubahan",
    "bpk_id": 240203,
    "pdf": "https://peraturan.bpk.go.id/Details/240203",
-   "versi": 4,
-   "berkas": "uu-4-2023-v4.json.gz",
-   "ukuran": 64213,
-   "ukuran_asli": 468177,
-   "sha256": "f704bb7e1ce58a2798b9af268087bc385656960d182a9d3e9b9e238e0a6dcfa0",
+   "versi": 5,
+   "berkas": "uu-4-2023-v5.json.gz",
+   "ukuran": 63505,
+   "ukuran_asli": 466295,
+   "sha256": "d442fd1d166252f7a25c462250c0bb0c4c12dbf95115ab380730c294c224f980",
    "bukti": {
     "tingkat": "belum",
     "tanggal": "2026-12-28",
@@ -4511,14 +4511,14 @@
    "angka": "+7 pasal sisipan",
    "bpk_id": 38582,
    "pdf": "https://peraturan.bpk.go.id/Details/38582",
-   "versi": 2,
-   "berkas": "uu-6-2014-v2.json.gz",
-   "ukuran": 35685,
-   "ukuran_asli": 239220,
-   "sha256": "a39dd8b845ec1a01f432a75a0e251463bb04ad7d58a71c2619516fb2c7ab94d4",
+   "versi": 3,
+   "berkas": "uu-6-2014-v3.json.gz",
+   "ukuran": 35732,
+   "ukuran_asli": 240954,
+   "sha256": "c7ed1a9e2df6ab9208294147fd19d3693114976d4754521e29c43d5eb993e696",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 26 huruf k lalu m",
      "Pasal 26 huruf c lalu e",
@@ -4675,14 +4675,14 @@
    "angka": "",
    "bpk_id": 229798,
    "pdf": "https://peraturan.bpk.go.id/Details/229798",
-   "versi": 3,
-   "berkas": "uu-27-2022-v3.json.gz",
-   "ukuran": 14315,
-   "ukuran_asli": 76015,
-   "sha256": "db03405a632eea6825af1a6d715f6ee6ce4de06013c72ba78d208d471334a5a3",
+   "versi": 4,
+   "berkas": "uu-27-2022-v4.json.gz",
+   "ukuran": 14486,
+   "ukuran_asli": 79511,
+   "sha256": "a732f9c59d22ba3631d0ab12f88ae839aff0607a16892dbb8f1bc34ad67d857a",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -4698,14 +4698,14 @@
    "angka": "+9 pasal sisipan",
    "bpk_id": 37589,
    "pdf": "https://peraturan.bpk.go.id/Details/37589",
-   "versi": 3,
-   "berkas": "uu-11-2008-v3.json.gz",
-   "ukuran": 25822,
-   "ukuran_asli": 186845,
-   "sha256": "35614faacef8145ca900d9cbcfb8c6fb66c41e6d0fc8ff55858a1e9856c00705",
+   "versi": 4,
+   "berkas": "uu-11-2008-v4.json.gz",
+   "ukuran": 26298,
+   "ukuran_asli": 206538,
+   "sha256": "00abb4cf68386e142af4339b088864c083917085e22fdec468faa9e8aa2fe288",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -4767,14 +4767,14 @@
    "angka": "+10 pasal sisipan",
    "bpk_id": 45350,
    "pdf": "https://peraturan.bpk.go.id/Details/45350",
-   "versi": 2,
-   "berkas": "uu-31-1999-v2.json.gz",
-   "ukuran": 15942,
-   "ukuran_asli": 98753,
-   "sha256": "435ac721068cc02187480de1341a0ac3f6780561f51fb63b29887f037a30545c",
+   "versi": 3,
+   "berkas": "uu-31-1999-v3.json.gz",
+   "ukuran": 16284,
+   "ukuran_asli": 105118,
+   "sha256": "0b786b1404158e601f77366b4b46ad296d42af7e23346f8dc401ca4cf11ede9d",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -4836,14 +4836,14 @@
    "angka": "",
    "bpk_id": 38793,
    "pdf": "https://peraturan.bpk.go.id/Details/38793",
-   "versi": 2,
-   "berkas": "uu-48-2009-v2.json.gz",
-   "ukuran": 10112,
-   "ukuran_asli": 51773,
-   "sha256": "85ebf3e50dec2b917e443f1f77b086a35881eaf67f79d280811f54ad78f07cd1",
+   "versi": 3,
+   "berkas": "uu-48-2009-v3.json.gz",
+   "ukuran": 10364,
+   "ukuran_asli": 55785,
+   "sha256": "ca311cc2fb01680b6c447da11e339e864da3fd0dca9d992e94b0a3d99c3ed97e",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -4859,14 +4859,14 @@
    "angka": "",
    "bpk_id": 337302,
    "pdf": "https://peraturan.bpk.go.id/Details/337302",
-   "versi": 2,
-   "berkas": "uu-20-2025-v2.json.gz",
-   "ukuran": 67535,
-   "ukuran_asli": 376263,
-   "sha256": "a3559e5380ea142c70d4fdffc1a4eaa92065d26a50b95c5c16a06c4536694c18",
+   "versi": 3,
+   "berkas": "uu-20-2025-v3.json.gz",
+   "ukuran": 67803,
+   "ukuran_asli": 379779,
+   "sha256": "7837926b730eecff62711f6a10cb3052bfe8b0931b3be7f9c7edd9a8f21ceef8",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -4997,14 +4997,14 @@
    "angka": "+24 pasal sisipan",
    "bpk_id": 44493,
    "pdf": "https://peraturan.bpk.go.id/Details/44493",
-   "versi": 2,
-   "berkas": "uu-30-2002-v2.json.gz",
-   "ukuran": 23229,
-   "ukuran_asli": 177507,
-   "sha256": "90df6ae6cda13aa4d9980291b05d8e203c1730bbfa80a34862d6c9ab73ce7a71",
+   "versi": 3,
+   "berkas": "uu-30-2002-v3.json.gz",
+   "ukuran": 23864,
+   "ukuran_asli": 189091,
+   "sha256": "72a9c3054bdd9bb92a7b91d121b7422a5d5e8a4a406839f50c64117bbc4d99e2",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5066,14 +5066,14 @@
    "angka": "+5 pasal sisipan",
    "bpk_id": 40787,
    "pdf": "https://peraturan.bpk.go.id/Details/40787",
-   "versi": 2,
-   "berkas": "uu-40-2004-v2.json.gz",
-   "ukuran": 14688,
-   "ukuran_asli": 76596,
-   "sha256": "d2faa5fcc899adb4589406610a4b863c0663eddd2eab9ca23f913b768431b2be",
+   "versi": 3,
+   "berkas": "uu-40-2004-v3.json.gz",
+   "ukuran": 14806,
+   "ukuran_asli": 78346,
+   "sha256": "bdca8df80f76c69768b99dffcf88b0f9b8ca67755242508775c224365124d8fa",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5112,14 +5112,14 @@
    "angka": "+7 pasal sisipan",
    "bpk_id": 44418,
    "pdf": "https://peraturan.bpk.go.id/Details/44418",
-   "versi": 3,
-   "berkas": "uu-2-2002-v3.json.gz",
-   "ukuran": 20423,
-   "ukuran_asli": 126370,
-   "sha256": "3e114b38c7ac3babe789cf01bcc5c3122143f456cb98eee31fe531e267c89174",
+   "versi": 4,
+   "berkas": "uu-2-2002-v4.json.gz",
+   "ukuran": 20468,
+   "ukuran_asli": 127769,
+   "sha256": "c5f601b26f43076de05aa39780dd61cafec6480f694ed4133df1a8907f7a6009",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5181,14 +5181,14 @@
    "angka": "",
    "bpk_id": 47041,
    "pdf": "https://peraturan.bpk.go.id/Details/47041",
-   "versi": 3,
-   "berkas": "uu-8-1981-v3.json.gz",
-   "ukuran": 48675,
-   "ukuran_asli": 253370,
-   "sha256": "8a6d3615a31be8e58b193d6b23870750888a4e5034fb6612b9f8823375054d93",
+   "versi": 4,
+   "berkas": "uu-8-1981-v4.json.gz",
+   "ukuran": 48759,
+   "ukuran_asli": 255116,
+   "sha256": "fa341f4a40c6c64b96d8e4d0b59ced11d9c0bd31e21e731b60719cb1750a2774",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5204,14 +5204,14 @@
    "angka": "",
    "bpk_id": 258028,
    "pdf": "https://peraturan.bpk.go.id/Details/258028",
-   "versi": 2,
-   "berkas": "uu-17-2023-v2.json.gz",
-   "ukuran": 77132,
-   "ukuran_asli": 467784,
-   "sha256": "d7ce102a4148b275c7898677ca4e35c837d128e598578f8f7db8bf126d1d7960",
+   "versi": 3,
+   "berkas": "uu-17-2023-v3.json.gz",
+   "ukuran": 78621,
+   "ukuran_asli": 510580,
+   "sha256": "6dc42d4afd2bb95d6067c829c5712b6d345ff9c0d7cc18d094bba712b49c51f6",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5250,14 +5250,14 @@
    "angka": "+17 pasal sisipan",
    "bpk_id": 46874,
    "pdf": "https://peraturan.bpk.go.id/Details/46874",
-   "versi": 2,
-   "berkas": "uu-2-1986-v2.json.gz",
-   "ukuran": 19976,
-   "ukuran_asli": 166755,
-   "sha256": "75f0120187bffe40bcf669b767dc94c066124fa0aa7711627ca44297896b52f4",
+   "versi": 3,
+   "berkas": "uu-2-1986-v3.json.gz",
+   "ukuran": 20035,
+   "ukuran_asli": 167272,
+   "sha256": "8082db3b52bf65f593c1c1313ff30094b53bc645d72f1efb47087d15bba07c2f",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5273,14 +5273,14 @@
    "angka": "+22 pasal sisipan",
    "bpk_id": 46914,
    "pdf": "https://peraturan.bpk.go.id/Details/46914",
-   "versi": 4,
-   "berkas": "uu-5-1986-v4.json.gz",
-   "ukuran": 45516,
-   "ukuran_asli": 302103,
-   "sha256": "15fa61bfa215bd6d654b74a1f0881da367a309575fc0491491f281b84e87b88a",
+   "versi": 5,
+   "berkas": "uu-5-1986-v5.json.gz",
+   "ukuran": 46016,
+   "ukuran_asli": 313788,
+   "sha256": "99b66b6fa805b45965b452f06a636d5ff0789a3d43eacc8eba24f4018b672fe0",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5296,14 +5296,14 @@
    "angka": "+19 pasal sisipan",
    "bpk_id": 46804,
    "pdf": "https://peraturan.bpk.go.id/Details/46804",
-   "versi": 2,
-   "berkas": "uu-7-1989-v2.json.gz",
-   "ukuran": 27173,
-   "ukuran_asli": 205169,
-   "sha256": "e1c9a8c90e4b689e958fd500cc899b748adca389a6fe7f48fede8c76e446ff2c",
+   "versi": 3,
+   "berkas": "uu-7-1989-v3.json.gz",
+   "ukuran": 27230,
+   "ukuran_asli": 205692,
+   "sha256": "1f74b83c2132bf613a76818d0ebb42a03c6989dbe0ed16e20bb012e5861b683d",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -5603,14 +5603,14 @@
    "angka": "+3 pasal sisipan",
    "bpk_id": 37644,
    "pdf": "https://peraturan.bpk.go.id/Details/37644",
-   "versi": 3,
-   "berkas": "uu-7-2017-v3.json.gz",
-   "ukuran": 101478,
-   "ukuran_asli": 717858,
-   "sha256": "71adfeb739316b0bc3303a13671c1e6c0c111cc78d8f0b54304fdf66bf16a4f5",
+   "versi": 4,
+   "berkas": "uu-7-2017-v4.json.gz",
+   "ukuran": 107600,
+   "ukuran_asli": 865591,
+   "sha256": "c3ff3df2f6a8a027b5ada3663e8212bf44b5eadc8bd46f7c7296b9e7784f926a",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7285,14 +7285,14 @@
    "angka": "",
    "bpk_id": 45288,
    "pdf": "https://peraturan.bpk.go.id/Details/45288",
-   "versi": 2,
-   "berkas": "uu-8-1999-v2.json.gz",
-   "ukuran": 16011,
-   "ukuran_asli": 77674,
-   "sha256": "84266955536887fa12364074fb7aeabf42c6294946f850748b249f363084c3d4",
+   "versi": 3,
+   "berkas": "uu-8-1999-v3.json.gz",
+   "ukuran": 16255,
+   "ukuran_asli": 83256,
+   "sha256": "31700f600597cfbe6c5bdf27fe1d4f31bf52e2dc71958e67d384cf46bab64934",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7308,14 +7308,14 @@
    "angka": "",
    "bpk_id": 45370,
    "pdf": "https://peraturan.bpk.go.id/Details/45370",
-   "versi": 2,
-   "berkas": "uu-40-1999-v2.json.gz",
-   "ukuran": 7086,
-   "ukuran_asli": 25899,
-   "sha256": "b3b8516b9e088b44e2e834da5326745eb3c4742a2c20f2db01f111dd8d8aa966",
+   "versi": 3,
+   "berkas": "uu-40-1999-v3.json.gz",
+   "ukuran": 7207,
+   "ukuran_asli": 27699,
+   "sha256": "f66456963885cd73d37e4c39388fd23de5d4049dcfb008379ecf355e8c1576df",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7331,14 +7331,14 @@
    "angka": "",
    "bpk_id": 43018,
    "pdf": "https://peraturan.bpk.go.id/Details/43018",
-   "versi": 3,
-   "berkas": "uu-18-2003-v3.json.gz",
-   "ukuran": 10657,
-   "ukuran_asli": 45803,
-   "sha256": "ecafa7ab70aada2b4463c452b7e63e2be63923cca18b5e5f0728a15c86d18ce9",
+   "versi": 4,
+   "berkas": "uu-18-2003-v4.json.gz",
+   "ukuran": 11429,
+   "ukuran_asli": 69570,
+   "sha256": "4f5645050f3f0a4be427c37c8ad64bd8f48382cdd0af73b98116ce77475b6dc5",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7354,14 +7354,14 @@
    "angka": "",
    "bpk_id": 43920,
    "pdf": "https://peraturan.bpk.go.id/Details/43920",
-   "versi": 2,
-   "berkas": "uu-20-2003-v2.json.gz",
-   "ukuran": 17977,
-   "ukuran_asli": 91247,
-   "sha256": "8d58835a9536ae515fa0fa998b5adb132368f2d527cec017e512c19a20deeddb",
+   "versi": 3,
+   "berkas": "uu-20-2003-v3.json.gz",
+   "ukuran": 18945,
+   "ukuran_asli": 111972,
+   "sha256": "beedee8345308505241ce2b5467c3fca006dc4029968bab09b8944c3b59fb6f9",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7377,14 +7377,14 @@
    "angka": "",
    "bpk_id": 38690,
    "pdf": "https://peraturan.bpk.go.id/Details/38690",
-   "versi": 2,
-   "berkas": "uu-28-2014-v2.json.gz",
-   "ukuran": 27170,
-   "ukuran_asli": 140316,
-   "sha256": "db7441a099f90218f10486af5e6475d4ce4863d6939cc9c63d452917ce030e3e",
+   "versi": 3,
+   "berkas": "uu-28-2014-v3.json.gz",
+   "ukuran": 27824,
+   "ukuran_asli": 152506,
+   "sha256": "ae0423ba3f820068b7f9fc6ae12907eead06987999c81428fb9844ddcf8b843b",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 45 ayat 1 lalu 3",
      "Pasal 99 ayat 1 lalu 3"
@@ -7404,14 +7404,14 @@
    "angka": "",
    "bpk_id": 269470,
    "pdf": "https://peraturan.bpk.go.id/Details/269470",
-   "versi": 2,
-   "berkas": "uu-20-2023-v2.json.gz",
-   "ukuran": 13112,
-   "ukuran_asli": 68131,
-   "sha256": "3a7cd6d9085e11b264799f24b8759746c92b9a82bdfc8e84b55523dfc24c553b",
+   "versi": 3,
+   "berkas": "uu-20-2023-v3.json.gz",
+   "ukuran": 13433,
+   "ukuran_asli": 73906,
+   "sha256": "ecaf5c7af1810863cfe00d2427efd92df7c51fe6fbafc4343efe18ccdec2d6b7",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7473,14 +7473,14 @@
    "angka": "+9 pasal sisipan",
    "bpk_id": 39188,
    "pdf": "https://peraturan.bpk.go.id/Details/39188",
-   "versi": 2,
-   "berkas": "uu-12-2011-v2.json.gz",
-   "ukuran": 20296,
-   "ukuran_asli": 180776,
-   "sha256": "703c5e52f7c21f085e37c4adeeb70831fe8e9d6678e08a92a111480187c42ae6",
+   "versi": 3,
+   "berkas": "uu-12-2011-v3.json.gz",
+   "ukuran": 21802,
+   "ukuran_asli": 218282,
+   "sha256": "0e997a57b476c1f9dab9ac5a9ebb1eb277a30a2f33e6811f72f9177df73c3780",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7798,14 +7798,14 @@
    "angka": "7 bab",
    "bpk_id": 40784,
    "pdf": "https://peraturan.bpk.go.id/Details/40784",
-   "versi": 1,
-   "berkas": "uu-37-2004-v1.json.gz",
-   "ukuran": 48967,
-   "ukuran_asli": 264911,
-   "sha256": "0323d7681fb99ea7c27f751e17d9baecb40eae027c7ec6705214806a217d3278",
+   "versi": 2,
+   "berkas": "uu-37-2004-v2.json.gz",
+   "ukuran": 49647,
+   "ukuran_asli": 273300,
+   "sha256": "3bf37fb35459c568b0d56b803e48c286d46edf812d2cebd8b2aaf5e4fc80687b",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -7821,14 +7821,14 @@
    "angka": "+16 pasal sisipan",
    "bpk_id": 40511,
    "pdf": "https://peraturan.bpk.go.id/Details/40511",
-   "versi": 1,
-   "berkas": "uu-16-2004-v1.json.gz",
-   "ukuran": 19764,
-   "ukuran_asli": 143735,
-   "sha256": "f1a4e3acb86c7aa1442fc1bd3ab94214943a231fed0738d96a61c0a19ba5bbc9",
+   "versi": 2,
+   "berkas": "uu-16-2004-v2.json.gz",
+   "ukuran": 20343,
+   "ukuran_asli": 158740,
+   "sha256": "bb21ef14037dc538841e3e835a5b67746a619ba68f41098380af324a95681f34",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -15284,14 +15284,14 @@
    "angka": "",
    "bpk_id": 45348,
    "pdf": "https://peraturan.bpk.go.id/Details/45348",
-   "versi": 3,
-   "berkas": "uu-30-1999-v3.json.gz",
-   "ukuran": 16058,
-   "ukuran_asli": 73016,
-   "sha256": "6d826c9515e11a59bd41fe8f60b04ef52b8a7a2f4340476670ff8409140054ed",
+   "versi": 4,
+   "berkas": "uu-30-1999-v4.json.gz",
+   "ukuran": 16200,
+   "ukuran_asli": 77660,
+   "sha256": "eb831b79f8664d257d72989cafe612142a8dfd8723ba36af9b3b9d7694c5d165",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -15376,14 +15376,14 @@
    "angka": "",
    "bpk_id": 40452,
    "pdf": "https://peraturan.bpk.go.id/Details/40452",
-   "versi": 3,
-   "berkas": "uu-2-2004-v3.json.gz",
-   "ukuran": 20579,
-   "ukuran_asli": 113642,
-   "sha256": "38c351c7cc70efdb06934f8c878be1b7b34d3aac9f32d3d1e4dac9c5bbc46b0e",
+   "versi": 4,
+   "berkas": "uu-2-2004-v4.json.gz",
+   "ukuran": 20677,
+   "ukuran_asli": 114319,
+   "sha256": "9e56dfb4bf3a0b37dcfc40f076a1c2b135e9ed9527e0616279e2816cc463a1f9",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -15422,14 +15422,14 @@
    "angka": "",
    "bpk_id": 37251,
    "pdf": "https://peraturan.bpk.go.id/Details/37251",
-   "versi": 3,
-   "berkas": "uu-8-2016-v3.json.gz",
-   "ukuran": 21857,
-   "ukuran_asli": 123922,
-   "sha256": "838e4a315b0fdeaeea406188e41039c5698948d581033ea0082a06bd251b1d29",
+   "versi": 4,
+   "berkas": "uu-8-2016-v4.json.gz",
+   "ukuran": 22028,
+   "ukuran_asli": 128523,
+   "sha256": "53f4ef695c54cca62dd843ce0663705b7923297ad5b859becfd4827fe49abae3",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -15537,14 +15537,14 @@
    "angka": "",
    "bpk_id": 38643,
    "pdf": "https://peraturan.bpk.go.id/Details/38643",
-   "versi": 3,
-   "berkas": "uu-17-2014-v3.json.gz",
-   "ukuran": 61699,
-   "ukuran_asli": 405987,
-   "sha256": "be6d9067b9e1555c5b5127f7a4ab37f9aef5ee9c54c08e4efc0330638890a1db",
+   "versi": 4,
+   "berkas": "uu-17-2014-v4.json.gz",
+   "ukuran": 62117,
+   "ukuran_asli": 416807,
+   "sha256": "fb6ded695d38762d39e9213e598955d7ca231e9a52219366f50d2ae73606f733",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -15586,14 +15586,14 @@
    "angka": "",
    "bpk_id": 39063,
    "pdf": "https://peraturan.bpk.go.id/Details/39063",
-   "versi": 3,
-   "berkas": "uu-12-2012-v3.json.gz",
-   "ukuran": 22932,
-   "ukuran_asli": 126815,
-   "sha256": "1f68211c5b80504f30abaaf3a9a642bc13be8d53fa1f280c172985ee93ffe901",
+   "versi": 4,
+   "berkas": "uu-12-2012-v4.json.gz",
+   "ukuran": 23201,
+   "ukuran_asli": 130631,
+   "sha256": "8a5a27bc676d20cfe4daf2248a7deb21e3642a44eda528b151a3d11eddb36705",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -16000,14 +16000,14 @@
    "angka": "",
    "bpk_id": 338666,
    "pdf": "https://peraturan.bpk.go.id/Details/338666",
-   "versi": 3,
-   "berkas": "uu-17-2025-v3.json.gz",
-   "ukuran": 31328,
-   "ukuran_asli": 151734,
-   "sha256": "e4c6fa26b141d06adf59196c7a3541d57a993b75c845ec926839e6b88d826cdb",
+   "versi": 4,
+   "berkas": "uu-17-2025-v4.json.gz",
+   "ukuran": 32304,
+   "ukuran_asli": 173662,
+   "sha256": "f87e12ee121f0e76d2f9fe14ba45338d7424e6bb7149693ee0e4ac73e4f2d204",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -17252,14 +17252,14 @@
    "angka": 0,
    "bpk_id": 295177,
    "pdf": "https://peraturan.bpk.go.id/Details/295177",
-   "versi": 3,
-   "berkas": "uu-37-2024-v3.json.gz",
-   "ukuran": 3035,
-   "ukuran_asli": 10152,
-   "sha256": "030056bf6668ae51fabbbd95c7cc4da660cdc13b1eb0818e23b796548881f171",
+   "versi": 4,
+   "berkas": "uu-37-2024-v4.json.gz",
+   "ukuran": 3040,
+   "ukuran_asli": 10159,
+   "sha256": "92169a5abc7a365a7bc0d03f0acbfc7252e7dfb4fcfdb029fcf36f380d7fbf2b",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -19953,14 +19953,14 @@
    "angka": 0,
    "bpk_id": 195696,
    "pdf": "https://peraturan.bpk.go.id/Details/195696",
-   "versi": 3,
-   "berkas": "uu-1-2022-v3.json.gz",
-   "ukuran": 41444,
-   "ukuran_asli": 229906,
-   "sha256": "3fd1386f8090c48045b6ffbb1b12ccf7a6b5a1bcf704e002c53d886e0dd18ffe",
+   "versi": 4,
+   "berkas": "uu-1-2022-v4.json.gz",
+   "ukuran": 41735,
+   "ukuran_asli": 235571,
+   "sha256": "b134e7be57c2d2a7d88f904f4171c62b4ed004cde4fe889f0024416b017d1765",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-25",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 44 ayat 3 lalu 6",
      "Pasal 52: tanda aneh “| k”"
@@ -26044,14 +26044,14 @@
    "angka": 0,
    "bpk_id": 39719,
    "pdf": "https://peraturan.bpk.go.id/Details/39719",
-   "versi": 3,
-   "berkas": "uu-39-2008-v3.json.gz",
-   "ukuran": 5956,
-   "ukuran_asli": 26622,
-   "sha256": "f0d5577f42a7e47c30658ab68c1730f132075b81c7fe517313d9181d288ea052",
+   "versi": 4,
+   "berkas": "uu-39-2008-v4.json.gz",
+   "ukuran": 6056,
+   "ukuran_asli": 27852,
+   "sha256": "e917d75d27da75ac4c376633486bd667984623a766fc8e4357e0995aa51d2af1",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -26944,14 +26944,14 @@
    "angka": 0,
    "bpk_id": 39901,
    "pdf": "https://peraturan.bpk.go.id/Details/39901",
-   "versi": 3,
-   "berkas": "uu-24-2007-v3.json.gz",
-   "ukuran": 14727,
-   "ukuran_asli": 78568,
-   "sha256": "58276c89ea80213b4e273b697bffb01fb8bb9c27093d514ba68597729330d631",
+   "versi": 4,
+   "berkas": "uu-24-2007-v4.json.gz",
+   "ukuran": 14968,
+   "ukuran_asli": 83582,
+   "sha256": "2891faef82078789a0fbe149b58d741d2d4891e17e0704c056c63c0c8bc72105",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-25",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 47: tanda aneh “pen5ruluhan”"
     ]
@@ -28722,14 +28722,14 @@
    "angka": 0,
    "bpk_id": 40758,
    "pdf": "https://peraturan.bpk.go.id/Details/40758",
-   "versi": 3,
-   "berkas": "uu-30-2004-v3.json.gz",
-   "ukuran": 14690,
-   "ukuran_asli": 74733,
-   "sha256": "f370ff9553e2b341d936d8e2f61d4602c09cbd29b84e94f77e3640363e81584c",
+   "versi": 4,
+   "berkas": "uu-30-2004-v4.json.gz",
+   "ukuran": 14838,
+   "ukuran_asli": 77215,
+   "sha256": "292e57ca9235da34ec8dc288e8f8bdf667c0d0342a98cd4dd3679cd3c2e033ac",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -28791,14 +28791,14 @@
    "angka": 0,
    "bpk_id": 40774,
    "pdf": "https://peraturan.bpk.go.id/Details/40774",
-   "versi": 3,
-   "berkas": "uu-34-2004-v3.json.gz",
-   "ukuran": 18374,
-   "ukuran_asli": 89178,
-   "sha256": "90d4e6f8b10e8013ff550dda3934d32d2a9b8c9583c4f5e70bd15e1aba9ae40f",
+   "versi": 4,
+   "berkas": "uu-34-2004-v4.json.gz",
+   "ukuran": 18474,
+   "ukuran_asli": 90665,
+   "sha256": "6f1d1b006d5672dc2eed2868a72deed65411917672946bcaf88aed32c7d47f29",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {

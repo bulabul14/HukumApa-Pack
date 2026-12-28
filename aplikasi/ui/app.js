@@ -1207,12 +1207,15 @@
 
   // Versi pasal: p.versi = [{label, sumber, berlaku, status, ayat, penjelasan?, catatan?}], urut dari paling lama ke paling baru.
   // p.ayat selalu sama dengan versi terakhir (dipakai pencarian).
-  const ST_VERSI = { asli: 'ok', diubah: 'ubah', disisipkan: 'sisip', dicabut: 'cabut', dihapus: 'cabut' };
-  const STATUS_VERSI = { asli: 'Asli', diubah: 'Diubah', dicabut: 'Dicabut', dihapus: 'Dihapus', disisipkan: 'Disisipkan' };
+  const ST_VERSI = { asli: 'ok', diubah: 'ubah', disisipkan: 'sisip', dicabut: 'cabut', dihapus: 'cabut', dimaknai: 'mk', sebagian: 'mk', dibatalkan: 'cabut' };
+  const STATUS_VERSI = { asli: 'Asli', diubah: 'Diubah', dicabut: 'Dicabut', dihapus: 'Dihapus', disisipkan: 'Disisipkan', dimaknai: 'Dimaknai MK', sebagian: 'Sebagian dibatalkan MK', dibatalkan: 'Dibatalkan MK' };
+  // Versi yang lahir dari putusan MK, bukan dari undang-undang pengubah. `sumber`-nya sama dengan `oleh` di riwayat pasal.
+  const versiMK = v => ['dimaknai', 'sebagian', 'dibatalkan'].includes(v.status);
+  const versiMati = v => ['dicabut', 'dihapus', 'dibatalkan'].includes(v.status) && !(v.ayat || []).length;
   const TANDA = ['', 'Perubahan Pertama', 'Perubahan Kedua', 'Perubahan Ketiga', 'Perubahan Keempat'];
   const tandaHtml = t => t && t.length ? ' <sup class="tanda" title="' + esc(t.map(k => TANDA[k]).join(' dan ')) + '">' + esc(t.map(k => '*'.repeat(k)).join('/') + ')') + '</sup>' : '';
   // Status tiap ayat/huruf dibanding versi sebelumnya: '' (tetap), 'ubah', 'sisip', 'cabut'.
-  const DIHAPUS = /^\(?dihapus\)?\.?$/i;
+  const DIHAPUS = /^\(?(?:dihapus|dibatalkan MK)\)?\.?$/i;
   const sama = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   function stBanding(x, prevList, key, i) {
     if (x && DIHAPUS.test(String(x.teks || '').trim())) return 'cabut';
@@ -1288,7 +1291,9 @@
     flush();
     return out.replace(/\n/g, '<br>');
   }
-  function renderAyat(ayat, prev, modeDiff = false) {
+  // `mk`: versi hasil putusan MK; bagian yang berubah memakai warna MK, bukan warna "diubah" atau "disisipkan".
+  function renderAyat(ayat, prev, modeDiff = false, mk = false) {
+    const stCls = st => st ? ' st-' + (mk && st !== 'cabut' ? 'mk' : st) : '';
     // Tingkat: ayat > huruf > angka > sub > sub2. Label "a" atau "1" diberi titik; label yang sudah berakhiran ")" atau "." dibiarkan.
     const lb = l => esc(l) + (/[.)]$/.test(String(l)) ? '' : '.');
     const pad = n => '<span></span>'.repeat(n);
@@ -1336,7 +1341,7 @@
     return h + '</div>';
   }
   function verLabel(v, i, n) {
-    return 'Versi ' + (i + 1) + ' dari ' + n + ' · ' + (STATUS_VERSI[v.status] || v.status || '') + (v.sumber ? ' · ' + v.sumber : '') + (v.berlaku ? ' · berlaku ' + v.berlaku : '');
+    return 'Versi ' + (i + 1) + ' dari ' + n + ' · ' + (STATUS_VERSI[v.status] || v.status || '') + (v.sumber ? ' · ' + v.sumber : '') + (v.berlaku ? (versiMK(v) ? ' · diucapkan ' : ' · berlaku ') + v.berlaku : '');
   }
   // Rujukan kutipan: "Pasal 17 angka 29 Lampiran Undang-Undang Nomor 6 Tahun 2023 tentang ..."
   const COPY = new Map();
@@ -1386,10 +1391,16 @@
     anotasi: 'Amar dibaca dari buku Anotasi undang-undang terbitan MK.', resmi: 'Dicatat dari sumber resmi; berkas putusannya belum ditautkan.', belum: 'Belum dicocokkan dengan naskah putusan.' };
   const akibatMK = r => { const ada = r.filter(x => x.efek).map(x => x.usang ? 'usang' : x.efek); return Object.keys(MK).find(k => ada.includes(k)) || ''; };
   const mkCls = k => k === 'batal' ? ' st-cabut' : ' st-mk';
+  // Satu catatan bisa menyebut lebih dari satu putusan. Yang sudah ada di katalog putusan dibuka di dalam HukumApa.
+  function putusanDiHukumApa(oleh) {
+    const nomor = [...new Set(String(oleh || '').match(/\d+(?:-\d+)*\/PUU-[IVXLC]+\/\d{4}/g) || [])];
+    const ada = nomor.map(n => KAT.putusan.find(r => r.nomor === n)).filter(Boolean);
+    return ada.map(r => '<a href="' + esc(link(r.slug)) + '">Baca putusan ' + (nomor.length > 1 ? esc(r.nomor) + ' ' : '') + 'di HukumApa →</a> ').join('');
+  }
   function renderRiwayat(x) {
     let h = '<div class="riwayat' + (x.efek ? mkCls(x.usang ? 'usang' : x.efek) : '') + '"><b>' + esc(x.efek ? MK[x.usang ? 'usang' : x.efek] : x.jenis) + '</b> ' + (x.efek ? 'lewat ' : 'oleh ') + esc(x.oleh) + (x.tanggal ? ' (' + esc(x.tanggal) + ')' : '') + (x.catatan ? '. ' + esc(x.catatan) : '');
     if (x.usang) h += '<p>Pasal ini diubah sesudah putusan itu. Bunyi sekarang bisa berbeda dari yang diuji MK.</p>';
-    if (x.efek) h += '<small>' + (x.tautan ? '<a href="' + esc(x.tautan) + '">Buka ' + ({ risalah: 'risalah sidang', ikhtisar: 'ikhtisar putusan', anotasi: 'buku Anotasi' }[x.dasar] || 'putusan') + ' di situs MK ↗</a> ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small>';
+    if (x.efek) h += '<small>' + putusanDiHukumApa(x.oleh) + (x.tautan ? '<a href="' + esc(x.tautan) + '">Buka ' + ({ risalah: 'risalah sidang', ikhtisar: 'ikhtisar putusan', anotasi: 'buku Anotasi' }[x.dasar] || 'putusan') + ' di situs MK ↗</a> ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small>';
     return h + '</div>';
   }
   function renderPasal(p) {
@@ -1403,10 +1414,11 @@
     const r = p.riwayat || [];
     const V = p.versi && p.versi.length > 1 ? p.versi : null;
     const last = p.versi && p.versi.length ? p.versi[p.versi.length - 1] : null;
+    const lastUU = p.versi ? p.versi.filter(v => !versiMK(v)).pop() : null;
     const mk = akibatMK(r), stV = last ? ST_VERSI[last.status] || 'ok' : 'ok';
     const stP = pengubah() ? '' : REG.status && REG.status.berlaku === false || mk === 'batal' ? 'cabut' : stV !== 'ok' ? stV : mk && mk !== 'usang' ? 'mk' : r.some(x => !x.efek) && !last ? 'ubah' : 'ok';
     let h = '<article class="pasal' + stCls(stP) + '" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">Pasal ' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id);
-    if (last && last.status !== 'asli') h += '<span class="tag' + stCls(stP) + '">' + esc(STATUS_VERSI[last.status] || last.status) + '</span>';
+    if (lastUU && lastUU.status !== 'asli') h += '<span class="tag' + stCls(stP === 'mk' ? ST_VERSI[lastUU.status] : stP) + '">' + esc(STATUS_VERSI[lastUU.status] || lastUU.status) + '</span>';
     else if (r.some(x => !x.efek)) h += '<span class="tag' + stCls(stP) + '">' + esc(r.filter(x => !x.efek).pop().jenis || 'Diubah') + '</span>';
     else if (stP === 'ok') h += '<span class="tag st-ok">Berlaku</span>';
     if (mk) h += '<span class="tag' + mkCls(mk) + '">' + MK[mk] + '</span>';
@@ -1417,17 +1429,21 @@
       V.forEach((v, i) => {
         const sv = ST_VERSI[v.status] || 'ok';
         h += '<div class="ver-slide' + stCls(sv) + '" data-lbl="' + esc(verLabel(v, i, V.length)) + '">';
-        if (v.catatan) h += '<div class="ver-note">' + esc(v.catatan) + (v.tautan ? ' <a href="#' + esc(v.tautan) + '">' + (v.tautan.startsWith('perubahan-uud') ? 'Lihat naskah ' + esc(v.sumber) : 'Lihat ketentuan pengubahnya') + ' →</a>' : '') + '</div>';
-        h += '<div class="ver-body">' + ((v.status === 'dicabut' || v.status === 'dihapus') && !(v.ayat || []).length ? '<p class="ver-off">Pasal ini ' + v.status + (v.sumber ? ' oleh ' + esc(v.sumber) : '') + '.</p>' : renderAyat(v.ayat || [], i && V[i - 1].ayat && V[i - 1].ayat.length ? V[i - 1].ayat : null)) + '</div>';
+        if (versiMK(v)) {
+          h += r.filter(x => x.oleh === v.sumber).map(renderRiwayat).join('');
+          if (!versiMati(v)) h += '<p class="ver-susun">Bunyi ini disusun HukumApa dari amar putusan, bukan naskah resmi. Bagian yang berubah ditandai warna.</p>';
+        } else if (v.catatan) h += '<div class="ver-note">' + esc(v.catatan) + (v.tautan ? ' <a href="#' + esc(v.tautan) + '">' + (v.tautan.startsWith('perubahan-uud') ? 'Lihat naskah ' + esc(v.sumber) : 'Lihat ketentuan pengubahnya') + ' →</a>' : '') + '</div>';
+        h += '<div class="ver-body">' + (versiMati(v) ? '<p class="ver-off">Pasal ini ' + esc(v.status) + (v.sumber ? ' oleh ' + esc(v.sumber) : '') + '.</p>' : renderAyat(v.ayat || [], i && V[i - 1].ayat && V[i - 1].ayat.length ? V[i - 1].ayat : null, false, versiMK(v))) + '</div>';
         const pj = v.penjelasan || (v.status === 'asli' ? p.penjelasan : null);
         const pjPrev = i ? (V[i - 1].penjelasan || (V[i - 1].status === 'asli' ? p.penjelasan : null)) : null;
         const spj = !i ? (v.status === 'disisipkan' ? 'sisip' : '') : !pjPrev || !pjPrev.length ? 'sisip' : sama(pj, pjPrev) ? '' : 'ubah';
         if (pj && pj.length) h += renderPenjelasan(pj, 'pj-' + p.nomor + '-v' + i, spj, pjPrev);
-        else if (pjPrev && pjPrev.length && (v.status === 'dihapus' || v.status === 'dicabut')) h += '<p class="ver-off st-cabut-t">Penjelasan pasal ini ikut tidak berlaku.</p>';
+        else if (pjPrev && pjPrev.length && versiMati(v)) h += '<p class="ver-off st-cabut-t">Penjelasan pasal ini ikut tidak berlaku.</p>';
         h += '</div>';
       });
       h += '</div><div class="ver-dots">' + V.map((v, i) => '<span' + (i === V.length - 1 ? ' class="on"' : '') + '></span>').join('') + '</div></div>';
-      h += r.map(renderRiwayat).join('');
+      // Putusan yang sudah punya versi sendiri dibaca di versinya.
+      h += r.filter(x => !V.some(v => versiMK(v) && v.sumber === x.oleh)).map(renderRiwayat).join('');
       return h + '</article>';
     }
     if (last && last.catatan) h += '<div class="ver-note">' + esc(last.catatan) + (last.tautan ? ' <a href="#' + esc(last.tautan) + '">Lihat ketentuan pengubahnya →</a>' : '') + '</div>';
@@ -1512,8 +1528,8 @@
       if (!body) return;
       if (!on) { body.innerHTML = saved[i]; return; }
       const v = V[i], prevAyat = V[i - 1].ayat && V[i - 1].ayat.length ? V[i - 1].ayat : null;
-      if ((v.status === 'dicabut' || v.status === 'dihapus') && !(v.ayat || []).length) return;
-      body.innerHTML = renderAyat(v.ayat || [], prevAyat, true);
+      if (versiMati(v)) return;
+      body.innerHTML = renderAyat(v.ayat || [], prevAyat, true, versiMK(v));
     });
   }
 
@@ -1721,7 +1737,7 @@
     return true;
   }
   // Teks pasal yang bisa disorot: bunyi dan penjelasannya, tanpa tombol, label, dan keterangan HukumApa.
-  const BUKAN_BUNYI = '.no,button,.riwayat,.ver-bar,.ver-dots,.ver-note,.cttn,.isian,.mengubah,.amd-go';
+  const BUKAN_BUNYI = '.no,button,.riwayat,.ver-bar,.ver-dots,.ver-note,.ver-susun,.cttn,.isian,.mengubah,.amd-go';
   function simpulTeks(art) {
     const w = document.createTreeWalker(art, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeType === 3 ? NodeFilter.FILTER_ACCEPT : n.matches(BUKAN_BUNYI) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP });
     const out = []; let at = 0;
