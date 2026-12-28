@@ -658,7 +658,8 @@
     "uu-32-1997",
     "uu-8-1997",
     "uu-7-1994",
-    "uu-4-1996"
+    "uu-4-1996",
+    "uu-1-1987"
    ]
   },
   {
@@ -31940,6 +31941,29 @@
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
    }
+  },
+  {
+   "slug": "uu-1-1987",
+   "jenis": "Undang-Undang",
+   "nomor": "1",
+   "tahun": 1987,
+   "singkatan": "UU Kamar Dagang dan Industri",
+   "judul": "Kamar Dagang dan Industri",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 14,
+   "angka": "",
+   "bpk_id": 46815,
+   "pdf": "https://peraturan.bpk.go.id/Details/46815",
+   "versi": 1,
+   "berkas": "uu-1-1987-v1.json.gz",
+   "ukuran": 6482,
+   "ukuran_asli": 24141,
+   "sha256": "3b849fc275c6dc4a53f8289e09b854b3113ea04ff653d2e6abe66072ec0eb4a1",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
   }
  ],
  "putusan": [
@@ -32106,6 +32130,24 @@
    "sha256": "ed2446d8e3ee589899da1a55a15bf03a0ae88e93d238566e4acfe887d2462e8c"
   },
   {
+   "slug": "mk-168-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "168/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 168/PUU-XXIII/2025",
+   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Pesisir, perkebunan, hortikultura, kehutanan, sumber daya air, dan bank tanah dalam UU Cipta Kerja. Yang diuji Pasal 18, Pasal 29, Pasal 33, Pasal 36, Pasal 53, Pasal 126, dan Pasal 129 UU 6/2023.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15465_1797909086.pdf",
+   "versi": 2,
+   "berkas": "mk-168-puu-xxiii-2025-v2.json.gz",
+   "ukuran": 241840,
+   "ukuran_asli": 1089773,
+   "sha256": "8b5ceb859c735511d344f8ebeec9d9afaed892d399e0c66488afec9c6a66bd8b"
+  },
+  {
    "slug": "mk-179-puu-xxiv-2026",
    "jenis_dokumen": "putusan-mk",
    "jenis": "Putusan Mahkamah Konstitusi",
@@ -32140,6 +32182,24 @@
    "ukuran": 455079,
    "ukuran_asli": 1777841,
    "sha256": "2538b33f95613b15f4f4822c007030277e8414c7232ac86b19624d8f248f31c3"
+  },
+  {
+   "slug": "mk-213-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "213/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 213/PUU-XXIII/2025",
+   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Pengadaan tanah, bank tanah, dan hak pengelolaan dalam UU Cipta Kerja. Yang diuji Pasal 123, Pasal 125, Pasal 137, Pasal 138, dan Pasal 173 UU 6/2023.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15466_1797915120.pdf",
+   "versi": 2,
+   "berkas": "mk-213-puu-xxiii-2025-v2.json.gz",
+   "ukuran": 304298,
+   "ukuran_asli": 1262261,
+   "sha256": "386e981e7e8b483b38d63c7f8ea4de27c982e85b495ba5b71383cd8c7ac5251c"
   },
   {
    "slug": "mk-238-puu-xxiii-2025",
@@ -32500,42 +32560,6 @@
    "ukuran": 110298,
    "ukuran_asli": 472589,
    "sha256": "0ac2b17b6e48b09b8fe791039455130561d97d78977d74e6a6694c1804ebb567"
-  },
-  {
-   "slug": "mk-168-puu-xxiii-2025",
-   "jenis_dokumen": "putusan-mk",
-   "jenis": "Putusan Mahkamah Konstitusi",
-   "nomor": "168/PUU-XXIII/2025",
-   "tahun": 2026,
-   "tanggal": "22 Desember 2026",
-   "singkatan": "Putusan MK 168/PUU-XXIII/2025",
-   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
-   "hasil": "Dikabulkan sebagian",
-   "pokok": "Pesisir, perkebunan, hortikultura, kehutanan, sumber daya air, dan bank tanah dalam UU Cipta Kerja. Yang diuji Pasal 18, Pasal 29, Pasal 33, Pasal 36, Pasal 53, Pasal 126, dan Pasal 129 UU 6/2023.",
-   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15465_1797909086.pdf",
-   "versi": 2,
-   "berkas": "mk-168-puu-xxiii-2025-v2.json.gz",
-   "ukuran": 241840,
-   "ukuran_asli": 1089773,
-   "sha256": "8b5ceb859c735511d344f8ebeec9d9afaed892d399e0c66488afec9c6a66bd8b"
-  },
-  {
-   "slug": "mk-213-puu-xxiii-2025",
-   "jenis_dokumen": "putusan-mk",
-   "jenis": "Putusan Mahkamah Konstitusi",
-   "nomor": "213/PUU-XXIII/2025",
-   "tahun": 2026,
-   "tanggal": "22 Desember 2026",
-   "singkatan": "Putusan MK 213/PUU-XXIII/2025",
-   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
-   "hasil": "Dikabulkan sebagian",
-   "pokok": "Pengadaan tanah, bank tanah, dan hak pengelolaan dalam UU Cipta Kerja. Yang diuji Pasal 123, Pasal 125, Pasal 137, Pasal 138, dan Pasal 173 UU 6/2023.",
-   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15466_1797915120.pdf",
-   "versi": 2,
-   "berkas": "mk-213-puu-xxiii-2025-v2.json.gz",
-   "ukuran": 304298,
-   "ukuran_asli": 1262261,
-   "sha256": "386e981e7e8b483b38d63c7f8ea4de27c982e85b495ba5b71383cd8c7ac5251c"
   },
   {
    "slug": "mk-103-puu-xxiii-2025",
