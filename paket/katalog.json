@@ -79,7 +79,8 @@
     "uu-15-2002",
     "uu-22-2002",
     "uu-11-1980",
-    "uu-5-1998"
+    "uu-5-1998",
+    "uu-20-1946"
    ]
   },
   {
@@ -278,7 +279,8 @@
     "uu-19-1999",
     "uu-20-1999",
     "uu-21-1999",
-    "uu-11-1969"
+    "uu-11-1969",
+    "uu-23-1948"
    ]
   },
   {
@@ -566,7 +568,8 @@
     "uu-16-1997",
     "uu-11-1969",
     "uu-7-1978",
-    "uu-12-1980"
+    "uu-12-1980",
+    "uu-13-1946"
    ]
   },
   {
@@ -1460,7 +1463,9 @@
     "uu-23-2000",
     "uu-27-2000",
     "uu-38-2000",
-    "uu-44-1999"
+    "uu-44-1999",
+    "uu-12-1950",
+    "uu-13-1950"
    ]
   },
   {
@@ -1563,7 +1568,8 @@
     "uu-12-2006",
     "uu-1-2001",
     "uu-37-1999",
-    "uu-1-1979"
+    "uu-1-1979",
+    "uu-2-1948"
    ]
   }
  ],
@@ -32419,6 +32425,144 @@
    "ukuran": 24934,
    "ukuran_asli": 115816,
    "sha256": "ede0ac81da9b4e73520d25db3651db692213555bca8b82fb1f138c3b2e907039",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-20-1946",
+   "jenis": "Undang-Undang",
+   "nomor": "20",
+   "tahun": 1946,
+   "singkatan": "UU Hukuman Tutupan",
+   "judul": "Hukuman Tutupan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 6,
+   "angka": "",
+   "bpk_id": 25422,
+   "pdf": "https://peraturan.bpk.go.id/Details/25422",
+   "versi": 1,
+   "berkas": "uu-20-1946-v1.json.gz",
+   "ukuran": 1478,
+   "ukuran_asli": 3754,
+   "sha256": "e19fb55fa985e620483acb94944c3304a81f5dbbe3df463766e35b842fb34136",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-13-1946",
+   "jenis": "Undang-Undang",
+   "nomor": "13",
+   "tahun": 1946,
+   "singkatan": "UU Penghapusan Desa Perdikan",
+   "judul": "Penghapusan Desa-Desa Perdikan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 4,
+   "angka": "",
+   "bpk_id": 25158,
+   "pdf": "https://peraturan.bpk.go.id/Details/25158",
+   "versi": 1,
+   "berkas": "uu-13-1946-v1.json.gz",
+   "ukuran": 1128,
+   "ukuran_asli": 2311,
+   "sha256": "47688bdeab7f7e25a4650cae5f290996ebb6061a253466074710dfe47d494124",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-2-1948",
+   "jenis": "Undang-Undang",
+   "nomor": "2",
+   "tahun": 1948,
+   "singkatan": "UU Perjanjian Persahabatan RI-Mesir",
+   "judul": "Pengesahan Perjanjian Persahabatan antara Republik Indonesia dan Negara Kerajaan Mesir",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 3,
+   "angka": "",
+   "bpk_id": 25514,
+   "pdf": "https://peraturan.bpk.go.id/Details/25514",
+   "versi": 1,
+   "berkas": "uu-2-1948-v1.json.gz",
+   "ukuran": 3256,
+   "ukuran_asli": 9158,
+   "sha256": "2317a301ba93d8cb6b03833acd5c0fdf70b3dcf039f1f1b56c342c0ec28804ce",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-23-1948",
+   "jenis": "Undang-Undang",
+   "nomor": "23",
+   "tahun": 1948,
+   "singkatan": "UU Pengawasan Perburuhan",
+   "judul": "Pengawasan Perburuhan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 9,
+   "angka": "",
+   "bpk_id": 25808,
+   "pdf": "https://peraturan.bpk.go.id/Details/25808",
+   "versi": 1,
+   "berkas": "uu-23-1948-v1.json.gz",
+   "ukuran": 3953,
+   "ukuran_asli": 13923,
+   "sha256": "99b2cd03bcdf5320b4032fdbd9915c237d5329b246925040493975e62632c14b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-12-1950",
+   "jenis": "Undang-Undang",
+   "nomor": "12",
+   "tahun": 1950,
+   "singkatan": "UU Kabupaten di Jawa Timur",
+   "judul": "Pemerintahan Daerah Kabupaten di Djawa Timur",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 7,
+   "angka": "3 bab",
+   "bpk_id": 64024,
+   "pdf": "https://peraturan.bpk.go.id/Details/64024",
+   "versi": 1,
+   "berkas": "uu-12-1950-v1.json.gz",
+   "ukuran": 5841,
+   "ukuran_asli": 19926,
+   "sha256": "2458145ed1b280167debac48334082b53a1af38feea9db3eddd750e0a00b3d9c",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-13-1950",
+   "jenis": "Undang-Undang",
+   "nomor": "13",
+   "tahun": 1950,
+   "singkatan": "UU Kabupaten di Jawa Tengah",
+   "judul": "Pembentukan Daerah-Daerah Kabupaten dalam Lingkungan Propinsi Djawa Tengah",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 7,
+   "angka": "3 bab",
+   "bpk_id": 60295,
+   "pdf": "https://peraturan.bpk.go.id/Details/60295",
+   "versi": 1,
+   "berkas": "uu-13-1950-v1.json.gz",
+   "ukuran": 2936,
+   "ukuran_asli": 9293,
+   "sha256": "32863f7d40389cd606075c7594334a64c865d816ef8d3a7444141def669ceb94",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
