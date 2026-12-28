@@ -243,6 +243,8 @@ a.reg:hover{border-color:var(--accent);transform:translateY(-2px)}
 .ver.old .ver-slide{color:var(--muted)}
 .ver-note{font:13.5px/1.5 var(--sans);background:var(--accent-bg);border-left:3px solid var(--accent);padding:6px 12px;border-radius:0 8px 8px 0;margin-bottom:8px}
 .ver-off{font-style:italic;color:var(--muted)}
+.ver-slide .riwayat{margin:0 0 8px}
+.ver-susun{margin:0 0 10px;font:12.5px/1.5 var(--sans);color:var(--muted)}
 .ver-dots{display:flex;justify-content:center;gap:6px;margin-top:10px}
 .ver-dots span{width:7px;height:7px;border-radius:50%;background:var(--line)}
 .ver-dots span.on{background:var(--accent)}
