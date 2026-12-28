@@ -1,0 +1,528 @@
+{
+ "id": "pmk-1-2021",
+ "slug": "pmk-1-2021",
+ "jenis": "Peraturan Mahkamah Konstitusi",
+ "nomor": "1",
+ "tahun": 2021,
+ "judul": "Penyelenggaraan Persidangan Jarak Jauh",
+ "singkatan": "PMK Persidangan Jarak Jauh",
+ "bpk_id": null,
+ "lembaran_negara": null,
+ "sumber": "Diolah dari salinan PDF Peraturan Mahkamah Konstitusi Nomor 1 Tahun 2021.",
+ "status": {
+  "berlaku": true,
+  "catatan": "Berlaku sejak 25 Januari 2021. Mencabut PMK Nomor 18 Tahun 2009 sepanjang pengaturan mengenai Persidangan Jarak Jauh.",
+  "perubahan": []
+ },
+ "konsideran": {
+  "pembuka": [
+   "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+   "KETUA MAHKAMAH KONSTITUSI,"
+  ],
+  "menimbang": [
+   "bahwa Peraturan Mahkamah Konstitusi Nomor 18 Tahun 2009 tentang Pedoman Pengajuan Permohonan Elektronik (electronic filing) dan Pemeriksaan Persidangan Jarak Jauh (video conference) sepanjang pengaturan mengenai Persidangan Jarak Jauh (video conference) dipandang tidak sesuai lagi dengan perkembangan hukum, teknologi, dan kebutuhan masyarakat sehingga perlu diganti dengan Peraturan Mahkamah Konstitusi yang baru;",
+   "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu menetapkan Peraturan Mahkamah Konstitusi tentang Penyelenggaraan Persidangan Jarak Jauh;"
+  ],
+  "mengingat": [
+   "Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 4316) sebagaimana telah diubah terakhir dengan Undang-Undang Nomor 7 Tahun 2020 tentang Perubahan Ketiga atas Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 216, Tambahan Lembaran Negara Republik Indonesia Nomor 6554);",
+   "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);",
+   "Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 4843) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2016 tentang Perubahan Atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 251, Tambahan Lembaran Negara Republik Indonesia Nomor 5952);",
+   "Peraturan Mahkamah Konstitusi Nomor 3 Tahun 2019 tentang Produk Hukum Mahkamah Konstitusi;"
+  ],
+  "persetujuan": [],
+  "memutuskan": "PERATURAN MAHKAMAH KONSTITUSI TENTANG PENYELENGGARAAN PERSIDANGAN JARAK JAUH."
+ },
+ "isi": [
+  {
+   "jenis": "bab",
+   "nomor": "I",
+   "judul": "KETENTUAN UMUM",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "1",
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Dalam Peraturan ini, yang dimaksud dengan:",
+       "angka": [
+        {
+         "label": "1",
+         "teks": "Mahkamah Konstitusi yang selanjutnya disebut Mahkamah adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang selanjutnya disebut UUD 1945."
+        },
+        {
+         "label": "2",
+         "teks": "Hakim Konstitusi yang selanjutnya disebut Hakim adalah Hakim Konstitusi sebagaimana dimaksud dalam UUD 1945."
+        },
+        {
+         "label": "3",
+         "teks": "Majelis Hakim adalah para Hakim yang melaksanakan sidang."
+        },
+        {
+         "label": "4",
+         "teks": "Ketua Sidang adalah Hakim yang memimpin sidang panel atau sidang pleno."
+        },
+        {
+         "label": "5",
+         "teks": "Persidangan Jarak Jauh adalah sidang yang dilakukan oleh Mahkamah untuk memeriksa, mengadili, dan memutus perkara konstitusi yang diajukan kepada Mahkamah dalam sidang panel atau sidang pleno dengan menggunakan aplikasi konferensi video (video conference) atau media elektronik lainnya."
+        },
+        {
+         "label": "6",
+         "teks": "Sidang Pleno adalah sidang yang dilaksanakan untuk memeriksa, mengadili, dan memutus perkara konstitusi yang dihadiri oleh 9 (sembilan) orang Hakim atau paling kurang 7 (tujuh) orang Hakim."
+        },
+        {
+         "label": "7",
+         "teks": "Sidang Panel adalah sidang yang dilaksanakan untuk memeriksa perkara konstitusi yang dihadiri oleh paling kurang 3 (tiga) orang Hakim yang hasilnya dibahas dalam Sidang Pleno untuk diambil putusan."
+        },
+        {
+         "label": "8",
+         "teks": "Pemeriksaan Pendahuluan adalah sidang yang dilaksanakan untuk menyampaikan pokok-pokok permohonan Pemohon, memeriksa kelengkapan dan kejelasan materi Permohonan, memeriksa perbaikan permohonan, serta mengesahkan alat bukti Pemohon."
+        },
+        {
+         "label": "9",
+         "teks": "Pemeriksaan Persidangan adalah sidang yang dilaksanakan untuk menerima keterangan tertulis, mendengar keterangan para pihak yang berperkara, memeriksa dan mengesahkan alat bukti, mendengar keterangan saksi dan/atau ahli, serta memeriksa alat bukti lain."
+        },
+        {
+         "label": "10",
+         "teks": "Pengucapan Putusan/Ketetapan adalah sidang yang dilaksanakan untuk mengucapkan putusan/ketetapan oleh Mahkamah dalam Sidang Pleno terbuka untuk umum."
+        },
+        {
+         "label": "11",
+         "teks": "Putusan Mahkamah Konstitusi selanjutnya disebut Putusan Mahkamah adalah vonis Majelis Hakim untuk menyelesaikan suatu perkara konstitusi yang diajukan oleh Pemohon dan telah dicatat dalam Buku Registrasi Perkara Konstitusi Elektronik, diperiksa dan diputuskan dalam Rapat Permusyawaratan Hakim, serta diucapkan dalam sidang terbuka untuk umum, termasuk Ketetapan."
+        },
+        {
+         "label": "12",
+         "teks": "Panitera adalah Panitera Mahkamah yang menjalankan tugas teknis administratif peradilan Mahkamah."
+        },
+        {
+         "label": "13",
+         "teks": "Pusat Teknologi, Informasi, dan Komunikasi atau disingkat Pustik adalah unit kerja di bawah jajaran Sekretariat Jenderal Mahkamah sebagai pendukung teknologi Persidangan Jarak Jauh."
+        },
+        {
+         "label": "14",
+         "teks": "Ruang Sidang adalah suatu ruang yang digunakan oleh Mahkamah sebagai sarana bagi penyelenggaraan persidangan Mahkamah di gedung Mahkamah yang penyelenggaraannya dapat dilakukan secara daring (online) dan/atau luring (offline)."
+        },
+        {
+         "label": "15",
+         "teks": "Kehadiran adalah keberadaan Hakim dan para pihak yang menghadiri kegiatan persidangan secara daring (online) atau media elektronik lainnya atau secara luring (offline)."
+        },
+        {
+         "label": "16",
+         "teks": "Dokumen Elektronik adalah setiap informasi elektronik yang dibuat, diteruskan, dikirimkan, diterima, atau disimpan dalam bentuk analog, digital, elektromagnetik, optikal, atau sejenisnya, yang dapat dilihat, ditampilkan, dan/atau didengar melalui komputer atau sistem elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto atau sejenisnya, huruf, tanda, angka, kode akses (password), simbol atau perforasi yang memiliki makna atau arti atau dapat dipahami oleh orang yang mampu memahaminya."
+        },
+        {
+         "label": "17",
+         "teks": "Sistem Elektronik adalah serangkaian perangkat dan prosedur elektronik yang berfungsi mempersiapkan, mengumpulkan, mengolah, menganalisis, menyimpan, menampilkan, mengumumkan, mengirimkan, dan/atau menyebarkan Informasi Elektronik."
+        }
+       ]
+      }
+     ],
+     "penjelasan": [],
+     "riwayat": []
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "II",
+   "judul": "ASAS DAN TUJUAN PENYELENGGARAAN PERSIDANGAN JARAK JAUH",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "2",
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Mahkamah menyelenggarakan Persidangan Jarak Jauh berdasarkan asas peradilan cepat, transparan, sederhana, dan tanpa dipungut biaya."
+      },
+      {
+       "nomor": 2,
+       "teks": "Mahkamah menyelenggarakan Persidangan Jarak Jauh bertujuan untuk:",
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "kelancaran proses persidangan melalui sidang secara daring (online);"
+        },
+        {
+         "label": "b",
+         "teks": "efisiensi biaya dan waktu bagi para pihak;"
+        },
+        {
+         "label": "c",
+         "teks": "memenuhi ketentuan pelaksanaan persidangan secara daring (online), disebabkan persidangan secara luring (offline) tidak memungkinkan untuk dilaksanakan;"
+        },
+        {
+         "label": "d",
+         "teks": "memudahkan akses pencari keadilan pada pengadilan dan keadilan."
+        }
+       ]
+      }
+     ],
+     "penjelasan": [],
+     "riwayat": []
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "III",
+   "judul": "PERSIDANGAN JARAK JAUH",
+   "isi": [
+    {
+     "jenis": "bagian",
+     "nomor": "Pertama",
+     "judul": "Umum",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "3",
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Persidangan Mahkamah dapat dilakukan secara luring (offline) atau secara daring (online)."
+        },
+        {
+         "nomor": 2,
+         "teks": "Persidangan secara luring (offline) sebagaimana dimaksud pada ayat (1) dapat dilakukan secara bersamaan dengan persidangan secara daring (online)."
+        },
+        {
+         "nomor": 3,
+         "teks": "Dalam hal persidangan secara luring (offline) tidak dapat dilaksanakan karena adanya suatu peristiwa atau keadaan yang tidak memungkinkan, Mahkamah menetapkan persidangan diselenggarakan secara daring (online)."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "4",
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Persidangan Jarak Jauh merupakan sidang yang dilakukan oleh Mahkamah secara daring (online) dan seketika (real time) dari jarak jauh dengan menggunakan aplikasi konferensi video (video conference) atau media elektronik lainnya yang memungkinkan para pihak dapat saling melihat, mendengar, dan berkomunikasi dalam jaringan persidangan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Persidangan Jarak Jauh sebagaimana dimaksud pada ayat (1) dilaksanakan untuk sidang Pemeriksaan Pendahuluan, sidang Pemeriksaan Persidangan, dan sidang Pengucapan Putusan/Ketetapan."
+        },
+        {
+         "nomor": 3,
+         "teks": "Para pihak, saksi, atau ahli, dan pihak lain dapat menghadiri persidangan secara daring (online) dan/atau secara luring (offline) kecuali Mahkamah menentukan lain."
+        },
+        {
+         "nomor": 4,
+         "teks": "Masyarakat dapat mengikuti Persidangan Jarak Jauh melalui media yang disediakan Mahkamah berupa video streaming (mkri.id) dan media elektronik lainnya, kecuali Mahkamah menentukan lain."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Kedua",
+     "judul": "Permohonan Persidangan Jarak Jauh",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "5",
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Para pihak atau kuasa hukum dapat mengajukan permohonan Persidangan Jarak Jauh kepada Mahkamah."
+        },
+        {
+         "nomor": 2,
+         "teks": "Pengajuan permohonan Persidangan Jarak Jauh sebagaimana dimaksud pada ayat (1) dapat dilakukan secara daring (online) atau media elektronik lainnya yang disampaikan melalui alamat surat elektronik Kepaniteraan Mahkamah dan/atau secara luring (offline)."
+        },
+        {
+         "nomor": 3,
+         "teks": "Pengajuan permohonan Persidangan Jarak Jauh sebagaimana dimaksud pada ayat (1) paling lambat 2 (dua) hari kerja sebelum pelaksanaan Persidangan Jarak Jauh."
+        },
+        {
+         "nomor": 4,
+         "teks": "Permohonan Persidangan Jarak Jauh sebagaimana dimaksud pada ayat (2) berisi informasi tentang:",
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "identitas pihak yang mengajukan permohonan Persidangan Jarak Jauh;"
+          },
+          {
+           "label": "b",
+           "teks": "nomor registrasi perkara yang hendak dilakukan melalui Persidangan Jarak Jauh;"
+          },
+          {
+           "label": "c",
+           "teks": "hari dan tanggal persidangan;"
+          },
+          {
+           "label": "d",
+           "teks": "alasan pengajuan permohonan Persidangan Jarak Jauh;"
+          },
+          {
+           "label": "e",
+           "teks": "acara persidangan yang akan dilakukan melalui Persidangan Jarak Jauh;"
+          },
+          {
+           "label": "f",
+           "teks": "tempat penyelenggaraan Persidangan Jarak Jauh dan sarana yang digunakan."
+          }
+         ]
+        },
+        {
+         "nomor": 5,
+         "teks": "Dalam hal permohonan Persidangan Jarak Jauh disetujui oleh Mahkamah, Panitera memberitahukan jadwal Persidangan Jarak Jauh kepada para pihak atau kuasa hukum paling lambat 1 (satu) hari setelah pengajuan permohonan Persidangan Jarak Jauh dengan menggunakan surat elektronik atau media elektronik lainnya."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Ketiga",
+     "judul": "Persiapan Persidangan Jarak Jauh",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "6",
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Panitera memberitahukan jadwal Persidangan Jarak Jauh kepada Sekretaris Jenderal melalui Pustik, yang selanjutnya disampaikan kepada para pihak, terkait dengan kesiapan untuk mengikuti sidang."
+        },
+        {
+         "nomor": 2,
+         "teks": "Juru Panggil bersama Pustik melakukan konfirmasi kepada para pihak, terkait dengan kehadiran dan media elektronik yang digunakan dalam Persidangan Jarak Jauh."
+        },
+        {
+         "nomor": 3,
+         "teks": "Pengelola Persidangan bersama Pustik melakukan pengecekan kesiapan sarana dan prasarana Persidangan Jarak Jauh serta para pihak, saksi, ahli, dan/atau pihak lain yang akan mengikuti Persidangan Jarak Jauh."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Keempat",
+     "judul": "Pelaksanaan Persidangan Jarak Jauh",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "7",
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Persidangan Jarak Jauh dilaksanakan secara terbuka untuk umum."
+        },
+        {
+         "nomor": 2,
+         "teks": "Persidangan Jarak Jauh dilaksanakan secara terbuka untuk umum sebagaimana dimaksud pada ayat (1), dihadiri oleh Hakim secara luring (offline) dan para pihak secara daring (online) dan/atau secara luring (offline)."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "8",
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pihak-pihak diwajibkan mematuhi tata tertib Persidangan Jarak Jauh yang meliputi:",
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain hadir sebelum persidangan dimulai;"
+          },
+          {
+           "label": "b",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain mengenakan pakaian rapi dan sopan;"
+          },
+          {
+           "label": "c",
+           "teks": "advokat yang menjalankan tugas sebagai kuasa hukum wajib mengenakan toga;"
+          },
+          {
+           "label": "d",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain bersikap tertib, tenang, dan sopan;"
+          },
+          {
+           "label": "e",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain menunjukkan sikap hormat kepada Majelis Hakim dengan sikap berdiri apabila Majelis Hakim memasuki dan meninggalkan Ruang Sidang;"
+          },
+          {
+           "label": "f",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain memberi hormat kepada Majelis Hakim dengan sikap membungkukkan badan setiap memasuki dan meninggalkan Ruang Sidang;"
+          },
+          {
+           "label": "g",
+           "teks": "larangan bagi para pihak, saksi, ahli, dan/atau pihak lain:",
+           "angka": [
+            {
+             "label": "1",
+             "teks": "membuat gaduh, berlalu-lalang, bersorak-sorai, dan bertepuk tangan."
+            },
+            {
+             "label": "2",
+             "teks": "makan, minum, dan merokok."
+            },
+            {
+             "label": "3",
+             "teks": "menggunakan topi, kacamata hitam, dan kaos oblong."
+            },
+            {
+             "label": "4",
+             "teks": "menghina para pihak, saksi, ahli, pihak lain, dan/atau pengunjung sidang."
+            },
+            {
+             "label": "5",
+             "teks": "memberikan dukungan, komentar, tanggapan, atau mengajukan keberatan atas keterangan yang diberikan oleh para pihak, saksi, ahli, dan/atau pihak lain."
+            },
+            {
+             "label": "6",
+             "teks": "berbuat atau bertingkah laku yang dapat mengganggu persidangan atau merendahkan kehormatan dan martabat Hakim serta kewibawaan Mahkamah."
+            },
+            {
+             "label": "7",
+             "teks": "memberikan ungkapan atau pernyataan berupa ancaman terhadap independensi Hakim dalam memutus perkara."
+            }
+           ]
+          },
+          {
+           "label": "h",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain yang terlambat menghadiri Persidangan Jarak Jauh tidak diperkenankan masuk ke Ruang Sidang secara daring (online) sebelum mendapatkan izin dari Mahkamah;"
+          },
+          {
+           "label": "i",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain yang akan memasuki atau meninggalkan Ruang Sidang secara daring (online) harus mendapatkan izin dari Ketua Sidang;"
+          },
+          {
+           "label": "j",
+           "teks": "kewajiban para pihak, saksi, ahli, dan/atau pihak lain:",
+           "angka": [
+            {
+             "label": "1",
+             "teks": "memastikan kelancaran koneksi jaringan internet dan intranet."
+            },
+            {
+             "label": "2",
+             "teks": "menyesuaikan pencahayaan ruangan dan/atau media elektronik yang digunakan."
+            },
+            {
+             "label": "3",
+             "teks": "memastikan berada di dalam ruangan, dan perangkat elektronik berada dalam mode sunyi atau tanpa gangguan suara, kecuali perangkat elektronik yang digunakan untuk kepentingan Persidangan Jarak Jauh."
+            },
+            {
+             "label": "4",
+             "teks": "menggunakan latar belakang yang sepantasnya."
+            }
+           ]
+          },
+          {
+           "label": "k",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain yang akan menyampaikan pendapat dan/atau tanggapannya, terlebih dahulu meminta dan/atau mendapat izin Ketua Sidang;"
+          },
+          {
+           "label": "l",
+           "teks": "para pihak, saksi, ahli, dan/atau pihak lain menyampaikan keterangan setelah diberikan kesempatan oleh Ketua Sidang."
+          }
+         ]
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "9",
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Saksi dan/atau ahli yang akan didengar keterangannya di Persidangan Jarak Jauh diambil sumpah atau janji yang dipandu oleh Hakim dari Ruang Sidang Mahkamah."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "10",
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Keterangan saksi dan/atau ahli dalam Persidangan Jarak Jauh disampaikan kepada Mahkamah paling lambat 2 (dua) hari kerja sebelum persidangan dilaksanakan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Dalam hal terdapat keterangan tambahan dan/atau dokumen atau data lainnya yang disampaikan pada saat pelaksanaan Persidangan Jarak Jauh, keterangan dimaksud harus diperlihatkan atau ditayangkan yang selanjutnya dikirimkan secara daring (online) atau media elektronik lainnya ke Mahkamah paling lambat 1 (satu) hari kerja setelah sidang."
+        }
+       ],
+       "penjelasan": [],
+       "riwayat": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "IV",
+   "judul": "KETENTUAN PENUTUP",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "11",
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Hal-hal yang belum diatur dalam Peraturan ini akan diputuskan dalam Rapat Permusyawaratan Hakim."
+      },
+      {
+       "nomor": 2,
+       "teks": "Penerapan penyelenggaraan Persidangan Jarak Jauh disesuaikan dengan perkembangan teknologi, informasi, dan komunikasi."
+      },
+      {
+       "nomor": 3,
+       "teks": "Kepaniteraan dan Sekretariat Jenderal Mahkamah menyediakan layanan konsultasi terkait dengan penggunaan perangkat teknologi yang digunakan dalam Persidangan Jarak Jauh."
+      }
+     ],
+     "penjelasan": [],
+     "riwayat": []
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "12",
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Dengan berlakunya Peraturan ini, Peraturan Mahkamah Konstitusi Nomor 18 Tahun 2009 tentang Pedoman Pengajuan Permohonan Elektronik (electronic filing) dan Pemeriksaan Persidangan Jarak Jauh (video conference) sepanjang pengaturan mengenai Persidangan Jarak Jauh dicabut dan dinyatakan tidak berlaku."
+      },
+      {
+       "nomor": 2,
+       "teks": "Peraturan ini mulai berlaku pada tanggal ditetapkan."
+      }
+     ],
+     "penjelasan": [],
+     "riwayat": []
+    }
+   ]
+  }
+ ],
+ "penjelasan_umum": [],
+ "penutup": "",
+ "pengesahan": {
+  "disahkan": {
+   "tempat": "Jakarta",
+   "tanggal": "25 Januari 2021",
+   "jabatan": "KETUA MAHKAMAH KONSTITUSI",
+   "nama": "ANWAR USMAN"
+  },
+  "diundangkan": null
+ }
+}
