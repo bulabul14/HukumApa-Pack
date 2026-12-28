@@ -1700,14 +1700,14 @@
    "angka": "1.161 butir perubahan atas 66 UU",
    "bpk_id": 246523,
    "pdf": "https://peraturan.bpk.go.id/Details/246523",
-   "versi": 4,
-   "berkas": "uu-6-2023-v4.json.gz",
-   "ukuran": 282198,
-   "ukuran_asli": 2109186,
-   "sha256": "579dc42ebab11fcb6dffaa9b837a8e41fa239cd2278c406e7fd301d793c1ec4c",
+   "versi": 5,
+   "berkas": "uu-6-2023-v5.json.gz",
+   "ukuran": 281923,
+   "ukuran_asli": 2112361,
+   "sha256": "33e38990aff93d486b1b074a84b47e842166b94883b0955057d8dc1c520945dd",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -2222,14 +2222,14 @@
    "angka": "+15 pasal sisipan",
    "bpk_id": 39911,
    "pdf": "https://peraturan.bpk.go.id/Details/39911",
-   "versi": 3,
-   "berkas": "uu-27-2007-v3.json.gz",
-   "ukuran": 34026,
-   "ukuran_asli": 233729,
-   "sha256": "a8519baef2b0a5e3611316c8801b666852077355a4b920be91ede2740e5f92f8",
+   "versi": 4,
+   "berkas": "uu-27-2007-v4.json.gz",
+   "ukuran": 34126,
+   "ukuran_asli": 234370,
+   "sha256": "db80584bb392960a44805fade5f4205d90e3a3f26568a9a0f32aef88281607a6",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-25",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 35 huruf f lalu i"
     ]
@@ -2408,14 +2408,14 @@
    "angka": null,
    "bpk_id": 38807,
    "pdf": "https://peraturan.bpk.go.id/Details/38807",
-   "versi": 2,
-   "berkas": "uu-39-2014-v2.json.gz",
-   "ukuran": 21415,
-   "ukuran_asli": 146769,
-   "sha256": "c8ada2800f86fc795b9a9877ae6a3515602385554668c36b74d5ba21eb498d60",
+   "versi": 3,
+   "berkas": "uu-39-2014-v3.json.gz",
+   "ukuran": 21513,
+   "ukuran_asli": 147317,
+   "sha256": "21ac7e702b8c6740b1ac5d683899eba9209de14b7a792b6a4ddd2b5a4179ee30",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
      "Pasal 102 huruf a lalu f"
     ]
@@ -2507,14 +2507,14 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 38555,
    "pdf": "https://peraturan.bpk.go.id/Details/38555",
-   "versi": 1,
-   "berkas": "uu-13-2010-v1.json.gz",
-   "ukuran": 26982,
-   "ukuran_asli": 167379,
-   "sha256": "7b4b34424b766125f5b33ff6c1ffc7ec593fbf570de73e3afe7668fcf57fbdaa",
+   "versi": 2,
+   "berkas": "uu-13-2010-v2.json.gz",
+   "ukuran": 27226,
+   "ukuran_asli": 167939,
+   "sha256": "7848ea90633603cbf1b642911884b7b56d2a3c1ebc05a6b499d802a0601b3951",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -2557,14 +2557,14 @@
    "angka": "+5 pasal sisipan",
    "bpk_id": 45373,
    "pdf": "https://peraturan.bpk.go.id/Details/45373",
-   "versi": 2,
-   "berkas": "uu-41-1999-v2.json.gz",
-   "ukuran": 30900,
-   "ukuran_asli": 171059,
-   "sha256": "7cf8ff069a4bcbb3f0d18d16565657f67dbb8aff57d0f2d100b742953db626e6",
+   "versi": 3,
+   "berkas": "uu-41-1999-v3.json.gz",
+   "ukuran": 31146,
+   "ukuran_asli": 171535,
+   "sha256": "82247f318370587917b28890a8798bdc801fcc01695ad8f83be2c0e637ac936a",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -32500,6 +32500,42 @@
    "ukuran": 110298,
    "ukuran_asli": 472589,
    "sha256": "0ac2b17b6e48b09b8fe791039455130561d97d78977d74e6a6694c1804ebb567"
+  },
+  {
+   "slug": "mk-168-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "168/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 168/PUU-XXIII/2025",
+   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Pesisir, perkebunan, hortikultura, kehutanan, sumber daya air, dan bank tanah dalam UU Cipta Kerja. Yang diuji Pasal 18, Pasal 29, Pasal 33, Pasal 36, Pasal 53, Pasal 126, dan Pasal 129 UU 6/2023.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15465_1797909086.pdf",
+   "versi": 1,
+   "berkas": "mk-168-puu-xxiii-2025-v1.json.gz",
+   "ukuran": 241395,
+   "ukuran_asli": 1088344,
+   "sha256": "d965b7caa76ce515be8366d6c37064a915a0bbac6c700ccc862ea7b59a7562a5"
+  },
+  {
+   "slug": "mk-213-puu-xxiii-2025",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "213/PUU-XXIII/2025",
+   "tahun": 2026,
+   "tanggal": "22 Desember 2026",
+   "singkatan": "Putusan MK 213/PUU-XXIII/2025",
+   "judul": "Pengujian Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Pengadaan tanah, bank tanah, dan hak pengelolaan dalam UU Cipta Kerja. Yang diuji Pasal 123, Pasal 125, Pasal 137, Pasal 138, dan Pasal 173 UU 6/2023.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_15466_1797915120.pdf",
+   "versi": 1,
+   "berkas": "mk-213-puu-xxiii-2025-v1.json.gz",
+   "ukuran": 303896,
+   "ukuran_asli": 1260741,
+   "sha256": "653f321eac7d02c8cbc0232ebaae80091ba5da4648259909381636da258d222d"
   },
   {
    "slug": "mk-103-puu-xxiii-2025",

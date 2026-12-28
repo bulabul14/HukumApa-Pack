@@ -5,7 +5,9 @@ Pakai: putusan_mk.py <putusan.pdf> <info.json> <keluar.json>        (butuh PyMuP
 
 info.json memuat keterangan yang ditulis dan diperiksa manusia: slug, nomor, judul, tanggal, amar ringkas, url PDF.
 Tiap paragraf bernomor "[3.14]" menjadi satu butir. Duduk perkara yang panjang dibagi per beberapa halaman PDF,
-supaya hasil pencarian menunjuk ke halaman yang bisa dicocokkan. Alamat rumah para pemohon tidak dimuat.
+supaya hasil pencarian menunjuk ke halaman yang bisa dicocokkan. Alamat rumah para pemohon dan NIK tidak dimuat.
+Pilihan di info.json: "gambar" [{"hal", "teks"}] menaruh keterangan di tempat halaman PDF yang hanya berupa gambar,
+dan "samarkan" [[teks asli, pengganti]] untuk data pribadi lain, misalnya alamat saksi.
 """
 import json, re, sys
 import pymupdf
@@ -154,6 +156,22 @@ def main():
     d = pymupdf.open(pdf)
     blok = blok_dari([(i + 1, baris_halaman(p)) for i, p in enumerate(d)])
 
+    for g in info.get("gambar", []):
+        i = next((i for i, b in enumerate(blok) if b["hal"] > g["hal"]), len(blok))
+        blok.insert(i, {"hal": g["hal"], "x": TEPI, "x0": TEPI, "label": "", "teks": g["teks"], "tebal": False, "tengah": False, "n": 1})
+    for asli, ganti in info.get("samarkan", []):
+        kena = [b for b in blok if asli in b.get("teks", "")]
+        if not kena:
+            sys.exit(f"Teks yang harus disamarkan tidak ditemukan: {asli}")
+        for b in kena:
+            b["teks"] = b["teks"].replace(asli, ganti)
+    nik = lambda t: re.sub(r"(?<!\d)\d{16}(?!\d)", "(nomor tidak dimuat)", t)
+    for b in blok:
+        if "tabel" in b:
+            b["tabel"] = [[nik(c) for c in r] for r in b["tabel"]]
+        else:
+            b["teks"] = nik(b["teks"])
+
     judul = {"identitas": "Identitas perkara", "duduk": "Duduk perkara", "pertimbangan": "Pertimbangan hukum",
              "konklusi": "Konklusi", "amar": "Amar putusan", "berbeda": "Pendapat berbeda", "penutup": "Penutup"}
     batas = [("duduk", r"^(2\. )?DUDUK PERKARA$"), ("pertimbangan", r"^(3\. )?PERTIMBANGAN HUKUM$"), ("konklusi", r"^(4\. )?KONKLUSI$"),
@@ -219,7 +237,7 @@ def main():
     # Bagian yang tata letaknya bukan alinea (daftar pemohon, tanda tangan) ditulis di info.json.
     awal = isi[0]["isi"][0]["blok"]
     # Pemohon tanpa kuasa hukum: daftarnya diakhiri "Selanjutnya Pemohon I sampai dengan …".
-    sisa_awal = next(i for i, b in enumerate(awal) if re.match(r"Berdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai", b["teks"]))
+    sisa_awal = next(i for i, b in enumerate(awal) if re.match(r"(Dalam hal ini b|B)erdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai", b["teks"]))
     mulai = 1 + next(i for i, b in enumerate(awal) if b["teks"].startswith("Yang mengadili"))
     awal[mulai:sisa_awal] = [{"label": f"{i}.", "teks": t} for i, t in enumerate(info["pemohon"], 1)] + [{"teks": "(Alamat para pemohon tidak dimuat di sini. Lihat PDF resmi.)"}]
     isi[-1]["isi"][0]["blok"][1:] = [{"teks": t} for t in info["tanda_tangan"]]
@@ -231,7 +249,7 @@ def main():
             if "blok" in n:
                 n["blok"] = [b for b in n["blok"] if b.get("teks") or "tabel" in b]
 
-    keluar_data = {**{k: v for k, v in info.items() if k not in ("sub", "pemohon", "tanda_tangan")}, "isi": isi, "halaman_pdf": len(d)}
+    keluar_data = {**{k: v for k, v in info.items() if k not in ("sub", "pemohon", "tanda_tangan", "gambar", "samarkan")}, "isi": isi, "halaman_pdf": len(d)}
     json.dump(keluar_data, open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
