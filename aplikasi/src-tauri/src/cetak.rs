@@ -1,5 +1,6 @@
 //! Peraturan menjadi PDF untuk diunduh atau dicetak. Tiap halaman diberi label kecil di pojok kiri bawah.
 use crate::katalog::Hasil;
+use crate::perpus::versi_mk;
 use krilla::action::{Action, LinkAction};
 use krilla::annotation::{LinkAnnotation, Target};
 use krilla::color::rgb;
@@ -569,7 +570,8 @@ impl Penyusun {
         let versi = larik(&p["versi"]);
         let akhir = versi.last();
         let asli = akhir.is_none_or(|v| v["status"] == "asli");
-        if let Some(v) = akhir.filter(|_| !asli) {
+        let dari_mk = akhir.is_some_and(versi_mk);
+        if let Some(v) = versi.iter().rev().find(|v| !versi_mk(v)).filter(|v| v["status"] != "asli") {
             let mut t = str_(v, "catatan");
             if t.is_empty() {
                 t = format!("{} oleh {}.", kapital(&str_(v, "status")), str_(v, "sumber"));
@@ -584,7 +586,17 @@ impl Penyusun {
             self.tambah(Blok::baru(t, CATATAN, 3.0).tengah().tahan());
         }
         for r in larik(&p["riwayat"]) {
-            self.tambah(Blok::baru(format!("{} oleh {}. {}", str_(r, "jenis"), str_(r, "oleh"), str_(r, "catatan") + if r["usang"] == true { " Pasal ini diubah sesudah putusan itu." } else { "" }), CATATAN, 3.0).tengah().tahan());
+            let akibat = match r["efek"].as_str() {
+                Some("batal") => "Dibatalkan oleh".to_string(),
+                Some("sebagian") => "Sebagian dibatalkan oleh".to_string(),
+                Some("syarat") => "Dimaknai oleh".to_string(),
+                _ => format!("{} oleh", str_(r, "jenis")),
+            };
+            self.tambah(Blok::baru(format!("{akibat} {}. {}", str_(r, "oleh"), str_(r, "catatan") + if r["usang"] == true { " Pasal ini diubah sesudah putusan itu." } else { "" }), CATATAN, 3.0).tengah().tahan());
+        }
+        if dari_mk {
+            let t = "Bunyi di bawah ini disusun HukumApa dari amar putusan Mahkamah Konstitusi, bukan naskah resmi.";
+            self.tambah(Blok::baru(t, CATATAN, 3.0).tengah().tahan());
         }
         let bertingkat = versi.len() > 1;
         let ayat = if bertingkat { &akhir.unwrap()["ayat"] } else { &p["ayat"] };
