@@ -338,7 +338,8 @@
     "uu-28-2009",
     "uu-19-2000",
     "uu-20-2000",
-    "uu-34-2000"
+    "uu-34-2000",
+    "uu-19-1997"
    ]
   },
   {
@@ -551,7 +552,8 @@
     "uu-31-2002",
     "uu-4-2000",
     "uu-24-2000",
-    "uu-25-2000"
+    "uu-25-2000",
+    "uu-16-1997"
    ]
   },
   {
@@ -652,7 +654,11 @@
     "uu-15-2001",
     "uu-30-2000",
     "uu-31-2000",
-    "uu-32-2000"
+    "uu-32-2000",
+    "uu-32-1997",
+    "uu-8-1997",
+    "uu-7-1994",
+    "uu-4-1996"
    ]
   },
   {
@@ -699,7 +705,8 @@
     "pp-83-2015",
     "pp-14-2016",
     "pp-13-2017",
-    "uu-4-2016"
+    "uu-4-2016",
+    "uu-4-1996"
    ]
   },
   {
@@ -1045,7 +1052,11 @@
     "uu-33-2004",
     "uu-41-2004",
     "uu-17-2003",
-    "uu-24-2002"
+    "uu-24-2002",
+    "uu-10-1995",
+    "uu-8-1995",
+    "uu-32-1997",
+    "uu-24-1999"
    ]
   },
   {
@@ -4238,30 +4249,31 @@
    "nomor": "4",
    "tahun": 2023,
    "singkatan": "UU P2SK",
-   "judul": "Pengembangan dan Penguatan Sektor Keuangan (kutipan Pasal 14, 15, 202)",
+   "judul": "Pengembangan dan Penguatan Sektor Keuangan (kutipan Pasal 14, 15, 19-22, 187, 188, 202)",
    "status": "Sudah masuk ke UU yang diubah",
-   "perubahan": "Mengubah UU Perbankan, Perbankan Syariah, Perkoperasian",
-   "pasal": 3,
-   "angka": "115 butir perubahan",
+   "perubahan": "Mengubah UU Perbankan, Perbankan Syariah, Pasar Modal, Perdagangan Berjangka, Perkoperasian",
+   "pasal": 9,
+   "angka": "171 butir perubahan",
    "bpk_id": 240203,
    "pdf": "https://peraturan.bpk.go.id/Details/240203",
-   "versi": 3,
-   "berkas": "uu-4-2023-v3.json.gz",
-   "ukuran": 37288,
-   "ukuran_asli": 274714,
-   "sha256": "de4ba4610e165ae9fef36fd0bcf1b7d4169b3493fdab3cc6e472a0748d7bb3c6",
+   "versi": 4,
+   "berkas": "uu-4-2023-v4.json.gz",
+   "ukuran": 64213,
+   "ukuran_asli": 468177,
+   "sha256": "f704bb7e1ce58a2798b9af268087bc385656960d182a9d3e9b9e238e0a6dcfa0",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-28",
     "temuan": [
-     "Pasal 14 ayat 1 lalu 3",
-     "Pasal 14 huruf e lalu g",
-     "Pasal 14 huruf c lalu 2",
-     "Pasal 14 huruf a lalu d",
-     "Pasal 14 huruf d lalu f",
-     "Pasal 14 huruf h lalu m",
-     "Pasal 15 ayat 6 lalu 8",
-     "Pasal 15 huruf k lalu m"
+     "Pasal 7B ayat 1 lalu 3",
+     "Pasal 13 huruf e lalu g",
+     "Pasal 36A huruf c lalu 2",
+     "Pasal 37 huruf a lalu d",
+     "Pasal 37 huruf d lalu f",
+     "Pasal 37 huruf h lalu m",
+     "Pasal 5 ayat 6 lalu 8",
+     "Pasal 19 huruf k lalu m",
+     "Pasal 54 huruf k lalu m"
     ]
    }
   },
@@ -16089,21 +16101,17 @@
    "status": "Berlaku",
    "perubahan": "Mengubah UU 4/2023",
    "pasal": 2,
-   "angka": 91,
+   "angka": 93,
    "bpk_id": 350166,
    "pdf": "https://peraturan.bpk.go.id/Details/350166",
-   "versi": 2,
-   "berkas": "uu-4-2026-v2.json.gz",
-   "ukuran": 73601,
-   "ukuran_asli": 464090,
-   "sha256": "9fdc0ff9f724ba44a6a9db4b4692e6f937fdc473a0222e944e130275cd4ed020",
+   "versi": 3,
+   "berkas": "uu-4-2026-v3.json.gz",
+   "ukuran": 73639,
+   "ukuran_asli": 464489,
+   "sha256": "4a63cdc2be2a5c7bd46952c8b0ef33c8758b87b44e914dda177583b3a13fd039",
    "bukti": {
-    "tingkat": "belum",
-    "tanggal": "2026-12-25",
-    "temuan": [
-     "Pasal I: tanda aneh “l5c”",
-     "Pasal I: tanda aneh “ko4vensional”"
-    ]
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -24127,20 +24135,20 @@
    "tahun": 2011,
    "singkatan": "UU Perubahan Perdagangan Berjangka Komoditi",
    "judul": "Perubahan atas Undang-Undang Nomor 32 Tahun 1997 tentang Perdagangan Berjangka Komoditi",
-   "status": "Berlaku, dengan perubahan",
-   "perubahan": "Diubah UU 4/2023",
+   "status": "Berlaku",
+   "perubahan": "Mengubah UU 32/1997",
    "pasal": 44,
-   "angka": 35,
+   "angka": 37,
    "bpk_id": 39186,
    "pdf": "https://peraturan.bpk.go.id/Details/39186",
-   "versi": 2,
-   "berkas": "uu-10-2011-v2.json.gz",
-   "ukuran": 27079,
-   "ukuran_asli": 186070,
-   "sha256": "c8c5dc0cee4441be710fdb08ccd5cbb1ceb2e2943886db890d2ccf2730d6a235",
+   "versi": 3,
+   "berkas": "uu-10-2011-v3.json.gz",
+   "ukuran": 23663,
+   "ukuran_asli": 156878,
+   "sha256": "a53e28182496a1d87c44f16deeca50819f2d222cfde0fda93201643d722afcd5",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -27711,17 +27719,17 @@
    "status": "Berlaku",
    "perubahan": "Mengubah UU 10/1995",
    "pasal": 87,
-   "angka": 84,
+   "angka": 101,
    "bpk_id": 40189,
    "pdf": "https://peraturan.bpk.go.id/Details/40189",
-   "versi": 2,
-   "berkas": "uu-17-2006-v2.json.gz",
-   "ukuran": 53610,
-   "ukuran_asli": 338500,
-   "sha256": "c44092b3d34b3125d43002de4eee31cc16a769175a6fde1a3fc99fd115a9c026",
+   "versi": 3,
+   "berkas": "uu-17-2006-v3.json.gz",
+   "ukuran": 54197,
+   "ukuran_asli": 343657,
+   "sha256": "7c9d8b6f3af0c4472359766504f0c2dfed4df48047edf31d232146a0d59aade9",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -31115,17 +31123,17 @@
    "status": "Berlaku",
    "perubahan": "Mengubah UU 19/1997",
    "pasal": 23,
-   "angka": 26,
+   "angka": 27,
    "bpk_id": 44984,
    "pdf": "https://peraturan.bpk.go.id/Details/44984",
-   "versi": 2,
-   "berkas": "uu-19-2000-v2.json.gz",
-   "ukuran": 18192,
-   "ukuran_asli": 118703,
-   "sha256": "18cb166d019b6aae862e86d77df57ac7eafded62c141870a6c5fc3b36808f85c",
+   "versi": 3,
+   "berkas": "uu-19-2000-v3.json.gz",
+   "ukuran": 19253,
+   "ukuran_asli": 130836,
+   "sha256": "5481e1062eff332d02ba6acdb5b38a3a8d5f9f1d6fe49922d43e81445ccfbfbe",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-28"
    }
   },
   {
@@ -31721,6 +31729,213 @@
    "ukuran": 4978,
    "ukuran_asli": 16439,
    "sha256": "c21a5326f21d6eeb1ade47aac7fff2e647c02e3536166db05bf82beef7342f05",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-10-1995",
+   "jenis": "Undang-Undang",
+   "nomor": "10",
+   "tahun": 1995,
+   "singkatan": "UU Kepabeanan",
+   "judul": "Kepabeanan",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan UU 17/2006",
+   "pasal": 156,
+   "angka": "+38 pasal sisipan",
+   "bpk_id": 46201,
+   "pdf": "https://peraturan.bpk.go.id/Details/46201",
+   "versi": 1,
+   "berkas": "uu-10-1995-v1.json.gz",
+   "ukuran": 65929,
+   "ukuran_asli": 541479,
+   "sha256": "5b043224cf1cb262d77dc9bed8341bd355d404d3cc68d5f71bdaf0a648597ed3",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-8-1995",
+   "jenis": "Undang-Undang",
+   "nomor": "8",
+   "tahun": 1995,
+   "singkatan": "UU Pasar Modal",
+   "judul": "Pasar Modal",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan UU 4/2023 dan UU 4/2026",
+   "pasal": 147,
+   "angka": "+31 pasal sisipan",
+   "bpk_id": 46197,
+   "pdf": "https://peraturan.bpk.go.id/Details/46197",
+   "versi": 1,
+   "berkas": "uu-8-1995-v1.json.gz",
+   "ukuran": 65086,
+   "ukuran_asli": 494335,
+   "sha256": "3cc87748fcb5c5b473d40a0b2650fceb1297e3537bca8470769bb50ac0f4ae24",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-32-1997",
+   "jenis": "Undang-Undang",
+   "nomor": "32",
+   "tahun": 1997,
+   "singkatan": "UU Perdagangan Berjangka Komoditi",
+   "judul": "Perdagangan Berjangka Komoditi",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan UU 10/2011 dan UU 4/2023",
+   "pasal": 96,
+   "angka": "+15 pasal sisipan",
+   "bpk_id": 46052,
+   "pdf": "https://peraturan.bpk.go.id/Details/46052",
+   "versi": 1,
+   "berkas": "uu-32-1997-v1.json.gz",
+   "ukuran": 35482,
+   "ukuran_asli": 315747,
+   "sha256": "569dd45ae57da5deed1fe2a161d559408b022a20b09c844cb39478feba2a2cca",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-4-1996",
+   "jenis": "Undang-Undang",
+   "nomor": "4",
+   "tahun": 1996,
+   "singkatan": "UU Hak Tanggungan",
+   "judul": "Hak Tanggungan atas Tanah Beserta Benda-Benda yang Berkaitan dengan Tanah",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 31,
+   "angka": "",
+   "bpk_id": 46093,
+   "pdf": "https://peraturan.bpk.go.id/Details/46093",
+   "versi": 1,
+   "berkas": "uu-4-1996-v1.json.gz",
+   "ukuran": 18704,
+   "ukuran_asli": 86221,
+   "sha256": "8535d403c79809b1d4824e3b3a314e29befc2ea6d8598d02ce563db356fe2628",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-24-1999",
+   "jenis": "Undang-Undang",
+   "nomor": "24",
+   "tahun": 1999,
+   "singkatan": "UU Lalu Lintas Devisa",
+   "judul": "Lalu Lintas Devisa dan Sistem Nilai Tukar",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 9,
+   "angka": "",
+   "bpk_id": 45335,
+   "pdf": "https://peraturan.bpk.go.id/Details/45335",
+   "versi": 1,
+   "berkas": "uu-24-1999-v1.json.gz",
+   "ukuran": 3787,
+   "ukuran_asli": 12942,
+   "sha256": "cfa1878e2bca9ba546507b6591ad6d5e4f09166a4ccd2ac0a7acb9fb5fd53e50",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-8-1997",
+   "jenis": "Undang-Undang",
+   "nomor": "8",
+   "tahun": 1997,
+   "singkatan": "UU Dokumen Perusahaan",
+   "judul": "Dokumen Perusahaan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 31,
+   "angka": "",
+   "bpk_id": 45929,
+   "pdf": "https://peraturan.bpk.go.id/Details/45929",
+   "versi": 1,
+   "berkas": "uu-8-1997-v1.json.gz",
+   "ukuran": 8118,
+   "ukuran_asli": 38395,
+   "sha256": "111b7415020ae22613ee8196398a3fc2fe1a47dd3d9a8b51d0462bb34e0285c2",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-16-1997",
+   "jenis": "Undang-Undang",
+   "nomor": "16",
+   "tahun": 1997,
+   "singkatan": "UU Statistik",
+   "judul": "Statistik",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 43,
+   "angka": "",
+   "bpk_id": 45944,
+   "pdf": "https://peraturan.bpk.go.id/Details/45944",
+   "versi": 1,
+   "berkas": "uu-16-1997-v1.json.gz",
+   "ukuran": 8908,
+   "ukuran_asli": 41347,
+   "sha256": "01e9eb9671c3ddd42842e3b62452431b950a25f5dc9b4b5ddd3ef871e88c06b0",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-19-1997",
+   "jenis": "Undang-Undang",
+   "nomor": "19",
+   "tahun": 1997,
+   "singkatan": "UU Penagihan Pajak dengan Surat Paksa",
+   "judul": "Penagihan Pajak dengan Surat Paksa",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan UU 19/2000",
+   "pasal": 47,
+   "angka": "+2 pasal sisipan",
+   "bpk_id": 46002,
+   "pdf": "https://peraturan.bpk.go.id/Details/46002",
+   "versi": 1,
+   "berkas": "uu-19-1997-v1.json.gz",
+   "ukuran": 26834,
+   "ukuran_asli": 239590,
+   "sha256": "e9d444ef5d4b711a4c0f3c1557bf5ed4f18d83563a10b2935a9ab454f8893070",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-7-1994",
+   "jenis": "Undang-Undang",
+   "nomor": "7",
+   "tahun": 1994,
+   "singkatan": "UU Pengesahan Persetujuan WTO",
+   "judul": "Pengesahan Agreement Establishing the World Trade Organization (Persetujuan Pembentukan Organisasi Perdagangan Dunia)",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 2,
+   "angka": "",
+   "bpk_id": 46225,
+   "pdf": "https://peraturan.bpk.go.id/Details/46225",
+   "versi": 1,
+   "berkas": "uu-7-1994-v1.json.gz",
+   "ukuran": 9988,
+   "ukuran_asli": 33987,
+   "sha256": "41c5b107b9d46c9ea10ef4d9f9c8303e9e366f1f9f605e1ff564108d3e56b85b",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
