@@ -140,6 +140,14 @@ fn rapikan(s: &str) -> String {
             '∧' => out.push('^'),
             '∨' => out.push('v'),
             'ḥ' => out.push('h'),
+            '▪' | '⚫' => out.push('•'),
+            '✔' => out.push('v'),
+            '∗' => out.push('*'),
+            '∑' => out.push('Σ'),
+            'ₑ' => out.push('e'),
+            'ₒ' => out.push('o'),
+            // Alfa dari fon Symbol.
+            '\u{f061}' => out.push('α'),
             c => out.push(c),
         }
     }
@@ -1093,8 +1101,8 @@ mod uji {
             for b in &p.blok {
                 let sel: String = b.tabel.iter().flat_map(|t| &t.baris).flatten().map(|c| c.teks.as_str()).collect();
                 for c in rapikan(&format!("{}{}{sel}", b.label, b.teks)).chars().filter(|c| !c.is_whitespace()) {
-                    // Kutipan hukum Korea, Tiongkok, dan Jepang di putusan belum ada di fon: di PDF tampil sebagai kotak.
-                    let asia = e.slug.starts_with("mk-") && matches!(c, '\u{ac00}'..='\u{d7a3}' | '\u{3000}'..='\u{30ff}' | '\u{4e00}'..='\u{9fff}' | '\u{ff00}'..='\u{ffef}');
+                    // Kutipan hukum Korea, Tiongkok, Jepang, dan Arab di putusan belum ada di fon: di PDF tampil sebagai kotak.
+                    let asia = e.slug.starts_with("mk-") && matches!(c, '\u{0600}'..='\u{06ff}' | '\u{ac00}'..='\u{d7a3}' | '\u{3000}'..='\u{30ff}' | '\u{4e00}'..='\u{9fff}' | '\u{ff00}'..='\u{ffef}');
                     let h = &huruf[b.gaya.huruf];
                     assert!(asia || h.muka.glyph_index(c).is_some() || h.perlu_cadangan(c), "{}: {c:?} tidak ada di fon", e.slug);
                 }

@@ -7,6 +7,7 @@ info.json memuat keterangan yang ditulis dan diperiksa manusia: slug, nomor, jud
 Tiap paragraf bernomor "[3.14]" menjadi satu butir. Duduk perkara yang panjang dibagi per beberapa halaman PDF,
 supaya hasil pencarian menunjuk ke halaman yang bisa dicocokkan. Daftar pemohon ditulis di info.json: satu kalimat (tanpa alamat),
 atau daftar baris seperti di naskah (nama, jabatan, alamat).
+Bila "pemohon" tidak ditulis, identitas perkara disalin seperti di naskah.
 Pilihan di info.json: "gambar" [{"hal", "teks"}] menaruh keterangan di tempat halaman PDF yang hanya berupa gambar;
 "batas_pemohon" pola awal kalimat sesudah daftar pemohon, bila bukan "Berdasarkan Surat Kuasa …".
 """
@@ -164,7 +165,7 @@ def main():
 
     judul = {"identitas": "Identitas perkara", "duduk": "Duduk perkara", "pertimbangan": "Pertimbangan hukum",
              "konklusi": "Konklusi", "amar": "Amar putusan", "berbeda": "Pendapat berbeda", "penutup": "Penutup"}
-    batas = [("duduk", r"^(2\. )?DUDUK PERKARA$"), ("pertimbangan", r"^(3\. )?PERTIMBANGAN HUKUM$"), ("konklusi", r"^(4\. )?KONKLUSI$"),
+    batas = [("duduk", r"^(2\. )?DUDUK PERKARA$"), ("pertimbangan", r"^(3\. )?PERTIMBANGAN HUKUM$"), ("konklusi", r"^(4\. )?KONKLUSI:?$"),
              ("amar", r"^(5\. )?AMAR PUTUSAN$"), ("berbeda", r"^(6\. )?(PENDAPAT|ALASAN) BERBEDA.*"), ("penutup", r"^\*\*\*$")]
     bab = {k: [] for k in judul}
     kini, sisa = "identitas", list(batas)
@@ -225,19 +226,21 @@ def main():
         isi.append({"jenis": "aturan", "id": "b-" + k, "judul": judul[k], "isi": anak})
 
     # Bagian yang tata letaknya bukan alinea (daftar pemohon, tanda tangan) ditulis di info.json.
-    awal = isi[0]["isi"][0]["blok"]
-    # Pemohon tanpa kuasa hukum: daftarnya diakhiri "Selanjutnya Pemohon I sampai dengan …".
-    # Bila kalimat sesudahnya lain, tulis awalnya di "batas_pemohon"; "" berarti daftar pemohon sampai akhir butir [1.1].
-    batas_pemohon = info.get("batas_pemohon", r"(Dalam hal ini b|B)erdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai")
-    sisa_awal = next(i for i, b in enumerate(awal) if re.match(batas_pemohon, b["teks"])) if batas_pemohon else len(awal)
-    mulai = 1 + next(i for i, b in enumerate(awal) if b["teks"].startswith("Yang mengadili"))
-    daftar = []
-    for i, t in enumerate(info["pemohon"], 1):
-        baris = [t] if isinstance(t, str) else t
-        daftar += [{"label": f"{i}.", "teks": baris[0]} if len(info["pemohon"]) > 1 else {"teks": baris[0], "inden": 2}] + [{"teks": x, "inden": 2} for x in baris[1:]]
-    if any(isinstance(t, str) for t in info["pemohon"]):
-        daftar.append({"teks": "(Alamat para pemohon tidak dimuat di sini. Lihat PDF resmi.)"})
-    awal[mulai:sisa_awal] = daftar
+    # Tanpa "pemohon" di info.json, bagian identitas dibiarkan seperti di naskah.
+    if "pemohon" in info:
+        awal = isi[0]["isi"][0]["blok"]
+        # Pemohon tanpa kuasa hukum: daftarnya diakhiri "Selanjutnya Pemohon I sampai dengan …".
+        # Bila kalimat sesudahnya lain, tulis awalnya di "batas_pemohon"; "" berarti daftar pemohon sampai akhir butir [1.1].
+        batas_pemohon = info.get("batas_pemohon", r"(Dalam hal ini b|B)erdasarkan Surat Kuasa|Selanjutnya Pemohon I sampai")
+        sisa_awal = next(i for i, b in enumerate(awal) if re.match(batas_pemohon, b["teks"])) if batas_pemohon else len(awal)
+        mulai = 1 + next(i for i, b in enumerate(awal) if b["teks"].startswith("Yang mengadili"))
+        daftar = []
+        for i, t in enumerate(info["pemohon"], 1):
+            baris = [t] if isinstance(t, str) else t
+            daftar += [{"label": f"{i}.", "teks": baris[0]} if len(info["pemohon"]) > 1 else {"teks": baris[0], "inden": 2}] + [{"teks": x, "inden": 2} for x in baris[1:]]
+        if any(isinstance(t, str) for t in info["pemohon"]):
+            daftar.append({"teks": "(Alamat para pemohon tidak dimuat di sini. Lihat PDF resmi.)"})
+        awal[mulai:sisa_awal] = daftar
     # Alinea penutup bisa terbelah di pergantian halaman: sambung semua baris sebelum "KETUA,".
     tutup_ = isi[-1]["isi"][0]["blok"]
     ketua = next((i for i, b in enumerate(tutup_) if b.get("teks", "").strip().startswith("KETUA")), 1)
