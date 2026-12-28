@@ -418,7 +418,9 @@
     "uu-29-2004",
     "uu-13-1998",
     "uu-4-1979",
-    "uu-22-1946"
+    "uu-22-1946",
+    "uu-9-1961",
+    "uu-8-1990"
    ]
   },
   {
@@ -553,7 +555,9 @@
     "uu-4-2000",
     "uu-24-2000",
     "uu-25-2000",
-    "uu-16-1997"
+    "uu-16-1997",
+    "uu-7-1978",
+    "uu-12-1980"
    ]
   },
   {
@@ -707,7 +711,10 @@
     "pp-14-2016",
     "pp-13-2017",
     "uu-4-2016",
-    "uu-4-1996"
+    "uu-4-1996",
+    "uu-2-1960",
+    "uu-20-1961",
+    "perppu-51-1960"
    ]
   },
   {
@@ -791,7 +798,8 @@
     "uu-21-2004",
     "uu-27-2003",
     "uu-20-2002",
-    "uu-5-1983"
+    "uu-5-1983",
+    "uu-16-1964"
    ]
   },
   {
@@ -829,7 +837,8 @@
     "uu-21-2009",
     "uu-4-2006",
     "uu-16-2006",
-    "uu-18-2004"
+    "uu-18-2004",
+    "uu-16-1964"
    ]
   },
   {
@@ -1112,7 +1121,8 @@
     "uu-20-2006",
     "uu-21-2006",
     "uu-34-2004",
-    "uu-3-2002"
+    "uu-3-2002",
+    "perppu-23-1959"
    ]
   },
   {
@@ -31960,6 +31970,213 @@
    "ukuran": 6482,
    "ukuran_asli": 24141,
    "sha256": "3b849fc275c6dc4a53f8289e09b854b3113ea04ff653d2e6abe66072ec0eb4a1",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-2-1960",
+   "jenis": "Undang-Undang",
+   "nomor": "2",
+   "tahun": 1960,
+   "singkatan": "UU Perjanjian Bagi Hasil",
+   "judul": "Perjanjian Bagi Hasil",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 17,
+   "angka": "7 bab",
+   "bpk_id": 51300,
+   "pdf": "https://peraturan.bpk.go.id/Details/51300",
+   "versi": 1,
+   "berkas": "uu-2-1960-v1.json.gz",
+   "ukuran": 11587,
+   "ukuran_asli": 41999,
+   "sha256": "90938286586757acd62ffe3331a527afa4f29538856d5cb157288b678e13c863",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-16-1964",
+   "jenis": "Undang-Undang",
+   "nomor": "16",
+   "tahun": 1964,
+   "singkatan": "UU Bagi Hasil Perikanan",
+   "judul": "Bagi Hasil Perikanan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 21,
+   "angka": "11 bab",
+   "bpk_id": 50325,
+   "pdf": "https://peraturan.bpk.go.id/Details/50325",
+   "versi": 1,
+   "berkas": "uu-16-1964-v1.json.gz",
+   "ukuran": 10869,
+   "ukuran_asli": 45402,
+   "sha256": "f13d11e383f77db4627cef369a4f2b320994871962eef545c00684d6f163e092",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-20-1961",
+   "jenis": "Undang-Undang",
+   "nomor": "20",
+   "tahun": 1961,
+   "singkatan": "UU Pencabutan Hak atas Tanah",
+   "judul": "Pencabutan Hak-Hak atas Tanah dan Benda-Benda yang Ada Diatasnya",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 13,
+   "angka": "",
+   "bpk_id": 51250,
+   "pdf": "https://peraturan.bpk.go.id/Details/51250",
+   "versi": 1,
+   "berkas": "uu-20-1961-v1.json.gz",
+   "ukuran": 7387,
+   "ukuran_asli": 29000,
+   "sha256": "f679d9e24062920149595107d7aeed4b11b8ce8bcb7e1e6f3787f2199e07e03a",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "perppu-51-1960",
+   "jenis": "Peraturan Pemerintah Pengganti Undang-Undang",
+   "nomor": "51",
+   "tahun": 1960,
+   "singkatan": "Perppu Larangan Pemakaian Tanah Tanpa Izin",
+   "judul": "Larangan Pemakaian Tanah Tanpa Izin yang Berhak atau Kuasanya",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 7,
+   "angka": "",
+   "bpk_id": 53606,
+   "pdf": "https://peraturan.bpk.go.id/Details/53606",
+   "versi": 1,
+   "berkas": "perppu-51-1960-v1.json.gz",
+   "ukuran": 5873,
+   "ukuran_asli": 20267,
+   "sha256": "c62ee526d252f277627631e36242634d9dd374094f8505106c63a275867c590d",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-9-1961",
+   "jenis": "Undang-Undang",
+   "nomor": "9",
+   "tahun": 1961,
+   "singkatan": "UU Pengumpulan Uang atau Barang",
+   "judul": "Pengumpulan Uang atau Barang",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 9,
+   "angka": "",
+   "bpk_id": 51166,
+   "pdf": "https://peraturan.bpk.go.id/Details/51166",
+   "versi": 1,
+   "berkas": "uu-9-1961-v1.json.gz",
+   "ukuran": 5077,
+   "ukuran_asli": 15877,
+   "sha256": "1eaeae479ebf722389bf833a523e4f62f0c954618ffdc5f01c374c9cc474fe70",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-7-1978",
+   "jenis": "Undang-Undang",
+   "nomor": "7",
+   "tahun": 1978,
+   "singkatan": "UU Hak Keuangan Presiden dan Wakil Presiden",
+   "judul": "Hak Keuangan/Administratif Presiden dan Wakil Presiden serta Bekas Presiden dan Wakil Presiden Republik Indonesia",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 23,
+   "angka": "6 bab",
+   "bpk_id": 47167,
+   "pdf": "https://peraturan.bpk.go.id/Details/47167",
+   "versi": 1,
+   "berkas": "uu-7-1978-v1.json.gz",
+   "ukuran": 4758,
+   "ukuran_asli": 22884,
+   "sha256": "d6e3ecdd49f6a3d47eaecce8e0b1a715fc646d055c204b639e2fcc96efbe9f82",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-12-1980",
+   "jenis": "Undang-Undang",
+   "nomor": "12",
+   "tahun": 1980,
+   "singkatan": "UU Hak Keuangan Pimpinan dan Anggota Lembaga Negara",
+   "judul": "Hak Keuangan/Administratif Pimpinan dan Anggota Lembaga Tertinggi/Tinggi Negara serta Bekas Pimpinan Lembaga Tertinggi/Tinggi Negara dan Bekas Anggota Lembaga Tinggi Negara",
+   "status": "Berlaku",
+   "perubahan": "Inkonstitusional bersyarat, harus diganti paling lama 16 Maret 2028",
+   "pasal": 30,
+   "angka": "8 bab",
+   "bpk_id": 47143,
+   "pdf": "https://peraturan.bpk.go.id/Details/47143",
+   "versi": 1,
+   "berkas": "uu-12-1980-v1.json.gz",
+   "ukuran": 6742,
+   "ukuran_asli": 35982,
+   "sha256": "cb2f89a0c23b4707007653f6290f11060940dc437b7fc937d73904c1031afc89",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "uu-8-1990",
+   "jenis": "Undang-Undang",
+   "nomor": "8",
+   "tahun": 1990,
+   "singkatan": "UU Akademi Ilmu Pengetahuan Indonesia",
+   "judul": "Akademi Ilmu Pengetahuan Indonesia",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 17,
+   "angka": "8 bab",
+   "bpk_id": 46713,
+   "pdf": "https://peraturan.bpk.go.id/Details/46713",
+   "versi": 1,
+   "berkas": "uu-8-1990-v1.json.gz",
+   "ukuran": 7118,
+   "ukuran_asli": 28131,
+   "sha256": "340373d9717015c9db3d0d904b1a1e4a10ae7a350b5c503573dc7be576a7ac77",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-28"
+   }
+  },
+  {
+   "slug": "perppu-23-1959",
+   "jenis": "Peraturan Pemerintah Pengganti Undang-Undang",
+   "nomor": "23",
+   "tahun": 1959,
+   "singkatan": "Perppu Keadaan Bahaya",
+   "judul": "Keadaan Bahaya",
+   "status": "Berlaku",
+   "perubahan": "Dikonsolidasi dengan Perppu 22/1960 dan 52/1960",
+   "pasal": 62,
+   "angka": "7 bab",
+   "bpk_id": 53973,
+   "pdf": "https://peraturan.bpk.go.id/Details/53973",
+   "versi": 1,
+   "berkas": "perppu-23-1959-v1.json.gz",
+   "ukuran": 24934,
+   "ukuran_asli": 115816,
+   "sha256": "ede0ac81da9b4e73520d25db3651db692213555bca8b82fb1f138c3b2e907039",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-28"
