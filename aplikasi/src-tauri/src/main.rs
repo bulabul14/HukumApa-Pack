@@ -3,6 +3,7 @@
 mod cetak;
 mod katalog;
 mod mcp;
+mod menu;
 mod pembaruan;
 mod perpus;
 
@@ -420,6 +421,7 @@ fn main() {
     tauri::Builder::default()
         .plugin(tauri_plugin_updater::Builder::new().build())
         .manage(pembaruan::Tersedia::default())
+        .manage(menu::Centang::default())
         .setup(|app| {
             let folder = app.path().app_data_dir()?;
             std::fs::create_dir_all(&folder)?;
@@ -430,12 +432,16 @@ fn main() {
                 cache_unduh,
                 batal_unduh: AtomicBool::new(false),
             });
+            // Di Windows dan Linux bilah menu macOS tidak dipakai, kecuali di build uji.
+            if cfg!(any(target_os = "macos", debug_assertions)) {
+                menu::pasang(app.handle())?;
+            }
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
             muat, segarkan, atur_sumber, unduh, batal_unduh, hapus, pasang_berkas, baca, cari, info_mcp, buka_resmi, perbesar, buat_pdf,
             buka_laporan, catatan, simpan_catatan, hapus_semua_catatan, ekspor_catatan,
-            pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
+            menu::atur_menu, menu::jendela_baru, pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
         ])
         .run(tauri::generate_context!())
         .expect("HukumApa gagal dijalankan");

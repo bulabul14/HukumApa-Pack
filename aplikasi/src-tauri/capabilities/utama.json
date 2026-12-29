@@ -1,6 +1,15 @@
 {
   "identifier": "utama",
-  "description": "Jendela utama hanya memakai perintah aplikasi sendiri",
-  "windows": ["main"],
-  "permissions": ["core:default"]
+  "description": "Semua jendela hanya memakai perintah aplikasi sendiri",
+  "windows": [
+    "main",
+    "jendela-*"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "core:window:allow-set-title",
+    "core:window:allow-start-dragging",
+    "core:window:allow-internal-toggle-maximize"
+  ]
 }
