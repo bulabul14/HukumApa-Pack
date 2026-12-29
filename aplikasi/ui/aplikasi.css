@@ -272,3 +272,5 @@ mark.sorot{background:var(--mark);cursor:pointer;padding:.05em 0}
   --st-ok:#A6F0C2;--st-ubah:#BBD3FF;--st-sisip:#E2C9FF;--st-mk:#FFD0A8;--st-cabut:#FFC4BE}
 :root[data-kontras=tinggi] :is(.reg-sub,.nav small,.nav .bg,.nav .pl:not(.on),.nav .pg,.h-links a,.lead,.d-sel){color:var(--side-hi)!important}
 :root[data-kontras=tinggi] .content a:not(.no a){text-decoration:underline}
+
+.pk-pilih{margin:22px 0 6px;text-align:left}.pk-pilih h3{margin:0 0 10px;font:600 15px var(--sans)}.pk-saring{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}

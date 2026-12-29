@@ -520,6 +520,21 @@
   const perlu = xs => xs.filter(r => !terpasang(r.slug) || usang(r));
   const isiPaket = p => p.isi.map(diKatalog).filter(Boolean);
   let sibuk = false, dibuka = new Set();
+  // Paket pilihan sendiri: jenis peraturan dan rentang tahun.
+  const PILIH = { jenis: '', dari: '', sampai: '' };
+  const tahunDok = r => +(String(r.tahun || '').match(/\d{4}/) || [0])[0];
+  const jenisDokumen = r => r.jenis_dokumen ? 'Putusan MK' : rbJenis(r);
+  function renderPilih() {
+    const semua = [...KAT.peraturan, ...KAT.putusan];
+    const jenis = [...new Set(semua.map(jenisDokumen))];
+    const tahun = [...new Set(semua.map(tahunDok).filter(Boolean))].sort((a, b) => b - a);
+    const xs = semua.filter(r => (!PILIH.jenis || jenisDokumen(r) === PILIH.jenis) && (!PILIH.dari || tahunDok(r) >= +PILIH.dari) && (!PILIH.sampai || tahunDok(r) <= +PILIH.sampai));
+    const kurang = perlu(xs);
+    const sel = (k, kosong, isi) => '<span class="lm-s' + (PILIH[k] ? ' on' : '') + '"><select data-pilih="' + k + '" aria-label="' + kosong + '"><option value="">' + kosong + '</option>' + isi.map(v => '<option' + (String(v) === PILIH[k] ? ' selected' : '') + '>' + esc(v) + '</option>').join('') + '</select><svg class="ik" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></span>';
+    $('pkPilih').innerHTML = '<h3>Pilih menurut jenis dan tahun</h3><div class="pk-saring">' + sel('jenis', 'Semua jenis', jenis) + sel('dari', 'Dari tahun', tahun) + sel('sampai', 'Sampai tahun', tahun) + '</div>'
+      + (kurang.length ? '<button class="ai-go" type="button" data-unduh="' + esc(kurang.map(r => r.slug).join(' ')) + '">Unduh ' + kurang.length.toLocaleString('id-ID') + ' dokumen (' + uk(jml(kurang)) + ')</button>'
+        : '<p class="ks">' + (xs.length ? 'Semua yang cocok sudah ada di komputer ini.' : 'Tidak ada yang cocok dengan pilihan ini.') + '</p>');
+  }
   function renderPaket() {
     const baru = KAT.peraturan.filter(usang), kurang = perlu(KAT.peraturan);
     $('pkRingkas').textContent = DAFTAR.length + ' dari ' + KAT.peraturan.length + ' peraturan sudah ada di komputer ini.';
@@ -528,6 +543,7 @@
       + '<label class="tb">Pasang dari berkas<input type="file" id="pkBerkas" accept=".hukumapa,.zip"></label>'
       + '<button class="tb" id="pkSegar">Periksa pembaruan</button>'
       + (DAFTAR.length + PUTUSAN.length ? '<button class="tb" data-hapus-semua="ya">Hapus semua</button>' : '');
+    renderPilih();
     const br = [...BARU].map(diKatalog).filter(Boolean);
     $('pkBaru').innerHTML = br.length ? '<h3>Aturan baru</h3><ul>' + br.map(r => '<li><span class="pk-j"><b>' + esc(r.singkatan) + '</b> ' + esc(r.judul) + '<small>' + (r.nomor ? 'Nomor ' + esc(r.nomor) + ' Tahun ' + esc(r.tahun) + ' · ' : '') + esc(r.perubahan || r.status) + ' · <a href="' + esc(r.pdf) + '">PDF resmi ↗</a></small></span><button class="tb" data-unduh="' + r.slug + '">Unduh</button></li>').join('') + '</ul>' + '<button class="tb" id="pkLihat">Tandai sudah dilihat</button>' : '';
     $('pkIsi').innerHTML = KAT.paket.filter(p => halaman === 'paket' && p.id === sub).map(p => {
@@ -594,6 +610,7 @@
     kerja(async () => { n = await invoke('pasang_berkas', data); return invoke('muat'); }, () => n + ' dokumen dipasang dari ' + f.name + '.');
   });
 
+  $('pkPilih').addEventListener('change', e => { const k = e.target.dataset.pilih; if (!k) return; PILIH[k] = e.target.value; renderPilih(); kunciTombol(); $('pkPilih').querySelector('[data-pilih="' + k + '"]').focus(); });
   $('pkBaru').addEventListener('click', e => { if (e.target.id !== 'pkLihat') return; BARU.clear(); simpanan.isi('hukumapa-katalog', KAT.peraturan.map(r => r.slug).join(' ')); renderPaket(); });
 
   /* ---------- Peraturan yang belum diunduh ---------- */
@@ -1889,7 +1906,7 @@
   function tutupPop() { for (const id of ['lnPop']) $(id).hidden = true; document.querySelectorAll('[data-pop]').forEach(b => b.setAttribute('aria-expanded', 'false')); }
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-pop]');
-    if (b) { const buka = $(b.dataset.pop).hidden; tutupPop(); if (buka) { bukaCetak(false); renderMenu(halaman); $(b.dataset.pop).hidden = false; b.setAttribute('aria-expanded', 'true'); } }
+    if (b) { const buka = $(b.dataset.pop).hidden; tutupPop(); if (buka) { bukaCetak(false); renderMenu(halaman); $('tbBanding').hidden = !bisaBanding(); $(b.dataset.pop).hidden = false; b.setAttribute('aria-expanded', 'true'); } }
     else tutupPop();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') tutupPop(); });
@@ -2101,11 +2118,11 @@
   }
   addEventListener('scroll', tandaiBd, { passive: true });
   for (const j of ['wheel', 'touchmove', 'keydown']) addEventListener(j, () => { bdPilih = -1; }, { passive: true });
+  // Tombolnya hanya muncul bila memang ada yang bisa dibandingkan.
+  const bisaBanding = () => !!pasanganDari(curSlug) || PASAL.some(x => x.p.versi && x.p.versi.length > 1);
   $('tbBanding').addEventListener('click', () => {
     const p = pasanganDari(curSlug);
-    if (p) location.hash = '#banding/' + p + '/' + BANDING[p].dengan;
-    else if (PASAL.some(x => x.p.versi && x.p.versi.length > 1)) location.hash = '#banding/' + curSlug;
-    else { K.belah(window); pesan('Pilih peraturan untuk dibaca berdampingan.'); }
+    location.hash = p ? '#banding/' + p + '/' + BANDING[p].dengan : '#banding/' + curSlug;
   });
 
   /* ---------- Masuk (opsional, belum tersambung) ---------- */
