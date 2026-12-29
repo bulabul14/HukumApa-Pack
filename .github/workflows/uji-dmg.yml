@@ -42,7 +42,7 @@ jobs:
         run: |
           hdiutil attach hasil/HukumApa_Mac-Intel.dmg
           test "$(readlink /Volumes/HukumApa/Applications)" = /Applications
-          test -f /Volumes/HukumApa/.DS_Store && test -f /Volumes/HukumApa/.background.tiff
+          test -f /Volumes/HukumApa/.DS_Store && test -f /Volumes/HukumApa/.background.tiff && test -f /Volumes/HukumApa/.VolumeIcon.icns
           codesign --verify --deep --strict /Volumes/HukumApa/HukumApa.app
           open /Volumes/HukumApa
           sleep 8
