@@ -4290,17 +4290,17 @@
    "tahun": 2023,
    "singkatan": "UU P2SK",
    "judul": "Pengembangan dan Penguatan Sektor Keuangan",
-   "status": "Sudah masuk sebagian ke UU yang diubah",
-   "perubahan": "Mengubah 16 UU sektor keuangan; baru masuk ke UU Perbankan, Perbankan Syariah, Pasar Modal, Perdagangan Berjangka, SJSN, dan Perkoperasian",
+   "status": "Sudah masuk ke UU yang diubah",
+   "perubahan": "Mengubah 16 UU sektor keuangan",
    "pasal": 341,
    "angka": "392 butir perubahan",
    "bpk_id": 240203,
    "pdf": "https://peraturan.bpk.go.id/Details/240203",
-   "versi": 6,
-   "berkas": "uu-4-2023-v6.json.gz",
-   "ukuran": 220880,
-   "ukuran_asli": 1596609,
-   "sha256": "e2ab1925672193a317d306f605d09e929b3bd85c82505694baef84269376e2ff",
+   "versi": 7,
+   "berkas": "uu-4-2023-v7.json.gz",
+   "ukuran": 221200,
+   "ukuran_asli": 1597885,
+   "sha256": "5035fe69982b3899f537342cb782fa5513f4cb59218fafe635e3d1b69d5f6621",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-29"
@@ -15474,18 +15474,18 @@
    "judul": "Bank Indonesia",
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 3/2004, UU 6/2009, Perpu 1/2020, UU 4/2023",
-   "pasal": 79,
-   "angka": "",
+   "pasal": 92,
+   "angka": "+13 pasal sisipan",
    "bpk_id": 45332,
    "pdf": "https://peraturan.bpk.go.id/Details/45332",
-   "versi": 2,
-   "berkas": "uu-23-1999-v2.json.gz",
-   "ukuran": 26138,
-   "ukuran_asli": 117216,
-   "sha256": "9890e0286ecef9933c10bc02a938fa04aa8e77d73eb93dd2391832a1210b359d",
+   "versi": 3,
+   "berkas": "uu-23-1999-v3.json.gz",
+   "ukuran": 43344,
+   "ukuran_asli": 258233,
+   "sha256": "c743fa1740b1533a142c834553259858bb21a03b8a9166b8006bdd32c2b0edd9",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -15497,18 +15497,18 @@
    "judul": "Otoritas Jasa Keuangan",
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 4/2023",
-   "pasal": 71,
-   "angka": "",
+   "pasal": 81,
+   "angka": "+10 pasal sisipan",
    "bpk_id": 39257,
    "pdf": "https://peraturan.bpk.go.id/Details/39257",
-   "versi": 2,
-   "berkas": "uu-21-2011-v2.json.gz",
-   "ukuran": 25443,
-   "ukuran_asli": 135818,
-   "sha256": "4a9f215fae8e6fb58f0de6bc0bd84d8c5211b5f2439270fc71b9a49fa60536a0",
+   "versi": 3,
+   "berkas": "uu-21-2011-v3.json.gz",
+   "ukuran": 37367,
+   "ukuran_asli": 257505,
+   "sha256": "084487a8a53db53c22c65cd591bd7ef4415d027adee9845b79814c06004d4d7f",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -21899,17 +21899,17 @@
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 4/2023",
    "pasal": 65,
-   "angka": 0,
+   "angka": "",
    "bpk_id": 37162,
    "pdf": "https://peraturan.bpk.go.id/Details/37162",
-   "versi": 2,
-   "berkas": "uu-1-2016-v2.json.gz",
-   "ukuran": 13606,
-   "ukuran_asli": 74617,
-   "sha256": "c813c6dd7b3f14154e3de14a0c093445c8749a69a6c58def0cf7b8a9fd321d8b",
+   "versi": 3,
+   "berkas": "uu-1-2016-v3.json.gz",
+   "ukuran": 13907,
+   "ukuran_asli": 77004,
+   "sha256": "3ac9a38670979c1e8d570b4dcc6866461698b7861dfd1e292fd840e2e3730635",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -22039,18 +22039,18 @@
    "judul": "Pencegahan dan Penanganan Krisis Sistem Keuangan",
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah Perpu 1/2020, UU 4/2023",
-   "pasal": 55,
-   "angka": 0,
+   "pasal": 81,
+   "angka": "+26 pasal sisipan",
    "bpk_id": 37298,
    "pdf": "https://peraturan.bpk.go.id/Details/37298",
-   "versi": 2,
-   "berkas": "uu-9-2016-v2.json.gz",
-   "ukuran": 17122,
-   "ukuran_asli": 96733,
-   "sha256": "987a2ec90b60a4be2713962bdc87989f3a4bb1d5ee43e4b31591ee7d018abbca",
+   "versi": 3,
+   "berkas": "uu-9-2016-v3.json.gz",
+   "ukuran": 31236,
+   "ukuran_asli": 259076,
+   "sha256": "e5d09ee9e6dff381719a00a3d5b4c2bec0d3d91bb43bf21ff2b23e70cf6b09c0",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -23031,18 +23031,18 @@
    "judul": "Perasuransian",
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 4/2023",
-   "pasal": 92,
-   "angka": 0,
+   "pasal": 104,
+   "angka": "+12 pasal sisipan",
    "bpk_id": 38785,
    "pdf": "https://peraturan.bpk.go.id/Details/38785",
-   "versi": 2,
-   "berkas": "uu-40-2014-v2.json.gz",
-   "ukuran": 23433,
-   "ukuran_asli": 140235,
-   "sha256": "27cc3f656614a362c7879c99a6300ab17f5e5b3421383b798ced448878e4a0a8",
+   "versi": 3,
+   "berkas": "uu-40-2014-v3.json.gz",
+   "ukuran": 31525,
+   "ukuran_asli": 256683,
+   "sha256": "f1ac659d9534e5a5f1c9c109aa12a5ddc2208da3a22c440c1bd87372c73967ea",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -23077,18 +23077,18 @@
    "judul": "Lembaga Keuangan Mikro",
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 4/2023",
-   "pasal": 42,
-   "angka": 0,
+   "pasal": 47,
+   "angka": "+5 pasal sisipan",
    "bpk_id": 38813,
    "pdf": "https://peraturan.bpk.go.id/Details/38813",
-   "versi": 2,
-   "berkas": "uu-1-2013-v2.json.gz",
-   "ukuran": 6611,
-   "ukuran_asli": 31372,
-   "sha256": "98daa3632c9144a0bb72f6b1d382fff77fe1a6216db9c0b4828d3116130f8987",
+   "versi": 3,
+   "berkas": "uu-1-2013-v3.json.gz",
+   "ukuran": 10724,
+   "ukuran_asli": 98685,
+   "sha256": "c1b9f5b955bcacfb8b9e022133e15899a29720fb8044229042abb91c4b2396b2",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -24112,18 +24112,18 @@
    "judul": "Mata Uang",
    "status": "Berlaku, sebagian pasal dicabut",
    "perubahan": "Diubah UU 4/2023; sebagian dicabut UU 1/2023",
-   "pasal": 48,
-   "angka": 0,
+   "pasal": 49,
+   "angka": "+1 pasal sisipan",
    "bpk_id": 39182,
    "pdf": "https://peraturan.bpk.go.id/Details/39182",
-   "versi": 2,
-   "berkas": "uu-7-2011-v2.json.gz",
-   "ukuran": 9929,
-   "ukuran_asli": 49418,
-   "sha256": "ef8eca857e1eabfba2f7a7d009e15b43f01ccaa875173ac319115cd475ae8aac",
+   "versi": 3,
+   "berkas": "uu-7-2011-v3.json.gz",
+   "ukuran": 10788,
+   "ukuran_asli": 57410,
+   "sha256": "9e007bd695cb35a4ce868884456cbf1390f2c72d168cb59abb2ec7a382303bd4",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -24691,17 +24691,17 @@
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 4/2023",
    "pasal": 49,
-   "angka": 0,
+   "angka": "",
    "bpk_id": 38570,
    "pdf": "https://peraturan.bpk.go.id/Details/38570",
-   "versi": 2,
-   "berkas": "uu-2-2009-v2.json.gz",
-   "ukuran": 15359,
-   "ukuran_asli": 69071,
-   "sha256": "340d14645d19cb0407ef5a5e767d11c17caf8cd1484228743429d7fcfd84c6d4",
+   "versi": 3,
+   "berkas": "uu-2-2009-v3.json.gz",
+   "ukuran": 15638,
+   "ukuran_asli": 70480,
+   "sha256": "d120ffb4efe7f47155b8dec3c2d620bcba29e9a38f80682b18d539d451e034ca",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -28590,18 +28590,18 @@
    "judul": "Lembaga Penjamin Simpanan",
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 7/2009, Perpu 1/2020, UU 4/2023",
-   "pasal": 103,
-   "angka": 0,
+   "pasal": 117,
+   "angka": "+14 pasal sisipan",
    "bpk_id": 40598,
    "pdf": "https://peraturan.bpk.go.id/Details/40598",
-   "versi": 2,
-   "berkas": "uu-24-2004-v2.json.gz",
-   "ukuran": 22025,
-   "ukuran_asli": 116502,
-   "sha256": "ec8fadc78b958ef746248a95681503ff01dc67219ad82ef1c5880ecd9312d7d9",
+   "versi": 3,
+   "berkas": "uu-24-2004-v3.json.gz",
+   "ukuran": 39300,
+   "ukuran_asli": 323080,
+   "sha256": "20586400b24725fe85c8d398b2c6e416fcc354a19bb92e1b5d18713b12820865",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -30224,17 +30224,17 @@
    "status": "Berlaku, dengan perubahan",
    "perubahan": "Diubah UU 4/2023",
    "pasal": 22,
-   "angka": 0,
+   "angka": "",
    "bpk_id": 44476,
    "pdf": "https://peraturan.bpk.go.id/Details/44476",
-   "versi": 2,
-   "berkas": "uu-24-2002-v2.json.gz",
-   "ukuran": 3766,
-   "ukuran_asli": 15035,
-   "sha256": "4175e7305e4f3c3cbf93a5f0b25827edfad6c3f698159dc099271d102e87bbc1",
+   "versi": 3,
+   "berkas": "uu-24-2002-v3.json.gz",
+   "ukuran": 3963,
+   "ukuran_asli": 16360,
+   "sha256": "0a11c43accf56fa47e6ecafd99339a76b8a4389eb7470e1d347a3f8d1fcd4356",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
