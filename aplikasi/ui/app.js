@@ -757,15 +757,15 @@
   // Baris daftar: nomor pasal, awal bunyinya, dan statusnya bila bukan berlaku.
   function renderNav() {
     const cuplik = new Map(PASAL.map(x => [x.id, x.teks.replace(/\s+/g, ' ').slice(0, 110)]));
-    const sec = (id, t) => '<a class="sec" href="' + href(id) + '">' + esc(t) + '</a>';
+    const sec = (id, t) => '<a class="sec" href="' + esc(href(id)) + '">' + esc(t) + '</a>';
     const baris = n => {
       const id = pid(n), [k, t] = stNav(n), u = ubahUU(n);
-      const subs = (n.perubahan || []).filter(c => c.no).map(c => '<a class="sub" href="' + href(amdId(n, c)) + '">' + esc(c.no + '. ' + amdTarget(c)) + '</a>').join('');
-      return '<a class="br pl' + (k === 'cabut' ? ' cabut' : '') + '" href="' + href(id) + '" data-p="' + esc(id) + '"><span class="br-a"><b>' + esc(sebut(n)) + '</b>' + (t ? '<em class="tx-' + k + '">' + esc(t) + '</em>' : '') + '</span><span class="br-b">' + esc(u ? 'Mengubah ' + u.teks : cuplik.get(id) || '') + '</span></a>' + (subs ? '<div class="subs">' + subs + '</div>' : '');
+      const subs = (n.perubahan || []).filter(c => c.no).map(c => '<a class="sub" href="' + esc(href(amdId(n, c))) + '">' + esc(c.no + '. ' + amdTarget(c)) + '</a>').join('');
+      return '<a class="br pl' + (k === 'cabut' ? ' cabut' : '') + '" href="' + esc(href(id)) + '" data-p="' + esc(id) + '"><span class="br-a"><b>' + esc(sebut(n)) + '</b>' + (t ? '<em class="tx-' + k + '">' + esc(t) + '</em>' : '') + '</span><span class="br-b">' + esc(u ? 'Mengubah ' + u.teks : cuplik.get(id) || '') + '</span></a>' + (subs ? '<div class="subs">' + subs + '</div>' : '');
     };
     const jalan = nodes => (nodes || []).map(n => n.jenis === 'pasal' ? baris(n)
       : n.jenis === 'buku' ? '<div class="kp buku">Buku ' + esc(n.nomor + ', ' + judulKapital(n.judul)) + '</div>' + jalan(n.isi)
-      : n.jenis === 'bab' || n.jenis === 'aturan' || n.jenis === 'perubahan' ? '<a class="kp" href="' + href(babId(n)) + '"><b>' + esc(n.jenis === 'bab' && n.nomor ? 'Bab ' + n.nomor : judulKapital(n.judul)) + '</b>' + (n.status === 'dihapus' ? ' (dihapus)' : n.jenis === 'bab' && n.nomor ? ' ' + esc(judulKapital(n.judul)) : '') + '</a>' + jalan(n.isi)
+      : n.jenis === 'bab' || n.jenis === 'aturan' || n.jenis === 'perubahan' ? '<a class="kp" href="' + esc(href(babId(n))) + '"><b>' + esc(n.jenis === 'bab' && n.nomor ? 'Bab ' + n.nomor : judulKapital(n.judul)) + '</b>' + (n.status === 'dihapus' ? ' (dihapus)' : n.jenis === 'bab' && n.nomor ? ' ' + esc(judulKapital(n.judul)) : '') + '</a>' + jalan(n.isi)
       : '<div class="kk">' + esc((n.jenis === 'kelompok' ? '' : NAMA[n.jenis] + ' ' + n.nomor + ', ') + n.judul) + '</div>' + jalan(n.isi)).join('');
     let h = REG.konsideran ? sec('konsideran', 'Konsideran') : '';
     if (REG.pembukaan) h += sec('pembukaan', 'Pembukaan');
@@ -1161,7 +1161,7 @@
     if (p.blok) {
       COPY.set(id, () => p.lampiran ? p.lampiran + ' ' + rujukan().replace(/^Lampiran /, '') + ', ' + p.nomor + '\n\n' + pasalTeks(p) : REG.sebutan + ', ' + (p.nomor[0] === '[' ? 'paragraf ' : 'bagian ') + p.nomor + '\n\n' + pasalTeks(p));
       const url = (p.pdf || REG.pdf_resmi[0].url) + '#page=' + p.hal;
-      return '<article class="pasal putusan' + (p.blok.some(b => b.tabel && b.tabel[0].reduce((n, c) => n + (c.k || 1), 0) > 6) ? ' lebar' : '') + '" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id) + '<a class="hal" href="' + esc(url) + '" title="Buka halaman ini di PDF resmi (perlu internet)">PDF hlm. ' + p.hal + ' ↗</a></div>' + p.blok.map(renderBlok).join('') + '</article>';
+      return '<article class="pasal putusan' + (p.blok.some(b => b.tabel && b.tabel[0].reduce((n, c) => n + (c.k || 1), 0) > 6) ? ' lebar' : '') + '" id="' + esc(id) + '"><div class="no"><a href="' + esc(href(id)) + '">' + esc(p.nomor) + '</a>' + cpBtn(id) + alatPasal(id) + '<a class="hal" href="' + esc(url) + '" title="Buka halaman ini di PDF resmi (perlu internet)">PDF hlm. ' + esc(p.hal) + ' ↗</a></div>' + p.blok.map(renderBlok).join('') + '</article>';
     }
     COPY.set(id, () => 'Pasal ' + p.nomor + (p.id && p.id.startsWith('batang-') ? ' ' + rujukan().replace(/^Lampiran /, '') : ' ' + rujukan()) + '\n\n' + pasalTeks(p));
     const r = p.riwayat || [];

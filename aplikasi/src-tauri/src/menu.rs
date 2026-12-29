@@ -102,10 +102,28 @@ pub fn atur_menu(menu: State<'_, Centang>, centang: HashMap<String, bool>) -> Ha
     Ok(())
 }
 
+const JENDELA_MAKS: usize = 10;
+/// Tautan bab terpanjang di paket sekarang hampir 500 karakter.
+const ALAMAT_MAKS: usize = 1024;
+
+fn periksa_alamat(alamat: &str) -> Hasil<()> {
+    if alamat.chars().count() > ALAMAT_MAKS || alamat.chars().any(char::is_control) {
+        return Err("Alamat bacaan tidak dikenal.".into());
+    }
+    Ok(())
+}
+
 /// Buka jendela baru yang langsung menampilkan satu bacaan; "alamat" adalah bagian sesudah tanda #.
 #[tauri::command(async)]
 pub fn jendela_baru(app: AppHandle, alamat: String) -> Hasil<()> {
     static NOMOR: AtomicU32 = AtomicU32::new(1);
+    static ANTRE: Mutex<()> = Mutex::new(());
+    periksa_alamat(&alamat)?;
+    // Satu per satu, supaya panggilan bersamaan tidak melewati batas.
+    let _antre = ANTRE.lock().unwrap_or_else(|x| x.into_inner());
+    if app.webview_windows().len() >= JENDELA_MAKS {
+        return Err(format!("Paling banyak {JENDELA_MAKS} jendela. Tutup salah satu dulu."));
+    }
     let label = format!("jendela-{}", NOMOR.fetch_add(1, Ordering::Relaxed));
     let kueri: String = url::form_urlencoded::byte_serialize(alamat.as_bytes()).collect();
     let mut b = tauri::WebviewWindowBuilder::new(&app, label, tauri::WebviewUrl::App(format!("index.html?buka={kueri}").into()))
@@ -125,4 +143,17 @@ pub fn jendela_baru(app: AppHandle, alamat: String) -> Hasil<()> {
         b = b.resizable(true);
     }
     b.build().map(|_| ()).map_err(|x| x.to_string())
+}
+
+#[cfg(test)]
+mod uji {
+    use super::*;
+
+    #[test]
+    fn alamat_jendela_dibatasi() {
+        assert!(periksa_alamat("kuhp/pasal-613").is_ok());
+        assert!(periksa_alamat(&"é".repeat(ALAMAT_MAKS)).is_ok());
+        assert!(periksa_alamat(&"a".repeat(ALAMAT_MAKS + 1)).is_err());
+        assert!(periksa_alamat("kuhp\npasal-1").is_err());
+    }
 }
