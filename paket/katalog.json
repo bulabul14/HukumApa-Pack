@@ -80,7 +80,10 @@
     "uu-22-2002",
     "uu-11-1980",
     "uu-5-1998",
-    "uu-20-1946"
+    "uu-20-1946",
+    "pp-27-1983",
+    "pp-58-2010",
+    "pp-92-2015"
    ]
   },
   {
@@ -349,7 +352,8 @@
     "uu-19-2000",
     "uu-20-2000",
     "uu-34-2000",
-    "uu-19-1997"
+    "uu-19-1997",
+    "pp-58-2023"
    ]
   },
   {
@@ -431,7 +435,8 @@
     "uu-22-1946",
     "uu-7-1984",
     "uu-9-1961",
-    "uu-8-1990"
+    "uu-8-1990",
+    "pp-9-1975"
    ]
   },
   {
@@ -457,7 +462,9 @@
     "pp-56-2022",
     "uu-28-2026",
     "uu-4-2021",
-    "uu-13-2018"
+    "uu-13-2018",
+    "pp-71-2019",
+    "pp-80-2019"
    ]
   },
   {
@@ -570,7 +577,14 @@
     "uu-11-1969",
     "uu-7-1978",
     "uu-12-1980",
-    "uu-13-1946"
+    "uu-13-1946",
+    "pp-16-2026",
+    "pp-94-2021",
+    "pp-11-2017",
+    "pp-17-2020",
+    "pp-12-2019",
+    "pp-18-2016",
+    "pp-72-2019"
    ]
   },
   {
@@ -727,7 +741,10 @@
     "uu-4-1996",
     "uu-2-1960",
     "uu-20-1961",
-    "perppu-51-1960"
+    "perppu-51-1960",
+    "pp-24-1997",
+    "pp-37-1998",
+    "pp-24-2016"
    ]
   },
   {
@@ -5967,14 +5984,14 @@
    "angka": "10 bab",
    "bpk_id": 161848,
    "pdf": "https://peraturan.bpk.go.id/Details/161848",
-   "versi": 1,
-   "berkas": "pp-18-2021-v1.json.gz",
-   "ukuran": 21163,
-   "ukuran_asli": 142239,
-   "sha256": "8570e026a8327f9b06fdb44caef3f80da46ed60a2882f3df83299eae7a0b9786",
+   "versi": 2,
+   "berkas": "pp-18-2021-v2.json.gz",
+   "ukuran": 21170,
+   "ukuran_asli": 142247,
+   "sha256": "7df093f59b48ffd7a0b58fb79e3de4b2f9b73288144e4f5af1fed37ae2c5e3c6",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -9247,14 +9264,14 @@
    "angka": "9 pasal",
    "bpk_id": 5104,
    "pdf": "https://peraturan.bpk.go.id/Details/5104",
-   "versi": 1,
-   "berkas": "pp-80-2010-v1.json.gz",
-   "ukuran": 4033,
-   "ukuran_asli": 22351,
-   "sha256": "80d82c61d615d1a8e430c0e8f666a49fbe074fc56eaaf50bf48587182c5bd915",
+   "versi": 2,
+   "berkas": "pp-80-2010-v2.json.gz",
+   "ukuran": 4035,
+   "ukuran_asli": 22359,
+   "sha256": "745b77f4f9098ff56e8dd78b9e2fca865dbe679068670fa3e20b45b97f9f411e",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-24"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -10880,14 +10897,14 @@
    "angka": "11 bab",
    "bpk_id": 5296,
    "pdf": "https://peraturan.bpk.go.id/Details/5296",
-   "versi": 1,
-   "berkas": "pp-82-2012-v1.json.gz",
-   "ukuran": 21129,
-   "ukuran_asli": 114959,
-   "sha256": "d51a9614542d8f10da2dc6ba855aa47ea1d825fde00adac7bd7e49c1d6a2cc74",
+   "versi": 2,
+   "berkas": "pp-82-2012-v2.json.gz",
+   "ukuran": 21132,
+   "ukuran_asli": 114967,
+   "sha256": "e090a80998521308d3a0f0cf4a13919b794171547f8333e34b6ef67cb782197f",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-24"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -12352,14 +12369,14 @@
    "angka": "13 bab",
    "bpk_id": 5482,
    "pdf": "https://peraturan.bpk.go.id/Details/5482",
-   "versi": 1,
-   "berkas": "pp-43-2014-v1.json.gz",
-   "ukuran": 24374,
-   "ukuran_asli": 150096,
-   "sha256": "632c5498d4d6b837068c07c056f5e987a4c015e4add0a5eaa4796ed912a6a4d5",
+   "versi": 2,
+   "berkas": "pp-43-2014-v2.json.gz",
+   "ukuran": 24376,
+   "ukuran_asli": 150104,
+   "sha256": "dcfebe7f428fd04b7eea570a83602b87e93c47e04f2d1859efb40c7f22dcab1a",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-24"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -32587,6 +32604,400 @@
    "ukuran": 19808,
    "ukuran_asli": 125076,
    "sha256": "369f950c5e877271125de56c4d842e878b31671e9c56b0c7d14a895b1746d1d4",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-9-1975",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "9",
+   "tahun": 1975,
+   "singkatan": "PP Pelaksanaan UU Perkawinan",
+   "judul": "Pelaksanaan Undang-Undang Nomor 1 Tahun 1974 Tentang Perkawinan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 49,
+   "angka": "10 bab",
+   "bpk_id": 67678,
+   "pdf": "https://peraturan.bpk.go.id/Details/67678",
+   "versi": 1,
+   "berkas": "pp-9-1975-v1.json.gz",
+   "ukuran": 10049,
+   "ukuran_asli": 45047,
+   "sha256": "fa2a49f23df30cd3c7985f929d193f42386025ada087f24d3b7cf8cad8317208",
+   "bukti": {
+    "tingkat": "belum",
+    "tanggal": "2026-12-29",
+    "temuan": [
+     "Pasal 41 angka i lalu ii"
+    ]
+   }
+  },
+  {
+   "slug": "pp-27-1983",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "27",
+   "tahun": 1983,
+   "singkatan": "PP Pelaksanaan KUHAP",
+   "judul": "Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 58/2010 dan PP 92/2015",
+   "pasal": 57,
+   "angka": "12 bab",
+   "bpk_id": 71885,
+   "pdf": "https://peraturan.bpk.go.id/Details/71885",
+   "versi": 1,
+   "berkas": "pp-27-1983-v1.json.gz",
+   "ukuran": 11558,
+   "ukuran_asli": 77556,
+   "sha256": "1dd48646a3630c392bb68f2b955fca167cbd8e6255af336888c2f832c32819ae",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-24-1997",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "24",
+   "tahun": 1997,
+   "singkatan": "PP Pendaftaran Tanah",
+   "judul": "Pendaftaran Tanah",
+   "status": "Berlaku, sebagian pasal dicabut",
+   "perubahan": "Mencabut PP 10/1961",
+   "pasal": 66,
+   "angka": "10 bab",
+   "bpk_id": 56273,
+   "pdf": "https://peraturan.bpk.go.id/Details/56273",
+   "versi": 1,
+   "berkas": "pp-24-1997-v1.json.gz",
+   "ukuran": 25943,
+   "ukuran_asli": 130173,
+   "sha256": "78da772a35c92e6c02f9cf5b0e0d6d88987f6145f6dcc885fb7c98f5795a92e4",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-37-1998",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "37",
+   "tahun": 1998,
+   "singkatan": "PP Jabatan PPAT",
+   "judul": "Peraturan Jabatan Pejabat Pembuat Akta Tanah",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 24/2016",
+   "pasal": 40,
+   "angka": "9 bab",
+   "bpk_id": 55057,
+   "pdf": "https://peraturan.bpk.go.id/Details/55057",
+   "versi": 1,
+   "berkas": "pp-37-1998-v1.json.gz",
+   "ukuran": 13003,
+   "ukuran_asli": 87563,
+   "sha256": "7131c8190b30729f69946de16541707245a2abc652cd005d8890c3364361a4fc",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-58-2010",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "58",
+   "tahun": 2010,
+   "singkatan": "PP Perubahan PP Pelaksanaan KUHAP",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 27/1983",
+   "pasal": 2,
+   "angka": "7 butir perubahan",
+   "bpk_id": 5081,
+   "pdf": "https://peraturan.bpk.go.id/Details/5081",
+   "versi": 1,
+   "berkas": "pp-58-2010-v1.json.gz",
+   "ukuran": 5115,
+   "ukuran_asli": 22436,
+   "sha256": "b7412685bcf69f89fa5e88e1aa6affdaf58c0d0a2c96c5461ba3145d060f3cf1",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-92-2015",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "92",
+   "tahun": 2015,
+   "singkatan": "PP Perubahan Kedua PP Pelaksanaan KUHAP",
+   "judul": "Perubahan Kedua atas Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 27/1983",
+   "pasal": 2,
+   "angka": "5 butir perubahan",
+   "bpk_id": 5671,
+   "pdf": "https://peraturan.bpk.go.id/Details/5671",
+   "versi": 1,
+   "berkas": "pp-92-2015-v1.json.gz",
+   "ukuran": 2859,
+   "ukuran_asli": 12183,
+   "sha256": "55802b4ec93cf41039bfd175b5dcb5ca67efd397e4c7d7e53917b77684893d86",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-18-2016",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "18",
+   "tahun": 2016,
+   "singkatan": "PP Perangkat Daerah",
+   "judul": "Perangkat Daerah",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 72/2019",
+   "pasal": 150,
+   "angka": "14 bab",
+   "bpk_id": 5739,
+   "pdf": "https://peraturan.bpk.go.id/Details/5739",
+   "versi": 1,
+   "berkas": "pp-18-2016-v1.json.gz",
+   "ukuran": 27758,
+   "ukuran_asli": 242472,
+   "sha256": "3ac03a021b465446d516107a8f6b9c88585536289e01de7c486677a6eee3e618",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-24-2016",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "24",
+   "tahun": 2016,
+   "singkatan": "PP Perubahan PP Jabatan PPAT",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 37 Tahun 1998 tentang Peraturan Jabatan Pejabat Pembuat Akta Tanah",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 37/1998",
+   "pasal": 2,
+   "angka": "18 butir perubahan",
+   "bpk_id": 5745,
+   "pdf": "https://peraturan.bpk.go.id/Details/5745",
+   "versi": 1,
+   "berkas": "pp-24-2016-v1.json.gz",
+   "ukuran": 6764,
+   "ukuran_asli": 36191,
+   "sha256": "bdd38b7c3ef610f569f4a5ca3d28ed53b197d0578cca4e78c3f176db02aa866d",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-11-2017",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "11",
+   "tahun": 2017,
+   "singkatan": "PP Manajemen PNS",
+   "judul": "Manajemen Pegawai Negeri Sipil",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 17/2020",
+   "pasal": 371,
+   "angka": "15 bab",
+   "bpk_id": 5831,
+   "pdf": "https://peraturan.bpk.go.id/Details/5831",
+   "versi": 1,
+   "berkas": "pp-11-2017-v1.json.gz",
+   "ukuran": 49845,
+   "ukuran_asli": 386290,
+   "sha256": "2f44ba0a394d0cc90462bd801ac10ebcfa66fdf1c564c7b9d21c5af784e2164e",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-12-2019",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "12",
+   "tahun": 2019,
+   "singkatan": "PP Pengelolaan Keuangan Daerah",
+   "judul": "Pengelolaan Keuangan Daerah",
+   "status": "Berlaku",
+   "perubahan": "Mencabut PP 58/2005",
+   "pasal": 225,
+   "angka": "15 bab",
+   "bpk_id": 103888,
+   "pdf": "https://peraturan.bpk.go.id/Details/103888",
+   "versi": 1,
+   "berkas": "pp-12-2019-v1.json.gz",
+   "ukuran": 41600,
+   "ukuran_asli": 262012,
+   "sha256": "226baef92382d55a3922a71fd7ae522a9d2b45dfddd3e03f9866a49f45a8e14a",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-71-2019",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "71",
+   "tahun": 2019,
+   "singkatan": "PP Sistem dan Transaksi Elektronik",
+   "judul": "Penyelenggaraan Sistem dan Transaksi Elektronik",
+   "status": "Berlaku",
+   "perubahan": "Mencabut PP 82/2012",
+   "pasal": 104,
+   "angka": "11 bab",
+   "bpk_id": 122030,
+   "pdf": "https://peraturan.bpk.go.id/Details/122030",
+   "versi": 1,
+   "berkas": "pp-71-2019-v1.json.gz",
+   "ukuran": 25618,
+   "ukuran_asli": 145115,
+   "sha256": "c75b47201d6c8b066f8e3d7cc25351c2ac4296a12ecc4693b08bc3610332357e",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-72-2019",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "72",
+   "tahun": 2019,
+   "singkatan": "PP Perubahan PP Perangkat Daerah",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 18/2016",
+   "pasal": 2,
+   "angka": "18 butir perubahan",
+   "bpk_id": 122033,
+   "pdf": "https://peraturan.bpk.go.id/Details/122033",
+   "versi": 1,
+   "berkas": "pp-72-2019-v1.json.gz",
+   "ukuran": 7321,
+   "ukuran_asli": 53542,
+   "sha256": "0366125cd13fbf6c73e801ec8e3a3f7f377fbb0e6d0a3909493e74d35ce29c83",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-80-2019",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "80",
+   "tahun": 2019,
+   "singkatan": "PP Perdagangan Melalui Sistem Elektronik",
+   "judul": "Perdagangan melalui Sistem Elektronik",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 82,
+   "angka": "19 bab",
+   "bpk_id": 126143,
+   "pdf": "https://peraturan.bpk.go.id/Details/126143",
+   "versi": 1,
+   "berkas": "pp-80-2019-v1.json.gz",
+   "ukuran": 20483,
+   "ukuran_asli": 101721,
+   "sha256": "c21c706eb08f673a7fc39b5cedcd6b478aa1ba81f92d3e96cffafb11c6e76021",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-17-2020",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "17",
+   "tahun": 2020,
+   "singkatan": "PP Perubahan PP Manajemen PNS",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 11/2017",
+   "pasal": 2,
+   "angka": "30 butir perubahan",
+   "bpk_id": 134462,
+   "pdf": "https://peraturan.bpk.go.id/Details/134462",
+   "versi": 1,
+   "berkas": "pp-17-2020-v1.json.gz",
+   "ukuran": 8909,
+   "ukuran_asli": 48606,
+   "sha256": "8547b500b3edaec54fea9ffce83b3d015271ee0c01eb19700f9bea2e62bbec59",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-94-2021",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "94",
+   "tahun": 2021,
+   "singkatan": "PP Disiplin PNS",
+   "judul": "Disiplin Pegawai Negeri Sipil",
+   "status": "Berlaku",
+   "perubahan": "Mencabut PP 53/2010, PP 6/1974",
+   "pasal": 46,
+   "angka": "6 bab",
+   "bpk_id": 177031,
+   "pdf": "https://peraturan.bpk.go.id/Details/177031",
+   "versi": 1,
+   "berkas": "pp-94-2021-v1.json.gz",
+   "ukuran": 11393,
+   "ukuran_asli": 73962,
+   "sha256": "55a1179c4a4e64b949fe832c1e3d89f62b850f737066a3d00c452e7157c9c646",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-58-2023",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "58",
+   "tahun": 2023,
+   "singkatan": "PP Tarif Pemotongan PPh Pasal 21",
+   "judul": "Tarif Pemotongan Pajak Penghasilan Pasal 21 atas Penghasilan Sehubungan dengan Pekerjaan, Jasa, atau Kegiatan Wajib Pajak Orang Pribadi",
+   "status": "Berlaku",
+   "perubahan": "Mencabut PP 80/2010 (sebagian)",
+   "pasal": 5,
+   "angka": "3 bab",
+   "bpk_id": 274247,
+   "pdf": "https://peraturan.bpk.go.id/Details/274247",
+   "versi": 1,
+   "berkas": "pp-58-2023-v1.json.gz",
+   "ukuran": 4976,
+   "ukuran_asli": 23875,
+   "sha256": "dde71394ea9e3881d8ce614d5a3f6cfc309216c99d9927bb7c117f3a8ab14d1b",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-16-2026",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "16",
+   "tahun": 2026,
+   "singkatan": "PP Pelaksanaan UU Desa",
+   "judul": "Peraturan Pelaksanaan Undang-Undang Nomor 6 Tahun 2014 tentang Desa",
+   "status": "Berlaku",
+   "perubahan": "Mencabut PP 11/2019, PP 47/2015, PP 43/2014",
+   "pasal": 188,
+   "angka": "17 bab",
+   "bpk_id": 349409,
+   "pdf": "https://peraturan.bpk.go.id/Details/349409",
+   "versi": 1,
+   "berkas": "pp-16-2026-v1.json.gz",
+   "ukuran": 32159,
+   "ukuran_asli": 201080,
+   "sha256": "66e080c2e480f86f66d1a4ec5925e39e657eefd299d655e1b5ea482252b36662",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-29"
