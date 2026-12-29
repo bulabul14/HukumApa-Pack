@@ -24,7 +24,7 @@
 .cj1[aria-pressed=true]{background:var(--btn);color:var(--btn-ink)}.cj1[aria-pressed=true] small{color:inherit;opacity:.9}
 .lm-l{list-style:none;margin:8px 0 14px;padding:0}
 .lb{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
-.lb>a,.lb>button{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:none}
+.lb>a,.lb>button{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 12px 9px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:none}
 .lb>a>span:first-child,.lb>button>span{min-width:0}
 .lb b{display:block;font-size:14.5px;font-weight:600;line-height:1.45}
 .lb>a:hover b{text-decoration:underline;text-underline-offset:3px}

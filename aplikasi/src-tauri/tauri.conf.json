@@ -45,7 +45,7 @@
       "icons/icon.ico"
     ],
     "resources": {
-      "paket/": "paket/"
+      "paket/katalog.json": "paket/katalog.json"
     },
     "macOS": {
       "minimumSystemVersion": "11.0",

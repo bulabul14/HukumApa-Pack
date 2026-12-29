@@ -23,10 +23,13 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0}
 .mac .bar .merek{width:max(144px,calc(var(--lk) - 88px / var(--z)))}
 .tabs{flex:0 1 auto!important;align-self:flex-end;min-width:0;display:flex;align-items:flex-end;height:36px;margin-left:4px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
+#tambah{align-self:flex-end;height:36px}
 .tab{position:relative;flex:0 1 auto;display:flex;align-items:center;gap:8px;min-width:64px;max-width:210px;height:36px;padding:0 17px;border-radius:10px 10px 0 0;font-size:13px;color:var(--ket);white-space:nowrap;touch-action:none}
 .tab>span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .tab:hover:not(.on){background:var(--hv)}
-.tab:not(.on) .tx{position:absolute;right:3px;opacity:0;background:var(--atas)}.tab:not(.on):hover .tx{opacity:1}
+.tab:not(.on) .tx{position:absolute;right:3px;opacity:0}.tab:not(.on):hover .tx{opacity:1}
+/* Judul memudar sebelum tombol tutup, bukan tertimpa. */
+.tab:not(.on):hover>span{text-overflow:clip;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 34px),transparent calc(100% - 10px));mask-image:linear-gradient(to right,#000 calc(100% - 34px),transparent calc(100% - 10px))}
 .tab.on{flex-shrink:.2;gap:6px;padding:0 8px 0 16px;background:var(--bg);color:var(--ink);font-weight:600}
 .tab.angkat{opacity:.55}
 .tx{flex:none;display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:6px;color:var(--ket)}

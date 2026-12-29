@@ -7,4 +7,6 @@ pkill -f 'debug/hukumapa'; pkill tauri-driver; pkill WebKitWebDriver; sleep 1
 mkdir -p /tmp/uji-bin; : > /tmp/uji-bin/log; printf '#!/bin/sh\necho "$1" >> /tmp/uji-bin/log\n' > /tmp/uji-bin/xdg-open; chmod +x /tmp/uji-bin/xdg-open; export PATH=/tmp/uji-bin:$PATH
 # Folder unduhan untuk uji PDF.
 export XDG_CONFIG_HOME=/tmp/uji-bin/config; mkdir -p $XDG_CONFIG_HOME /tmp/uji-bin/unduhan; echo 'XDG_DOWNLOAD_DIR="/tmp/uji-bin/unduhan"' > $XDG_CONFIG_HOME/user-dirs.dirs
+# Pemasang hanya membawa katalog; uji memakai salinan isi paket di samping biner supaya tidak perlu internet.
+D=$(dirname "$0")/../..; cp "$D"/src-tauri/paket/* "${CARGO_TARGET_DIR:-$D/src-tauri/target}"/debug/paket/
 (~/.cargo/bin/tauri-driver >/tmp/drv.log 2>&1 &); sleep 1.5; timeout 170 python3 "$1"; h=$?; tail -3 /tmp/drv.log; exit $h

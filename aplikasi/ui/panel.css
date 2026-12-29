@@ -95,7 +95,7 @@ select{font:14px var(--sans);min-height:32px;padding:4px 8px;border:1px solid va
 .uk{display:flex;align-items:center;gap:6px}
 .uk button{min-width:40px;height:36px;border:0;border-radius:9px;background:var(--tombol);color:var(--ink);font-weight:600}
 .uk button:hover{background:var(--pilih)}
-.uk .nama-uk{min-width:142px;font-weight:500}
+.uk .nama-uk{min-width:156px;padding:0 12px;font-weight:500}
 /* panel bacaan */
 .main{margin-left:calc(var(--m) + var(--l))}
 .home{margin-left:calc(var(--m) + var(--l));padding:14px 36px 56px;font:14px/1.5 var(--sans)}
