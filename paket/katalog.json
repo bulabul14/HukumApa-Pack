@@ -3834,21 +3834,14 @@
    "angka": "+22 pasal sisipan",
    "bpk_id": 39655,
    "pdf": "https://peraturan.bpk.go.id/Details/39655",
-   "versi": 3,
-   "berkas": "uu-21-2008-v3.json.gz",
-   "ukuran": 36345,
-   "ukuran_asli": 328170,
-   "sha256": "1876db55baf3eb1a1f5d439798c474ae488e0b0a3f1553ead97a958e86683b0b",
+   "versi": 4,
+   "berkas": "uu-21-2008-v4.json.gz",
+   "ukuran": 36317,
+   "ukuran_asli": 328420,
+   "sha256": "6361dd640add4d8f8da584d50c70f67505a8b2f468856a49063b619235976fcc",
    "bukti": {
-    "tingkat": "belum",
-    "tanggal": "2026-12-28",
-    "temuan": [
-     "Pasal 1 huruf 6 lalu 8",
-     "Pasal 5 ayat 6 lalu 8",
-     "Pasal 19 huruf k lalu m",
-     "Pasal 54 huruf k lalu m",
-     "Pasal 58 huruf a lalu c"
-    ]
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -4296,32 +4289,21 @@
    "nomor": "4",
    "tahun": 2023,
    "singkatan": "UU P2SK",
-   "judul": "Pengembangan dan Penguatan Sektor Keuangan (kutipan Pasal 14, 15, 19-22, 187, 188, 202)",
-   "status": "Sudah masuk ke UU yang diubah",
-   "perubahan": "Mengubah UU Perbankan, Perbankan Syariah, Pasar Modal, Perdagangan Berjangka, Perkoperasian",
-   "pasal": 9,
-   "angka": "171 butir perubahan",
+   "judul": "Pengembangan dan Penguatan Sektor Keuangan",
+   "status": "Sudah masuk sebagian ke UU yang diubah",
+   "perubahan": "Mengubah 16 UU sektor keuangan; baru masuk ke UU Perbankan, Perbankan Syariah, Pasar Modal, Perdagangan Berjangka, SJSN, dan Perkoperasian",
+   "pasal": 341,
+   "angka": "392 butir perubahan",
    "bpk_id": 240203,
    "pdf": "https://peraturan.bpk.go.id/Details/240203",
-   "versi": 5,
-   "berkas": "uu-4-2023-v5.json.gz",
-   "ukuran": 63505,
-   "ukuran_asli": 466295,
-   "sha256": "d442fd1d166252f7a25c462250c0bb0c4c12dbf95115ab380730c294c224f980",
+   "versi": 6,
+   "berkas": "uu-4-2023-v6.json.gz",
+   "ukuran": 220880,
+   "ukuran_asli": 1596609,
+   "sha256": "e2ab1925672193a317d306f605d09e929b3bd85c82505694baef84269376e2ff",
    "bukti": {
-    "tingkat": "belum",
-    "tanggal": "2026-12-28",
-    "temuan": [
-     "Pasal 7B ayat 1 lalu 3",
-     "Pasal 13 huruf e lalu g",
-     "Pasal 36A huruf c lalu 2",
-     "Pasal 37 huruf a lalu d",
-     "Pasal 37 huruf d lalu f",
-     "Pasal 37 huruf h lalu m",
-     "Pasal 5 ayat 6 lalu 8",
-     "Pasal 19 huruf k lalu m",
-     "Pasal 54 huruf k lalu m"
-    ]
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -4602,22 +4584,14 @@
    "angka": "+34 pasal sisipan",
    "bpk_id": 46599,
    "pdf": "https://peraturan.bpk.go.id/Details/46599",
-   "versi": 2,
-   "berkas": "uu-7-1992-v2.json.gz",
-   "ukuran": 45509,
-   "ukuran_asli": 351721,
-   "sha256": "e253992ce91b9372f015cebf5d3d96b771f80a6bc051c344988a34afa1296d78",
+   "versi": 3,
+   "berkas": "uu-7-1992-v3.json.gz",
+   "ukuran": 45339,
+   "ukuran_asli": 354345,
+   "sha256": "cde83ae1dbb44996591645f793c671bcf6ef0b9a1527e0b2e2e69bc53d837381",
    "bukti": {
-    "tingkat": "belum",
-    "tanggal": "2026-12-23",
-    "temuan": [
-     "Pasal 7B ayat 1 lalu 3",
-     "Pasal 13 huruf e lalu g",
-     "Pasal 36A huruf c lalu 2",
-     "Pasal 37 huruf a lalu d",
-     "Pasal 37 huruf d lalu f",
-     "Pasal 37 huruf h lalu m"
-    ]
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
    }
   },
   {
