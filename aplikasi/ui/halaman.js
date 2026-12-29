@@ -135,15 +135,20 @@ window.buatHalaman = I => {
         const peta = s.tutup ? '<div class="pt-t">' + mata + '</div>' : '<div class="pt1"><div class="pt-a">' + (p ? '<button type="button" class="mt1 tk" data-indo>‹ Indonesia</button><b id="ptNama">' + esc(k ? nama(k) + ' dipilih' : nama(p)) + '</b>' : '<b id="ptNama"></b>') + '<span></span>' + mata + '</div>'
           + '<svg viewBox="0 0 ' + (+g.w || 0) + ' ' + (+g.h || 0) + '" role="group" aria-label="' + (p ? 'Peta kabupaten dan kota di ' + esc(nama(p)) : 'Peta provinsi') + '">' + g.isi.map(x => '<path d="' + esc(x[2]) + '" data-w="' + esc(x[0]) + '" tabindex="0" role="button" aria-label="' + esc(x[1]) + '"' + (x[0] === s.kab ? ' class="on"' : '') + '><title>' + esc(x[1]) + '</title></path>').join('') + '</svg><small>Batas wilayah: BPS (2020) lewat HDX, CC BY 3.0 IGO. Digambar sederhana, bukan acuan batas resmi.</small></div>';
         return kepala('Peraturan Daerah', p ? esc(nama(p)) + '. Klik kabupaten atau kota untuk menyaring perda.' : s.tutup ? 'Pilih wilayah lewat filter.' : 'Pilih provinsi di peta atau lewat filter.') + kotakCari('Cari judul, nomor, atau isi perda', s.q) + peta
-          + '<div class="lm-f">' + pilih('prov', 'Semua provinsi', pv.map(x => [x[0], x[1]]).sort((a, b) => a[1].localeCompare(b[1], 'id')), s.prov) + pilih('kab', 'Semua kabupaten/kota', kb.map(x => [x[0], x[1]]).sort((a, b) => a[1].localeCompare(b[1], 'id')), s.kab) + pilih('tema', 'Semua tema', [], '') + pilih('tahun', 'Semua tahun', [], '') + pilih('lain', 'Filter lain', [], '') + '</div><div data-isi></div>';
+          + '<div class="lm-f">' + pilih('prov', 'Semua provinsi', pv.map(x => [x[0], x[1]]).sort((a, b) => a[1].localeCompare(b[1], 'id')), s.prov) + pilih('kab', 'Semua kabupaten/kota', kb.map(x => [x[0], x[1]]).sort((a, b) => a[1].localeCompare(b[1], 'id')), s.kab) + pilih('tema', 'Semua tema', [], '') + pilih('tahun', 'Semua tahun', tahunDari(semuaPerda()), s.tahun) + pilih('lain', 'Filter lain', [], '') + '</div><div data-isi></div>';
       },
       isi(s) {
         if (!PETA) return '';
         const p = PETA.prov.isi.find(x => x[0] === s.prov), k = p && PETA.kab[p[0]].isi.find(x => x[0] === s.kab), w = k ? k[1] : p ? 'Provinsi ' + p[1] : '';
-        return '<div class="lm-k"><b>Belum ada perda' + (w ? ' ' + esc(w) : '') + ' di HukumApa.</b><p>Isinya sedang disiapkan. Sementara ini, cari di <a href="https://peraturan.go.id/perda">peraturan.go.id ↗</a>.</p></div>';
+        const q = s.q.trim().toLowerCase(), xs = semuaPerda().filter(r => cocokTahun(r, s.tahun) && (k ? r.wilayah === k[0] : !p || r.wilayah.split('.')[0] === p[0])
+          && q.split(/\s+/).every(t => [r.sebutan, r.singkatan, r.judul].join(' ').toLowerCase().includes(t)))
+          .sort((a, b) => b.tahun - a.tahun || a.daerah.localeCompare(b.daerah, 'id') || a.nomor - b.nomor);
+        return daftar(xs, r => baris(I.terpasang(r.slug) ? link(r.slug, I.letak(r.slug)) : '#rincian/' + r.slug, r.sebutan, r.judul, status(r)), s.n,
+          '<b>Belum ada perda' + (w ? ' ' + esc(w) : '') + (q ? ' yang cocok' : '') + ' di HukumApa.</b><p>Cari di <a href="https://peraturan.go.id/perda">peraturan.go.id ↗</a>.</p>');
       }
     }
   };
+  const semuaPerda = () => I.katalog().peraturan.filter(r => r.jenis === 'Peraturan Daerah' && r.wilayah);
   function jenisAda(xs) {
     const n = new Map(); for (const r of xs) n.set(I.rbJenis(r), (n.get(I.rbJenis(r)) || 0) + 1);
     return [...n].sort((a, b) => (URUT.indexOf(a[0]) + 99) % 99 - (URUT.indexOf(b[0]) + 99) % 99).map(([j, k]) => [j, NAMA_J[j] || j, k]);
