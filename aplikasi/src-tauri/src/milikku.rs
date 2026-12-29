@@ -77,14 +77,22 @@ fn nama_berkas(k: &Keterangan, asal: &str) -> String {
         n = asal.get(..asal.len().saturating_sub(4)).filter(|_| asal.to_lowercase().ends_with(".pdf")).unwrap_or(asal).to_string();
     }
     let n: String = n.chars().map(|c| if c.is_alphanumeric() || " ()-".contains(c) { c } else { '-' }).take(110).collect();
-    format!("{}.pdf", Some(n.trim()).filter(|x| !x.is_empty()).unwrap_or("PDF"))
+    let n = Some(n.trim()).filter(|x| !x.is_empty()).unwrap_or("PDF");
+    format!("{}{n}.pdf", if perangkat_windows(n) { "PDF-" } else { "" })
+}
+
+/// Nama yang dipakai Windows untuk perangkat, misalnya NUL atau COM1, tidak bisa menjadi nama berkas.
+fn perangkat_windows(n: &str) -> bool {
+    let n = n.to_uppercase();
+    let port = |x: &str| n.strip_prefix(x).is_some_and(|a| a.chars().count() == 1 && a.chars().all(|c| "0123456789¹²³".contains(c)));
+    ["CON", "PRN", "AUX", "NUL"].contains(&n.as_str()) || port("COM") || port("LPT")
 }
 
 /// Tautan asal yang ditulis pengguna. Hanya alamat situs yang dibuka, bukan berkas atau perintah.
 fn alamat(tautan: &str) -> Option<String> {
     let t = if tautan.contains("://") { tautan.to_string() } else { format!("https://{tautan}") };
     let u = url::Url::parse(&t).ok()?;
-    (["http", "https"].contains(&u.scheme()) && u.host_str()?.contains('.')).then(|| u.into())
+    (["http", "https"].contains(&u.scheme()) && u.host_str()?.contains('.') && u.username().is_empty() && u.password().is_none()).then(|| u.into())
 }
 
 fn pdf(isi: &[u8]) -> bool {
@@ -106,7 +114,12 @@ fn daftar(db: &Connection) -> Hasil<Vec<Dokumen>> {
 
 fn berkas(db: &Connection, id: i64) -> Hasil<String> {
     let n: Option<String> = db.query_row("SELECT berkas FROM dokumen WHERE id=?", [id], |r| r.get(0)).optional().map_err(e)?;
-    n.ok_or_else(|| "PDF itu sudah tidak ada di Perpustakaanku.".into())
+    let n = n.ok_or("PDF itu sudah tidak ada di Perpustakaanku.")?;
+    // Hanya nama berkas di folder pdf/, tidak pernah alamat ke tempat lain.
+    if n.contains(['/', '\\', ':']) || n == ".." {
+        return Err("Nama berkas PDF-nya tidak sah.".into());
+    }
+    Ok(n)
 }
 
 fn tambah(db: &Connection, folder: &Path, k: Keterangan, asal: &str, isi: &[u8]) -> Hasil<i64> {
@@ -250,6 +263,8 @@ mod uji {
         let x = &d.iter().find(|d| d.id == a).unwrap().k;
         assert_eq!([&x.jenis, &x.tentang, &x.singkatan, &x.lembaran, &x.tautan], ["Perda", "Baru", "JKK", "BN 2021 No. 1", "jdih.go.id/1"]);
         assert!(ubah(&db, 99, k("Perda", "1", "2020", "Baru")).is_err());
+        db.execute("UPDATE dokumen SET berkas='../x.pdf' WHERE id=?", [b]).unwrap();
+        assert!(berkas(&db, b).is_err() && hapus(&db, &f, b).is_err());
         hapus(&db, &f, a).unwrap();
         assert!(hapus(&db, &f, a).is_err());
         assert_eq!((daftar(&db).unwrap().len(), std::fs::read_dir(&f).unwrap().count()), (2, 2));
@@ -263,9 +278,13 @@ mod uji {
             assert!(!n.contains(['/', '\\', ':']) && n.ends_with(".pdf"), "{n}");
         }
         assert_eq!((nama_berkas(&Keterangan::default(), ""), nama_berkas(&Keterangan::default(), "é")), ("PDF.pdf".into(), "é.pdf".into()));
+        for (asal, jadi) in [("NUL.pdf", "PDF-NUL.pdf"), ("com1.PDF", "PDF-com1.pdf"), ("lpt².pdf", "PDF-lpt².pdf"), ("COM10.pdf", "COM10.pdf"), ("Konsep.pdf", "Konsep.pdf")] {
+            assert_eq!(nama_berkas(&Keterangan::default(), asal), jadi);
+        }
+        assert_eq!(nama_berkas(&Keterangan { nama: "aux".into(), ..Default::default() }, ""), "PDF-aux.pdf");
         assert_eq!(alamat("jdih.kemnaker.go.id/a b").as_deref(), Some("https://jdih.kemnaker.go.id/a%20b"));
         assert_eq!(alamat("http://a.go.id/x?y=1").as_deref(), Some("http://a.go.id/x?y=1"));
-        for x in ["", "file:///etc/passwd", "javascript:alert(1)", "arsip kantor", "smb://a.b/c", "--help"] {
+        for x in ["", "file:///etc/passwd", "javascript:alert(1)", "arsip kantor", "smb://a.b/c", "--help", "https://jdih.go.id@jahat.com/x", "a:b@jahat.com"] {
             assert_eq!(alamat(x), None, "{x}");
         }
     }
