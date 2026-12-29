@@ -3,163 +3,238 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HukumApa — Perpustakaan Hukum Indonesia Luring &amp; Terbuka</title>
+<title>HukumApa - Perpustakaan Hukum Indonesia Luring &amp; Terbuka</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="icon-128.png">
-<meta name="description" content="Perpustakaan peraturan perundang-undangan Indonesia (1.274 peraturan, UU 2000-2026 lengkap) dan 120 Putusan MK yang cepat dicari, open-source GPL-3.0, dan bekerja tanpa internet.">
+<meta name="description" content="Perpustakaan peraturan perundang-undangan Indonesia (1.338 peraturan dan 142 Putusan MK) dengan tampilan bertab, belah layar, pembaca PDF sendiri, open-source GPL-3.0, dan bekerja tanpa internet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
 <style>
+/* Token warna dan tipografi mengikuti HukumApa 0.5.0 (aplikasi/ui/panel.css) */
 :root{
   color-scheme:light;
-  --bg:#FAFAF7; --ink:#2C2C2C; --muted:#636363; --head:#1A1E2A; --card:#FFFFFF; --line:#E6E1D6;
-  --accent:#7F5B04; --accent-bg:#FFF8E7; --accent-line:#EFDCAE; --band:#F2EEE5;
-  --btn:#7F5B04; --btn-ink:#FFFFFF; --btn-hover:#654703;
-  --st-ok:#2E7D4F; --st-ok-bg:#E9F5EE;
-  --st-ubah:#2459B3; --st-ubah-bg:#EAF0FB;
+  --bg:#FFFFFF; --ink:#1D1D1F; --muted:#62626A; --head:#1D1D1F; --card:#FFFFFF; --line:#E2E2E6;
+  --accent:#1F66D1; --accent-bg:#EBF2FC; --accent-line:#C8DCFA;
+  --btn:#1F66D1; --btn-ink:#FFFFFF; --btn-hover:#1754B3;
+  --band:#F3F3F4; --tombol:#ECECEE; --pilih:#DCDCDF; --hv:rgb(0 0 0 / .06);
+  --sisi:linear-gradient(178deg,#EDEBE8 0%,#E7E8E1 34%,#DEE5DC 55%,#E6E6E8 82%,#ECECEE 100%);
+  --st-ok:#1B6636; --st-ok-bg:#E0F5DF;
+  --st-ubah:#2459B3; --st-ubah-bg:#E4ECFC;
+  --st-sisip:#6F35A5; --st-sisip-bg:#F0E6FA;
   --st-mk:#A8480B; --st-mk-bg:#FCEEE3;
-  --st-cabut:#B3261E; --st-cabut-bg:#FBEAE8;
-  --sans:'DM Sans',system-ui,-apple-system,sans-serif;
+  --st-cabut:#B3261E; --st-cabut-bg:#FDE8E7;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
   --serif:'Newsreader',Georgia,serif;
-  --shadow:0 16px 40px rgba(26,30,42,.08);
+  --shadow:0 20px 50px rgba(29,29,31,.09), 0 2px 8px rgba(29,29,31,.05);
 }
 :root[data-theme=gelap]{
   color-scheme:dark;
-  --bg:#14161D; --ink:#E4E2DC; --muted:#9A9890; --head:#F4F2EB; --card:#1C1F28; --line:#2D313D;
-  --accent:#E8C872; --accent-bg:#2A2618; --accent-line:#4A4026; --band:#191C24;
-  --btn:#E8C872; --btn-ink:#1A1E2A; --btn-hover:#F2D78B;
-  --st-ok:#7FD19F; --st-ok-bg:#173022;
-  --st-ubah:#8FB4F2; --st-ubah-bg:#1C2540;
+  --bg:#1E1E1E; --ink:#F2F2F4; --muted:#A9A9AF; --head:#F2F2F4; --card:#252527; --line:#3A3A3C;
+  --accent:#8FB8FF; --accent-bg:#1B3664; --accent-line:#2F5597;
+  --btn:#2F6FD6; --btn-ink:#FFFFFF; --btn-hover:#3E7EE6;
+  --band:#29292B; --tombol:#333335; --pilih:#3D3D40; --hv:rgb(255 255 255 / .1);
+  --sisi:linear-gradient(178deg,#29292B 0%,#2A2B2B 20%,#3C4138 40%,#434743 56%,#2B2B2D 76%,#262628 100%);
+  --st-ok:#9FE3B4; --st-ok-bg:#16402A;
+  --st-ubah:#B3CEFF; --st-ubah-bg:#1B3664;
+  --st-sisip:#E0C2FF; --st-sisip-bg:#40225F;
   --st-mk:#F2B27E; --st-mk-bg:#3A2614;
-  --st-cabut:#F0A49C; --st-cabut-bg:#3A1D1A;
-  --shadow:0 18px 44px rgba(0,0,0,.42);
+  --st-cabut:#FFB4AC; --st-cabut-bg:#5A1F1C;
+  --shadow:0 22px 54px rgba(0,0,0,.5);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 button{font:inherit;cursor:pointer}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--btn);outline-offset:2px}
+.ik{flex:none;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 
 /* Header */
-header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--head);font:700 18px/1 var(--serif);letter-spacing:-.2px}
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--head);font:700 17px/1 var(--sans);letter-spacing:-.02em}
 .brand:hover{text-decoration:none}
-.brand img{width:28px;height:28px;border-radius:6px;display:block}
-.nav-links{display:flex;align-items:center;gap:22px;font-size:14.5px;font-weight:500}
+.brand img{width:28px;height:28px;border-radius:7px;display:block}
+.nav-links{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}
 .nav-links a{color:var(--muted)}
 .nav-links a:hover{color:var(--head);text-decoration:none}
 .nav-act{display:flex;align-items:center;gap:8px}
-.pill-btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:600 12.5px var(--sans)}
+.pill-btn{border:1px solid var(--line);background:var(--tombol);color:var(--ink);border-radius:8px;padding:6px 12px;font:600 12.5px var(--sans);transition:background .15s,border-color .15s}
 .pill-btn:hover{border-color:var(--accent);color:var(--accent)}
 
 /* Hero Split */
-.hero{padding:56px 0 64px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:44px;align-items:center}
-.kicker{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:var(--accent-bg);border:1px solid var(--accent-line);color:var(--accent);font:600 12.5px var(--sans);margin-bottom:18px}
-.hero h1{font:700 clamp(34px,4.2vw,50px)/1.12 var(--serif);color:var(--head);margin:0 0 18px;letter-spacing:-.4px}
-.hero .lead{font-size:17.5px;line-height:1.65;color:var(--muted);margin:0 0 26px;max-width:520px}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px}
-.btn-primary{display:inline-flex;align-items:center;gap:10px;background:var(--btn);color:var(--btn-ink);border:0;border-radius:10px;padding:13px 22px;font:600 15px var(--sans);transition:background .15s}
+.hero{padding:48px 0 60px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.22fr);gap:40px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:var(--accent-bg);border:1px solid var(--accent-line);color:var(--accent);font:600 12.5px var(--sans);margin-bottom:16px}
+.hero h1{font:700 clamp(30px,3.8vw,44px)/1.14 var(--sans);color:var(--head);margin:0 0 16px;letter-spacing:-.03em}
+.hero .lead{font-size:16px;line-height:1.65;color:var(--muted);margin:0 0 24px;max-width:500px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--btn);color:var(--btn-ink);border:0;border-radius:10px;padding:12px 20px;font:600 14.5px var(--sans);transition:background .15s}
 .btn-primary:hover{background:var(--btn-hover);text-decoration:none}
-.btn-sec{display:inline-flex;align-items:center;gap:8px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 18px;font:600 14.5px var(--sans)}
+.btn-sec{display:inline-flex;align-items:center;gap:8px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 16px;font:600 14px var(--sans)}
 .btn-sec:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
-.meta-note{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 16px}
+.meta-note{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 
-/* Mini Interactive HukumApa Window */
-.mini-win{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;position:relative}
-.mini-chrome{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--band);border-bottom:1px solid var(--line)}
-.dots{display:flex;gap:6px}
-.dots span{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.mini-tabs{display:flex;gap:4px;flex-wrap:wrap}
-.mini-tab{border:1px solid transparent;background:transparent;color:var(--muted);border-radius:8px;padding:4px 10px;font:600 12px var(--sans)}
-.mini-tab[aria-selected=true]{background:var(--card);border-color:var(--line);color:var(--head)}
-.mini-hint{font:500 11.5px var(--sans);color:var(--accent);background:var(--accent-bg);border-bottom:1px solid var(--accent-line);padding:6px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.mini-body{padding:16px 18px 18px}
-.mini-search{display:flex;gap:8px;margin-bottom:12px}
-.mini-search input{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 12px;font:13.5px var(--sans)}
-.mini-search input:focus{outline:2px solid var(--accent);border-color:transparent}
-.mini-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);font-family:var(--serif)}
-.mini-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;font-family:var(--sans)}
-.mini-head b{font-size:15px;color:var(--head)}
-.mini-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.tag{font:600 11px var(--sans);padding:2px 8px;border-radius:999px}
+/* Mini Interactive HukumApa 0.5.0 Window */
+.app-win{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;position:relative;display:flex;flex-direction:column}
+.app-bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:var(--band);border-bottom:1px solid var(--line);min-height:42px}
+.mac-dots{display:flex;gap:5px;padding:0 4px}
+.mac-dots span{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.app-merek{display:inline-flex;align-items:center;gap:5px;padding:4px 6px;border:0;border-radius:7px;background:transparent;color:var(--head);font:700 12px var(--sans)}
+.app-merek img{width:18px;height:18px;border-radius:4px}
+.app-tabs{display:flex;gap:3px;flex:1;overflow-x:auto;scrollbar-width:none}
+.app-tabs::-webkit-scrollbar{display:none}
+.app-tab{border:1px solid transparent;background:transparent;color:var(--muted);border-radius:7px;padding:4px 8px;font:500 11.5px/1.3 var(--sans);white-space:nowrap;transition:background .12s,color .12s}
+.app-tab:hover{background:var(--hv);color:var(--head)}
+.app-tab[aria-selected=true]{background:var(--card);border-color:var(--line);color:var(--head);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.app-bar-act{display:flex;align-items:center;gap:4px}
+.ab-mini{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;padding:4px 8px;font:600 11.5px var(--sans);white-space:nowrap}
+.ab-mini[aria-pressed=true],.ab-mini:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-bg)}
+.app-hint{font:500 11.5px var(--sans);color:var(--accent);background:var(--accent-bg);border-bottom:1px solid var(--accent-line);padding:5px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+
+.app-body{display:grid;grid-template-columns:138px minmax(0,1fr);min-height:368px}
+.app-side{background:var(--sisi);border-right:1px solid var(--line);padding:10px 7px;display:flex;flex-direction:column;gap:2px}
+.side-item{display:flex;align-items:center;gap:7px;width:100%;padding:6px 8px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 11.5px/1.2 var(--sans);text-align:left}
+.side-item:hover{background:var(--hv)}
+.side-item.on{background:var(--pilih);font-weight:600;color:var(--head)}
+.side-sep{font:600 10px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:9px 8px 3px}
+
+.app-main{padding:12px 14px 14px;display:flex;flex-direction:column;min-width:0;background:var(--bg)}
+.mini-search{display:flex;gap:6px;margin-bottom:10px}
+.mini-search input{flex:1;min-width:0;border:1px solid var(--line);background:var(--band);color:var(--ink);border-radius:8px;padding:7px 10px;font:12.5px var(--sans)}
+.mini-search input:focus{background:var(--card);border-color:var(--accent);outline:none}
+.split-stage{display:grid;grid-template-columns:1fr;gap:10px;flex:1}
+.split-stage.belah{grid-template-columns:1fr 1fr}
+.pane{border:1px solid var(--line);border-radius:10px;padding:12px 13px;background:var(--card);display:flex;flex-direction:column;min-width:0}
+.pane.pdf-pane{background:var(--band)}
+.mini-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px}
+.mini-head b{font:700 13.5px/1.3 var(--sans);color:var(--head)}
+.mini-tags{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.tag{font:600 10.5px var(--sans);padding:2px 7px;border-radius:999px}
 .tag.ok{background:var(--st-ok-bg);color:var(--st-ok)}
 .tag.ubah{background:var(--st-ubah-bg);color:var(--st-ubah)}
 .tag.mk{background:var(--st-mk-bg);color:var(--st-mk)}
-.mini-tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;font-family:var(--sans)}
-.m-btn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:3px 10px;font:600 11.5px var(--sans)}
+.tag.cabut{background:var(--st-cabut-bg);color:var(--st-cabut)}
+.mini-tools{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.m-btn{border:1px solid var(--line);background:var(--tombol);color:var(--ink);border-radius:7px;padding:3px 9px;font:600 11px var(--sans)}
 .m-btn[aria-pressed=true],.m-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-bg)}
-.mini-text{font-size:15px;line-height:1.68;color:var(--ink);margin:0}
-.mini-text .ay{display:grid;grid-template-columns:28px 1fr;gap:4px;margin:6px 0}
-.mini-text .ay .n{color:var(--muted);font-family:var(--sans);font-size:13px;padding-top:2px}
-.xref-demo{color:inherit;text-decoration:underline dotted color-mix(in srgb,var(--accent) 65%,transparent);text-underline-offset:3px;cursor:pointer;font-weight:600}
-.xref-demo:hover{color:var(--accent);text-decoration-style:solid}
+.mini-diff-bar{margin-bottom:7px;padding:5px 8px;border-radius:7px;background:var(--accent-bg);border:1px solid var(--accent-line);font:500 11px/1.4 var(--sans);color:var(--ink)}
+.mini-diff-bar b{color:var(--accent)}
+.mini-text{font:13px/1.6 var(--sans);color:var(--ink);text-align:left}
+.mini-text .ay{display:grid;grid-template-columns:24px 1fr;gap:4px;margin:4px 0}
+.mini-text .ay .n{color:var(--muted);font-size:12px}
+.xref-demo{color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;font-weight:600}
+.xref-demo:hover{text-decoration-style:solid}
 del.df-del{background:var(--st-cabut-bg);color:var(--st-cabut);text-decoration:line-through;padding:0 3px;border-radius:3px}
 ins.df-ins{background:var(--st-ok-bg);color:var(--st-ok);text-decoration:none;padding:0 3px;border-radius:3px}
-.mini-mk{margin-top:10px;padding:9px 12px;border-radius:8px;background:var(--st-mk-bg);color:var(--st-mk);font:12.5px/1.5 var(--sans)}
-.mini-diff-bar{margin-bottom:8px;padding:6px 10px;border-radius:8px;background:var(--accent-bg);border:1px solid var(--accent-line);font:500 12px/1.45 var(--sans);color:var(--ink)}
-.mini-diff-bar b{color:var(--accent)}
-.mini-rel{list-style:none;margin:8px 0 0;padding:0;font-family:var(--sans);font-size:13px}
-.mini-rel li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:7px 0;border-top:1px solid var(--line)}
-.mini-rel li b{color:var(--head);font-size:13px}
-.mini-rel li small{color:var(--muted);display:block;font-size:12px}
-.mini-pop{position:absolute;left:18px;right:18px;bottom:16px;background:var(--card);border:1px solid var(--accent-line);border-radius:10px;padding:11px 14px;box-shadow:0 12px 28px rgba(0,0,0,.18);font:13.5px/1.55 var(--serif);z-index:5}
-.mini-pop .mp-h{display:flex;justify-content:space-between;align-items:center;font:700 12px var(--sans);color:var(--accent);margin-bottom:4px}
-.mini-pop button{border:0;background:none;color:var(--muted);font-size:14px;padding:0 4px}
-.mini-toast{margin-top:8px;font:600 12px var(--sans);color:var(--st-ok);min-height:18px}
+.mini-mk{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--st-mk-bg);color:var(--st-mk);font:11.5px/1.45 var(--sans)}
+.mini-rel{list-style:none;margin:6px 0 0;padding:0;font-size:12px}
+.mini-rel li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.mini-rel li b{color:var(--head);font-size:12px}
+.mini-rel li small{color:var(--muted);display:block;font-size:11px}
+.pdf-sheet{background:#FFFFFF;color:#1D1D1F;border:1px solid #DCDCDE;border-radius:6px;padding:10px 11px;font:11px/1.5 Georgia,serif;box-shadow:0 2px 6px rgba(0,0,0,.06);flex:1}
+.pdf-sheet .ps-top{text-align:center;font-weight:700;font-size:10.5px;letter-spacing:.03em;margin-bottom:6px;padding-bottom:5px;border-bottom:1px solid #E2E2E6}
+.pdf-toolbar{display:flex;align-items:center;justify-content:space-between;gap:6px;font:600 11px var(--sans);color:var(--muted);margin-bottom:7px}
+.mini-pop{position:absolute;left:150px;right:14px;bottom:14px;background:var(--card);border:1px solid var(--accent-line);border-radius:10px;padding:10px 12px;box-shadow:0 12px 28px rgba(0,0,0,.22);font:12.5px/1.5 var(--sans);z-index:6}
+.mini-pop .mp-h{display:flex;justify-content:space-between;align-items:center;font:700 11.5px var(--sans);color:var(--accent);margin-bottom:4px}
+.mini-pop button{border:0;background:none;color:var(--muted);font-size:13px;padding:0 4px}
+.mini-toast{margin-top:6px;font:600 11.5px var(--sans);color:var(--st-ok);min-height:16px}
 
 /* Stats Band */
-.stats{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0}
+.stats{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
-.stat b{display:block;font:700 28px/1.15 var(--serif);color:var(--head)}
-.stat span{font-size:13.5px;color:var(--muted)}
+.stat b{display:block;font:700 26px/1.15 var(--sans);color:var(--head);letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--muted)}
 
 /* Sections */
-section.sec{padding:64px 0;scroll-margin-top:84px}
+section.sec{padding:64px 0;scroll-margin-top:76px}
 section.sec.alt{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sec-head{max-width:680px;margin-bottom:34px}
-.sec-head h2{font:700 clamp(26px,3vw,34px)/1.2 var(--serif);color:var(--head);margin:0 0 10px}
-.sec-head p{margin:0;color:var(--muted);font-size:16px}
+.sec-head{max-width:680px;margin-bottom:32px}
+.sec-head h2{font:700 clamp(24px,3vw,32px)/1.2 var(--sans);color:var(--head);margin:0 0 8px;letter-spacing:-.025em}
+.sec-head p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* Infographic 99% Size Comparison Showcase */
+.shrink-wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:36px;align-items:center}
+.shrink-card{background:#7A5400;color:#FFF9EB;border-radius:18px;padding:30px 30px 26px;box-shadow:0 20px 48px rgba(122,84,0,.22);position:relative;overflow:hidden}
+:root[data-theme=gelap] .shrink-card{background:#5C3F00;box-shadow:0 20px 48px rgba(0,0,0,.45)}
+.sk-top{display:flex;justify-content:space-between;align-items:center;font:600 13px var(--sans);color:#F7E6B7;margin-bottom:20px}
+.sk-brand{display:inline-flex;align-items:center;gap:8px;color:#FFFFFF;font-weight:700}
+.sk-brand img{width:22px;height:22px;border-radius:5px}
+.sk-title{font:400 clamp(22px,2.8vw,30px)/1.2 var(--serif);color:#FFFFFF;margin:0 0 10px}
+.sk-badge{display:inline-block;background:#F3DE9D;color:#1A1E2A;font:700 clamp(30px,4vw,46px)/1.05 var(--serif);padding:6px 16px 8px;border-radius:4px;margin-bottom:22px;letter-spacing:-.01em}
+.sk-stage{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:18px;align-items:stretch;margin-bottom:22px}
+.sk-big{background:#FFFFFF;color:#7A5400;border-radius:4px;padding:22px 20px;min-height:228px;display:flex;flex-direction:column;justify-content:flex-start}
+.sk-big small{font:500 14px var(--sans);color:#4A3A10;margin-bottom:6px}
+.sk-big b{font:400 clamp(34px,4vw,44px)/1.05 var(--serif);color:#7A5400;transition:opacity .15s}
+.sk-right{display:flex;flex-direction:column;justify-content:space-between;position:relative;padding:28px 0 4px 0}
+.sk-arc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sk-meta{position:relative;z-index:1;padding-right:52px}
+.sk-meta .sk-lbl{font:500 14px/1.35 var(--sans);color:#FFF4D6}
+.sk-meta .sk-only{font:italic 400 21px/1.2 var(--serif);color:#F3DE9D;margin:5px 0 2px}
+.sk-meta .sk-small-num{font:400 clamp(28px,3.1vw,34px)/1.08 var(--serif);color:#F3DE9D;margin-bottom:6px}
+.sk-meta .sk-note{font:400 12.5px/1.45 var(--sans);color:#F5E5B8;min-height:36px}
+.sk-pct{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:rgba(243,222,157,.16);font:600 11px var(--sans);color:#F3DE9D}
+.sk-tiny-row{display:flex;align-items:center;margin-top:14px;position:relative;z-index:1}
+.sk-tiny{width:18px;height:18px;border-radius:2px;background:#F3DE9D;flex:none;box-shadow:0 0 0 2px rgba(243,222,157,.28)}
+.sk-foot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:16px;border-top:1px solid rgba(243,222,157,.32)}
+.sk-item{border:1px solid transparent;background:transparent;color:#FFF9EB;text-align:left;padding:7px 8px;border-radius:8px;transition:background .15s,border-color .15s}
+.sk-item:hover{background:rgba(255,255,255,.08)}
+.sk-item[aria-pressed=true]{background:rgba(243,222,157,.16);border-color:rgba(243,222,157,.55)}
+.sk-item b{display:block;font:600 13px var(--sans);color:#FFFFFF}
+.sk-item span{display:block;font:500 11.5px var(--sans);color:#F3DE9D;margin-top:2px;white-space:nowrap}
+
+.shrink-copy h2{font:700 clamp(25px,3vw,34px)/1.18 var(--sans);color:var(--head);margin:0 0 12px;letter-spacing:-.025em}
+.shrink-copy p{color:var(--muted);font-size:15.5px;margin:0 0 16px;line-height:1.68}
+.shrink-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.shrink-list li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--ink)}
+.shrink-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:8px;flex:none}
 
 /* Features Grid */
-.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.feat h3{font:700 17px/1.3 var(--sans);color:var(--head);margin:0 0 8px}
-.feat p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.feat-tag{display:inline-block;font:600 11px var(--sans);padding:2px 8px;border-radius:999px;background:var(--accent-bg);color:var(--accent);margin-bottom:10px}
+.feat h3{font:700 16px/1.3 var(--sans);color:var(--head);margin:0 0 7px}
+.feat p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
 
 /* Download Cards */
-.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.dl-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-.dl-card.featured{border-color:var(--accent);box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 10%,transparent)}
-.dl-card h3{margin:0 0 6px;font:700 18px var(--sans);color:var(--head)}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dl-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.dl-card.featured{border-color:var(--accent);box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 12%,transparent)}
+.dl-card h3{margin:0 0 6px;font:700 17.5px var(--sans);color:var(--head)}
 .dl-card p{margin:0;font-size:14px;color:var(--muted)}
-.dl-ver{font:600 12.5px var(--sans);color:var(--accent);margin-bottom:8px}
-.dl-note{margin-top:20px;padding:14px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.dl-ver{font:600 12px var(--sans);color:var(--accent);margin-bottom:6px}
+.dl-note{margin-top:18px;padding:14px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:13.5px;color:var(--muted)}
 .dl-note b{color:var(--head)}
 
-/* Security & SignPath */
-.trust-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:start}
-.trust-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-.trust-box h3{margin:0 0 10px;font:700 18px var(--sans);color:var(--head)}
-.trust-box p,.trust-box li{font-size:14.5px;color:var(--muted);line-height:1.65}
+/* Security & Integrity */
+.trust-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:start}
+.trust-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.trust-box h3{margin:0 0 10px;font:700 17px var(--sans);color:var(--head)}
+.trust-box p,.trust-box li{font-size:14px;color:var(--muted);line-height:1.65}
 .trust-box ul{margin:10px 0 0;padding-left:18px}
-.signpath-badge{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--accent-bg);border:1px solid var(--accent-line);font-size:13.5px;color:var(--ink)}
+.trust-links{display:flex;flex-direction:column;gap:8px;margin-top:14px;font-size:14px;font-weight:500}
 
 /* Footer */
-footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+footer{padding:34px 0 46px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
 .foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;align-items:center}
 .foot-links{display:flex;flex-wrap:wrap;gap:16px}
 
-@media(max-width:940px){
-  .hero-grid,.trust-grid{grid-template-columns:1fr}
+@media(max-width:980px){
+  .hero-grid,.shrink-wrap,.trust-grid{grid-template-columns:1fr}
   .feat-grid,.dl-grid{grid-template-columns:repeat(2,1fr)}
 }
-@media(max-width:620px){
+@media(max-width:660px){
   .nav-links{display:none}
+  .app-body{grid-template-columns:1fr}
+  .app-side{display:none}
+  .split-stage.belah{grid-template-columns:1fr}
+  .mini-pop{left:14px}
+  .sk-stage{grid-template-columns:1fr}
+  .sk-arc{display:none}
+  .sk-foot{grid-template-columns:repeat(2,1fr)}
   .stats-grid{grid-template-columns:repeat(2,1fr)}
   .feat-grid,.dl-grid{grid-template-columns:1fr}
 }
@@ -174,9 +249,10 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
       <span>HukumApa</span>
     </a>
     <nav class="nav-links" aria-label="Navigasi utama">
-      <a href="#fitur" data-i18n="nav_fitur">Fitur</a>
+      <a href="#ukuran" data-i18n="nav_ukuran">Ringkas 99%</a>
+      <a href="#fitur" data-i18n="nav_fitur">Fitur 0.5.0</a>
       <a href="#unduh" data-i18n="nav_unduh">Unduh</a>
-      <a href="#keamanan" data-i18n="nav_keamanan">Keamanan &amp; Privasi</a>
+      <a href="#keamanan" data-i18n="nav_keamanan">Privasi &amp; Keamanan</a>
       <a href="https://github.com/bulabul14/HukumApa-Pack">GitHub ↗</a>
     </nav>
     <div class="nav-act">
@@ -187,13 +263,13 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
 </header>
 
 <main>
-  <!-- HERO SPLIT: Kiri Penjelasan, Kanan Mini HukumApa Interaktif -->
+  <!-- HERO SPLIT: Kiri Penjelasan, Kanan Mini HukumApa 0.5.0 Interaktif -->
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
         <div class="kicker"><span id="heroVer">v0.5.0</span> · GPL-3.0 · <span data-i18n="kicker_off">100% Luring</span></div>
-        <h1 data-i18n="hero_h1">Perpustakaan hukum Indonesia yang cepat dicari dan bekerja tanpa internet.</h1>
-        <p class="lead" data-i18n="hero_lead">Baca 1.274 peraturan perundang-undangan (UU 2000 sampai 2026 lengkap) dan 120 Putusan MK sebagai teks bersih, lengkap dengan status keberlakuan, riwayat perubahan pasal, catatan lokal, dan server MCP untuk AI.</p>
+        <h1 data-i18n="hero_h1">Perpustakaan hukum Indonesia bertab yang cepat dicari tanpa internet.</h1>
+        <p class="lead" data-i18n="hero_lead">Baca 1.338 peraturan perundang-undangan dan 142 Putusan MK dalam jendela bertab baru dengan fitur belah layar, pembaca PDF milik sendiri, riwayat perubahan pasal, catatan lokal, dan server MCP untuk AI.</p>
         <div class="cta-row">
           <a class="btn-primary" id="heroDl" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe">
             <span id="heroDlText">Unduh untuk Windows (v0.5.0)</span>
@@ -201,32 +277,50 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
           <a class="btn-sec" href="https://github.com/bulabul14/HukumApa-Pack" data-i18n="hero_gh">Lihat kode di GitHub ↗</a>
         </div>
         <div class="meta-note">
-          <span data-i18n="meta_os">Tersedia untuk Windows 64-bit &amp; macOS Universal</span>
+          <span data-i18n="meta_os">Windows 64-bit &amp; macOS Universal</span>
           <span>·</span>
           <a href="#unduh" data-i18n="meta_all">Pilihan unduh lainnya</a>
         </div>
       </div>
 
-      <!-- MINI INTERAKTIF HUKUMAPA -->
-      <div class="mini-win" aria-label="Pratinjau interaktif HukumApa">
-        <div class="mini-chrome">
-          <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
-          <div class="mini-tabs" role="tablist">
-            <button type="button" class="mini-tab" role="tab" data-demo="ite" aria-selected="true">UU ITE</button>
-            <button type="button" class="mini-tab" role="tab" data-demo="pemilu" aria-selected="false">UU Pemilu + MK</button>
-            <button type="button" class="mini-tab" role="tab" data-demo="turunan" aria-selected="false">Aturan Turunan</button>
-            <button type="button" class="mini-tab" role="tab" data-demo="kuhp" aria-selected="false">KUHP Baru</button>
+      <!-- MINI INTERAKTIF HUKUMAPA 0.5.0 -->
+      <div class="app-win" aria-label="Pratinjau interaktif HukumApa 0.5.0">
+        <div class="app-bar">
+          <div class="mac-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="app-merek" title="HukumApa"><img src="icon-128.png" alt="HukumApa" width="18" height="18"></span>
+          <div class="app-tabs" role="tablist">
+            <button type="button" class="app-tab" role="tab" data-demo="ite" aria-selected="true">UU ITE</button>
+            <button type="button" class="app-tab" role="tab" data-demo="pemilu" aria-selected="false">UU Pemilu</button>
+            <button type="button" class="app-tab" role="tab" data-demo="turunan" aria-selected="false">Turunan</button>
+            <button type="button" class="app-tab" role="tab" data-demo="kuhp" aria-selected="false">KUHP</button>
+            <button type="button" class="app-tab" role="tab" data-demo="pdf" aria-selected="false">PDF Saya</button>
+          </div>
+          <div class="app-bar-act">
+            <button type="button" class="ab-mini" id="splitBtn" aria-pressed="false" title="Buka dua bacaan berdampingan">
+              <svg class="ik" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M4 5h16v14H4z"/></svg>
+              <span data-i18n="mini_split">Belah layar</span>
+            </button>
           </div>
         </div>
-        <div class="mini-hint">
-          <span data-i18n="mini_hint">Coba langsung: klik "Bandingkan", arahkan/klik "Pasal 27A", atau ketik nomor pasal</span>
+        <div class="app-hint">
+          <span data-i18n="mini_hint">Coba tampilan 0.5.0: tekan "Belah layar", klik "Bandingkan", atau klik "Pasal 27A"</span>
         </div>
-        <div class="mini-body">
-          <div class="mini-search">
-            <input type="search" id="miniQ" placeholder="Coba ketik: 45, 222, atau 476…" aria-label="Coba cari pasal">
+        <div class="app-body">
+          <aside class="app-side" aria-label="Panel kiri contoh">
+            <button type="button" class="side-item" data-demo="ite"><svg class="ik" width="13" height="13" viewBox="0 0 24 24"><path d="M4 4v16M8.5 4v16M12.5 4.5 18 20M4 20h4.5"/></svg>Perpustakaanku</button>
+            <button type="button" class="side-item" data-demo="kuhp"><svg class="ik" width="13" height="13" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>Peraturan</button>
+            <button type="button" class="side-item" data-demo="pemilu"><svg class="ik" width="13" height="13" viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5zM5.5 10v7M12 10v7M18.5 10v7M3 20h18"/></svg>Putusan MK</button>
+            <button type="button" class="side-item" data-demo="turunan"><svg class="ik" width="13" height="13" viewBox="0 0 24 24"><path d="M6 4v13h6M6 9h6M15 7h6v4h-6zM15 15h6v4h-6z"/></svg>Turunan</button>
+            <div class="side-sep">PDF milikmu</div>
+            <button type="button" class="side-item" data-demo="pdf"><svg class="ik" width="13" height="13" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg>Permenaker 5/2021</button>
+          </aside>
+          <div class="app-main">
+            <div class="mini-search">
+              <input type="search" id="miniQ" placeholder="Cari pasal: ketik 45, 222, 476, atau pdf…" aria-label="Coba cari pasal">
+            </div>
+            <div class="split-stage" id="miniStage"></div>
+            <div class="mini-toast" id="miniToast" aria-live="polite"></div>
           </div>
-          <div id="miniStage"></div>
-          <div class="mini-toast" id="miniToast" aria-live="polite"></div>
         </div>
         <div class="mini-pop" id="miniPop" hidden>
           <div class="mp-h">
@@ -242,51 +336,108 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
   <!-- STATS -->
   <section class="stats" aria-label="Ringkasan katalog">
     <div class="wrap stats-grid">
-      <div class="stat"><b>1.274</b><span data-i18n="st_reg">Peraturan (UU 2000–2026 lengkap)</span></div>
-      <div class="stat"><b>120</b><span data-i18n="st_mk">Putusan MK (78 tertaut di pasal)</span></div>
-      <div class="stat"><b>0 byte</b><span data-i18n="st_tel">Telemetri &amp; pelacakan pengguna</span></div>
-      <div class="stat"><b>GPL-3.0</b><span data-i18n="st_lic">Gratis &amp; sumber terbuka penuh</span></div>
+      <div class="stat"><b>1.338</b><span data-i18n="st_reg">Peraturan (UU, PP, Perpres, UUD)</span></div>
+      <div class="stat"><b>142</b><span data-i18n="st_mk">Putusan MK tertaut di pasal</span></div>
+      <div class="stat"><b>~28 MB</b><span data-i18n="st_size">Seluruh katalog (hemat hingga 99%)</span></div>
+      <div class="stat"><b>GPL-3.0</b><span data-i18n="st_lic">Gratis, luring &amp; sumber terbuka</span></div>
     </div>
   </section>
 
-  <!-- FEATURES -->
-  <section class="sec" id="fitur">
+  <!-- INFOGRAFIS: MENGECIL HINGGA 99% -->
+  <section class="sec" id="ukuran">
+    <div class="wrap shrink-wrap">
+      <div class="shrink-card" aria-label="Perbandingan ukuran PDF resmi dan HukumApa">
+        <div class="sk-top">
+          <span class="sk-brand"><img src="icon-128.png" alt="" width="22" height="22">HukumApa</span>
+          <span>hukumapa.cicem.net</span>
+        </div>
+        <h2 class="sk-title" data-i18n="sk_h">Empat peraturan ini mengecil</h2>
+        <div class="sk-badge" data-i18n="sk_b">hingga 99%</div>
+
+        <div class="sk-stage">
+          <div class="sk-big">
+            <small id="skPdfLabel">KUHP, PDF resmi</small>
+            <b id="skPdfSize">23 MB</b>
+          </div>
+          <div class="sk-right">
+            <svg class="sk-arc" viewBox="0 0 210 230" preserveAspectRatio="none" fill="none" aria-hidden="true">
+              <path d="M 0 10 C 185 10, 204 100, 198 158 C 194 198, 130 217, 30 217" stroke="#F3DE9D" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 40 209 L 28 217 L 40 225" stroke="#F3DE9D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="sk-meta">
+              <div class="sk-lbl" id="skHaLabel">KUHP di HukumApa</div>
+              <div class="sk-only" data-i18n="sk_only">hanya</div>
+              <div class="sk-small-num" id="skHaSize">110 KB</div>
+              <div class="sk-note" id="skNote">Sudah mengikuti perubahan UU 1/2026</div>
+              <span class="sk-pct" id="skPct">Hemat 99,5%</span>
+            </div>
+            <div class="sk-tiny-row">
+              <span class="sk-tiny" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-foot" role="group" aria-label="Pilih peraturan untuk dibandingkan">
+          <button type="button" class="sk-item" data-sk="kuhp" aria-pressed="true"><b>KUHP</b><span>23 MB → 110 KB</span></button>
+          <button type="button" class="sk-item" data-sk="kuhap" aria-pressed="false"><b>KUHAP</b><span>13 MB → 66 KB</span></button>
+          <button type="button" class="sk-item" data-sk="pp34" aria-pressed="false"><b>PP 34/2026</b><span>15,3 MB → 50 KB</span></button>
+          <button type="button" class="sk-item" data-sk="uu19" aria-pressed="false"><b>UU 19/2016</b><span>1,5 MB → 8 KB</span></button>
+        </div>
+      </div>
+
+      <div class="shrink-copy">
+        <h2 data-i18n="sk_copy_h">Ribuan halaman PDF resmi diringkas jadi teks super ringan.</h2>
+        <p data-i18n="sk_copy_p">PDF resmi peraturan Indonesia sering kali berupa hasil pindaian puluhan megabyte yang lambat dibuka dan berat dicari. HukumApa mengolahnya menjadi teks terstruktur terkompresi sehingga 1.480 peraturan dan putusan cukup disimpan dalam ~28 MB saja.</p>
+        <ul class="shrink-list">
+          <li><span class="shrink-dot"></span><span data-i18n="sk_li1"><b>Cepat dibuka di laptop lama:</b> tidak perlu memuat ratusan halaman gambar PDF setiap kali mencari satu pasal.</span></li>
+          <li><span class="shrink-dot"></span><span data-i18n="sk_li2"><b>Sudah tergabung dengan perubahannya:</b> KUHP sudah mengikuti UU 1/2026, lengkap dengan riwayat versi sebelumnya.</span></li>
+          <li><span class="shrink-dot"></span><span data-i18n="sk_li3"><b>Tetap terhubung ke naskah resmi:</b> setiap peraturan menautkan PDF resmi pemerintah untuk verifikasi hukum.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES 0.5.0 -->
+  <section class="sec alt" id="fitur">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-i18n="f_title">Dirancang untuk membaca dan meneliti hukum tanpa gangguan</h2>
-        <p data-i18n="f_sub">Dibangun dengan Rust dan Tauri agar ringan di komputer lama sekalipun, dengan indeks pencarian SQLite FTS5 lokal.</p>
+        <h2 data-i18n="f_title">Yang baru di HukumApa 0.5.0</h2>
+        <p data-i18n="f_sub">Tampilan disusun ulang dengan antarmuka modern bertab, tetap ringan di atas Rust, Tauri, dan SQLite FTS5 luring.</p>
       </div>
       <div class="feat-grid">
         <article class="feat">
-          <h3 data-i18n="f1_t">Pencarian BM25 &amp; Quick Jump</h3>
-          <p data-i18n="f1_p">Cari kata kunci di seluruh pasal terpasang dengan saringan status berlaku, jenis peraturan, dan tahun. Tekan Ctrl+K lalu ketik nomor pasal untuk melompat seketika.</p>
+          <span class="feat-tag" data-i18n="ft_baru">Baru di 0.5.0</span>
+          <h3 data-i18n="f1_t">Jendela bertab &amp; belah layar</h3>
+          <p data-i18n="f1_p">Buka banyak peraturan dan putusan di tab terpisah, seret tab untuk membelah layar kiri-kanan, atau pindahkan ke jendela baru untuk perbandingan leluasa.</p>
         </article>
         <article class="feat">
-          <h3 data-i18n="f2_t">Status &amp; perbandingan kata (diff)</h3>
-          <p data-i18n="f2_p">Tahu langsung mana peraturan yang berlaku, diubah, atau dicabut lengkap dengan tanggalnya. Aktifkan tombol Bandingkan untuk melihat kata yang berubah antar versi.</p>
+          <span class="feat-tag" data-i18n="ft_baru">Baru di 0.5.0</span>
+          <h3 data-i18n="f2_t">Simpan &amp; baca PDF milik sendiri</h3>
+          <p data-i18n="f2_p">Tambahkan PDF peraturan daerah, permen, atau putusan sendiri di Perpustakaanku, cari lewat metadata, dan baca langsung di dalam tab dengan PDF.js luring.</p>
         </article>
         <article class="feat">
-          <h3 data-i18n="f3_t">Putusan MK tertaut di pasal</h3>
-          <p data-i18n="f3_p">Pasal yang dibatalkan atau dimaknai bersyarat oleh MK langsung ditandai di naskah UU, lengkap dengan saringan amar, tahun, dan tampilan Per UU Terdampak.</p>
+          <span class="feat-tag" data-i18n="ft_baru">Baru di 0.5.0</span>
+          <h3 data-i18n="f3_t">Panel kiri, Favorit &amp; Sematan</h3>
+          <p data-i18n="f3_p">Akses Terakhir dibaca, Favorit pasal, peraturan yang disematkan, daftar pasal sempit berwarna status, serta notifikasi aturan baru di lonceng kanan atas.</p>
         </article>
         <article class="feat">
-          <h3 data-i18n="f4_t">Aturan turunan &amp; direktori 9.950 peraturan</h3>
-          <p data-i18n="f4_p">Lacak PP dan Perpres pelaksana yang lahir dari sebuah UU, dasar hukum konsideran, aturan turunan warisan, serta jelajahi direktori JDIH BPK langsung dari aplikasi.</p>
+          <h3 data-i18n="f4_t">Status, diff kata &amp; Putusan MK</h3>
+          <p data-i18n="f4_p">Tahu langsung pasal yang berlaku, diubah, dicabut, atau dibatalkan/dimaknai MK. Geser versi lama-baru dan aktifkan perbandingan kata (diff) dalam satu klik.</p>
         </article>
         <article class="feat">
-          <h3 data-i18n="f5_t">Tautan silang, catatan berlabel &amp; PDF</h3>
-          <p data-i18n="f5_p">Rujukan antar-pasal otomatis bisa diintip lewat pratinjau melayang. Simpan catatan &amp; sorotan dengan label perkara, salin sitasi satu klik, atau cetak PDF secara luring.</p>
+          <h3 data-i18n="f5_t">Aturan turunan &amp; direktori 9.948 peraturan</h3>
+          <p data-i18n="f5_p">Lacak PP dan Perpres pelaksana, dasar hukum konsideran, jelajahi direktori JDIH BPK, simpan catatan berlabel perkara, serta cetak atau ekspor PDF luring.</p>
         </article>
         <article class="feat">
           <h3 data-i18n="f6_t">Server MCP lokal (hukumapa --mcp)</h3>
-          <p data-i18n="f6_p">Hubungkan perpustakaan SQLite lokal ke Claude Desktop, Cursor, atau Antigravity secara baca-saja lewat stdio tanpa membuka port jaringan.</p>
+          <p data-i18n="f6_p">Hubungkan perpustakaan SQLite lokal ke Claude Desktop, Cursor, atau Antigravity secara baca-saja lewat stdio tanpa internet dan tanpa membuka port jaringan.</p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- DOWNLOAD -->
-  <section class="sec alt" id="unduh">
+  <section class="sec" id="unduh">
     <div class="wrap">
       <div class="sec-head">
         <h2 data-i18n="dl_title">Unduh HukumApa</h2>
@@ -305,53 +456,51 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
           <div>
             <div class="dl-ver" data-ver-label>Versi 0.5.0</div>
             <h3>macOS Universal</h3>
-            <p data-i18n="dl_mac_p">Mendukung Apple Silicon (M1–M4) dan Intel, macOS 11 ke atas. Pindahkan ke Applications.</p>
+            <p data-i18n="dl_mac_p">Mendukung Apple Silicon (M1-M4) dan Intel, macOS 11 ke atas. Seret HukumApa ke Applications.</p>
           </div>
           <a class="btn-primary" id="dlMac" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_universal.dmg" data-i18n="dl_mac_b">Unduh .dmg</a>
         </div>
         <div class="dl-card">
           <div>
-            <div class="dl-ver">1.394 dokumen · ~28 MB</div>
+            <div class="dl-ver">1.480 dokumen · ~28 MB</div>
             <h3 data-i18n="dl_off_t">Paket data luring</h3>
-            <p data-i18n="dl_off_p">Bundel semua peraturan &amp; Putusan MK dalam satu berkas untuk dipasang tanpa internet lewat Tambah peraturan → Pasang dari berkas.</p>
+            <p data-i18n="dl_off_p">Bundel seluruh peraturan &amp; Putusan MK dalam satu berkas untuk dipasang tanpa internet lewat Tambah peraturan → Pasang dari berkas.</p>
           </div>
           <a class="btn-sec" id="dlPak" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/semua.hukumapa" data-i18n="dl_off_b">Unduh semua.hukumapa</a>
         </div>
       </div>
       <div class="dl-note" data-i18n="dl_note">
-        <b>Catatan pemasangan pertama:</b> Jika sertifikat OS belum aktif, pada Windows klik <b>More info → Run anyway</b>; pada macOS buka <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Semua aset rilis dan sidik SHA-256 dapat diperiksa di <a href="https://github.com/bulabul14/HukumApa-Pack/releases">GitHub Releases ↗</a>.
+        <b>Catatan pemasangan pertama:</b> Aplikasi ini belum memiliki sertifikat tanda tangan OS komersial. Pada Windows klik <b>More info → Run anyway</b>; pada macOS seret ke <b>Applications</b> lalu buka <b>System Settings → Privacy &amp; Security → Open Anyway</b>. Seluruh berkas rilis dan sidik SHA-256 tersedia di <a href="https://github.com/bulabul14/HukumApa-Pack/releases">GitHub Releases ↗</a>.
       </div>
     </div>
   </section>
 
-  <!-- SECURITY, PRIVACY & SIGNPATH -->
-  <section class="sec" id="keamanan">
+  <!-- PRIVACY & SECURITY (tanpa klaim SignPath sebelum disetujui) -->
+  <section class="sec alt" id="keamanan">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-i18n="sec_title">Privasi, keamanan, dan tanda tangan kode</h2>
-        <p data-i18n="sec_sub">Pengetahuan hukum adalah hak publik. HukumApa dibangun terbuka agar siapa pun dapat memeriksa cara kerja dan integritas berkasnya.</p>
+        <h2 data-i18n="sec_title">Privasi, integritas data, dan kode terbuka</h2>
+        <p data-i18n="sec_sub">Pengetahuan hukum adalah hak publik. HukumApa dibangun terbuka agar siapa pun dapat memeriksa kode sumber dan keutuhan datanya.</p>
       </div>
       <div class="trust-grid">
         <div class="trust-box">
-          <h3 data-i18n="priv_t">Kebijakan privasi &amp; keamanan</h3>
-          <p data-i18n="priv_p1">This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.</p>
+          <h3 data-i18n="priv_t">100% luring dan tanpa pelacakan</h3>
+          <p data-i18n="priv_p1">HukumApa tidak mengirim data pengguna, riwayat baca, catatan, atau berkas PDF milik Anda ke server mana pun. Koneksi internet hanya dipakai ketika Anda memilih mengunduh paket peraturan, memeriksa pembaruan, atau membuka PDF resmi.</p>
           <ul>
-            <li data-i18n="priv_li1">Seluruh peraturan, riwayat baca, catatan, dan sorotan disimpan lokal di komputer Anda (perpustakaan.sqlite).</li>
-            <li data-i18n="priv_li2">Setiap berkas paket (.json.gz) diverifikasi dengan SHA-256 sebelum dipasang, dan pembaruan aplikasi wajib lolos verifikasi tanda tangan kriptografis.</li>
-            <li data-i18n="priv_li3">Naskah peraturan bersumber dari JDIH BPK, JDIH Kemensetneg, dan MKRI. Untuk keperluan hukum resmi, tautan ke PDF resmi tersedia di setiap peraturan.</li>
+            <li data-i18n="priv_li1">Seluruh peraturan, catatan, sorotan, dan PDF milik sendiri tersimpan lokal di komputer Anda.</li>
+            <li data-i18n="priv_li2">Setiap berkas peraturan (.json.gz) diverifikasi dengan sidik SHA-256 sebelum dipasang, dan pembaruan aplikasi wajib lolos tanda tangan kriptografis.</li>
+            <li data-i18n="priv_li3">Naskah bersumber dari JDIH BPK, JDIH Kemensetneg, dan MKRI, dengan tautan PDF resmi di setiap peraturan.</li>
           </ul>
         </div>
         <div class="trust-box">
-          <h3>Code Signing Policy</h3>
-          <div class="signpath-badge">
-            <strong>Free code signing provided by <a href="https://signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</strong>
+          <h3 data-i18n="open_t">Transparansi build &amp; dokumentasi</h3>
+          <p data-i18n="open_p">Seluruh installer Windows dan macOS dibangun langsung dari repositori publik lewat GitHub Actions dengan lisensi GPL-3.0.</p>
+          <div class="trust-links">
+            <a href="https://github.com/bulabul14/HukumApa-Pack">Repositori sumber (GitHub) ↗</a>
+            <a href="https://github.com/bulabul14/HukumApa-Pack/releases">Rilis &amp; sidik SHA-256 ↗</a>
+            <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/SECURITY.md">Kebijakan keamanan (SECURITY.md) ↗</a>
+            <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/MCP.md">Panduan integrasi AI (MCP.md) ↗</a>
           </div>
-          <p style="margin-top:12px" data-i18n="sp_desc">Biner rilis resmi hanya dibangun lewat GitHub Actions dari kode sumber publik pada repositori resmi.</p>
-          <p style="margin-top:12px">
-            <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/CODE_SIGNING_POLICY.md">CODE_SIGNING_POLICY.md ↗</a><br>
-            <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/SECURITY.md">SECURITY.md ↗</a><br>
-            <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/MCP.md">Panduan MCP (MCP.md) ↗</a>
-          </p>
         </div>
       </div>
     </div>
@@ -364,7 +513,6 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
     <div class="foot-links">
       <a href="https://github.com/bulabul14/HukumApa-Pack">GitHub</a>
       <a href="https://github.com/bulabul14/HukumApa-Pack/releases">Releases</a>
-      <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/CODE_SIGNING_POLICY.md">Code Signing Policy</a>
       <a href="https://github.com/bulabul14/HukumApa-Pack/blob/main/SECURITY.md">Security</a>
       <a href="https://github.com/bulabul14/HukumApa-Pack/issues">Laporkan masalah</a>
     </div>
@@ -375,7 +523,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
 (() => {
   const $ = id => document.getElementById(id);
 
-  // Deteksi OS pengunjung untuk menyorot tombol unduh utama
+  // Deteksi OS pengunjung untuk tombol unduh utama
   const isMac = /Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent);
   let latestVer = 'v0.5.0';
   let urls = {
@@ -393,18 +541,18 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
     document.querySelectorAll('[data-ver-label]').forEach(el => {
       el.textContent = (lang === 'en' ? 'Version ' : 'Versi ') + latestVer.replace(/^v/, '');
     });
+    $('cardWin').classList.toggle('featured', !isMac);
+    $('cardMac').classList.toggle('featured', isMac);
     if (isMac) {
       $('heroDl').href = urls.mac;
       $('heroDlText').textContent = (lang === 'en' ? 'Download for macOS (' : 'Unduh untuk macOS (') + latestVer + ')';
-      $('cardMac').classList.add('featured');
     } else {
       $('heroDl').href = urls.win;
       $('heroDlText').textContent = (lang === 'en' ? 'Download for Windows (' : 'Unduh untuk Windows (') + latestVer + ')';
-      $('cardWin').classList.add('featured');
     }
   }
 
-  // Ambil versi rilis terbaru otomatis dari GitHub Releases API (fallback tetap ke v0.5.0)
+  // Ambil versi rilis terbaru otomatis dari GitHub Releases API
   fetch('https://api.github.com/repos/bulabul14/HukumApa-Pack/releases/latest')
     .then(r => r.ok ? r.json() : null)
     .then(rel => {
@@ -427,77 +575,149 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
   }
   themeBtn.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'gelap' ? '' : 'gelap'));
 
-  // Data demo mini interaktif HukumApa
+  // Data infografis perbandingan ukuran 99%
+  const SHRINK = {
+    kuhp: {
+      pdfLabel: 'KUHP, PDF resmi', pdfLabelEn: 'KUHP, official PDF',
+      pdfSize: '23 MB',
+      haLabel: 'KUHP di HukumApa', haLabelEn: 'KUHP in HukumApa',
+      haSize: '110 KB',
+      note: 'Sudah mengikuti perubahan UU 1/2026', noteEn: 'Updated with Act 1/2026 amendments',
+      pct: 'Hemat 99,5%', pctEn: '99.5% smaller'
+    },
+    kuhap: {
+      pdfLabel: 'KUHAP, PDF resmi', pdfLabelEn: 'KUHAP, official PDF',
+      pdfSize: '13 MB',
+      haLabel: 'KUHAP di HukumApa', haLabelEn: 'KUHAP in HukumApa',
+      haSize: '66 KB',
+      note: 'Teks pasal bersih dan langsung bisa dicari luring', noteEn: 'Clean searchable text, fully offline',
+      pct: 'Hemat 99,5%', pctEn: '99.5% smaller'
+    },
+    pp34: {
+      pdfLabel: 'PP 34/2026, PDF resmi', pdfLabelEn: 'PP 34/2026, official PDF',
+      pdfSize: '15,3 MB',
+      haLabel: 'PP 34/2026 di HukumApa', haLabelEn: 'PP 34/2026 in HukumApa',
+      haSize: '50 KB',
+      note: 'Dari belasan megabyte pindaian menjadi puluhan kilobyte', noteEn: 'From tens of megabytes down to tens of kilobytes',
+      pct: 'Hemat 99,7%', pctEn: '99.7% smaller'
+    },
+    uu19: {
+      pdfLabel: 'UU 19/2016, PDF resmi', pdfLabelEn: 'UU 19/2016, official PDF',
+      pdfSize: '1,5 MB',
+      haLabel: 'UU 19/2016 di HukumApa', haLabelEn: 'UU 19/2016 in HukumApa',
+      haSize: '8 KB',
+      note: 'Tergabung rapi dalam riwayat perubahan UU ITE', noteEn: 'Merged cleanly into the ITE Act amendment history',
+      pct: 'Hemat 99,5%', pctEn: '99.5% smaller'
+    }
+  };
+  let curShrink = 'kuhp';
+  function renderShrink() {
+    const s = SHRINK[curShrink], en = document.documentElement.lang === 'en';
+    $('skPdfLabel').textContent = en ? s.pdfLabelEn : s.pdfLabel;
+    $('skPdfSize').textContent = s.pdfSize;
+    $('skHaLabel').textContent = en ? s.haLabelEn : s.haLabel;
+    $('skHaSize').textContent = s.haSize;
+    $('skNote').textContent = en ? s.noteEn : s.note;
+    $('skPct').textContent = en ? s.pctEn : s.pct;
+    document.querySelectorAll('.sk-item').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sk === curShrink)));
+  }
+  document.querySelectorAll('.sk-item').forEach(b => b.addEventListener('click', () => { curShrink = b.dataset.sk; renderShrink(); }));
+
+  // Data demo mini interaktif HukumApa 0.5.0
   const DEMOS = {
     ite: {
       title: 'Pasal 45 · UU 11/2008 (ITE)',
       tags: [['Diubah UU 1/2024', 'ubah'], ['Berlaku', 'ok']],
       hasDiff: true,
-      diffInfo: '<b>Perbandingan versi:</b> UU 19/2016 (Perubahan I) → UU 1/2024 (Perubahan II) · <del class="df-del">dihapus</del> <ins class="df-ins">bunyi baru</ins>',
-      verInfo: 'Versi 3 dari 3 · Diubah UU 1/2024 (berlaku 2 Januari 2024)',
-      normal: '<div class="ay"><span class="n">(4)</span><span>Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain sebagaimana dimaksud dalam <span class="xref-demo" data-xref="27a">Pasal 27A</span> dipidana dengan pidana penjara paling lama 2 (dua) tahun dan/atau denda paling banyak Rp400.000.000,00 (empat ratus juta rupiah).</span></div>',
-      diff: '<div class="ay"><span class="n">(4)</span><span>Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain sebagaimana dimaksud dalam <span class="xref-demo" data-xref="27a">Pasal 27A</span> dipidana dengan pidana penjara paling lama <del class="df-del">4 (empat)</del> <ins class="df-ins">2 (dua)</ins> tahun dan/atau denda paling banyak <del class="df-del">Rp750.000.000,00</del> <ins class="df-ins">Rp400.000.000,00</ins> (empat ratus juta rupiah).</span></div>',
+      diffInfo: '<b>Perbandingan:</b> UU 19/2016 → UU 1/2024 · <del class="df-del">lama</del> <ins class="df-ins">baru</ins>',
+      verInfo: 'Versi 3 dari 3 · Diubah UU 1/2024 (berlaku 2 Jan 2024)',
+      normal: '<div class="ay"><span class="n">(4)</span><span>Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain sebagaimana dimaksud dalam <span class="xref-demo" data-xref="27a">Pasal 27A</span> dipidana dengan pidana penjara paling lama 2 (dua) tahun dan/atau denda paling banyak Rp400.000.000,00.</span></div>',
+      diff: '<div class="ay"><span class="n">(4)</span><span>Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain sebagaimana dimaksud dalam <span class="xref-demo" data-xref="27a">Pasal 27A</span> dipidana dengan pidana penjara paling lama <del class="df-del">4 (empat)</del> <ins class="df-ins">2 (dua)</ins> tahun dan/atau denda paling banyak <del class="df-del">Rp750.000.000,00</del> <ins class="df-ins">Rp400.000.000,00</ins>.</span></div>',
       mk: '',
-      cite: 'Pasal 45 ayat (4) Undang-Undang Nomor 11 Tahun 2008 tentang ITE (sebagaimana terakhir diubah oleh UU No. 1 Tahun 2024).'
+      cite: 'Pasal 45 ayat (4) UU Nomor 11 Tahun 2008 tentang ITE (sebagaimana terakhir diubah oleh UU 1/2024).'
     },
     pemilu: {
       title: 'Pasal 222 · UU 7/2017 (Pemilu)',
-      tags: [['Dibatalkan MK', 'mk']],
+      tags: [['Dibatalkan MK', 'cabut']],
       hasDiff: false,
-      normal: '<div class="ay"><span class="n"></span><span>Pasangan Calon diusulkan oleh Partai Politik atau Gabungan Partai Politik Peserta Pemilu yang memenuhi persyaratan perolehan kursi paling sedikit 20% dari jumlah kursi DPR atau memperoleh 25% dari suara sah secara nasional pada Pemilu anggota DPR sebelumnya.</span></div>',
+      normal: '<div class="ay"><span class="n"></span><span>Pasangan Calon diusulkan oleh Partai Politik atau Gabungan Partai Politik Peserta Pemilu yang memenuhi persyaratan perolehan kursi paling sedikit 20% dari jumlah kursi DPR atau memperoleh 25% dari suara sah secara nasional.</span></div>',
       diff: '',
-      mk: '<b>Dibatalkan MK</b> lewat Putusan MK Nomor 62/PUU-XXII/2024 (2 Januari 2025). Norma ambang batas pencalonan presiden (presidential threshold) 20% dinyatakan bertentangan dengan UUD 1945 dan tidak mempunyai kekuatan hukum mengikat.',
-      cite: 'Pasal 222 Undang-Undang Nomor 7 Tahun 2017 tentang Pemilihan Umum (dinyatakan tidak mengikat oleh Putusan MK 62/PUU-XXII/2024).'
+      mk: '<b>Dibatalkan MK</b> lewat Putusan MK 62/PUU-XXII/2024 (2 Jan 2025). Ambang batas pencalonan presiden 20% dinyatakan tidak mempunyai kekuatan hukum mengikat.',
+      cite: 'Pasal 222 UU Nomor 7 Tahun 2017 tentang Pemilu (dibatalkan Putusan MK 62/PUU-XXII/2024).'
     },
     turunan: {
       title: 'Aturan Turunan · UU 11/2008 (ITE)',
       tags: [['4 aturan pelaksana', 'ok'], ['2 perubahan', 'ubah']],
       hasDiff: false,
-      normal: '<div class="mini-diff-bar"><b>Peta hubungan peraturan:</b> melacak PP &amp; Perpres pelaksana, UU pengubah, dan aturan turunan warisan secara luring.</div><ul class="mini-rel"><li><div><b>PP Nomor 71 Tahun 2019</b><small>Penyelenggaraan Sistem dan Transaksi Elektronik (PSTE)</small></div><span class="tag ok">Berlaku</span></li><li><div><b>PP Nomor 80 Tahun 2019</b><small>Perdagangan Melalui Sistem Elektronik (PMSE)</small></div><span class="tag ok">Berlaku</span></li><li><div><b>PP Nomor 17 Tahun 2025</b><small>Tata Kelola Penyelenggaraan Sistem Elektronik dalam Pelindungan Anak</small></div><span class="tag ok">Berlaku</span></li></ul>',
+      normal: '<div class="mini-diff-bar"><b>Peta hubungan:</b> melacak PP &amp; Perpres pelaksana, UU pengubah, dan aturan warisan secara luring.</div><ul class="mini-rel"><li><div><b>PP Nomor 71 Tahun 2019</b><small>Penyelenggaraan Sistem &amp; Transaksi Elektronik</small></div><span class="tag ok">Berlaku</span></li><li><div><b>PP Nomor 80 Tahun 2019</b><small>Perdagangan Melalui Sistem Elektronik</small></div><span class="tag ok">Berlaku</span></li><li><div><b>PP Nomor 17 Tahun 2025</b><small>Tata Kelola PSE dalam Pelindungan Anak</small></div><span class="tag ok">Berlaku</span></li></ul>',
       diff: '',
       mk: '',
-      cite: 'Daftar peraturan pelaksana Undang-Undang Nomor 11 Tahun 2008 tentang ITE: PP 71/2019, PP 80/2019, PP 17/2025.'
+      cite: 'Aturan pelaksana UU 11/2008 tentang ITE: PP 71/2019, PP 80/2019, PP 17/2025.'
     },
     kuhp: {
-      title: 'Pasal 476 · UU 1/2023 (KUHP Baru)',
-      tags: [['Berlaku sejak 2 Jan 2026', 'ok']],
+      title: 'Pasal 476 · UU 1/2023 (KUHP)',
+      tags: [['Diubah UU 1/2026', 'ubah'], ['Berlaku', 'ok']],
       hasDiff: false,
       normal: '<div class="ay"><span class="n"></span><span>Setiap Orang yang mengambil suatu Barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, diancam karena pencurian, dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.</span></div>',
       diff: '',
       mk: '',
-      cite: 'Pasal 476 Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana.'
+      cite: 'Pasal 476 UU Nomor 1 Tahun 2023 tentang KUHP (diubah UU 1/2026).'
+    },
+    pdf: {
+      isPdf: true,
+      title: 'Permenaker 5 Tahun 2021.pdf',
+      cite: 'Permenaker Nomor 5 Tahun 2021 (PDF milik sendiri di Perpustakaanku).'
     }
   };
   const XREFS = {
     '27a': {
       title: 'Pasal 27A · UU 11/2008 (diubah UU 1/2024)',
-      body: 'Setiap Orang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik dan/atau Dokumen Elektronik yang dilakukan melalui Sistem Elektronik.'
+      body: 'Setiap Orang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum dalam bentuk Informasi Elektronik dan/atau Dokumen Elektronik melalui Sistem Elektronik.'
     }
   };
 
-  let curDemo = 'ite', diffOn = false;
+  let curDemo = 'ite', diffOn = false, splitOn = false;
+
+  function renderCardHtml(key, interactive) {
+    const d = DEMOS[key];
+    if (d.isPdf) {
+      return '<div class="pane pdf-pane">'
+        + '<div class="pdf-toolbar"><span>' + d.title + '</span><span>Hlm. 3 / 18 · 100%</span></div>'
+        + '<div class="pdf-sheet"><div class="ps-top">PERATURAN MENTERI KETENAGAKERJAAN<br>NOMOR 5 TAHUN 2021</div>'
+        + '<p style="margin:0 0 6px"><b>Pasal 4</b><br>(1) Program Jaminan Kecelakaan Kerja, Jaminan Kematian, dan Jaminan Hari Tua diselenggarakan untuk memberikan pelindungan dasar bagi peserta.</p>'
+        + '<p style="margin:0;color:#62626A;font-family:var(--sans);font-size:10.5px">Dibuka luring memakai PDF.js di tab sendiri, siap dibelah berdampingan dengan UU induk.</p></div>'
+        + '</div>';
+    }
+    return '<div class="pane">'
+      + '<div class="mini-head"><b>' + d.title + '</b><div class="mini-tags">' + d.tags.map(([t, k]) => '<span class="tag ' + k + '">' + t + '</span>').join('') + '</div></div>'
+      + (interactive ? '<div class="mini-tools">'
+        + (d.hasDiff ? '<button type="button" class="m-btn" id="mDiff" aria-pressed="' + diffOn + '">' + (diffOn ? 'Matikan diff' : 'Bandingkan') + '</button>' : '')
+        + '<button type="button" class="m-btn" id="mCopy">Salin sitasi</button>'
+        + '</div>' : '')
+      + (d.hasDiff ? '<div class="mini-diff-bar">' + (diffOn && interactive ? d.diffInfo : d.verInfo) + '</div>' : '')
+      + '<div class="mini-text">' + (diffOn && interactive && d.diff ? d.diff : d.normal) + '</div>'
+      + (d.mk ? '<div class="mini-mk">' + d.mk + '</div>' : '')
+      + '</div>';
+  }
+
   function renderDemo() {
     const d = DEMOS[curDemo];
     $('miniPop').hidden = true;
     $('miniToast').textContent = '';
-    document.querySelectorAll('.mini-tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.demo === curDemo)));
-    $('miniStage').innerHTML =
-      '<div class="mini-card">'
-      + '<div class="mini-head"><b>' + d.title + '</b><div class="mini-tags">' + d.tags.map(([t, k]) => '<span class="tag ' + k + '">' + t + '</span>').join('') + '</div></div>'
-      + '<div class="mini-tools">'
-      + (d.hasDiff ? '<button type="button" class="m-btn" id="mDiff" aria-pressed="' + diffOn + '">' + (diffOn ? 'Matikan perbandingan' : 'Bandingkan dengan UU 19/2016') + '</button>' : '')
-      + '<button type="button" class="m-btn" id="mCopy">Salin sitasi</button>'
-      + '</div>'
-      + (d.hasDiff ? '<div class="mini-diff-bar">' + (diffOn ? d.diffInfo : d.verInfo) + '</div>' : '')
-      + '<div class="mini-text">' + (diffOn && d.diff ? d.diff : d.normal) + '</div>'
-      + (d.mk ? '<div class="mini-mk">' + d.mk + '</div>' : '')
-      + '</div>';
+    document.querySelectorAll('.app-tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.demo === curDemo)));
+    document.querySelectorAll('.side-item').forEach(b => b.classList.toggle('on', b.dataset.demo === curDemo));
+    $('splitBtn').setAttribute('aria-pressed', String(splitOn));
+    const stage = $('miniStage');
+    stage.classList.toggle('belah', splitOn);
+    const secondKey = curDemo === 'pdf' ? 'kuhp' : 'pdf';
+    stage.innerHTML = renderCardHtml(curDemo, true) + (splitOn ? renderCardHtml(secondKey, false) : '');
+
     if ($('mDiff')) $('mDiff').addEventListener('click', () => { diffOn = !diffOn; renderDemo(); });
-    $('mCopy').addEventListener('click', () => {
+    if ($('mCopy')) $('mCopy').addEventListener('click', () => {
       if (navigator.clipboard) navigator.clipboard.writeText(d.cite).catch(() => {});
-      $('miniToast').textContent = '✓ Sitasi tersalin: "' + d.cite.slice(0, 68) + '…"';
+      $('miniToast').textContent = '✓ Sitasi tersalin: "' + d.cite.slice(0, 62) + '…"';
     });
-    document.querySelectorAll('.xref-demo').forEach(el => {
+    stage.querySelectorAll('.xref-demo').forEach(el => {
       const show = () => {
         const info = XREFS[el.dataset.xref];
         if (!info) return;
@@ -509,46 +729,58 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
       el.addEventListener('click', show);
     });
   }
+  $('splitBtn').addEventListener('click', () => { splitOn = !splitOn; renderDemo(); });
   $('miniPopClose').addEventListener('click', () => { $('miniPop').hidden = true; });
-  document.querySelectorAll('.mini-tab').forEach(b => b.addEventListener('click', () => { curDemo = b.dataset.demo; diffOn = false; renderDemo(); }));
+  document.querySelectorAll('[data-demo]').forEach(b => b.addEventListener('click', () => { curDemo = b.dataset.demo; diffOn = false; renderDemo(); }));
   $('miniQ').addEventListener('input', e => {
     const v = e.target.value.toLowerCase().trim();
     if (/222|pemilu|mk|threshold/.test(v)) { curDemo = 'pemilu'; diffOn = false; renderDemo(); }
     else if (/turunan|pp|pelaksana|71|80|hubungan/.test(v)) { curDemo = 'turunan'; diffOn = false; renderDemo(); }
     else if (/476|kuhp|curi|pencurian/.test(v)) { curDemo = 'kuhp'; diffOn = false; renderDemo(); }
+    else if (/pdf|permen|sendiri/.test(v)) { curDemo = 'pdf'; diffOn = false; renderDemo(); }
     else if (/45|27a|ite|fitnah/.test(v)) { curDemo = 'ite'; renderDemo(); }
   });
 
   // Terjemahan ID <-> EN
   const I18N_EN = {
-    nav_fitur: 'Features', nav_unduh: 'Download', nav_keamanan: 'Security & Privacy',
+    nav_ukuran: '99% Smaller', nav_fitur: '0.5.0 Features', nav_unduh: 'Download', nav_keamanan: 'Privacy & Security',
     kicker_off: '100% Offline',
-    hero_h1: 'An open, offline-first Indonesian law library built for fast research.',
-    hero_lead: 'Read 1,274 Indonesian statutes (complete 2000–2026 Acts) and 120 Constitutional Court decisions as clean searchable text, with legal status tracking, word-level diffs, local notes, and a read-only local MCP server for AI.',
+    hero_h1: 'A tabbed, offline-first Indonesian law library built for fast research.',
+    hero_lead: 'Read 1,338 Indonesian statutes and 142 Constitutional Court decisions in a clean tabbed workspace with split-screen reading, your own local PDF library, amendment diffs, local notes, and a read-only MCP server.',
     hero_gh: 'View source on GitHub ↗',
-    meta_os: 'Available for Windows 64-bit & macOS Universal',
+    meta_os: 'Windows 64-bit & macOS Universal',
     meta_all: 'All download options',
-    mini_hint: 'Try it live: click "Bandingkan kata", hover/click "Pasal 27A", or type 45 / 222 / 476',
-    st_reg: 'Statutes (complete 2000–2026 Acts)', st_mk: 'Constitutional Court decisions', st_tel: 'Telemetry & user tracking', st_lic: 'Free & open-source license',
-    f_title: 'Built for focused legal reading and research',
-    f_sub: 'Powered by Rust, Tauri, and local SQLite FTS5 so it stays fast even on older computers without internet.',
-    f1_t: 'BM25 Search & Quick Jump', f1_p: 'Search across all installed articles with active-status, regulation-type, and year filters. Press Ctrl+K and type an article number to jump instantly.',
-    f2_t: 'Legal status & word-level diff', f2_p: 'See immediately whether a law is active, amended, or repealed with official dates. Toggle word-level diff to inspect exact wording changes.',
-    f3_t: 'Linked Constitutional Court rulings', f3_p: 'Articles invalidated or conditionally interpreted by the Constitutional Court are marked inline, plus a grouped By-Statute view.',
-    f4_t: 'Implementing rules & 9,950-statute directory', f4_p: 'Trace Government Regulations (PP) and Presidential Regulations derived from a statute, legal bases, inherited rules, and browse the offline JDIH BPK directory.',
-    f5_t: 'Cross-references, tagged notes & PDF export', f5_p: 'Hover subtle dotted citations to preview target articles without leaving the page. Save local notes by case label, copy citations, and export clean PDFs.',
+    mini_split: 'Split view',
+    mini_hint: 'Try 0.5.0 live: toggle "Split view", click "Bandingkan", or click "Pasal 27A"',
+    st_reg: 'Statutes (UU, PP, Perpres, UUD)', st_mk: 'Linked Constitutional Court rulings', st_size: 'Entire catalog (up to 99% smaller)', st_lic: 'Free, offline & open-source',
+    sk_h: 'These four statutes shrink', sk_b: 'by up to 99%', sk_only: 'only',
+    sk_copy_h: 'Thousands of official PDF pages distilled into lightweight searchable text.',
+    sk_copy_p: 'Official Indonesian legislation PDFs are often tens of megabytes of heavy scans. HukumApa converts them into structured compressed text so all 1,480 statutes and rulings fit in ~28 MB.',
+    sk_li1: '<b>Fast even on older laptops:</b> jump straight to any article without loading massive PDF scans.',
+    sk_li2: '<b>Amendments already merged:</b> the Criminal Code (KUHP) already reflects Act 1/2026 with full version history.',
+    sk_li3: '<b>Linked to official sources:</b> every statute links back to the official government PDF for legal verification.',
+    ft_baru: 'New in 0.5.0',
+    f_title: "What's new in HukumApa 0.5.0",
+    f_sub: 'A redesigned tabbed workspace powered by Rust, Tauri, and local SQLite FTS5 with zero internet required.',
+    f1_t: 'Tabbed window & split-screen reading', f1_p: 'Open multiple statutes and rulings in separate tabs, drag tabs to split left and right, or pop them out into a new window.',
+    f2_t: 'Save & read your own PDFs', f2_p: 'Add regional regulations, ministerial decrees, or court rulings to your library, search their metadata, and read them offline with built-in PDF.js.',
+    f3_t: 'Left sidebar, Favorites & Pinned laws', f3_p: 'Quickly jump to Recently Read, starred articles, pinned statutes, a color-coded article strip, and new regulation notifications.',
+    f4_t: 'Legal status, word diffs & MK rulings', f4_p: 'See active, amended, repealed, or Constitutional Court invalidated articles at a glance, with word-level diffs between versions.',
+    f5_t: 'Implementing rules & 9,948-law directory', f5_p: 'Trace derived PP/Perpres regulations, browse the offline JDIH BPK directory, keep tagged notes, and export clean PDFs.',
     f6_t: 'Local MCP server (hukumapa --mcp)', f6_p: 'Connect your local SQLite law library to Claude Desktop, Cursor, or Antigravity over read-only stdio with zero open network ports.',
     dl_title: 'Download HukumApa', dl_sub: 'Official installers are built transparently from public source via GitHub Actions, with signed in-app auto-updates.',
     dl_win_p: 'NSIS installer for Windows 10 and Windows 11 (x64) with auto-updater support.', dl_win_b: 'Download .exe',
-    dl_mac_p: 'Universal binary for Apple Silicon (M1–M4) and Intel, macOS 11+.', dl_mac_b: 'Download .dmg',
-    dl_off_t: 'Offline data bundle', dl_off_p: 'All 1,394 regulations and Constitutional Court decisions in one archive for offline installation.', dl_off_b: 'Download semua.hukumapa',
-    dl_note: '<b>First-run note:</b> While OS code signing is pending, on Windows click <b>More info → Run anyway</b>; on macOS open <b>System Settings → Privacy &amp; Security → Open Anyway</b>. All release assets and SHA-256 checksums are published on <a href="https://github.com/bulabul14/HukumApa-Pack/releases">GitHub Releases ↗</a>.',
-    sec_title: 'Privacy, security, and code signing', sec_sub: 'Legal knowledge is a public right. HukumApa is fully open-source so anyone can audit its code and verify its binaries.',
-    priv_t: 'Privacy & integrity policy',
-    priv_li1: 'All regulations, reading history, notes, and highlights stay strictly local on your computer (perpustakaan.sqlite).',
-    priv_li2: 'Every package (.json.gz) is verified with SHA-256 before installation, and application updates require cryptographic signature verification.',
-    priv_li3: 'Texts are sourced from official Indonesian JDIH repositories (BPK, Kemensetneg, MKRI), with official PDF links attached to every regulation.',
-    sp_desc: 'Official release binaries are compiled exclusively on GitHub-hosted runners from the public repository.'
+    dl_mac_p: 'Universal binary for Apple Silicon (M1-M4) and Intel, macOS 11+. Drag HukumApa to Applications.', dl_mac_b: 'Download .dmg',
+    dl_off_t: 'Offline data bundle', dl_off_p: 'All 1,480 regulations and Constitutional Court decisions in one archive for offline installation.', dl_off_b: 'Download semua.hukumapa',
+    dl_note: '<b>First-run note:</b> Commercial OS code signing is not active yet. On Windows click <b>More info → Run anyway</b>; on macOS drag to <b>Applications</b> then open <b>System Settings → Privacy &amp; Security → Open Anyway</b>. All release assets and SHA-256 checksums are on <a href="https://github.com/bulabul14/HukumApa-Pack/releases">GitHub Releases ↗</a>.',
+    sec_title: 'Privacy, integrity, and open source', sec_sub: 'Legal knowledge is a public right. HukumApa is open-source so anyone can inspect the code and verify every file.',
+    priv_t: '100% offline with zero telemetry',
+    priv_p1: 'HukumApa never sends your reading history, notes, or personal PDFs to any server. Network access is only used when you explicitly download regulation packs, check for updates, or open official PDF links.',
+    priv_li1: 'All statutes, notes, highlights, and personal PDFs stay strictly local on your device.',
+    priv_li2: 'Every regulation package (.json.gz) is verified with SHA-256 before installation, and app updates require cryptographic signature verification.',
+    priv_li3: 'Texts come from official Indonesian JDIH sources (BPK, Kemensetneg, MKRI), with official PDF links attached to every regulation.',
+    open_t: 'Transparent builds & documentation',
+    open_p: 'All Windows and macOS installers are built directly from the public GPL-3.0 repository via GitHub Actions.'
   };
   const I18N_ID = {};
   document.querySelectorAll('[data-i18n]').forEach(el => { I18N_ID[el.dataset.i18n] = el.innerHTML; });
@@ -560,9 +792,11 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
     document.querySelectorAll('[data-i18n]').forEach(el => { if (dict[el.dataset.i18n]) el.innerHTML = dict[el.dataset.i18n]; });
     setTheme(document.documentElement.dataset.theme || '');
     syncDownloadLinks();
+    renderShrink();
   });
 
   syncDownloadLinks();
+  renderShrink();
   renderDemo();
 })();
 </script>
