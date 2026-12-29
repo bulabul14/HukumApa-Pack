@@ -1,13 +1,23 @@
-// HukumApa: tampilan perpustakaan, unduh paket, direktori, dan pembaca.
+// HukumApa: isi satu tab (halaman depan, perpustakaan, unduh paket, direktori, pembaca, perbandingan).
+// Bilah tab, panel, dan menu ada di kerangka.js; keduanya saling memanggil lewat window.parent.KERANGKA dan window.HA.
 // Teks peraturan datang dari SQLite di komputer ini lewat perintah Rust (src-tauri/src/main.rs).
 {
   const $ = id => document.getElementById(id);
+  // Tauri hanya memasang __TAURI__ di halaman terluar, jadi bingkai ini meminjamnya dari sana.
+  const K = window.parent.KERANGKA, TAURI = window.parent.__TAURI__;
   /* ---------- Tema tampilan (disimpan di perangkat bila bisa) ---------- */
   const TEMA = ['', 'gelap'];  // tema lain (sepia, biru, hijau) dihapus; pilihan lama jatuh ke Terang
+  // Tombol tema, kontras, dan ukuran di kotak Aa dan di Setelan mengikuti keadaan sekarang.
+  function segarTampil() {
+    const d = document.documentElement.dataset, kini = { tema: d.theme || '', kontras: d.kontras || '' };
+    document.querySelectorAll('[data-atur]').forEach(b => { const [k, v] = b.dataset.atur.split(':'); if (k in kini) b.setAttribute('aria-pressed', String(kini[k] === v)); });
+    document.querySelectorAll('.nama-uk').forEach(x => { const o = $('stUkuran').selectedOptions[0]; if (o) x.textContent = o.textContent + ' (' + o.value + '%)'; });
+  }
   function pasangTema(t) {
     if (!TEMA.includes(t)) t = '';
     if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
     document.querySelectorAll('.theme-sel').forEach(x => { x.value = t; });
+    segarTampil();
   }
   let temaAwal = '';
   try { temaAwal = localStorage.getItem('hukumapa-tema') || ''; } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -23,6 +33,7 @@
     if (e.target.classList && e.target.classList.contains('warna-chk')) {
       pasangWarna(e.target.checked);
       try { localStorage.setItem('hukumapa-warna', e.target.checked ? 'hidup' : 'mati'); } catch (err) { /* abaikan */ }
+      K.tampil(window);
     }
   });
   document.addEventListener('change', e => {
@@ -37,18 +48,17 @@
   let ukuran = 100;
   function pasangUkuran(n) {
     ukuran = UKURAN.includes(n) ? n : 100;
-    $('stUkuran').value = ukuran;
-    window.__TAURI__.core.invoke('perbesar', { faktor: ukuran / 100 }).catch(() => { document.body.style.zoom = ukuran / 100; });
+    $('stUkuran').value = ukuran; segarTampil();
   }
   function pasangKontras(tinggi) {
     if (tinggi) document.documentElement.dataset.kontras = 'tinggi'; else delete document.documentElement.dataset.kontras;
-    $('stKontras').value = tinggi ? 'tinggi' : '';
+    $('stKontras').value = tinggi ? 'tinggi' : ''; segarTampil();
   }
   pasangUkuran(+ingatan('hukumapa-ukuran') || 100);
   pasangKontras(ingatan('hukumapa-kontras') === 'tinggi');
-  const ubahUkuran = n => { pasangUkuran(n); ingatan('hukumapa-ukuran', String(ukuran)); };
+  const ubahUkuran = n => { pasangUkuran(n); ingatan('hukumapa-ukuran', String(ukuran)); K.tampil(window); };
   $('stUkuran').addEventListener('change', e => ubahUkuran(+e.target.value));
-  $('stKontras').addEventListener('change', e => { pasangKontras(e.target.value === 'tinggi'); ingatan('hukumapa-kontras', e.target.value); });
+  $('stKontras').addEventListener('change', e => { pasangKontras(e.target.value === 'tinggi'); ingatan('hukumapa-kontras', e.target.value); K.tampil(window); });
   document.addEventListener('keydown', e => {
     if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
     const arah = e.key === '+' || e.key === '=' ? 1 : e.key === '-' || e.key === '_' ? -1 : 0;
@@ -59,13 +69,14 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const NAMA = { buku: 'Buku', bab: 'BAB', bagian: 'Bagian', paragraf: 'Paragraf' };
 
-  const { invoke } = window.__TAURI__.core;
+  const { invoke } = TAURI.core;
+  const utama = /[?&]utama=1/.test(location.search);   // bingkai halaman depan, satu untuk tiap jendela
   let REG = null;          // peraturan yang sedang dibuka di pembaca
   let PASAL = [];          // daftar datar pasal peraturan itu: {p, path:[{jenis,nomor,judul}], id, teks}
   let pasalEls = [], curSlug = null;
   const REGS = {};         // slug -> Promise<{data, PASAL}>
   /* ---------- Muat data & rute ---------- */
-  // #awal (atau kosong) = pilihan jenis dokumen; #putusan-mk dan #putusan-pengadilan = daftar putusan; #beranda = perpustakaan peraturan; #paket = unduh; #direktori[/<id BPK>]; #rincian/<slug atau id BPK> = rincian peraturan dan aturan turunannya; #setelan; #penelitian dan #diskusi (prototipe); #catatan; #kontribusi;
+  // Alamat halaman ada di HALAMAN di bawah; halaman menu panel kiri digambar halaman.js, Forum dan Opini oleh komunitas.js.
   // #<slug>[/<id>] = pembaca (mis. #kuhp/pasal-3, #uu-1-2026/pvii-1).
   let DAFTAR = [];     // peraturan yang sudah terpasang
   let PUTUSAN = [];    // putusan yang sudah terpasang
@@ -87,7 +98,7 @@
     DAFTAR.sort((a, b) => (urut.get(a.slug) ?? 1e6) - (urut.get(b.slug) ?? 1e6));
     $('versiApl').textContent = k.versi;
     catatBaru();
-    renderAwal(); renderPutusan(); renderRegs(); renderPaket(); renderSetelan(); renderKabar();
+    renderAwal(); renderPaket(); renderSetelan(); segarPanel(); K.kabarBaru();
   }
   /* Kabar pembaruan: aplikasi memeriksa katalog saat dibuka dan tiap 6 jam selama terbuka. */
   const simpanan = { ambil(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, isi(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* abaikan */ } } };
@@ -100,13 +111,10 @@
     // Yang belum dilihat pengguna tidak dicatat dulu, supaya kabarnya tetap muncul sesudah aplikasi dibuka ulang.
     simpanan.isi('hukumapa-katalog', KAT.peraturan.map(r => r.slug).filter(s => !BARU.has(s)).join(' '));
   }
-  function renderKabar() {
-    const n = KAT.peraturan.filter(usang).length + BARU.size, b = $('kabar');
-    b.hidden = !n; b.textContent = n; b.title = n + ' pembaruan peraturan';
-  }
   async function periksa() {
     if (sibuk) return;
     try { terima(await invoke('segarkan')); } catch (e) { return; /* tanpa internet: pakai katalog tersimpan */ }
+    K.sinkron('muat', window);
     const ubah = [...KAT.peraturan, ...KAT.putusan].filter(usang).map(r => r.slug);
     if (otomatis()) {
       // Ikut dipasang: aturan baru yang masuk ke paket yang selebihnya sudah lengkap.
@@ -114,22 +122,21 @@
       if (ubah.length + ikut.length) await kerja(() => invoke('unduh', { slug: [...ubah, ...ikut] }), ubah.length + ' dokumen diperbarui, ' + ikut.length + ' aturan baru ditambahkan.');
     } else if (KAT.peraturan.some(usang) || BARU.size) {
       const n = KAT.peraturan.filter(usang).length;
-      pesan([n && n + ' peraturan punya versi baru', BARU.size && BARU.size + ' aturan baru tersedia'].filter(Boolean).join(', ') + '. Buka "Unduh paket".');
+      pesan([n && n + ' peraturan punya versi baru', BARU.size && BARU.size + ' aturan baru tersedia'].filter(Boolean).join(', ') + '. Buka "Tambah peraturan".');
     }
   }
   async function boot() {
     try { terima(await invoke('muat')); } catch (e) { pesan(e, true); return; }
     await muatCatatan();
-    route();
-    periksa(); setInterval(periksa, 6 * 3600 * 1000);
-    periksaAplikasi(false); setInterval(() => periksaAplikasi(false), 6 * 3600 * 1000);
+    await route();
+    K.siap(window);
+    if (utama && K.jendelaUtama) {
+      const semua = () => { periksa(); periksaAplikasi(false); };
+      semua(); setInterval(semua, 6 * 3600 * 1000);
+    }
   }
-  let pesanT;
-  function pesan(teks, galat) {
-    const p = $('pesan');
-    p.textContent = String(teks); p.className = 'pesan' + (galat ? ' galat' : ''); p.hidden = false;
-    clearTimeout(pesanT); pesanT = setTimeout(() => { p.hidden = true; }, galat ? 9000 : 4000);
-  }
+  // Pesan singkat tampil di bawah jendela, juga bila tab ini sedang tidak terlihat.
+  const pesan = (teks, galat) => K.pesan(String(teks), !!galat);
   function loadReg(slug) {
     if (!REGS[slug]) REGS[slug] = invoke('baca', { slug }).then(t => { const d = typeof t === 'string' ? JSON.parse(t) : t; const P = []; index(d.isi, [], P); indexLampiran(d, P); return { data: d, PASAL: P, slug }; });
     REGS[slug].catch(() => { delete REGS[slug]; });
@@ -141,67 +148,51 @@
     if (curSlug === slug) return;
     REG = r.data; PASAL = r.PASAL; curSlug = slug;
     clearSearch();
-    renderHead(); renderNav(); renderContent();
+    renderHead(); renderNav(); renderContent(); susunKelompok();
     if (!scrollReady) { setupScroll(); scrollReady = true; }
   }
   const link = (slug, anchor) => '#' + slug + (anchor ? '/' + anchor : '');
   const href = anchor => link(curSlug, anchor);
-  const HALAMAN = { awal: 'awal', 'putusan-mk': 'mk', 'putusan-pengadilan': 'pengadilan', beranda: 'home', paket: 'paket', direktori: 'dir', setelan: 'setelan', penelitian: 'riset', diskusi: 'obrol', catatan: 'catatan', kontribusi: 'kontribusi', rincian: 'rinci', belum: 'belum', baca: 'reader' };
-  // Daftar yang tampil di halaman awal dan juga di halamannya sendiri; elemennya satu, jadi pencarian dan urutannya ikut terbawa.
-  const RAK = { beranda: 'rak', 'putusan-mk': 'mkRak', 'putusan-pengadilan': 'pnRak' };
-  function tampil(nama) {
-    if (nama === 'awal') $('awal').append(...Object.values(RAK).map($));
-    else if (RAK[nama]) $(HALAMAN[nama]).append($(RAK[nama]));
-    // Urutan menurut riwayat baca berubah sesudah pembaca ditutup.
-    if (nama === 'awal' || RAK[nama]) { renderRegs(); renderPutusan(); }
+  const HALAMAN = { awal: 'awal', baru: 'awal', terakhir: 'lembar', favorit: 'lembar', beranda: 'lembar', peraturan: 'lembar', 'putusan-mk': 'lembar', 'putusan-pengadilan': 'lembar', perda: 'lembar', forum: 'lembar', opini: 'lembar', akun: 'akun', banding: 'banding', paket: 'paket', direktori: 'dir', setelan: 'setelan', catatan: 'catatan', kontribusi: 'kontribusi', rincian: 'rinci', belum: 'belum', baca: 'reader' };
+  function tampil(nama, bagian = '') {
     if (nama === 'catatan') renderCatatan();
     tutupSorotBar();
-    for (const [k, id] of Object.entries(HALAMAN)) $(id).hidden = k !== nama;
-    $('kepala').hidden = nama === 'baca';
-    $('hak').hidden = nama !== 'awal';
-    document.querySelectorAll('.h-links a').forEach(a => { if (a.dataset.h === nama) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    for (const id of new Set([...Object.values(HALAMAN), 'mk'])) $(id).hidden = id !== (nama === 'putusan-mk' && bagian ? 'mk' : HALAMAN[nama]);
+    tampilPanel(nama, bagian);
   }
   /* ---------- Halaman awal ---------- */
   function renderAwal() {
-    // Pengguna baru langsung diantar memilih paket.
-    $('awPeraturan').href = DAFTAR.length ? '#beranda' : '#paket';
     $('awJumlah').textContent = DAFTAR.length ? DAFTAR.length + ' peraturan di komputer ini' : KAT.peraturan.length + ' peraturan bisa diunduh';
-    for (const [id, d] of [['awMk', DAFTAR_MK], ['awPn', DAFTAR_PN]]) {
-      const xs = d.semua(), ada = xs.filter(r => terpasang(r.slug)).length;
+    for (const [id, xs] of [['awMk', putusanMk()], ['awPn', putusanPn()]]) {
+      const ada = xs.filter(r => terpasang(r.slug)).length;
       $(id).textContent = ada ? ada + ' putusan di komputer ini' : xs.length ? xs.length + ' putusan bisa diunduh' : 'Belum ada isinya';
     }
   }
   // Nama untuk sambutan diisi sendiri oleh pengguna dan tidak pernah dikirim ke mana pun.
-  function renderSambutan() {
-    const nama = simpanan.ambil('hukumapa-nama') || '';
-    $('sbNama').textContent = nama ? ', ' + nama + ',' : '';
-    $('sbUbah').textContent = nama ? 'Ubah nama' : 'Tulis namamu';
-    $('sbUbah').hidden = false; $('sbForm').hidden = true;
-  }
-  $('sbUbah').addEventListener('click', () => { $('sbUbah').hidden = true; $('sbForm').hidden = false; $('sbIsi').value = simpanan.ambil('hukumapa-nama') || ''; $('sbIsi').focus(); });
-  $('sbForm').addEventListener('submit', e => { e.preventDefault(); simpanan.isi('hukumapa-nama', $('sbIsi').value.trim().replace(/\s+/g, ' ')); renderSambutan(); $('sbUbah').focus(); });
-  $('sbIsi').addEventListener('keydown', e => { if (e.key === 'Escape') { renderSambutan(); $('sbUbah').focus(); } });
-  renderSambutan();
-  async function route() {
+  async function route() { await rute(); kabarkan(); }
+  async function rute() {
     const h = decodeURIComponent(location.hash.slice(1)) || 'awal';
-    const [awal, anchor] = h.split('/');
+    const [awal, anchor, lagi] = h.split('/');
+    catatJejak(h);
     if (awal === 'direktori') {
       tampil('direktori'); scrollTo(0, 0);
       await openDir();
       if (anchor && DIR) dirGo(+anchor);
       return;
     }
+    if (awal === 'banding') { tampil('banding'); scrollTo(0, 0); await renderBanding(anchor, lagi); return; }
     if (awal === 'rincian') { tampil('rincian'); scrollTo(0, 0); await renderRinci(anchor || ''); return; }
-    if (awal in HALAMAN && !['baca', 'belum'].includes(awal)) { tampil(awal); scrollTo(0, 0); return; }
+    if (awal in HALAMAN && !['baca', 'belum'].includes(awal)) { const lama = halaman; tampil(awal, h.slice(awal.length + 1)); if (lama !== awal || sub) scrollTo(0, 0); return; }
     const slug = awal;
     if (!terpasang(slug)) { tampil('belum'); renderBelum(slug); scrollTo(0, 0); return; }
     const same = !$('reader').hidden && curSlug === slug;
     tampil('baca');
+    if (!same) $('kbJ').textContent = $('psN').textContent = regName(slug);
     try { await openReader(slug); } catch (e) { $('content').innerHTML = '<p class="loading">Gagal membuka dokumen. ' + esc(e) + '</p>'; return; }
-    if (!same) catatBaca(slug);
+    if (!same) { catatBaca(slug); catatLetak(slug, anchor && PASAL.some(x => x.id === anchor) ? anchor : ''); renderMenu('baca'); }
     if (!anchor) { if (!same) scrollTo(0, 0); }
-    else jump(anchor, same);
-    activeIdx = -2; updateActive();
+    else { tahanPasal(anchor); jump(anchor, false); }
+    activeIdx = -2; updateActive(); catatJangkar();
   }
   addEventListener('hashchange', route);
 
@@ -417,27 +408,12 @@
   let RIWAYAT = {};
   try { RIWAYAT = JSON.parse(simpanan.ambil('hukumapa-riwayat')) || {}; } catch (e) { /* mulai dari kosong */ }
   function catatBaca(slug) {
+    RIWAYAT = bacaJson('hukumapa-riwayat', {});
     const kini = Date.now(), [n, akhir, hari] = RIWAYAT[slug] || [0, 0, []];
     // Bolak-balik antardokumen dalam setengah jam dihitung satu kali.
     if (kini - akhir < 18e5) return;
     RIWAYAT[slug] = [n + 1, kini, [...hari, Math.floor(kini / HARI)].filter(h => h > kini / HARI - HANGAT)];
     simpanan.isi('hukumapa-riwayat', JSON.stringify(RIWAYAT));
-  }
-  const NILAI = {
-    sering: r => (RIWAYAT[r.slug] || [0])[0],
-    hangat: r => ((RIWAYAT[r.slug] || [])[2] || []).filter(h => h > Date.now() / HARI - HANGAT).length,
-    unduh: r => Date.parse((terpasang(r.slug)?.dipasang || '').replace(' ', 'T') + 'Z') || 0
-  };
-  const KET_LOKAL = {
-    sering: 'Dihitung dari berapa kali kamu membukanya di komputer ini, bukan dari semua pengguna HukumApa.',
-    hangat: 'Dihitung dari yang kamu buka di komputer ini selama ' + HANGAT + ' hari terakhir, bukan dari semua pengguna HukumApa.',
-    unduh: 'Menurut waktu diunduh atau diperbarui di komputer ini.'
-  };
-  // Urutkan menurut catatan di komputer ini; yang nilainya sama tetap memakai urutan semula.
-  const urutLokal = (list, k) => NILAI[k] ? list.slice().sort((a, b) => NILAI[k](b) - NILAI[k](a)) : list;
-  function ketLokal(el, k, list) {
-    el.hidden = !KET_LOKAL[k];
-    el.textContent = KET_LOKAL[k] ? KET_LOKAL[k] + (k !== 'unduh' && list.length && !list.some(NILAI[k]) ? ' Belum ada catatannya, jadi urutannya masih urutan biasa.' : '') : '';
   }
   $('stRiwayat').addEventListener('click', () => { RIWAYAT = {}; simpanan.isi('hukumapa-riwayat', '{}'); pesan('Riwayat baca dihapus.'); });
   if ($('stMcp')) {
@@ -473,144 +449,18 @@
     return kata([teks, ...inisial, ...uu].join(' '));
   }
   const KATA_UMUM = new Set('putusan tentang soal mengenai perkara nomor no tahun uji materiil pengujian yang di dan'.split(' '));
-  function buatDaftarPutusan(id, kunci, milik, kategori, kosong) {
-    const akar = $(id), el = s => akar.querySelector(s), isMk = id === 'mkRak';
-    const s = { q: '', saring: 'semua', tahun: '', urut: 'baru', tampil: 'galeri', n: 12 };
-    try { const a = JSON.parse(simpanan.ambil(kunci)) || {}; if (a.urut === 'baru' || a.urut === 'lama' || NILAI[a.urut]) s.urut = a.urut; if (a.tampil === 'daftar' || (isMk && a.tampil === 'uu')) s.tampil = a.tampil; } catch (e) { /* abaikan */ }
-    const simpan = () => simpanan.isi(kunci, JSON.stringify({ urut: s.urut, tampil: s.tampil }));
-    const semua = () => { const ada = new Set(KAT.putusan.map(r => r.slug)); return [...KAT.putusan, ...PUTUSAN.filter(r => !ada.has(r.slug))].filter(milik); };
-    const tahunPutusan = r => String(r.tahun || (String(r.tanggal || '').match(/(\d{4})/) || [])[1] || '');
-    const amarMk = r => {
-      const h = String(r.hasil || '').toLowerCase();
-      if (h.includes('seluruh')) return 'seluruh';
-      if (h.includes('campuran')) return 'campuran';
-      if (h.includes('sebagian') || h.includes('dikabulkan')) return 'sebagian';
-      return '';
-    };
-    const mkSaring = isMk ? [
-      ['amar-seluruh', 'Dikabulkan seluruhnya', r => amarMk(r) === 'seluruh'],
-      ['amar-sebagian', 'Dikabulkan sebagian', r => amarMk(r) === 'sebagian'],
-      ['amar-campuran', 'Campuran', r => amarMk(r) === 'campuran'],
-    ] : [];
-    const SARING = [['semua', 'Semua', () => true], ...kategori.map(([k, t]) => [k, t, r => r.kategori === k]), ...mkSaring, ['ada', 'Sudah diunduh', r => !!terpasang(r.slug)], ['belum', 'Belum diunduh', r => !terpasang(r.slug)]];
-    function kartu(r, sorot) {
-      const ada = terpasang(r.slug), sl = esc(r.slug);
-      return '<article class="mk-k"><div class="mk-t"><div class="mk-no">' + rbHi('Nomor ' + r.nomor, sorot) + ' · ' + esc(r.tanggal) + '</div><h3>' + (ada ? '<a href="' + esc(link(r.slug)) + '">' + rbHi(r.judul, sorot) + '</a>' : rbHi(r.judul, sorot)) + '</h3><p>' + rbHi(r.pokok, sorot) + '</p><p><b>' + esc(r.hasil) + '.</b></p></div><div class="pk-atas">'
-        + (!ada ? '<button class="ai-go" data-unduh="' + sl + '">Unduh (' + uk(r.ukuran) + ')</button>' : '<a class="ai-go" href="' + esc(link(r.slug)) + '">Baca</a>' + (usang(r) ? '<button class="tb" data-unduh="' + sl + '">Perbarui</button>' : ''))
-        + '<a class="tb" href="' + esc(r.pdf) + '">PDF resmi ↗</a>' + (ada ? '<button class="tb" data-hapus="' + sl + '">Hapus</button>' : '') + '</div></article>';
-    }
-    function ekstrakUuDiUji(r) {
-      const teks = [r.judul, r.pokok].filter(Boolean).join(' ');
-      const m = teks.match(/(?:Undang-Undang Nomor|UU)\s+(\d+)(?:\s+Tahun\s+|\/)(\d{4})/i);
-      if (m) {
-        const uu = KAT.peraturan.find(p => p.jenis === 'Undang-Undang' && String(p.nomor) === m[1] && String(p.tahun) === m[2]);
-        return { kunci: 'UU ' + m[1] + '/' + m[2], label: uu ? uu.singkatan + ' (' + uu.judul + ')' : 'UU Nomor ' + m[1] + ' Tahun ' + m[2], slug: uu ? uu.slug : null };
-      }
-      if (/KUHP|Kitab Undang-Undang Hukum Pidana/i.test(teks)) return { kunci: 'UU 1/2023', label: 'KUHP (UU Nomor 1 Tahun 2023)', slug: kenal('kuhp') ? 'kuhp' : null };
-      if (/KUHD|Kitab Undang-Undang Hukum Dagang/i.test(teks)) return { kunci: 'KUHD', label: 'Kitab Undang-Undang Hukum Dagang (KUHD)', slug: null };
-      return { kunci: 'Lainnya', label: 'Pengujian lainnya / belum teridentifikasi', slug: null };
-    }
-    function renderPerUu(list) {
-      const grp = new Map();
-      for (const r of list) {
-        const info = ekstrakUuDiUji(r);
-        if (!grp.has(info.kunci)) grp.set(info.kunci, { ...info, items: [] });
-        grp.get(info.kunci).items.push(r);
-      }
-      const urut = [...grp.values()].sort((a, b) => (a.kunci === 'Lainnya') - (b.kunci === 'Lainnya') || b.items.length - a.items.length || a.kunci.localeCompare(b.kunci));
-      return urut.map(g => '<section class="mk-uu-g"><div class="mk-uu-h"><b>' + (g.slug && terpasang(g.slug) ? '<a href="' + esc(link(g.slug)) + '">' + esc(g.label) + '</a>' : esc(g.label)) + '</b><small>' + g.items.length + ' putusan</small></div><ul class="mk-uu-list">'
-        + g.items.map(r => '<li>' + (terpasang(r.slug) ? '<a href="' + esc(link(r.slug)) + '">Putusan ' + esc(r.nomor) + '</a>' : '<b>Putusan ' + esc(r.nomor) + '</b>') + '<span>' + esc(r.hasil) + (r.tanggal ? ' · ' + esc(r.tanggal) : '') + '</span></li>').join('') + '</ul></section>').join('');
-    }
-    function render() {
-      const xs = semua(), q = kata(s.q), inti = q.filter(t => !KATA_UMUM.has(t)), cari = inti.length ? inti : q;
-      const thSel = el('.mk-tahun');
-      if (thSel) {
-        const ths = [...new Set(xs.map(tahunPutusan).filter(Boolean))].sort((a, b) => +b - +a);
-        const cur = s.tahun;
-        thSel.innerHTML = '<option value="">Semua</option>' + ths.map(t => '<option value="' + esc(t) + '">' + esc(t) + '</option>').join('');
-        thSel.value = ths.includes(cur) ? cur : '';
-        if (thSel.value !== cur) s.tahun = '';
-      }
-      let list = xs.filter(SARING.find(x => x[0] === s.saring)[2]);
-      if (s.tahun) list = list.filter(r => tahunPutusan(r) === s.tahun);
-      // Angka harus sama persis, kata cukup sama awalannya.
-      if (cari.length) list = list.filter(r => { const k = kataPutusan(r); return cari.every(t => k.some(x => /^\d+$/.test(t) ? x === t : x.startsWith(t))); });
-      const arah = s.urut === 'lama' ? 1 : -1;
-      list = urutLokal(list.sort((a, b) => arah * (tanggalAngka(a) - tanggalAngka(b))), s.urut);
-      el('.rb-chips').innerHTML = SARING.filter(([k, , f]) => k === 'semua' || !k.startsWith('amar-') || xs.some(f))
-        .map(([k, t, f]) => '<button type="button" class="rb-chip" data-s="' + k + '" aria-pressed="' + (s.saring === k) + '">' + t + ' <small>' + xs.filter(f).length + '</small></button>').join('');
-      el('select').value = s.urut;
-      for (const b of akar.querySelectorAll('.rb-view button')) b.setAttribute('aria-pressed', String(b.dataset.v === s.tampil));
-      el('.rb-count').textContent = list.length ? list.length + ' putusan' + (list.length < xs.length ? ' (dari ' + xs.length + ')' : '') : '';
-      ketLokal(el('.rb-lokal'), s.urut, list);
-      el('.pt-isi').className = 'pt-isi' + (s.tampil === 'daftar' ? ' list' : '');
-      if (isMk && s.tampil === 'uu') {
-        el('.pt-isi').innerHTML = list.length ? renderPerUu(list) : '<div class="rb-empty">' + kosong(xs.length, s.q.trim()) + (xs.length ? '<button type="button" class="rb-reset">Hapus pencarian dan saringan</button>' : '') + '</div>';
-        el('.d-more').hidden = true;
-      } else {
-        el('.pt-isi').innerHTML = list.slice(0, s.n).map(r => kartu(r, cari.filter(t => t.length > 2))).join('')
-          || '<div class="rb-empty">' + kosong(xs.length, s.q.trim()) + (xs.length ? '<button type="button" class="rb-reset">Hapus pencarian dan saringan</button>' : '') + '</div>';
-        el('.d-more').hidden = list.length <= s.n;
-      }
-      kunciTombol();
-    }
-    const ulang = () => { s.n = 12; render(); };
-    let tmr;
-    el('input').addEventListener('input', () => { clearTimeout(tmr); tmr = setTimeout(() => { s.q = el('input').value; ulang(); }, 120); });
-    el('form').addEventListener('submit', e => e.preventDefault());
-    el('select').addEventListener('change', e => { s.urut = e.target.value; simpan(); ulang(); });
-    const thSelInit = el('.mk-tahun');
-    if (thSelInit) thSelInit.addEventListener('change', e => { s.tahun = e.target.value; ulang(); });
-    akar.addEventListener('click', e => {
-      const b = e.target.closest('button');
-      if (!b) return;
-      if (b.dataset.s) { s.saring = b.dataset.s; ulang(); }
-      else if (b.dataset.v) { s.tampil = b.dataset.v; simpan(); render(); }
-      else if (b.classList.contains('d-more')) { s.n += 24; render(); }
-      else if (b.classList.contains('rb-reset')) { el('input').value = s.q = ''; s.saring = 'semua'; s.tahun = ''; ulang(); el('input').focus(); }
-    });
-    return { semua, render };
-  }
-  const DAFTAR_MK = buatDaftarPutusan('mkRak', 'hukumapa-putusan-mk', r => r.jenis_dokumen === 'putusan-mk' || r.jenis_dokumen === 'putusan_mk', [],
-    n => n ? '<b>Tidak ada putusan yang cocok.</b><p>Coba kata lain, atau cari di <a href="https://www.mkri.id/perkara/persidangan/putusan">situs MK ↗</a>.</p>'
-      : '<b>Belum ada putusan.</b><p>Katalog di komputer ini belum memuat putusan. Sambungkan internet, lalu buka lagi aplikasinya.</p>');
-  const DAFTAR_PN = buatDaftarPutusan('pnRak', 'hukumapa-putusan-pengadilan', r => r.jenis_dokumen !== 'putusan-mk' && r.jenis_dokumen !== 'putusan_mk', [['yurisprudensi', 'Yurisprudensi'], ['penting', 'Putusan penting']],
-    (n, q) => (n ? '<b>Tidak ada putusan yang cocok.</b>' : '<b>Bagian ini belum ada isinya.</b>') + '<p>' + (q ? 'Lanjutkan pencarian “' + esc(q) + '” di ' : 'Untuk sementara, cari di ')
-      + '<a href="https://putusan3.mahkamahagung.go.id/' + (q ? 'search.html?q=' + encodeURIComponent(q) : '') + '">Direktori Putusan Mahkamah Agung ↗</a> (perlu internet).</p>');
-  function renderPutusan() { DAFTAR_MK.render(); DAFTAR_PN.render(); }
+  // Seluruh putusan yang dikenal: isi katalog ditambah yang terpasang dari berkas.
+  const isMk = r => /^putusan[-_]mk$/.test(r.jenis_dokumen);
+  const semuaPutusan = () => { const ada = new Set(KAT.putusan.map(r => r.slug)); return [...KAT.putusan, ...PUTUSAN.filter(r => !ada.has(r.slug))]; };
+  const putusanMk = () => semuaPutusan().filter(isMk), putusanPn = () => semuaPutusan().filter(r => !isMk(r));
 
   /* ---------- Halaman depan ---------- */
-  /* baca-daftar: cari, saring, urut, jumlah per halaman, galeri/daftar */
-  const RB_KEY = 'hukumapa-baca';
-  const rb = { q: '', status: 'semua', urut: 'urut', per: 12, tampil: 'galeri', hal: 1, jenis: 'semua', tahun: 0 };
-  try { Object.assign(rb, JSON.parse(localStorage.getItem(RB_KEY) || '{}'), { q: '', hal: 1, jenis: 'semua', tahun: 0 }); } catch (e) { /* abaikan */ }
-  if (![0, 6, 12, 24, 48].includes(+rb.per)) rb.per = 12;
-  const rbSave = () => { try { localStorage.setItem(RB_KEY, JSON.stringify({ status: rb.status, urut: rb.urut, per: rb.per, tampil: rb.tampil })); } catch (e) { /* abaikan */ } };
+  /* Pencarian dan nama jenis yang dipakai semua daftar */
   const rbNorm = t => String(t == null ? '' : t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[–—]/g, '-');
   const rbKelas = st => /sudah masuk/i.test(st) ? 'pengubah' : /^berlaku/i.test(st || '') ? 'berlaku' : /dicabut|tidak berlaku/i.test(st) ? 'dicabut' : 'berlaku';
-  const RB_STATUS = [['semua', 'Semua'], ['berlaku', 'Berlaku'], ['pengubah', 'Pengubah'], ['dicabut', 'Dicabut']];
-  const RB_TIP = { pengubah: 'Peraturan pengubah yang isinya sudah masuk ke peraturan yang diubah' };
   // Jenis menurut tata urutan peraturan. Jenis yang tidak ada di sini tetap tampil dengan nama lengkapnya, di urutan akhir.
   const RB_JENIS = { 'Undang-Undang Dasar': 'UUD', 'Perubahan UUD': 'UUD', 'Undang-Undang': 'UU', 'Peraturan Pemerintah Pengganti Undang-Undang': 'Perppu', 'Peraturan Pemerintah': 'PP', 'Peraturan Presiden': 'Perpres', 'Peraturan Mahkamah Konstitusi': 'Peraturan MK' };
-  const RB_URUT_JENIS = ['UUD', 'UU', 'Perppu', 'PP', 'Perpres', 'Peraturan MK'];
   const rbJenis = r => RB_JENIS[r.jenis] || r.jenis;
-  // Naskah gabungan bertahun "1999–2002" masuk ke setiap tahun di rentangnya.
-  function rbTahun(r) {
-    const [a, b] = String(r.tahun).split('–').map(Number);
-    return b ? Array.from({ length: b - a + 1 }, (_, i) => a + i) : [a];
-  }
-  const RB_COCOK = {
-    status: r => rb.status === 'semua' || rbKelas(r.status) === rb.status,
-    jenis: r => rb.jenis === 'semua' || rbJenis(r) === rb.jenis,
-    tahun: r => !rb.tahun || rbTahun(r).includes(rb.tahun)
-  };
-  // Jumlah di satu saringan mengikuti pilihan di saringan lainnya.
-  const rbDasar = kecuali => DAFTAR.filter(r => Object.keys(RB_COCOK).every(k => k === kecuali || RB_COCOK[k](r)));
-  function rbHitung(kecuali, nilai) {
-    const n = new Map(), dasar = rbDasar(kecuali);
-    for (const r of dasar) for (const v of [nilai(r)].flat()) n.set(v, (n.get(v) || 0) + 1);
-    return { n, semua: dasar.length };
-  }
   const RB_SINGKAT = { 'Undang-Undang': 'uu', 'Peraturan Pemerintah': 'pp', 'Peraturan Presiden': 'perpres', 'Peraturan Mahkamah Konstitusi': 'pmk' };
   function rbHay(r) {
     if (!r._hay) r._hay = rbNorm([r.singkatan, r.judul, r.jenis, r.status, r.perubahan, r.angka,
@@ -624,87 +474,6 @@
     const re = new RegExp('(' + toks.map(t => esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
     return h.replace(/(<[^>]*>)|([^<]+)/g, (m, tag, txt) => tag || txt.replace(re, '<mark>$1</mark>'));
   }
-  function rbFilter() {
-    const q = rbNorm(rb.q).trim();
-    const toks = q.split(/\s+/).filter(Boolean);
-    // "6 2023", "6/2023", "uu no 6 tahun 2023" = cari nomor dan tahun persis
-    const nt = q.match(/^(uu|undang-undang|perpu|perppu|pp|peraturan pemerintah|perpres|peraturan presiden|pmk|peraturan mk|peraturan mahkamah konstitusi)?\s*(?:no(?:mor)?\.?)?\s*(\d+[a-z]?)\s*(?:\/|\s|tahun)\s*(?:tahun\s*)?(\d{4})$/);
-    const ntJenis = nt && { uu: 'Undang-Undang', 'undang-undang': 'Undang-Undang', pp: 'Peraturan Pemerintah', 'peraturan pemerintah': 'Peraturan Pemerintah', perpres: 'Peraturan Presiden', 'peraturan presiden': 'Peraturan Presiden', pmk: 'Peraturan Mahkamah Konstitusi', 'peraturan mk': 'Peraturan Mahkamah Konstitusi', 'peraturan mahkamah konstitusi': 'Peraturan Mahkamah Konstitusi' }[nt[1]];
-    const core = r => rbNorm([r.singkatan, r.judul, r.nomor, r.tahun].join(' '));
-    let list = rbDasar().filter(r => (nt ? String(r.nomor).toLowerCase() === nt[2] && String(r.tahun) === nt[3] && (!ntJenis || ntJenis === r.jenis) : toks.every(t => rbHay(r).includes(t))));
-    // yang cocok di judul/singkatan didahulukan dari yang cocok di catatan perubahan
-    if (toks.length && !nt) { const sc = new Map(list.map(r => [r, toks.every(t => core(r).includes(t)) ? 0 : 1])); list = list.slice().sort((a, b) => sc.get(a) - sc.get(b)); }
-    const num = x => parseInt(x, 10) || 0;
-    if (rb.urut === 'baru') list = list.slice().sort((a, b) => (b.tahun - a.tahun) || (num(b.nomor) - num(a.nomor)));
-    else if (rb.urut === 'lama') list = list.slice().sort((a, b) => (a.tahun - b.tahun) || (num(a.nomor) - num(b.nomor)));
-    else if (rb.urut === 'judul') list = list.slice().sort((a, b) => a.judul.localeCompare(b.judul, 'id'));
-    list = urutLokal(list, rb.urut);
-    return { list, toks: nt ? [] : toks };
-  }
-  function rbCard(r, toks) {
-    const k = rbKelas(r.status);
-    const cls = k === 'dicabut' ? ' off' : /sebagian/i.test(r.status) || k === 'pengubah' ? '' : ' ok';
-    const meta = r.nomor ? r.jenis + ' Nomor ' + r.nomor + ' Tahun ' + r.tahun : r.jenis + ' · ' + r.tahun;
-    return '<a class="reg" href="#rincian/' + esc(r.slug) + '"><div class="ab">' + rbHi(r.singkatan, toks) + '</div><div class="tx"><div class="ti">' + rbHi(r.judul, toks) + '</div><div class="me">' + rbHi(meta, toks) + '</div></div>'
-      + '<div class="st"><span class="chip' + cls + '">' + esc(r.status) + '</span><span class="chip">' + esc(r.pasal + ' pasal' + (r.angka ? ' · ' + r.angka : '')) + '</span>' + (r.perubahan ? '<span class="chip ex">' + rbHi(r.perubahan, toks) + '</span>' : '') + '</div></a>';
-  }
-  function renderRegs(scroll) {
-    if (!$('rbQ')) return;
-    const { list, toks } = rbFilter();
-    const per = +rb.per || list.length || 1;
-    const pages = Math.max(1, Math.ceil(list.length / per));
-    rb.hal = Math.min(Math.max(1, rb.hal), pages);
-    const from = (rb.hal - 1) * per, part = list.slice(from, from + per);
-    // tombol status dengan jumlah
-    const tombol = (d, k, teks, n, tip) => '<button type="button" class="rb-chip" data-' + d + '="' + esc(k) + '" aria-pressed="' + ((d === 's' ? rb.status : rb.jenis) === k) + '"' + (tip ? ' title="' + esc(tip) + '"' : '') + '>' + esc(teks) + ' <small>' + (n || 0) + '</small></button>';
-    const st = rbHitung('status', r => rbKelas(r.status)), adaSt = new Set(DAFTAR.map(r => rbKelas(r.status)));
-    $('rbStatus').innerHTML = RB_STATUS.filter(([k]) => k === 'semua' || adaSt.has(k)).map(([k, t]) => tombol('s', k, k === 'semua' ? 'Semua status' : t, k === 'semua' ? st.semua : st.n.get(k), RB_TIP[k])).join('');
-    const jn = rbHitung('jenis', rbJenis), urutJ = k => (RB_URUT_JENIS.indexOf(k) + 99) % 99;
-    const adaJ = [...new Set(DAFTAR.map(rbJenis))].sort((a, b) => urutJ(a) - urutJ(b) || a.localeCompare(b, 'id'));
-    if (rb.jenis !== 'semua' && !adaJ.includes(rb.jenis)) { rb.jenis = 'semua'; return renderRegs(scroll); }
-    $('rbJenis').innerHTML = tombol('j', 'semua', 'Semua jenis', jn.semua) + adaJ.map(k => tombol('j', k, k, jn.n.get(k), Object.keys(RB_JENIS).find(x => RB_JENIS[x] === k))).join('');
-    // Tahun yang sedang dipilih tetap ada di daftar walau jumlahnya nol.
-    const th = rbHitung('tahun', rbTahun), daftarT = [...new Set([...th.n.keys(), ...(rb.tahun ? [rb.tahun] : [])])].sort((a, b) => b - a);
-    $('rbTahun').innerHTML = '<option value="0">Semua tahun</option>' + daftarT.map(y => '<option value="' + y + '">' + y + ' (' + (th.n.get(y) || 0) + ')</option>').join('');
-    $('rbTahun').value = String(rb.tahun);
-    $('rbSort').value = rb.urut; $('rbPer').value = String(rb.per);
-    for (const b of $('rbView').querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === rb.tampil));
-    $('regs').className = 'regs' + (rb.tampil === 'daftar' ? ' list' : '');
-    $('rbCount').textContent = list.length
-      ? (list.length > part.length ? 'Menampilkan ' + (from + 1) + '–' + (from + part.length) + ' dari ' : '') + list.length + ' peraturan' + (list.length < DAFTAR.length ? ' (dari ' + DAFTAR.length + ' di komputer ini)' : '')
-      : '';
-    ketLokal($('rbLokal'), rb.urut, list);
-    const filtered = rb.q.trim() || rb.status !== 'semua' || rb.jenis !== 'semua' || rb.tahun;
-    $('regs').innerHTML = part.length
-      ? part.map(r => rbCard(r, toks)).join('')
-      : !DAFTAR.length ? '<div class="rb-empty"><b>Perpustakaan masih kosong.</b><p>Pilih paket yang kamu perlukan. Sesudah diunduh, semuanya bisa dibaca dan dicari tanpa internet.</p><a class="tb" href="#paket">Pilih paket</a></div>'
-      : '<div class="rb-empty"><b>Tidak ada peraturan yang cocok.</b><p>' + (rb.q.trim() ? 'Coba kata lain, misalnya nomor dan tahunnya saja (“6 2023”)' : 'Ubah pilihan jenis, tahun, atau status') + ', atau lihat <a href="#paket">paket yang belum diunduh</a>.</p><button type="button" class="rb-reset">Hapus pencarian dan saringan</button></div>';
-    // paginasi
-    if (pages <= 1) { $('rbPager').innerHTML = ''; }
-    else {
-      const nums = [];
-      for (let i = 1; i <= pages; i++) if (i === 1 || i === pages || Math.abs(i - rb.hal) <= 1) nums.push(i); else if (nums[nums.length - 1] !== '…') nums.push('…');
-      $('rbPager').innerHTML = '<button type="button" data-p="' + (rb.hal - 1) + '"' + (rb.hal === 1 ? ' disabled' : '') + ' aria-label="Halaman sebelumnya">‹ <span>Sebelumnya</span></button>'
-        + nums.map(n => n === '…' ? '<span class="gap">…</span>' : '<button type="button" data-p="' + n + '"' + (n === rb.hal ? ' aria-current="page"' : '') + '>' + n + '</button>').join('')
-        + '<button type="button" data-p="' + (rb.hal + 1) + '"' + (rb.hal === pages ? ' disabled' : '') + ' aria-label="Halaman berikutnya"><span>Berikutnya</span> ›</button>';
-    }
-    if (scroll) { const top = $('rak').getBoundingClientRect().top; if (top < 0 || top > innerHeight * 0.6) $('rak').scrollIntoView({ block: 'start' }); }
-  }
-  if ($('rbQ')) {
-    let rbT;
-    $('rbQ').addEventListener('input', () => { clearTimeout(rbT); rbT = setTimeout(() => { rb.q = $('rbQ').value; rb.hal = 1; renderRegs(); }, 120); });
-    $('rbQ').addEventListener('keydown', e => { if (e.key === 'Escape' && $('rbQ').value) { e.preventDefault(); $('rbQ').value = ''; rb.q = ''; rb.hal = 1; renderRegs(); } });
-    $('rbForm').addEventListener('submit', e => { e.preventDefault(); const a = $('regs').querySelector('a.reg'); if (a && $('regs').querySelectorAll('a.reg').length === 1) a.click(); });
-    $('rbStatus').addEventListener('click', e => { const b = e.target.closest('.rb-chip'); if (!b) return; rb.status = b.dataset.s; rb.hal = 1; rbSave(); renderRegs(); });
-    $('rbJenis').addEventListener('click', e => { const b = e.target.closest('.rb-chip'); if (!b) return; rb.jenis = b.dataset.j; rb.hal = 1; renderRegs(); });
-    $('rbTahun').addEventListener('change', () => { rb.tahun = +$('rbTahun').value; rb.hal = 1; renderRegs(); });
-    $('rbSort').addEventListener('change', () => { rb.urut = $('rbSort').value; rb.hal = 1; rbSave(); renderRegs(); });
-    $('rbPer').addEventListener('change', () => { rb.per = +$('rbPer').value; rb.hal = 1; rbSave(); renderRegs(); });
-    $('rbView').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; rb.tampil = b.dataset.v; rbSave(); renderRegs(); });
-    $('rbPager').addEventListener('click', e => { const b = e.target.closest('button[data-p]'); if (!b || b.disabled) return; rb.hal = +b.dataset.p; renderRegs(true); });
-    $('regs').addEventListener('click', e => { if (!e.target.closest('.rb-reset')) return; $('rbQ').value = ''; Object.assign(rb, { q: '', status: 'semua', jenis: 'semua', tahun: 0, hal: 1 }); rbSave(); renderRegs(); $('rbQ').focus(); });
-  }
-  /* /baca-daftar */
   const kutip = t => esc(t).replace(/\[\[/g, '<mark>').replace(/\]\]/g, '</mark>');
   let cariKe = 0;
   const HIT_ST = { diubah: ['Diubah', 'ubah'], disisipkan: ['Disisipkan', 'sisip'], dihapus: ['Dihapus', 'cabut'], dicabut: ['Dicabut', 'cabut'] };
@@ -734,8 +503,8 @@
       + (r.jumlah > r.temuan.length && batas < 200 ? '<button class="hit more" id="hMore">Tampilkan lebih banyak</button>' : '');
   }
   let hT;
-  $('hq').addEventListener('input', () => { clearTimeout(hT); hT = setTimeout(() => homeSearch($('hq').value), 180); });
-  $('hForm').addEventListener('submit', e => { e.preventDefault(); homeSearch($('hq').value); });
+  $('hq').addEventListener('input', () => { clearTimeout(hT); hT = setTimeout(cariDepan, 180); });
+  $('hForm').addEventListener('submit', e => { e.preventDefault(); cariDepan(); });
   $('hBerlaku').addEventListener('change', () => homeSearch($('hq').value));
   if ($('hJenis')) $('hJenis').addEventListener('change', () => homeSearch($('hq').value));
   if ($('hTahun')) $('hTahun').addEventListener('input', () => { clearTimeout(hT); hT = setTimeout(() => homeSearch($('hq').value), 220); });
@@ -758,10 +527,10 @@
       + (DAFTAR.length + PUTUSAN.length ? '<button class="tb" data-hapus-semua="ya">Hapus semua</button>' : '');
     const br = [...BARU].map(diKatalog).filter(Boolean);
     $('pkBaru').innerHTML = br.length ? '<h3>Aturan baru</h3><ul>' + br.map(r => '<li><span class="pk-j"><b>' + esc(r.singkatan) + '</b> ' + esc(r.judul) + '<small>' + (r.nomor ? 'Nomor ' + esc(r.nomor) + ' Tahun ' + esc(r.tahun) + ' · ' : '') + esc(r.perubahan || r.status) + ' · <a href="' + esc(r.pdf) + '">PDF resmi ↗</a></small></span><button class="tb" data-unduh="' + r.slug + '">Unduh</button></li>').join('') + '</ul>' + '<button class="tb" id="pkLihat">Tandai sudah dilihat</button>' : '';
-    $('pkIsi').innerHTML = KAT.paket.map(p => {
+    $('pkIsi').innerHTML = KAT.paket.filter(p => halaman === 'paket' && p.id === sub).map(p => {
       const xs = isiPaket(p), ada = xs.filter(r => terpasang(r.slug)), kur = perlu(xs);
       const pembaruan = kur.length && ada.length === xs.length;
-      return '<details class="pk" data-p="' + esc(p.id) + '"' + (dibuka.has(p.id) ? ' open' : '') + '><summary><span class="pk-n">' + esc(p.nama) + '</span><span class="pk-d">' + esc(p.deskripsi) + '</span>'
+      return '<details class="pk" data-p="' + esc(p.id) + '"' + ' open' + '><summary><span class="pk-n">' + esc(p.nama) + '</span><span class="pk-d">' + esc(p.deskripsi) + '</span>'
         + '<span class="pk-s">' + (ada.length === xs.length ? '<span class="badge b-ok">Terpasang</span>' : ada.length ? '<span class="badge b-chg">' + ada.length + ' dari ' + xs.length + ' terpasang</span>' : '') + '<small>' + xs.length + ' peraturan · ' + uk(jml(xs)) + '</small></span>'
         + '<span class="pk-b">' + (kur.length ? '<button class="ai-go" data-unduh="' + kur.map(r => r.slug).join(' ') + '">' + (pembaruan ? 'Perbarui' : ada.length ? 'Unduh sisanya' : 'Unduh') + '</button>' : '<button class="tb" data-hapus-paket="' + esc(p.id) + '">Hapus</button>') + '</span></summary>'
         + '<ul>' + xs.map(r => '<li><span class="pk-j"><b>' + esc(r.singkatan) + '</b> ' + esc(r.judul) + '<small>' + (r.nomor ? 'Nomor ' + esc(r.nomor) + ' Tahun ' + esc(r.tahun) + ' · ' : '') + esc(r.status) + ' · ' + uk(r.ukuran) + ' · <a href="' + esc(r.pdf) + '">PDF resmi ↗</a></small></span>'
@@ -773,6 +542,7 @@
   function kunciTombol() { document.querySelectorAll('[data-unduh],[data-hapus],[data-hapus-paket],[data-hapus-semua],#pkBerkas,#pkSegar,#stSimpan,#stBawaan').forEach(b => { b.disabled = sibuk; }); }
   async function kerja(f, ok) {
     if (sibuk) return false;
+    if (!K.mulaiUnduh()) { pesan('Tunggu sampai pemasangan sebelumnya selesai.'); return false; }
     sibuk = true; kunciTombol();
     let hasil = true;
     try { terima(await f()); if (ok) pesan(typeof ok === 'function' ? ok() : ok); }
@@ -782,32 +552,13 @@
       pesan(e, true);
     } finally {
       sibuk = false;
-      $('maju').hidden = true;
-      if ($('majuBatal')) { $('majuBatal').disabled = false; $('majuBatal').textContent = 'Batal'; }
-      kunciTombol();
+      K.selesaiUnduh(); K.sinkron('muat', window);
+      kunciTombol(); if (halaman === 'belum' || halaman === 'banding') route();
     }
     return hasil;
   }
   const unduh = slug => kerja(() => invoke('unduh', { slug }), slug.length + (slug.every(s => diKatalog(s)?.jenis_dokumen) ? ' putusan' : ' peraturan') + ' sudah ada di komputer ini.');
-  if ($('majuBatal')) {
-    $('majuBatal').addEventListener('click', () => {
-      $('majuBatal').disabled = true;
-      $('majuBatal').textContent = 'Membatalkan…';
-      invoke('batal_unduh').catch(() => {});
-    });
-  }
-  window.__TAURI__.event.listen('kemajuan', ({ payload: k }) => {
-    $('maju').hidden = false;
-    if (k.jumlah === 1 && k.byte_jumlah > 0) {
-      $('majuBar').max = k.byte_jumlah;
-      $('majuBar').value = k.byte_selesai || 0;
-    } else {
-      $('majuBar').max = k.jumlah;
-      $('majuBar').value = k.selesai;
-    }
-    const byteInfo = k.byte_jumlah > 0 && k.byte_selesai > 0 ? ' (' + uk(k.byte_selesai) + ' / ' + uk(k.byte_jumlah) + ')' : '';
-    $('majuTeks').textContent = 'Memasang ' + (k.selesai + 1) + ' dari ' + k.jumlah + ': ' + regName(k.slug) + byteInfo;
-  });
+  $('pkIsi').addEventListener('click', e => { if (e.target.closest('summary') && !e.target.closest('button,a')) e.preventDefault(); });
   $('pkIsi').addEventListener('toggle', e => { const id = e.target.dataset.p; if (id) e.target.open ? dibuka.add(id) : dibuka.delete(id); }, true);
   document.addEventListener('click', async e => {
     const b = e.target.closest('[data-unduh],[data-hapus],[data-hapus-paket],[data-hapus-semua]');
@@ -840,7 +591,7 @@
     kerja(async () => { n = await invoke('pasang_berkas', data); return invoke('muat'); }, () => n + ' dokumen dipasang dari ' + f.name + '.');
   });
 
-  $('pkBaru').addEventListener('click', e => { if (e.target.id !== 'pkLihat') return; BARU.clear(); simpanan.isi('hukumapa-katalog', KAT.peraturan.map(r => r.slug).join(' ')); renderPaket(); renderKabar(); });
+  $('pkBaru').addEventListener('click', e => { if (e.target.id !== 'pkLihat') return; BARU.clear(); simpanan.isi('hukumapa-katalog', KAT.peraturan.map(r => r.slug).join(' ')); renderPaket(); });
 
   /* ---------- Peraturan yang belum diunduh ---------- */
   function renderBelum(slug) {
@@ -873,6 +624,7 @@
     $('apl').hidden = !v || (!diminta && v.versi === aplNanti);
     if (!v) { if (diminta) pesan('HukumApa sudah versi terbaru.'); return; }
     $('aplJudul').textContent = 'HukumApa ' + v.versi + ' tersedia';
+    K.kabarBaru();
     $('aplCatatan').textContent = (v.catatan ? v.catatan + ' ' : '') + 'Aplikasi akan tertutup sebentar lalu terbuka lagi. Peraturan yang sudah diunduh tetap ada.';
   }
   $('aplPeriksa').addEventListener('click', async e => { const b = e.currentTarget; b.disabled = true; await periksaAplikasi(true); b.disabled = false; });
@@ -886,7 +638,7 @@
     catch (e) { pesan(e, true); $('aplJudul').textContent = 'HukumApa ' + aplBaru.versi + ' tersedia'; }
     aplJalan = false; $('aplTombol').hidden = false; $('aplBar').hidden = true;
   });
-  window.__TAURI__.event.listen('unduhan-aplikasi', ({ payload: k }) => {
+  if (utama) TAURI.event.listen('unduhan-aplikasi', ({ payload: k }) => {
     if (k.jumlah) { $('aplBar').max = k.jumlah; $('aplBar').value = k.selesai; }
     if (k.jumlah && k.selesai >= k.jumlah) { $('aplJudul').textContent = 'Memasang HukumApa ' + aplBaru.versi + '…'; $('aplBar').removeAttribute('value'); }
   });
@@ -944,17 +696,18 @@
   }
 
   /* ---------- Kepala ---------- */
+  // Nama di kolom pasal yang sempit: singkatannya bila pendek (KUHP), selain itu nomornya (UU 13/2003).
+  const namaRingkas = () => REG.singkatan.length <= 10 ? REG.singkatan : REG.jenis_dokumen ? REG.nomor : nomorPendek(REG);
   function renderHead() {
     const pdf = REG.pdf_resmi[0];
     $('pdfBtn').href = pdf.url; $('pdfBtn').title = 'Buka ' + pdf.judul + ' di situs resmi (perlu internet)';
     $('regTitle').textContent = REG.singkatan;
     const putusan = !!REG.jenis_dokumen;
     $('regSub').textContent = putusan ? 'Diucapkan ' + REG.tanggal : REG.nomor ? REG.jenis + ' No. ' + REG.nomor + ' Tahun ' + REG.tahun : REG.jenis + ' · ' + REG.tahun;
-    $('q').placeholder = putusan ? 'Cari di putusan… (kata atau 3.15)' : 'Cari di ' + REG.singkatan + '… (kata atau nomor pasal)';
-    const mk = REG.jenis_dokumen === 'putusan-mk';
-    $('balik').textContent = !putusan ? '← Perpustakaan' : mk ? '← Putusan MK' : '← Putusan pengadilan'; $('balik').href = !putusan ? '#beranda' : mk ? '#putusan-mk' : '#putusan-pengadilan';
+    $('q').placeholder = 'Cari di ' + (putusan ? 'putusan' : REG.singkatan); $('q').title = putusan ? 'Kata, atau nomor seperti 3.15' : 'Kata, atau nomor pasal';
+    $('lnPdf').href = pdf.url; $('lnRinci').hidden = putusan; $('lnRinci').href = '#rincian/' + curSlug;
     $('ckSemua').textContent = putusan ? 'Seluruh putusan' : 'Seluruh peraturan'; $('ckPjL').hidden = putusan;
-    $('crumb').textContent = REG.singkatan;
+    $('kbJ').textContent = REG.singkatan; $('psN').textContent = namaRingkas(); $('psN').title = REG.singkatan;
     $('regRinci').hidden = putusan; $('regRinci').href = '#rincian/' + curSlug;
   }
 
@@ -992,29 +745,40 @@
   });
 
   /* ---------- Navigasi ---------- */
+  const NAMA_ST = { ubah: 'Diubah', sisip: 'Disisipkan', cabut: 'Dicabut', mk: 'Putusan MK' };
+  function stNav(n) {
+    const v = n.versi && n.versi.length ? n.versi[n.versi.length - 1] : null, mk = akibatMK(n.riwayat || []);
+    if (pengubah() || (REG.status && REG.status.berlaku === false)) return ['', ''];
+    if (mk === 'batal') return ['cabut', 'Dibatalkan MK'];
+    if (v && ST_VERSI[v.status] && ST_VERSI[v.status] !== 'ok') return [ST_VERSI[v.status], STATUS_VERSI[v.status]];
+    if (['sebagian', 'syarat'].includes(mk)) return ['mk', NAMA_ST.mk];
+    return !v && (n.riwayat || []).some(x => !x.efek) ? ['ubah', NAMA_ST.ubah] : ['', ''];
+  }
+  // Baris daftar: nomor pasal, awal bunyinya, dan statusnya bila bukan berlaku.
   function renderNav() {
-    let h = REG.konsideran ? '<a class="sec" href="' + href('konsideran') + '">Konsideran</a>' : '';
-    if (REG.pembukaan) h += '<a class="sec" href="' + href('pembukaan') + '">Pembukaan</a>';
-    if (REG.batang) h += '<a class="sec" href="' + href('batang') + '">Batang Tubuh (Pasal 1–' + REG.batang.length + ')</a>';
-    if (REG.lampiran_utama) h += '<a class="sec" href="' + href('lampiran-utama') + '">Lampiran: ' + esc(REG.lampiran_utama.singkat) + '</a>';
-    const babNav = bab => {
-      if (bab.status === 'dihapus') return '<a class="sec off" href="' + href(babId(bab)) + '">' + esc(NAMA.bab + ' ' + bab.nomor) + ' <small>(dihapus)</small></a>';
-      const lbl = bab.jenis === 'bab' ? NAMA.bab + ' ' + bab.nomor : judulKapital(bab.judul);
-      return '<div class="bab"><button aria-expanded="false"><span class="arr"></span><span><b>' + esc(lbl) + '</b><small>' + esc(bab.jenis === 'bab' ? bab.judul : (bab.sub || '')) + '</small></span></button><div class="kids">' + (bab.pengantar ? '<a class="pl" href="' + href(babId(bab)) + '">Pembukaan</a>' : '') + navKids(bab.isi) + '</div></div>';
+    const cuplik = new Map(PASAL.map(x => [x.id, x.teks.replace(/\s+/g, ' ').slice(0, 110)]));
+    const sec = (id, t) => '<a class="sec" href="' + href(id) + '">' + esc(t) + '</a>';
+    const baris = n => {
+      const id = pid(n), [k, t] = stNav(n), u = ubahUU(n);
+      const subs = (n.perubahan || []).filter(c => c.no).map(c => '<a class="sub" href="' + href(amdId(n, c)) + '">' + esc(c.no + '. ' + amdTarget(c)) + '</a>').join('');
+      return '<a class="br pl' + (k === 'cabut' ? ' cabut' : '') + '" href="' + href(id) + '" data-p="' + esc(id) + '"><span class="br-a"><b>' + esc(sebut(n)) + '</b>' + (t ? '<em class="tx-' + k + '">' + esc(t) + '</em>' : '') + '</span><span class="br-b">' + esc(u ? 'Mengubah ' + u.teks : cuplik.get(id) || '') + '</span></a>' + (subs ? '<div class="subs">' + subs + '</div>' : '');
     };
-    REG.isi.forEach(n => {
-      if (n.jenis === 'buku') h += '<div class="buku">' + esc(('Buku ' + n.nomor + ' — ' + n.judul).toUpperCase()) + '</div>' + n.isi.map(babNav).join('');
-      else if (n.jenis === 'pasal') h += navKids([n]);   // UU pengubah: Pasal I, II tanpa BAB
-      else h += babNav(n);
-    });
-    if (REG.lampiran && REG.lampiran.length) h += '<a class="sec" href="' + href('lampiran') + '">Lampiran</a>' + REG.lampiran.filter(l => l.bagian).map(l => '<div class="buku">' + esc(l.judul.toUpperCase()) + '</div>' + kelompokLampiran(l).map(k => {
-      const [, no, judul] = k.judul.match(/^(BAB [IVX]+|Sasaran Strategis \d+)\.? (.*)$/) || [0, k.judul, ''];
-      return '<div class="bab"><button aria-expanded="false"><span class="arr"></span><span><b>' + esc(no) + '</b><small>' + esc(judul) + '</small></span></button><div class="kids">' + navKids(k.isi) + '</div></div>';
-    }).join('')).join('');
-    if (REG.pengesahan) h += '<a class="sec" href="' + href('pengesahan') + '">Pengesahan</a>';
-    if (REG.penjelasan_umum && REG.penjelasan_umum.length) h += '<a class="sec" href="' + href('penjelasan-umum') + '">Penjelasan Umum</a>';
-    if (REG.lampiran_utama && REG.lampiran_utama.penjelasan_umum) h += '<a class="sec" href="' + href('penjelasan-umum-lampiran') + '">Penjelasan Umum ' + esc(REG.lampiran_utama.singkat) + '</a>';
-    $('nav').innerHTML = h;
+    const jalan = nodes => (nodes || []).map(n => n.jenis === 'pasal' ? baris(n)
+      : n.jenis === 'buku' ? '<div class="kp buku">Buku ' + esc(n.nomor + ', ' + judulKapital(n.judul)) + '</div>' + jalan(n.isi)
+      : n.jenis === 'bab' || n.jenis === 'aturan' || n.jenis === 'perubahan' ? '<a class="kp" href="' + href(babId(n)) + '"><b>' + esc(n.jenis === 'bab' && n.nomor ? 'Bab ' + n.nomor : judulKapital(n.judul)) + '</b>' + (n.status === 'dihapus' ? ' (dihapus)' : n.jenis === 'bab' && n.nomor ? ' ' + esc(judulKapital(n.judul)) : '') + '</a>' + jalan(n.isi)
+      : '<div class="kk">' + esc((n.jenis === 'kelompok' ? '' : NAMA[n.jenis] + ' ' + n.nomor + ', ') + n.judul) + '</div>' + jalan(n.isi)).join('');
+    let h = REG.konsideran ? sec('konsideran', 'Konsideran') : '';
+    if (REG.pembukaan) h += sec('pembukaan', 'Pembukaan');
+    if (REG.batang) h += '<a class="kp" href="' + href('batang') + '"><b>Batang Tubuh</b></a>' + REG.batang.map(baris).join('');
+    if (REG.lampiran_utama) h += sec('lampiran-utama', 'Lampiran: ' + REG.lampiran_utama.singkat);
+    h += jalan(REG.isi);
+    if (REG.lampiran && REG.lampiran.length) h += sec('lampiran', 'Lampiran') + REG.lampiran.filter(l => l.bagian).map(l => kelompokLampiran(l).map(k => '<div class="kp"><b>' + esc(l.judul) + '</b> ' + esc(k.judul) + '</div>' + k.isi.map(baris).join('')).join('')).join('');
+    if (REG.pengesahan) h += sec('pengesahan', 'Pengesahan');
+    if (REG.penjelasan_umum && REG.penjelasan_umum.length) h += sec('penjelasan-umum', 'Penjelasan Umum');
+    if (REG.lampiran_utama && REG.lampiran_utama.penjelasan_umum) h += sec('penjelasan-umum-lampiran', 'Penjelasan Umum ' + REG.lampiran_utama.singkat);
+    $('nav').innerHTML = h; $('nav').scrollTop = 0;
+    // Saringan hanya berguna bila sebagian pasal sudah dicabut.
+    $('tbSaring').hidden = !$('nav').querySelector('.br.cabut'); $('tbSaring').setAttribute('aria-pressed', 'false'); $('reader').classList.remove('saring');
   }
   // Bagian lampiran yang berurutan dengan kelompok yang sama (BAB, Sasaran Strategis, tabel per daerah).
   function kelompokLampiran(l) {
@@ -1040,24 +804,6 @@
     const t = c.target, tentang = (t.judul || '').split(' tentang ').slice(1).join(' tentang ');
     return { t, teks: (t.uu ? 'UU ' + t.uu : (t.peraturan ? regName(t.peraturan) : t.judul)) + (tentang ? ' tentang ' + tentang : '') };
   }
-  function navKids(nodes) {
-    let h = '';
-    for (const n of nodes) {
-      if (n.jenis === 'pasal') {
-        const lv = n.versi && n.versi.length ? n.versi[n.versi.length - 1] : null;
-        const sn = pengubah() ? '' : REG.status && REG.status.berlaku === false ? 'cabut' : akibatMK(n.riwayat || []) === 'batal' ? 'cabut' : lv && ST_VERSI[lv.status] !== 'ok' ? ST_VERSI[lv.status] : ['sebagian', 'syarat'].includes(akibatMK(n.riwayat || [])) ? 'mk' : !lv && (n.riwayat || []).some(x => !x.efek) ? 'ubah' : '';
-        h += '<a class="pl' + (sn ? ' chg' + stCls(sn) : '') + '" href="' + href(pid(n)) + '" data-p="' + esc(pid(n)) + '">' + esc(sebut(n)) + (ubahUU(n) ? '<small class="mu">Mengubah ' + esc(ubahUU(n).teks) + '</small>' : '') + '</a>';
-        const subs = (n.perubahan || []).filter(c => c.no).map(c => '<a class="pl sub" href="' + href(amdId(n, c)) + '">' + esc(c.no + '. ' + amdTarget(c)) + '</a>').join('');
-        if (subs) { const i = h.lastIndexOf('<a class="pl'); h = h.slice(0, i) + '<div class="pgrp"><div class="prow">' + h.slice(i) + '<button class="tg" aria-expanded="false" aria-label="Butir perubahan Pasal ' + esc(n.nomor) + '"><span class="arr"></span></button></div><div class="pk">' + subs + '</div></div>'; }
-      }
-      else if (n.jenis === 'bagian') h += '<div class="bg">' + esc(NAMA.bagian + ' ' + n.nomor + ': ' + n.judul) + '</div>' + navKids(n.isi);
-      else if (n.jenis === 'kelompok') h += '<div class="bg">' + esc(n.judul) + '</div>' + navKids(n.isi);
-      else if (n.jenis === 'paragraf') h += '<div class="pg">' + esc(NAMA.paragraf + ' ' + n.nomor + ': ' + n.judul) + '</div>' + navKids(n.isi || []);
-      else h += navKids(n.isi || []);
-    }
-    return h;
-  }
-
   /* ---------- Tingkat bukti ---------- */
   const TINGKAT = { manusia: 'Diperiksa manusia', otomatis: 'Diperiksa otomatis', belum: 'Belum ditinjau' };
   // Hasil pemeriksaan di katalog hanya berlaku untuk versi yang sama dengan yang terpasang.
@@ -1084,7 +830,7 @@
     const st = REG.status || {}, putusan = !!REG.jenis_dokumen;
     if (putusan) h += '<div class="ln">Diucapkan ' + esc(REG.tanggal) + '</div><div class="card amar"><div class="lbl">' + esc(REG.hasil) + '</div>' + REG.ringkas.map(t => '<p>' + esc(t) + '</p>').join('') + '<p><a href="' + esc(href('amar')) + '">Baca bunyi amar lengkap →</a></p><small>Ringkasan ini dibuat HukumApa, bukan bagian dari putusan.</small></div>';
     else {
-    h += '<div class="status"><span class="chip ' + (st.berlaku ? 'ok' : '') + '">' + (st.berlaku ? 'Berlaku' : 'Tidak berlaku') + '</span>';
+    h += '<div class="status"><span class="chip ' + (st.berlaku ? 'ok' : 'off') + '">' + (st.berlaku ? 'Berlaku' : 'Tidak berlaku') + '</span>';
     h += '<span class="chip">' + (REG.jumlah_pasal || PASAL.filter(x => !x.p.lampiran).length) + ' pasal</span>';
     if (st.catatan) h += '<span class="chip">' + esc(st.catatan) + '</span>';
     h += '</div>';
@@ -1137,7 +883,7 @@
     if (LU && LU.penjelasan_umum && LU.penjelasan_umum.length) h += '<section id="penjelasan-umum-lampiran"><div class="sec-t">Penjelasan Umum ' + esc(LU.singkat) + '</div><div class="card">' + LU.penjelasan_umum.map(t => '<p style="text-align:justify">' + esc(t) + '</p>').join('') + '</div></section>';
     h += '<p class="sec-s" style="margin-top:40px">' + esc(REG.sumber || '') + '</p>';
     $('content').innerHTML = h;
-    pasalEls = PASAL.map(x => document.getElementById(x.id));
+    pasalEls = PASAL.map(x => document.getElementById(x.id)); tahan = ''; hitungAktif();
     setupVersions();
     pasangSemuaTanda();
   }
@@ -1159,6 +905,10 @@
       toggleVerDiff(ver, on);
       return;
     }
+    const kt = e.target.closest('.ver-kt');
+    if (kt) { kt.setAttribute('aria-expanded', String(kt.closest('.ver').classList.toggle('ket'))); return; }
+    const lk = e.target.closest('.ver-lk');
+    if (lk) { const w = lk.closest('.ver'), n = w.querySelectorAll('.ver-slide').length - 1, i = verIndex(w.querySelector('.ver-track')); verGo(w, i === n ? -1 : n - i); return; }
     const v = e.target.closest('.ver-btn');
     if (v) verGo(v.closest('.ver'), +v.dataset.d);
   });
@@ -1340,8 +1090,11 @@
     }
     return h + '</div>';
   }
+  // Keterangan di atas bunyi pasal: "Diubah oleh UU 1/2026. Lihat bunyi lama".
+  const uuPendek = t => String(t).replace(/\b(UU|PP|Perpres|Perppu) (?:No\.|Nomor) (\d+[A-Z]?) Tahun (\d{4})/g, '$1 $2/$3');
   function verLabel(v, i, n) {
-    return 'Versi ' + (i + 1) + ' dari ' + n + ' · ' + (STATUS_VERSI[v.status] || v.status || '') + (v.sumber ? ' · ' + v.sumber : '') + (v.berlaku ? (versiMK(v) ? ' · diucapkan ' : ' · berlaku ') + v.berlaku : '');
+    const st = STATUS_VERSI[v.status] || v.status || 'Versi ' + (i + 1), kapan = v.berlaku ? (versiMK(v) ? ', diucapkan ' : ', berlaku ') + v.berlaku : '';
+    return uuPendek((v.status === 'asli' ? 'Bunyi asli' + (v.sumber ? ' dalam ' + v.sumber : '') : st + (v.sumber ? (versiMK(v) ? ' lewat ' : ' oleh ') + v.sumber : '')) + kapan + '.');
   }
   // Rujukan kutipan: "Pasal 17 angka 29 Lampiran Undang-Undang Nomor 6 Tahun 2023 tentang ..."
   const COPY = new Map();
@@ -1425,7 +1178,7 @@
     if (stP === 'cabut' && REG.status && REG.status.berlaku === false) h += '<span class="tag st-cabut">' + (REG.jenis === 'Peraturan Pemerintah' ? 'PP' : REG.jenis === 'Peraturan Presiden' ? 'Perpres' : 'UU') + ' dicabut</span>';
     h += '</div>';
     if (V) {
-      h += '<div class="ver" data-pid="' + esc(id) + '"><div class="ver-bar"><button class="ver-btn" data-d="-1" aria-label="Versi lebih lama">‹</button><div class="ver-lbl" aria-live="polite">' + esc(verLabel(last, V.length - 1, V.length)) + '</div><button class="ver-btn" data-d="1" aria-label="Versi lebih baru">›</button><button type="button" class="ver-diff" aria-pressed="false" title="Tampilkan perbandingan kata dengan versi sebelumnya">Bandingkan</button></div><div class="ver-track" tabindex="0" aria-label="Riwayat versi Pasal ' + esc(p.nomor) + '">';
+      h += '<div class="ver" data-pid="' + esc(id) + '"><div class="ver-bar"><span class="ver-lbl" aria-live="polite">' + esc(verLabel(last, V.length - 1, V.length)) + '</span><button type="button" class="ver-lk">Lihat bunyi lama</button><button type="button" class="ver-diff" aria-pressed="false" title="Tampilkan perbandingan kata dengan versi sebelumnya">Bandingkan</button>' + (V.some(v => v.catatan && !versiMK(v)) ? '<button type="button" class="ver-kt" aria-expanded="false">Rincian</button>' : '') + '<span class="ver-pn"' + (V.length < 3 ? ' hidden' : '') + '><button class="ver-btn" data-d="-1" aria-label="Versi lebih lama">‹</button><span class="ver-no"></span><button class="ver-btn" data-d="1" aria-label="Versi lebih baru">›</button></span></div><div class="ver-track" tabindex="0" aria-label="Riwayat versi Pasal ' + esc(p.nomor) + '">';
       V.forEach((v, i) => {
         const sv = ST_VERSI[v.status] || 'ok';
         h += '<div class="ver-slide' + stCls(sv) + '" data-lbl="' + esc(verLabel(v, i, V.length)) + '">';
@@ -1441,7 +1194,7 @@
         else if (pjPrev && pjPrev.length && versiMati(v)) h += '<p class="ver-off st-cabut-t">Penjelasan pasal ini ikut tidak berlaku.</p>';
         h += '</div>';
       });
-      h += '</div><div class="ver-dots">' + V.map((v, i) => '<span' + (i === V.length - 1 ? ' class="on"' : '') + '></span>').join('') + '</div></div>';
+      h += '</div></div>';
       // Putusan yang sudah punya versi sendiri dibaca di versinya.
       h += r.filter(x => !V.some(v => versiMK(v) && v.sumber === x.oleh)).map(renderRiwayat).join('');
       return h + '</article>';
@@ -1491,7 +1244,8 @@
   function verUpdate(ver) {
     const track = ver.querySelector('.ver-track'), slides = track.children, i = Math.min(slides.length - 1, Math.max(0, verIndex(track)));
     ver.querySelector('.ver-lbl').textContent = slides[i].dataset.lbl;
-    ver.querySelectorAll('.ver-dots span').forEach((d, k) => d.classList.toggle('on', k === i));
+    ver.querySelector('.ver-no').textContent = (i + 1) + '/' + slides.length;
+    ver.querySelector('.ver-lk').textContent = i === slides.length - 1 ? 'Lihat bunyi lama' : 'Lihat bunyi terbaru';
     const [prev, next] = ver.querySelectorAll('.ver-btn');
     prev.disabled = i === 0; next.disabled = i === slides.length - 1;
     ver.classList.toggle('old', i < slides.length - 1);
@@ -1579,7 +1333,10 @@
   }
 
   /* ---------- Breadcrumb & pasal aktif ---------- */
-  let activeIdx = -1, ticking = false;
+  let activeIdx = -1, ticking = false, urutAktif = [], tahan = '';
+  function hitungAktif() { const saring = $('reader').classList.contains('saring'); urutAktif = pasalEls.map((_, i) => i).filter(i => pasalEls[i] && !(saring && pasalEls[i].classList.contains('st-cabut'))); }
+  const tahanPasal = id => { tahan = PASAL.some(x => x.id === id) ? id : ''; };
+  for (const j of ['wheel', 'touchmove', 'mousedown', 'keydown']) addEventListener(j, e => { if (!(e.target.closest && e.target.closest('#nav,#strip'))) tahan = ''; }, { passive: true, capture: true });
   function setupScroll() {
     addEventListener('scroll', () => {
       $('toTop').classList.toggle('show', scrollY > 600 && $('reader').hidden === false);
@@ -1590,22 +1347,20 @@
   }
   function updateActive() {
     if ($('reader').hidden || !pasalEls.length) return;
-    // Pasal aktif = pasal terakhir yang bagian atasnya sudah melewati garis 120px dari atas layar.
-    let lo = 0, hi = pasalEls.length - 1, idx = -1;
+    // Pasal aktif = pasal terakhir yang bagian atasnya sudah melewati garis di bawah kepala bacaan. Yang baru dipilih di daftar tetap terpilih sampai pengguna menggulir.
+    const garis = garisBaca(); let lo = 0, hi = urutAktif.length - 1, idx = -1;
     while (lo <= hi) {
       const mid = (lo + hi) >> 1;
-      if (pasalEls[mid].getBoundingClientRect().top <= 120) { idx = mid; lo = mid + 1; } else hi = mid - 1;
+      if (pasalEls[urutAktif[mid]].getBoundingClientRect().top <= garis) { idx = urutAktif[mid]; lo = mid + 1; } else hi = mid - 1;
     }
+    if (tahan) { const i = PASAL.findIndex(x => x.id === tahan); if (i >= 0) idx = i; }
     if (idx === activeIdx) return;
     activeIdx = idx;
-    const c = $('crumb');
-    if (idx < 0) { c.textContent = REG.singkatan; markNav(null); return; }
+    if (idx < 0) { markNav(null); renderStrip(); kabarkan(); return; }
     const x = PASAL[idx];
-    // Jalur diambil dari data pasal itu sendiri, jadi BAB yang tampil selalu milik pasal ini.
-    const parts = [REG.singkatan].concat(x.path.filter(s => ['bab', 'bagian', 'aturan', 'perubahan', 'lampiran'].includes(s.jenis)).map(s => s.jenis === 'lampiran' ? s.judul : s.jenis === 'bab' && s.nomor ? 'BAB ' + s.nomor + ' — ' + s.judul : s.jenis === 'bagian' ? s.judul : judulKapital(s.judul)));
-    c.innerHTML = '<span>' + parts.map(esc).join('<i>›</i>') + '<i>›</i></span><b>' + esc(sebut(x.p)) + '</b>';
-    c.title = parts.join(' › ') + ' › ' + sebut(x.p);
-    markNav(x.id);
+    renderStrip();
+    markNav(x.id); if (activeIdx >= 0) catatLetak(curSlug, x.id);
+    if (activeIdx >= 0) kabarkan();
   }
   function markNav(nomor) {
     const nav = $('nav');
@@ -1615,8 +1370,6 @@
     const a = nav.querySelector('.pl[data-p="' + CSS.escape(nomor) + '"]');
     if (!a) return;
     a.classList.add('on');
-    const bab = a.closest('.bab');
-    if (bab && !bab.classList.contains('open')) { bab.classList.add('open'); bab.firstElementChild.setAttribute('aria-expanded', 'true'); }
     const r = a.getBoundingClientRect(), nr = nav.getBoundingClientRect();
     if (r.top < nr.top + 40 || r.bottom > nr.bottom - 40) nav.scrollTop += r.top - nr.top - nr.height / 3;
   }
@@ -1632,10 +1385,13 @@
 
   /* ---------- Cari ---------- */
   const q = $('q'), results = $('results');
+  function bukaCariSini(on) { $('cariSini').hidden = !on; if (on) { q.focus(); q.select(); } else clearSearch(); }
+  $('lnCari').addEventListener('click', () => bukaCariSini(true));
+  $('cariTutup').addEventListener('click', () => bukaCariSini(false));
   let tmr;
   q.addEventListener('input', () => { clearTimeout(tmr); tmr = setTimeout(search, 200); });
   q.addEventListener('keydown', e => {
-    if (e.key === 'Escape') clearSearch();
+    if (e.key === 'Escape') { clearSearch(); bukaCariSini(false); }
     else if (e.key === 'Enter' && q.value.trim()) {
       e.preventDefault();
       const hits = cari(q.value.trim(), 1);
@@ -1650,8 +1406,7 @@
   // Pintasan Ctrl+K / Cmd+K untuk lompat cepat ke kotak cari pasal.
   document.addEventListener('keydown', e => {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-      if (!$('reader').hidden) { e.preventDefault(); q.focus(); q.select(); }
-      else if (!$('home').hidden) { e.preventDefault(); $('hq').focus(); $('hq').select(); }
+      e.preventDefault(); HA.cari();
     }
   });
   function norm(s) { return s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, ''); }
@@ -1713,12 +1468,10 @@
   }
 
   /* ---------- Bilah samping di layar kecil ---------- */
-  function closeSide() { $('sidebar').classList.remove('open'); $('overlay').classList.remove('show'); }
-  $('menuBtn').addEventListener('click', () => { $('sidebar').classList.add('open'); $('overlay').classList.add('show'); });
-  $('overlay').addEventListener('click', closeSide);
+  function closeSide() { if (TIPIS() && daftarLebar()) aturDaftar(false); $('p2').classList.remove('open'); $('overlay2').classList.remove('show'); }
+  $('menuBtn2').addEventListener('click', () => { $('p2').classList.add('open'); $('overlay2').classList.add('show'); });
+  $('overlay2').addEventListener('click', closeSide);
 
-  $('kembali').addEventListener('click', () => history.back());
-  $('maju2').addEventListener('click', () => history.forward());
 
   /* ---------- Catatan dan sorotan pengguna ---------- */
   // Kunci: "<slug>/<id pasal>". Isi: {nama, catatan, sorotan:[{teks, tampil, awalan}], diubah}. Tersimpan di SQLite komputer ini saja.
@@ -1734,10 +1487,11 @@
     const ada = isi.catatan || isi.sorotan.length;
     try { await invoke('simpan_catatan', { slug, anchor: id, isi: ada ? isi : null }); } catch (e) { pesan(e, true); return false; }
     if (ada) CATATAN.set(kunciT(slug, id), { slug, anchor: id, isi }); else CATATAN.delete(kunciT(slug, id));
+    K.sinkron('catatan', window);
     return true;
   }
   // Teks pasal yang bisa disorot: bunyi dan penjelasannya, tanpa tombol, label, dan keterangan HukumApa.
-  const BUKAN_BUNYI = '.no,button,.riwayat,.ver-bar,.ver-dots,.ver-note,.ver-susun,.cttn,.isian,.mengubah,.amd-go';
+  const BUKAN_BUNYI = '.no,button,.riwayat,.ver-bar,.ver-note,.ver-susun,.cttn,.isian,.mengubah,.amd-go';
   function simpulTeks(art) {
     const w = document.createTreeWalker(art, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeType === 3 ? NodeFilter.FILTER_ACCEPT : n.matches(BUKAN_BUNYI) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP });
     const out = []; let at = 0;
@@ -1791,7 +1545,8 @@
     if (teks) art.querySelector('.no').insertAdjacentHTML('afterend', '<div class="cttn"><b>Catatanmu</b>' + (lbl ? '<span class="ct-lbl">' + esc(lbl) + '</span>' : '') + '<p>' + esc(teks) + '</p></div>');
   }
   const pasangSemuaTanda = () => { for (const t of CATATAN.values()) if (t.slug === curSlug) pasangTanda(t.anchor); };
-  const alatPasal = id => '<button class="cp" data-catat="' + esc(id) + '">Catatan</button><button class="cp" data-lapor="' + esc(id) + '">Laporkan</button>';
+  const alatPasal = id => tombolFav(id) + '<button class="cp" data-catat="' + esc(id) + '">Catatan</button><button class="cp" data-lapor="' + esc(id) + '">Laporkan</button>';
+  function tombolFav(id) { const on = favAda(curSlug, id), t = on ? 'Hapus dari favorit' : 'Tambah ke favorit'; return '<button class="cp fv" data-fav="' + esc(id) + '" aria-pressed="' + on + '" title="' + t + '" aria-label="' + t + '">' + BINTANG + '</button>'; }
   // Formulir di dalam pasal: catatan atau laporan. Hanya satu yang terbuka per pasal.
   function bukaIsian(art, html, tutup) {
     art.querySelectorAll(':scope > .isian').forEach(x => x.remove());
@@ -1910,7 +1665,7 @@
     try { await invoke('hapus_semua_catatan'); } catch (x) { pesan(x, true); return; }
     const xs = [...CATATAN.values()]; CATATAN.clear();
     for (const t of xs) if (t.slug === curSlug) pasangTanda(t.anchor);
-    renderCatatan(); pesan('Semua catatan dan sorotan dihapus.');
+    sub = ''; renderP2(); renderIsi(); renderCatatan(); K.sinkron('catatan', window); pesan('Semua catatan dan sorotan dihapus.');
   });
   $('ctEkspor').addEventListener('click', async () => {
     const teks = 'Catatan dan sorotan HukumApa\nDiekspor ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '\n'
@@ -1945,5 +1700,478 @@
   $('fMinta').addEventListener('submit', async e => { e.preventDefault(); const f = e.target; if (await keGitHub('Minta peraturan: ' + f.nama.value.trim().slice(0, 180), baris([['Peraturan', f.nama.value], ['Tautan resmi', f.tautan.value], ['Alasan', f.alasan.value]]))) f.reset(); });
   $('fBantu').addEventListener('submit', async e => { e.preventDefault(); const f = e.target; if (await keGitHub(f.bentuk.value + (f.bagian.value.trim() ? ': ' + f.bagian.value.trim().slice(0, 150) : ''), baris([['Bentuk', f.bentuk.value], ['Bagian', f.bagian.value], ['Keterangan', f.cerita.value]]))) f.reset(); });
 
+  /* ---------- Tiga panel: menu, daftar, bacaan ---------- */
+  const IKN = {"panel": "<path d=\"M4 5.5h16v13H4zM9.5 5.5v13\"/>", "bintang": "<path d=\"m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z\"/>", "gembok": "<rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10\" rx=\"2.2\"/><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2\"/>", "surel": "<path d=\"M3.5 5.5h17v13h-17zM4 6l8 7 8-7\"/>", "cari": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5 21 21\"/>", "buku": "<path d=\"M5 4h13v16H5zM9 4v16\"/>", "mk": "<path d=\"M3 9.5 12 4l9 5.5zM5.5 9.5V18M10 9.5V18M14 9.5V18M18.5 9.5V18M3 20h18\"/>", "dir": "<path d=\"M8 6h13M8 12h13M8 18h13M3 6h1.5M3 12h1.5M3 18h1.5\"/>", "turun": "<path d=\"M6 4v13h6M6 9h6M15 7h6v4h-6zM15 15h6v4h-6z\"/>", "catat": "<path d=\"M4 20l1-4.5L16.5 4 20 7.5 8.5 19z\"/>", "unduh": "<path d=\"M12 4v11M7.5 11 12 15.5 16.5 11M4 20h16\"/>", "cetak": "<path d=\"M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z\"/>", "minta": "<path d=\"M6 3h9l4 4v14H6zM12 10v7M8.5 13.5h7\"/>", "lapor": "<path d=\"M5 21V4h13l-3 4.5 3 4.5H5\"/>", "ai": "<path d=\"M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3\"/>", "atur": "<path d=\"M4 7h9M17 7h3M4 17h3M11 17h9\"/><circle cx=\"15\" cy=\"7\" r=\"2\"/><circle cx=\"9\" cy=\"17\" r=\"2\"/>", "lain": "<path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"3\"/>", "banding": "<path d=\"M4 4h6v16H4zM14 4h6v16h-6z\"/>", "salin": "<path d=\"M8 8h12v12H8zM16 8V4H4v12h4\"/>", "pdf": "<path d=\"M6 3h9l4 4v14H6zM9 12h7M9 16h7\"/>", "sorot": "<path d=\"M9 15 5 19h6M9 15l-1-3 8-8 4 4-8 8z\"/>", "jelas": "<path d=\"M4 5h16v11H11l-5 4v-4H4z\"/>", "menu": "<path d=\"M4 5h16v14H4zM9.5 5v14\"/>", "tema": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v16\"/>", "jam": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7v5l3.5 2\"/>", "naik": "<path d=\"M5 15l7-7 7 7\"/>", "turunk": "<path d=\"M5 9l7 7 7-7\"/>", "lipat": "<path d=\"M9 6l6 6-6 6\"/>", "opini": "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.900c.6.5 1 1.2 1 2.100h5c0-.9.4-1.6 1-2.100A6 6 0 0 0 12 3z\"/>", "semat": "<path d=\"M8.5 3.5h7M9.5 3.5v6L6.5 13v1.5h11V13l-3-3.5v-6M12 14.5V21\"/>", "banding": "<path d=\"M12 5v15M4 5h16v14H4z\"/>", "silang": "<path d=\"M6 6l12 12M18 6 6 18\"/>", "kiri": "<path d=\"M15 5l-7 7 7 7\"/>", "orang": "<circle cx=\"12\" cy=\"8.5\" r=\"4\"/><path d=\"M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6\"/>"};
+  const ikn = (k, z = 18) => '<svg class="ik" width="' + z + '" height="' + z + '" viewBox="0 0 24 24" aria-hidden="true">' + IKN[k] + '</svg>';
+  document.querySelectorAll('[data-ikon]').forEach(el => el.insertAdjacentHTML('afterbegin', ikn(el.dataset.ikon, +el.dataset.z || 18)));
+  const JP = { 'Undang-Undang Dasar': 'UUD', 'Undang-Undang': 'UU', 'Peraturan Pemerintah': 'PP', 'Peraturan Presiden': 'Perpres', 'Peraturan Pemerintah Pengganti Undang-Undang': 'Perppu', 'Peraturan Mahkamah Konstitusi': 'Peraturan MK' };
+  const nomorPendek = r => r.nomor && r.tahun ? (JP[r.jenis] || r.jenis) + ' ' + r.nomor + '/' + r.tahun : (JP[r.jenis] || r.jenis) + ' ' + (r.tahun || '');
+  // Status hanya ditulis bila ada yang perlu diperhatikan.
+  function stReg(r) {
+    if (r.jenis_dokumen) return '';
+    const k = rbKelas(r.status);
+    return k === 'dicabut' ? '<em class="tx-cabut">Dicabut</em>' : k === 'pengubah' ? '<em>Pengubah</em>' : /sebagian/i.test(r.status) ? '<em class="tx-ubah">Sebagian dicabut</em>' : '';
+  }
+  function barisReg(r, toks = []) {
+    const ada = terpasang(r.slug);
+    const isi = '<span><b>' + rbHi(r.judul, toks) + '</b><i>' + rbHi(nomorPendek(r), toks) + (r.singkatan && r.singkatan !== r.judul ? ', ' + rbHi(r.singkatan, toks) : '') + (r.pasal ? ', ' + esc(r.pasal) + ' pasal' : '') + '</i></span>';
+    return ada ? '<a class="rw reg" href="' + esc(link(r.slug)) + '">' + isi + stReg(r) + '</a>'
+      : '<div class="rw">' + isi + '<button class="tb" type="button" data-unduh="' + esc(r.slug) + '">Unduh (' + uk(r.ukuran) + ')</button></div>';
+  }
+  /* Sematan dan letak baca terakhir: hanya di komputer ini. */
+  const bacaJson = (k, d) => { try { return JSON.parse(simpanan.ambil(k)) || d; } catch (e) { return d; } };
+  let SEMAT = bacaJson('hukumapa-sematan', []);
+  const LETAK = bacaJson('hukumapa-letak', {});   // {slug: [id pasal, waktu]}
+  // Favorit: pasal atau putusan yang diberi bintang. {s: slug, p: id pasal ('' untuk seluruh putusan), n: nama, k: cuplikan, w: waktu}
+  let FAVORIT = bacaJson('hukumapa-favorit', []);
+  const favAda = (slug, id) => FAVORIT.some(f => f.s === slug && f.p === id);
+  const BINTANG = ikn('bintang', 15);
+  function segarFav(b) { const on = favAda(curSlug, b.dataset.fav); b.setAttribute('aria-pressed', String(on)); b.title = on ? 'Hapus dari favorit' : 'Tambah ke favorit'; b.setAttribute('aria-label', b.title); }
+  function ubahFavorit(slug, id) {
+    FAVORIT = bacaJson('hukumapa-favorit', []);
+    const ada = favAda(slug, id), x = slug === curSlug && PASAL.find(y => y.id === id);
+    FAVORIT = ada ? FAVORIT.filter(f => f.s !== slug || f.p !== id) : [{ s: slug, p: id, n: x ? sebut(x.p) + ', ' + regName(slug) : regName(slug), k: x ? rapi(x.teks).slice(0, 140) : (kenal(slug) || {}).judul || '', w: Date.now() }, ...FAVORIT];
+    simpanan.isi('hukumapa-favorit', JSON.stringify(FAVORIT)); segarFavorit(); K.sinkron('favorit', window);
+    if (!ada) pesan('Ditambahkan ke Favorit.');
+  }
+  function segarFavorit() { $('content').querySelectorAll('[data-fav]').forEach(segarFav); renderMenu(halaman); if (halaman === 'favorit') gambarLembar(); }
+  $('content').addEventListener('click', e => { const b = e.target.closest('[data-fav]'); if (b) ubahFavorit(curSlug, b.dataset.fav); });
+  let letakT;
+  function catatLetak(slug, id) {
+    LETAK[slug] = [id || (LETAK[slug] || [])[0] || '', Date.now()];
+    clearTimeout(letakT); letakT = setTimeout(() => { const x = LETAK[slug]; Object.assign(LETAK, bacaJson('hukumapa-letak', {})); if (x) LETAK[slug] = x; simpanan.isi('hukumapa-letak', JSON.stringify(LETAK)); K.sinkron('letak', window); }, 400);
+  }
+  $('stRiwayat').addEventListener('click', () => { clearTimeout(letakT); for (const k of Object.keys(LETAK)) delete LETAK[k]; simpanan.isi('hukumapa-letak', '{}'); K.sinkron('letak', window); });
+  function renderMenu(nama) {
+    if (REG && curSlug) {
+      const ada = SEMAT.includes(curSlug), b = $('tbSemat');
+      b.setAttribute('aria-pressed', String(ada)); b.title = ada ? 'Lepas sematan' : 'Sematkan peraturan ini'; b.lastElementChild.textContent = ada ? 'Lepas sematan' : 'Sematkan di panel kiri';
+      const x = pasalKini(), on = x && favAda(curSlug, REG.jenis_dokumen ? '' : x.id);
+      $('lnFav').lastElementChild.textContent = REG.jenis_dokumen ? (on ? 'Hapus putusan dari favorit' : 'Tambah putusan ke favorit') : (x ? sebut(x.p) : 'Pasal ini') + (on ? ': hapus dari favorit' : ' ke favorit');
+    }
+  }
+  $('tbSemat').addEventListener('click', () => {
+    SEMAT = bacaJson('hukumapa-sematan', []);
+    SEMAT = SEMAT.includes(curSlug) ? SEMAT.filter(s => s !== curSlug) : [...SEMAT, curSlug];
+    simpanan.isi('hukumapa-sematan', JSON.stringify(SEMAT)); renderMenu('baca'); K.sinkron('sematan', window);
+  });
+
+  /* Panel tengah untuk semua halaman selain pembaca. */
+  let halaman = 'awal', sub = '';          // halaman yang tampil dan bagian yang dipilih
+  let modus = '', p2Cari = '';
+  const MODUS = { direktori: 'paket', kontribusi: 'paket' };
+  const BAGIAN_ST = [['tampilan', 'Tampilan', 'Tema, ukuran huruf, kontras'], ['pembaruan', 'Pembaruan', 'Paket peraturan dan aplikasi'], ['data', 'Riwayat dan catatan', 'Tersimpan di komputer ini'], ['ai', 'Sambung ke AI', 'Claude Desktop, Cursor, Antigravity'], ['cara', 'Cara memakai', 'Tab, belah layar, dan riwayat pasal'], ['tentang', 'Tentang HukumApa', 'Kredit, lisensi, sumber naskah']];
+  const cocok = (t, q) => { const h = rbNorm(t); return rbNorm(q).split(/\s+/).filter(Boolean).every(x => h.includes(x)); };
+  const judulMk = r => /^Perkara Konstitusi/i.test(r.pokok || '') ? r.judul : String(r.pokok || r.judul).replace(/^Pengujian (Materiil |Formil )?/i, '').replace(/ \([^)]*\)\.?$/, '').replace(/\.$/, '');
+  const terakhir = () => [...DAFTAR, ...PUTUSAN].filter(r => LETAK[r.slug] || RIWAYAT[r.slug]).map(r => [r, (LETAK[r.slug] || [])[1] || RIWAYAT[r.slug][1]]).sort((a, b) => b[1] - a[1]).slice(0, 40).map(x => x[0]);
+  const sebutId = id => { const m = String(id || '').match(/^(?:batang-)?pasal-(.+)$/); return m ? 'Pasal ' + m[1] : ''; };
+  const PANEL = {
+    catatan: { judul: 'Catatan', ph: 'Cari catatan', sub: () => 'Hanya tersimpan di komputer ini',
+      saring: () => { const ls = [...new Set([...CATATAN.values()].map(t => (t.isi.label || '').trim()).filter(Boolean))].sort(); if (!ls.includes(ctLabelAktif)) ctLabelAktif = ''; return ls.length ? '<select id="ctL" aria-label="Saring label"><option value="">Semua label</option>' + ls.map(l => '<option' + (l === ctLabelAktif ? ' selected' : '') + '>' + esc(l) + '</option>').join('') + '</select>' : ''; },
+      baris: q => [...CATATAN.values()].filter(t => (!ctLabelAktif || t.isi.label === ctLabelAktif) && cocok([t.isi.nama, t.isi.catatan, t.isi.label, ...t.isi.sorotan.map(s => s.tampil)].join(' '), q)).sort((a, b) => String(b.isi.diubah || '').localeCompare(String(a.isi.diubah || '')))
+        .map(t => ({ id: kunciT(t.slug, t.anchor), a: t.isi.nama, b: rapi(t.isi.catatan || (t.isi.sorotan[0] || {}).tampil || ''), k: t.isi.label ? '<em>' + esc(t.isi.label) + '</em>' : '' })), kosong: 'Belum ada catatan atau sorotan.' },
+    paket: { judul: 'Tambah peraturan', ph: 'Cari topik atau peraturan', sub: () => KAT.peraturan.length.toLocaleString('id-ID') + ' peraturan bisa diunduh',
+      baris: q => [...(q ? [] : [{ id: '', a: 'Semua paket', b: 'Unduh, perbarui, atau pasang dari berkas' }, { h: '#direktori', on: halaman === 'direktori', a: 'Cari di direktori', b: 'Semua peraturan pusat menurut JDIH BPK' }, { h: '#kontribusi', on: halaman === 'kontribusi', a: 'Minta peraturan', b: 'Kalau belum ada di daftar' }]),
+        ...KAT.paket.filter(p => !q || cocok(p.nama + ' ' + p.deskripsi, q) || isiPaket(p).some(r => cocok(rbHay(r), q))).map(p => { const xs = isiPaket(p), ada = xs.filter(r => terpasang(r.slug)).length;
+          return { id: p.id, a: p.nama, b: xs.length + ' peraturan, ' + uk(jml(xs)), k: ada === xs.length ? '<em class="tx-ok">Terpasang</em>' : ada ? '<em>' + ada + ' terpasang</em>' : '' }; })], kosong: 'Tidak ada topik yang cocok.' },
+    setelan: { judul: 'Setelan', baris: () => BAGIAN_ST.map(([id, a, b]) => ({ id, a, b })) }
+  };
+  let p2Baris = [];
+  const p2Ke = x => x.h || '#' + modus + (x.id ? '/' + encodeURIComponent(x.id) : '');
+  function renderP2(gulir) {
+    const c = PANEL[modus]; if (!c) return;
+    const ada = halaman === modus;
+    p2Baris = c.baris(p2Cari.trim());
+    $('p2J').textContent = c.judul; $('p2S').textContent = c.sub ? c.sub(p2Baris) : ''; $('p2S').hidden = !c.sub;
+    $('p2C').hidden = !c.ph; if (c.ph) { $('p2Q').placeholder = c.ph; $('p2Q').setAttribute('aria-label', c.ph); }
+    $('p2F').innerHTML = c.saring ? c.saring() : ''; $('p2F').hidden = !$('p2F').innerHTML;
+    $('p2L').innerHTML = p2Baris.map(x => { const on = x.on || (ada && !x.h && x.id === sub); return '<li><a class="br" href="' + esc(p2Ke(x)) + '"' + (on ? ' aria-current="true"' : '') + '><span class="br-a"><b>' + esc(x.a) + '</b>' + (x.k || '') + '</span><span class="br-b">' + esc(x.b || '') + '</span></a></li>'; }).join('') || '<li class="br-k">' + esc(c.kosong || '') + '</li>';
+    if (gulir) { const a = $('p2L').querySelector('[aria-current]'); if (a) a.scrollIntoView({ block: 'nearest' }); else $('p2L').scrollTop = 0; }
+  }
+  function renderIsi() {
+    if (halaman === 'awal' || halaman === 'baru') renderDepan();
+    else if (halaman === 'putusan-mk' && sub) renderMk();
+    else if (HALAMAN[halaman] === 'lembar') gambarLembar();
+    else if (halaman === 'catatan') renderCt();
+    else if (halaman === 'setelan') document.querySelectorAll('#setelan [data-st]').forEach(x => { x.hidden = x.dataset.st !== sub; });
+    else if (halaman === 'paket') { $('pkSemua').hidden = !!sub; renderPaket(); }
+  }
+  // Bagian pertama dipilih sendiri bila alamatnya belum menyebut bagian.
+  function bagianBawaan() {
+    if (sub || !['catatan', 'setelan'].includes(halaman)) return;
+    const x = PANEL[halaman].baris(p2Cari.trim())[0]; sub = x ? x.id : '';
+  }
+  function tampilPanel(nama, s) {
+    const baru = MODUS[nama] || nama;
+    const pindah = baru !== modus;
+    if (pindah) { p2Cari = ''; $('p2Q').value = ''; }
+    halaman = nama; modus = PANEL[baru] ? baru : ''; sub = s || '';
+    $('p2').hidden = !modus; $('kbB').hidden = nama === 'baca' || nama === 'banding' || utama && !(modus || ['rincian', 'belum'].includes(nama) || nama === 'putusan-mk' && sub); $('kbBj').textContent = JUDUL_HAL[nama] || ''; $('menuBtn2').hidden = !modus;
+    document.documentElement.classList.toggle('ada-daftar', !!modus);
+    if ((nama === 'awal' || nama === 'baru') && pindah && $('hq').value) { $('hq').value = ''; }
+    if (nama === 'awal' || nama === 'baru') cariDepan();
+    if (nama !== 'baca') { bagianBawaan(); renderP2(pindah); renderIsi(); }
+    renderMenu(nama); tutupPop(); closeSide();
+  }
+  // Dipanggil sesudah katalog atau isi perpustakaan berubah.
+  function segarPanel() { renderMenu(halaman); if (halaman !== 'baca') { bagianBawaan(); renderP2(); renderIsi(); } }
+  let p2T;
+  $('p2Q').addEventListener('input', () => { clearTimeout(p2T); p2T = setTimeout(() => {
+    p2Cari = $('p2Q').value;
+    renderP2();
+  }, 160); });
+  $('p2Q').addEventListener('keydown', e => { if (e.key === 'Escape' && $('p2Q').value) { e.preventDefault(); $('p2Q').value = ''; $('p2Q').dispatchEvent(new Event('input')); } });
+  $('p2F').addEventListener('change', e => { if (e.target.id === 'ctL') ctLabelAktif = e.target.value; renderP2(); });
+  let isiNo = 0;
+  /* Putusan MK. */
+  async function renderMk() {
+    const el = $('mkIsi'), ke = ++isiNo, r = putusanMk().find(x => x.slug === sub);
+    if (!r) { el.innerHTML = '<h1>Putusan MK</h1><p class="ks">Putusan ini tidak ada di katalog.</p>'; return; }
+    const ada = terpasang(r.slug), uji = [...String(r.pokok || '').matchAll(/Pasal (\d+[A-Z]*) UU (\d+)\/(\d{4})/g)];
+    let h = '<h1>Putusan MK Nomor ' + esc(r.nomor) + '</h1><p class="ks">Diucapkan ' + esc(r.tanggal) + '</p><p class="hs">' + esc(r.hasil) + '</p><p class="pj1">' + esc(r.judul) + '</p>'
+      + '<div class="pk-atas">' + (!ada ? '<button class="ai-go" data-unduh="' + esc(r.slug) + '">Unduh putusan (' + uk(r.ukuran) + ')</button>' : '<a class="ai-go" href="' + esc(link(r.slug)) + '">Baca putusan</a>' + (usang(r) ? '<button class="tb" data-unduh="' + esc(r.slug) + '">Perbarui</button>' : '')) + '<a class="tb" href="' + esc(r.pdf) + '">PDF resmi ↗</a>' + (ada ? '<button class="tb" data-hapus="' + esc(r.slug) + '">Hapus</button>' : '') + '</div>';
+    if (uji.length) h += '<h2>Pasal yang diuji</h2><p class="pk-atas">' + uji.map(([t, no, n, th]) => { const u = KAT.peraturan.find(x => x.jenis === 'Undang-Undang' && String(x.nomor) === n && String(x.tahun) === th); return u ? '<a class="tb" href="' + esc(link(u.slug, 'pasal-' + no)) + '">' + esc(t) + '</a>' : '<span class="tb mati">' + esc(t) + '</span>'; }).join('') + '</p>';
+    el.innerHTML = h + '<div id="mkLanjut"></div>'; kunciTombol();
+    if (!ada) return;
+    let d; try { d = (await loadReg(r.slug)).data; } catch (e) { return; }
+    if (ke !== isiNo || !$('mkLanjut')) return;
+    $('mkLanjut').innerHTML = ((d.ringkas || []).length ? '<h2>Ringkasan amar</h2><ol class="ra">' + d.ringkas.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol><p class="ks">Ringkasan ini dibuat HukumApa, bukan bagian putusan.</p>' : '')
+      + '<h2>Isi putusan</h2><div class="dr">' + d.isi.map(n => '<a class="rw" href="' + esc(link(r.slug, babId(n))) + '"><span><b>' + esc(judulKapital(n.judul)) + '</b></span>' + ikn('lipat', 15) + '</a>').join('') + '</div>';
+  }
+
+  /* Catatan: ubah langsung di panel kanan. */
+  function renderCt() {
+    const t = CATATAN.get(sub), el = $('ctSatu');
+    $('ctAtas').hidden = !CATATAN.size;
+    if (!t) { el.innerHTML = '<h1>Catatan</h1><p class="pj1">Untuk menambah, buka sebuah pasal lalu tekan Catatan di atas bacaan. Untuk menyorot, blok kalimatnya lalu tekan Sorot.</p>'; return; }
+    const [a, ...b] = t.isi.nama.split(', ');
+    el.innerHTML = '<h1>' + esc(a) + '</h1><p class="ks">' + esc(b.join(', ')) + '</p>' + t.isi.sorotan.map(s => '<p class="bunyi"><mark class="sr">' + esc(s.tampil) + '</mark></p>').join('')
+      + '<form class="ctf" id="ctForm"><label>Catatan<textarea name="t" rows="6" maxlength="20000" placeholder="Tulis catatan"></textarea></label><label>Label<input name="l" maxlength="60" placeholder="Misalnya: Skripsi" autocomplete="off"></label><div class="pk-atas"><button class="ai-go" type="submit">Simpan</button><a class="tb" href="' + esc(link(t.slug, t.anchor)) + '">Buka pasalnya</a><button class="tb" type="button" id="ctBuang">Hapus</button></div></form>';
+    const f = $('ctForm'); f.t.value = t.isi.catatan || ''; f.l.value = t.isi.label || '';
+    f.addEventListener('submit', async e => { e.preventDefault(); if (await simpanTanda(t.slug, t.anchor, { catatan: f.t.value.trim(), label: f.l.value.trim() })) { if (t.slug === curSlug) pasangTanda(t.anchor); pesan('Catatan disimpan.'); if (!CATATAN.has(sub)) { sub = ''; bagianBawaan(); renderIsi(); } renderP2(); } });
+    $('ctBuang').addEventListener('click', async e => {
+      if (!yakin(e.currentTarget, 'Yakin hapus?')) return;
+      if (await simpanTanda(t.slug, t.anchor, { catatan: '', label: '', sorotan: [] })) { if (t.slug === curSlug) pasangTanda(t.anchor); sub = ''; bagianBawaan(); renderP2(); renderIsi(); pesan('Catatan dihapus.'); }
+    });
+  }
+
+  /* Bilah di atas bacaan. */
+  const pasalKini = () => PASAL[activeIdx] || PASAL[urutAktif[0]] || null;
+  const alatKe = (pilih) => { const x = pasalKini(); tutupPop(); if (!x) return; const b = document.getElementById(x.id).querySelector(pilih); if (b) b.click(); };
+  $('tbCatat').addEventListener('click', () => alatKe('.no [data-catat]'));
+  $('lnFav').addEventListener('click', () => { const x = pasalKini(); if (REG.jenis_dokumen) ubahFavorit(curSlug, ''); else if (x) ubahFavorit(curSlug, x.id); });
+  $('lnSalin').addEventListener('click', () => { const x = pasalKini(); alatKe('.no .cp[data-cp]'); if (x) pesan(sebut(x.p) + ' disalin.'); });
+  $('lnLapor').addEventListener('click', () => alatKe('.no [data-lapor]'));
+  $('lnSorot').addEventListener('click', () => { tutupPop(); pesan('Blok kalimat di bacaan, lalu tekan Sorot.'); });
+  $('tbSaring').addEventListener('click', () => { const on = $('tbSaring').getAttribute('aria-pressed') !== 'true'; $('tbSaring').setAttribute('aria-pressed', String(on)); $('reader').classList.toggle('saring', on); hitungAktif(); activeIdx = -2; updateActive(); });
+  // Dua kotak kecil: tampilan (Aa) dan Lainnya.
+  function tutupPop() { for (const id of ['lnPop']) $(id).hidden = true; document.querySelectorAll('[data-pop]').forEach(b => b.setAttribute('aria-expanded', 'false')); }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-pop]');
+    if (b) { const buka = $(b.dataset.pop).hidden; tutupPop(); if (buka) { bukaCetak(false); renderMenu(halaman); $(b.dataset.pop).hidden = false; b.setAttribute('aria-expanded', 'true'); } }
+    else tutupPop();
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') tutupPop(); });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-atur]'); if (!b) return;
+    const [k, v] = b.dataset.atur.split(':');
+    if (k === 'tema') { pasangTema(v); ingatan('hukumapa-tema', v); K.tampil(window); }
+    else if (k === 'kontras') { pasangKontras(v === 'tinggi'); ingatan('hukumapa-kontras', v); K.tampil(window); }
+    else ubahUkuran(v === '0' ? 100 : UKURAN[Math.max(0, Math.min(UKURAN.length - 1, UKURAN.indexOf(ukuran) + +v))]);
+  });
+  if (/Mac/.test(navigator.platform)) document.documentElement.classList.add('mac');
+  $('kbB').addEventListener('click', e => { if (e.target.id === 'kbBj' && !$('menuBtn2').hidden) $('menuBtn2').click(); });
+
+
+  /* ---------- Bacaan di dalam tab ---------- */
+  // Tiap tab adalah bingkai (iframe) berisi halaman ini; bilah tab, panel, dan menu ada di kerangka.js.
+  const JEJAK = []; let jejakKe = -1, jejakPindah = false;
+  // Tombol Kembali hanya untuk tab ini. Riwayat bawaan peramban bercampur antartab, jadi tidak dipakai.
+  function catatJejak(h) {
+    if (jejakPindah) jejakPindah = false;
+    else if (['paket', 'setelan', 'catatan', 'direktori'].includes(h.split('/')[0]) && String(JEJAK[jejakKe]).split('/')[0] === h.split('/')[0]) JEJAK[jejakKe] = h;   // berpindah bagian di halaman yang sama
+    else if (JEJAK[jejakKe] !== h) { JEJAK.splice(jejakKe + 1); JEJAK.push(h); jejakKe = JEJAK.length - 1; }
+    document.querySelectorAll('[data-kembali]').forEach(b => { b.hidden = jejakKe < 1; });
+  }
+  function mundur() {
+    if (jejakKe < 1) return;
+    jejakKe--; jejakPindah = true; location.hash = JEJAK[jejakKe];
+  }
+  const alamatKini = () => { const h = decodeURIComponent(location.hash.slice(1)) || 'awal', x = PASAL[activeIdx]; return halaman === 'baca' && x && curSlug === h.split('/')[0] ? curSlug + '/' + x.id : h; };
+  const JUDUL_HAL = { awal: 'HukumApa', baru: 'Tab baru', 'putusan-mk': 'Putusan MK', 'putusan-pengadilan': 'Putusan Pengadilan', beranda: 'Perpustakaanku', peraturan: 'Peraturan', perda: 'Peraturan Daerah', terakhir: 'Terakhir dibaca', favorit: 'Favorit', forum: 'Forum', opini: 'Opini', akun: 'Akun', paket: 'Tambah peraturan', direktori: 'Direktori', setelan: 'Setelan', catatan: 'Catatan', kontribusi: 'Minta peraturan' };
+  function judulTab() {
+    const h = decodeURIComponent(location.hash.slice(1)).split('/');
+    if (halaman === 'baca') return REG ? REG.singkatan : h[0];
+    if (halaman === 'banding') return (BANDING[h[1]] || {}).nama || 'Bandingkan ' + regName(h[1]);
+    if (halaman === 'belum') return regName(h[0]);
+    if (halaman === 'rincian') return 'Rincian ' + (/^\d+$/.test(h[1]) ? '' : regName(h[1]));
+    return JUDUL_HAL[halaman] || 'HukumApa';
+  }
+  function kabarkan() {
+    catatJejakPasal();
+    K.kabar(window, { alamat: alamatKini(), judul: judulTab(), halaman, slug: halaman === 'baca' ? curSlug : '', pasal: halaman === 'baca' ? (pasalKini() || {}).id || '' : '' });
+  }
+  // Kembali ke peraturan sebelumnya berarti ke pasal yang terakhir terbaca di sana.
+  function catatJejakPasal() { if (halaman === 'baca' && String(JEJAK[jejakKe] || '').split('/')[0] === curSlug) JEJAK[jejakKe] = alamatKini(); }
+  const HAL_DAFTAR = ['awal', 'terakhir', 'favorit', 'beranda', 'peraturan', 'putusan-mk', 'putusan-pengadilan', 'perda', 'forum', 'opini', 'akun', 'catatan', 'paket', 'direktori', 'setelan', 'kontribusi', 'rincian'];
+  // Halaman menu selalu tampil di tab HukumApa, bacaan selalu di tab sendiri. Tautan antarbacaan tetap di tab yang sama.
+  addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+    const h = decodeURIComponent(a.getAttribute('href').slice(1)) || 'awal', ke = h.split('/')[0];
+    if (ke === 'awal' && !utama) { e.preventDefault(); K.depan(); return; }
+    const pindahTab = e.metaKey || e.ctrlKey || utama !== HAL_DAFTAR.includes(ke);
+    if (pindahTab) { e.preventDefault(); K.buka(h, { baru: e.metaKey || e.ctrlKey }); }
+  }, true);
+  addEventListener('pointerdown', () => K.klik(window), true);
+  document.addEventListener('click', e => {
+    if (e.target.closest('[data-kembali]')) mundur();
+    else if (e.target.closest('[data-tutup-sisi]')) K.tutupSisi(window);
+  });
+
+  /* Bilah pasal: pasal dalam bab yang sedang terbaca, dengan jalan ke bab sebelum dan sesudahnya. */
+  let KELOMPOK = [], kelKe = -1, KEL_DARI = new Map();
+  function susunKelompok() {
+    KELOMPOK = []; KEL_DARI = new Map(); kelKe = -1;
+    PASAL.forEach((x, i) => {
+      const b = x.path.find(p => ['bab', 'aturan', 'perubahan', 'lampiran'].includes(p.jenis));
+      const kunci = b || null, akhir = KELOMPOK[KELOMPOK.length - 1];
+      if (!akhir || akhir.kunci !== kunci && !(b && b.jenis === 'lampiran' && akhir.kunci && akhir.kunci.judul === b.judul)) KELOMPOK.push({ kunci, pendek: !b ? '' : b.jenis === 'bab' && b.nomor ? 'Bab ' + b.nomor : judulKapital(b.judul), judul: !b ? '' : b.jenis === 'bab' && b.nomor ? 'Bab ' + b.nomor + ' ' + judulKapital(b.judul) : judulKapital(b.judul), isi: [] });
+      KELOMPOK[KELOMPOK.length - 1].isi.push(i); KEL_DARI.set(i, KELOMPOK.length - 1);
+    });
+  }
+  // Kolom pasal yang sempit: pasal dalam bab yang sedang terbaca. Statusnya ditunjukkan dengan warna.
+  function renderStrip() {
+    const i = activeIdx < 0 ? 0 : activeIdx, k = KEL_DARI.has(i) ? KEL_DARI.get(i) : -1, g = KELOMPOK[k], s = $('strip'), x = PASAL[activeIdx];
+    $('kbJ').textContent = REG.singkatan + (x ? ', ' + sebut(x.p) : ''); $('kbJ').title = $('kbJ').textContent + (g && g.judul ? ' (' + g.judul + ')' : '');
+    if (k !== kelKe) {
+      kelKe = k; $('psB').textContent = g ? g.pendek : ''; $('psB').title = g ? g.judul : '';
+      const tepi = (n, arah) => { const y = KELOMPOK[n]; return y && y.isi.length ? '<a class="sbt tp" href="' + esc(href(PASAL[y.isi[0]].id)) + '" title="' + esc(y.judul) + '">' + (arah < 0 ? '↑ ' : '↓ ') + esc(y.pendek.length > 12 ? y.pendek.slice(0, 11) + '…' : y.pendek || 'Lainnya') + '</a>' : ''; };
+      s.innerHTML = g ? tepi(k - 1, -1) + g.isi.map(j => { const [st, t] = stNav(PASAL[j].p), n = sebut(PASAL[j].p); return '<a class="sbt' + (st ? ' s-' + st : '') + (n.length > 12 ? ' pj' : '') + '" data-i="' + j + '" href="' + esc(href(PASAL[j].id)) + '"' + (t || n.length > 12 ? ' title="' + esc(n + (t ? ', ' + t : '')) + '"' : '') + '>' + esc(n) + '</a>'; }).join('') + tepi(k + 1, 1) : '';
+      s.scrollTop = 0;
+    }
+    s.querySelectorAll('[aria-current]').forEach(a => a.removeAttribute('aria-current'));
+    const a = s.querySelector('[data-i="' + activeIdx + '"]');
+    if (a) {
+      a.setAttribute('aria-current', 'true');
+      const r = a.getBoundingClientRect(), w = s.getBoundingClientRect();
+      if (r.top < w.top + 30 || r.bottom > w.bottom - 30) s.scrollTop += r.top - w.top - w.height / 3;
+    }
+  }
+  $('strip').addEventListener('click', e => { const a = e.target.closest('a'); if (a) { clearSearch(); if (a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } } });
+  // Tinggi kepala berubah menurut lebar bacaan dan ada tidaknya bilah pasal.
+  const garisBaca = () => $('kb').offsetHeight + 26;
+  new ResizeObserver(() => document.documentElement.style.setProperty('--kb', ($('reader').hidden ? $('kbB').offsetHeight : $('kb').offsetHeight) + 'px')).observe($('kb'));
+  // Saat lebar bacaan berubah (dibelah, panel dibuka), pasal yang sedang dibaca tetap di tempatnya.
+  let jangkar = null, lebarLama = innerWidth;
+  const catatJangkar = () => { const x = PASAL[activeIdx], el = x && document.getElementById(x.id); jangkar = el && !$('reader').hidden ? [el, el.getBoundingClientRect().top] : null; };
+  addEventListener('scroll', catatJangkar, { passive: true });
+  addEventListener('resize', () => {
+    if (innerWidth === lebarLama) return; lebarLama = innerWidth;
+    if (jangkar && jangkar[0].isConnected && !$('reader').hidden) { const d = jangkar[0].getBoundingClientRect().top - Math.min(jangkar[1], garisBaca()); if (Math.abs(d) > 2) scrollBy(0, d); }
+  });
+  // Daftar pasal: sempit (nomor saja) atau lebar (daftar isi lengkap). Di jendela yang sempit, daftar lebar menutup sementara di atas bacaan.
+  const TIPIS = () => innerWidth < 760;
+  function aturDaftar(lebar, simpan) {
+    const d = document.documentElement.dataset;
+    if (lebar) d.daftar = 'lebar'; else delete d.daftar;
+    for (const b of document.querySelectorAll('[data-daftar-tombol]')) { b.setAttribute('aria-expanded', String(lebar)); b.title = lebar ? 'Sempitkan daftar pasal' : 'Lebarkan daftar pasal'; b.setAttribute('aria-label', b.title); }
+    if (simpan && !TIPIS()) simpanan.isi('hukumapa-daftar', lebar ? 'lebar' : 'sempit');
+    if (lebar) { const a = $('nav').querySelector('.pl.on'); if (a) $('nav').scrollTop = a.offsetTop - $('nav').clientHeight / 3; }
+  }
+  const daftarLebar = () => document.documentElement.dataset.daftar === 'lebar';
+  document.addEventListener('click', e => { if (e.target.closest('[data-daftar-tombol]')) aturDaftar(!daftarLebar(), true); else if (TIPIS() && daftarLebar() && !e.target.closest('#sidebar')) aturDaftar(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && TIPIS() && daftarLebar()) aturDaftar(false); });
+  if (!TIPIS()) aturDaftar(simpanan.ambil('hukumapa-daftar') === 'lebar');
+
+  /* ---------- Bandingkan lama dan baru ---------- */
+  // Pasangan undang-undang lama dan penggantinya, disusun menurut pokok bahasan: [judul, pasal lama, pasal baru].
+  const BANDING = { 'uu-13-2003': { dengan: 'uu-27-2026', nama: 'Ketenagakerjaan', judul: 'Perjanjian kerja waktu tertentu', topik: [['Dasar dan jangka waktu', ['56'], ['80', '82']], ['Bentuk perjanjian', ['57'], ['83']], ['Masa percobaan', ['58'], ['86']], ['Pekerjaan yang boleh', ['59'], ['87']], ['Uang kompensasi', ['61A'], ['88']], ['Mengakhiri sebelum waktunya', ['62'], ['90']]] } };
+  const pasanganDari = slug => BANDING[slug] ? slug : Object.keys(BANDING).find(k => BANDING[k].dengan === slug);
+  const kataB = t => String(t || '').split(/\s+/).filter(Boolean), polos = w => w.toLowerCase().replace(/^[.,;:()]+|[.,;:()]+$/g, '');
+  // Kata di a yang ada di b menurut urutannya (LCS); hasilnya larik ya/tidak sepanjang a.
+  function sepadan(a, b) {
+    const m = a.length, n = b.length, d = new Uint16Array((m + 1) * (n + 1)), w = n + 1;
+    for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--) d[i * w + j] = a[i] === b[j] ? d[(i + 1) * w + j + 1] + 1 : Math.max(d[(i + 1) * w + j], d[i * w + j + 1]);
+    const ya = new Array(m).fill(false); let i = 0, j = 0;
+    while (i < m && j < n) { if (a[i] === b[j]) { ya[i] = true; i++; j++; } else if (d[(i + 1) * w + j] >= d[i * w + j + 1]) i++; else j++; }
+    return [ya, d[0]];
+  }
+  // Baris-baris satu pasal: [tingkat, label, teks].
+  function barisPasal(ayat) {
+    const o = [];
+    for (const a of ayat || []) {
+      o.push([0, a.nomor ? '(' + a.nomor + ')' : '', a.teks]);
+      for (const h of a.huruf || []) {
+        o.push([1, h.label, h.teks]);
+        for (const g of h.angka || []) { o.push([2, g.label, g.teks]); for (const z of g.sub || []) { o.push([3, z.label, z.teks]); for (const y of z.sub2 || []) o.push([4, y.label, y.teks]); if (z.penutup) o.push([3, '', z.penutup]); } if (g.penutup) o.push([2, '', g.penutup]); }
+        if (h.penutup) o.push([1, '', h.penutup]);
+      }
+      if (a.penutup) o.push([0, '', a.penutup]);
+    }
+    return o.map(x => [...x, kataB(x[2]).map(polos)]);
+  }
+  function htmlBanding(barisA, barisB) {
+    return barisA.map(([t, l, teks, w]) => {
+      let ya = null, nilai = .4;
+      for (const y of barisB) {
+        if (2 * Math.min(w.length, y[3].length) / ((w.length + y[3].length) || 1) <= nilai) continue;
+        const [s, n] = sepadan(w, y[3]), r = 2 * n / ((w.length + y[3].length) || 1);
+        if (r > nilai) { nilai = r; ya = s; if (r === 1) break; }
+      }
+      const ks = kataB(teks); let o = '', buka = false;
+      ks.forEach((k, i) => { const beda = !ya || !ya[i]; if (beda !== buka) { o += (buka ? '</span>' : '') + (i ? ' ' : '') + (beda ? '<span class="bd">' : ''); buka = beda; } else if (i) o += ' '; o += esc(k); });
+      const lb = l && !/[.)]$/.test(String(l)) ? l + '.' : l;
+      return '<div class="ay l' + t + '">' + '<span></span>'.repeat(t) + '<span class="n">' + esc(lb || '') + '</span><span>' + o + (buka ? '</span>' : '') + '</span></div>';
+    }).join('');
+  }
+  let bdNo = 0, bdTanda = true;
+  async function renderBanding(a, b) {
+    const ke = ++bdNo, el = $('banding'), P = BANDING[a] && (!b || BANDING[a].dengan === b) ? BANDING[a] : null;
+    const kiri = a, kanan = P ? P.dengan : a, kurang = [...new Set([kiri, kanan])].filter(s => !terpasang(s));
+    const kepala = (judul, topik, kelas) => '<div class="kb"><div class="kb-a"><button class="ab" type="button" data-kembali aria-label="Kembali" title="Kembali"' + (jejakKe < 1 ? ' hidden' : '') + '>' + ikn('kiri') + '</button><h1 class="kb-j">' + esc(judul) + '</h1><span class="rg"></span>'
+      + (kelas ? '<button type="button" class="ab on" id="bdTutup" title="Kembali ke bacaan">' + ikn('buku') + '<span class="ob">Baca biasa</span></button><button type="button" class="ab" id="bdTanda" aria-pressed="' + bdTanda + '" title="Tandai kata yang berbeda">' + ikn('sorot') + '<span class="ob">Tandai perbedaan</span></button>' : '') + '<button type="button" class="ab ts" data-tutup-sisi title="Tutup sisi ini" aria-label="Tutup sisi ini">' + ikn('silang') + '</button></div>'
+      + (topik.length > 1 ? '<nav class="strip" id="bdStrip" aria-label="Pokok bahasan">' + topik.map((t, i) => '<button type="button" class="sbt" data-k="' + i + '">' + esc(t) + '</button>').join('') + '</nav>' : '') + '</div>';
+    if (kurang.length) {
+      const xs = kurang.map(diKatalog).filter(Boolean);
+      el.innerHTML = kepala('Bandingkan ' + (P ? P.nama : regName(a)), [], false) + '<div class="bd-isi"><p class="pj1">Unduh dulu ' + xs.map(r => esc(r.singkatan)).join(' dan ') + '. Sesudah itu perbandingannya bisa dibuka tanpa internet.</p><p><button class="ai-go" type="button" data-unduh="' + esc(xs.map(r => r.slug).join(' ')) + '">Unduh (' + uk(jml(xs)) + ')</button></p></div>';
+      kunciTombol(); return;
+    }
+    let A, B; try { A = await loadReg(kiri); B = await loadReg(kanan); } catch (e) { el.innerHTML = '<p class="loading">Gagal membuka dokumen. ' + esc(e) + '</p>'; return; }
+    if (ke !== bdNo) return;
+    const cari1 = (R, n) => (R.PASAL.find(x => x.p.nomor === n && !String(x.id).startsWith('batang-')) || {}).p;
+    const kini = p => p.versi && p.versi.length ? p.versi[p.versi.length - 1].ayat : p.ayat;
+    let bagian;
+    if (P) bagian = P.topik.map(([t, l, r]) => ({ t, l: l.map(n => cari1(A, n)).filter(Boolean).map(p => ['Pasal ' + p.nomor, kini(p), link(kiri, pid(p)), '']), r: r.map(n => cari1(B, n)).filter(Boolean).map(p => ['Pasal ' + p.nomor, kini(p), link(kanan, pid(p)), '']) }));
+    else bagian = A.PASAL.filter(x => x.p.versi && x.p.versi.length > 1 || x.p.versi && x.p.versi.length && x.p.versi[0].status === 'disisipkan').map(({ p }) => {
+      const v = p.versi, n = v[v.length - 1], o = v.length > 1 ? v[v.length - 2] : null, t = link(a, pid(p)), ket = x => [STATUS_VERSI[x.status] || '', x.sumber].filter(Boolean).join(', ');
+      return { t: 'Pasal ' + p.nomor, l: [['Sebelumnya', o ? o.ayat : [], '', o ? ket(o) : 'Pasal ini belum ada.']], r: [['Sekarang', n.ayat || [], t, ket(n)]] };
+    });
+    const sr = r => { const k = rbKelas(r.status); return '<em class="tx-' + (k === 'dicabut' ? 'cabut' : 'ok') + '">' + esc(r.status) + '</em>'; };
+    const ra = terpasang(kiri), rb2 = terpasang(kanan);
+    const kolom = P ? [['<b>' + esc(ra.judul) + '</b>', esc(nomorPendek(ra)) + ', ' + sr(ra)], ['<b>' + esc(rb2.judul) + '</b>', esc(nomorPendek(rb2)) + ', ' + sr(rb2)]] : [['<b>Sebelum diubah</b>', esc(nomorPendek(ra))], ['<b>Sesudah diubah</b>', esc(ra.perubahan || nomorPendek(ra))]];
+    if (!bagian.length) { el.innerHTML = kepala(ra.singkatan, [], true) + '<div class="bd-isi"><p class="pj1">Belum ada pasal ' + esc(ra.singkatan) + ' yang tercatat berubah. Untuk membandingkannya dengan peraturan lain, tekan Belah layar lalu pilih peraturannya di sisi yang baru.</p></div>'; pasangBd(a); return; }
+    el.innerHTML = kepala(P ? P.judul : ra.singkatan + ', ' + bagian.length + ' pasal yang berubah', bagian.map(x => x.t), true) + '<div class="bd-kol">' + kolom.map(([x, y]) => '<div>' + x + '<span>' + y + '</span></div>').join('') + '</div><div class="bd-isi" id="bdIsi"></div>';
+    pasangBd(a);
+    const sisi = (xs, lawan) => xs.map(([n, ayat, tuju, ket]) => { const bs = barisPasal(ayat); return '<h3>' + (tuju ? '<a href="#' + esc(tuju.slice(1)) + '">' + esc(n) + '</a>' : esc(n)) + (ket ? ' <small>' + esc(ket) + '</small>' : '') + '</h3>' + (bs.length ? htmlBanding(bs, lawan) : ket && ket !== 'Pasal ini belum ada.' ? '<p class="ks">Pasal ini tidak berlaku lagi.</p>' : ''); }).join('');
+    // Peraturan dengan banyak perubahan disusun sedikit demi sedikit supaya jendela tidak tersendat.
+    for (let i = 0; i < bagian.length; i++) {
+      const x = bagian[i], bl = x.l.flatMap(y => barisPasal(y[1])), br = x.r.flatMap(y => barisPasal(y[1]));
+      $('bdIsi').insertAdjacentHTML('beforeend', '<section class="bd-s" data-k="' + i + '"><h2>' + esc(x.t) + '</h2><div class="bd-2"><div class="lama">' + sisi(x.l, br) + '</div><div class="baru">' + sisi(x.r, bl) + '</div></div></section>');
+      if (i % 5 === 4) { await new Promise(r => setTimeout(r)); if (ke !== bdNo) return; }
+    }
+    tandaiBd();
+  }
+  function pasangBd(a) {
+    const el = $('banding'); el.classList.toggle('polos', !bdTanda);
+    $('bdTanda').addEventListener('click', () => { bdTanda = !bdTanda; el.classList.toggle('polos', !bdTanda); $('bdTanda').setAttribute('aria-pressed', String(bdTanda)); });
+    $('bdTutup').addEventListener('click', () => { location.hash = '#' + (BANDING[a] ? BANDING[a].dengan : a); });
+    const s = $('bdStrip'); if (s) s.addEventListener('click', e => { const b = e.target.closest('[data-k]'), t = b && el.querySelector('.bd-s[data-k="' + b.dataset.k + '"]'); if (t) { scrollBy(0, t.getBoundingClientRect().top - tinggiBd()); bdPilih = +b.dataset.k; tandaiBd(); } });
+  }
+  let bdPilih = -1;
+  const tinggiBd = () => { const k = $('banding').querySelector('.kb'), c = $('banding').querySelector('.bd-kol'); return (k ? k.offsetHeight : 0) + (c ? c.offsetHeight : 0); };
+  function tandaiBd() {
+    const s = $('bdStrip'); if (!s || $('banding').hidden) return;
+    let k = 0; for (const x of $('banding').querySelectorAll('.bd-s')) if (x.getBoundingClientRect().top <= tinggiBd() + 60) k = +x.dataset.k;
+    if (bdPilih >= 0) k = bdPilih;
+    s.querySelectorAll('[aria-current]').forEach(x => x.removeAttribute('aria-current'));
+    const b = s.querySelector('[data-k="' + k + '"]'); if (!b) return; b.setAttribute('aria-current', 'true');
+    const r = b.getBoundingClientRect(), w = s.getBoundingClientRect(); if (r.left < w.left + 20 || r.right > w.right - 20) s.scrollLeft += r.left - w.left - w.width / 3;
+  }
+  addEventListener('scroll', tandaiBd, { passive: true });
+  for (const j of ['wheel', 'touchmove', 'keydown']) addEventListener(j, () => { bdPilih = -1; }, { passive: true });
+  $('tbBanding').addEventListener('click', () => {
+    const p = pasanganDari(curSlug);
+    if (p) location.hash = '#banding/' + p + '/' + BANDING[p].dengan;
+    else if (PASAL.some(x => x.p.versi && x.p.versi.length > 1)) location.hash = '#banding/' + curSlug;
+    else { K.belah(window); pesan('Pilih peraturan untuk dibaca berdampingan.'); }
+  });
+
+  /* ---------- Masuk (opsional, belum tersambung) ---------- */
+  // Layarnya sudah ada, layanannya belum. Tidak ada alamat email atau data lain yang dikirim atau disimpan.
+  const belumMasuk = cara => pesan('Masuk dengan ' + cara + ' belum aktif di versi ini. Semua fitur tetap bisa dipakai tanpa akun.');
+  $('akun').addEventListener('click', e => { const b = e.target.closest('.ms-t'); if (b) belumMasuk(b.dataset.masuk); });
+  $('msForm').addEventListener('submit', e => { e.preventDefault(); $('msSurel').value = ''; belumMasuk('email'); });
+  $('msTanpa').addEventListener('click', () => K.depan());
+
+  /* ---------- Halaman depan dan tab baru ---------- */
+  function renderSambutan() {
+    const nama = simpanan.ambil('hukumapa-nama') || '';
+    document.querySelectorAll('[data-nama]').forEach(x => { x.textContent = nama ? ', ' + nama + ',' : ''; });
+    document.querySelectorAll('[data-nama-ubah]').forEach(b => { b.textContent = nama ? 'Ubah nama' : 'Tulis namamu'; b.hidden = false; });
+    document.querySelectorAll('[data-nama-form]').forEach(f => { f.hidden = true; });
+  }
+  document.querySelectorAll('[data-nama-ubah]').forEach(b => {
+    const f = b.parentElement.querySelector('[data-nama-form]'), i = f.querySelector('input');
+    b.addEventListener('click', () => { b.hidden = true; f.hidden = false; i.value = simpanan.ambil('hukumapa-nama') || ''; i.focus(); });
+    f.addEventListener('submit', e => { e.preventDefault(); simpanan.isi('hukumapa-nama', i.value.trim().replace(/\s+/g, ' ')); renderSambutan(); K.sinkron('nama', window); b.focus(); });
+    i.addEventListener('keydown', e => { if (e.key === 'Escape') { renderSambutan(); b.focus(); } });
+  });
+  function renderDepan() {
+    const baru = halaman === 'baru', el = $('dpIsi'), bag = (j, isi, kanan = '') => '<section class="dp-b"><h2>' + j + (kanan ? '<span>' + kanan + '</span>' : '') + '</h2>' + isi + '</section>';
+    $('dpSambut').hidden = baru;
+    const brs = (r, ket, st = '') => '<a class="dp-r" href="' + esc(ket[1] || link(r.slug)) + '"><span><b>' + esc(ket[0]) + '</b><i>' + esc(ket[2]) + '</i></span>' + st + '</a>';
+    if (!DAFTAR.length) {
+      const xs = KAT.paket.map(p => [p, isiPaket(p)]).filter(x => x[1].length), semua = KAT.peraturan.map(r => r.slug);
+      el.innerHTML = bag('Perpustakaanmu masih kosong', '<p class="ks">Unduh topik yang kamu perlukan. Setelah itu semuanya bisa dibaca tanpa internet.</p><div class="dp-u">' + xs.map(([p, ys]) => '<div class="dp-r"><span><b>' + esc(p.nama) + '</b><i>' + ys.length + ' peraturan, ' + uk(jml(ys)) + '</i></span><button class="tb" type="button" data-unduh="' + esc(ys.map(r => r.slug).join(' ')) + '">Unduh</button></div>').join('') + '</div><p class="pk-atas"><button class="ai-go" type="button" data-unduh="' + esc(semua.join(' ')) + '">Unduh semua (' + uk(jml(KAT.peraturan)) + ')</button><a class="tb" href="#paket">Pilih sendiri</a></p>');
+      kunciTombol(); return;
+    }
+    const tr = terakhir().slice(0, 5);
+    el.innerHTML = bag('Terakhir dibaca', tr.length ? tr.map(r => brs(r, [r.jenis_dokumen ? r.singkatan : r.judul, link(r.slug, (LETAK[r.slug] || [])[0]), ketBaca(r)], stBaca(r))).join('') : '<p class="ks">Peraturan yang kamu buka akan muncul di sini.</p>');
+  }
+  const ketBaca = r => r.jenis_dokumen ? judulMk(r) : [nomorPendek(r), sebutId((LETAK[r.slug] || [])[0])].filter(Boolean).join(', ');
+  const stBaca = r => stReg(r) || (/perubahan|diubah/i.test(r.status || '') ? '<em class="tx-ubah">Diubah</em>' : '');
+  function cariDepan() { const v = $('hq').value.trim(); $('dpHasil').hidden = !v; $('dpIsi').hidden = !!v; $('dpSambut').hidden = !!v || halaman === 'baru'; $('hqHapus').hidden = !v; homeSearch(v); }
+  $('hqHapus').addEventListener('click', () => { $('hq').value = ''; cariDepan(); $('hq').focus(); });
+  $('hq').addEventListener('keydown', e => { if (e.key === 'Escape' && $('hq').value) { e.preventDefault(); $('hq').value = ''; cariDepan(); } });
+
+  /* ---------- Yang dipakai kerangka ---------- */
+  function pasangTampil() {
+    pasangTema(ingatan('hukumapa-tema')); pasangKontras(ingatan('hukumapa-kontras') === 'tinggi'); pasangWarna(ingatan('hukumapa-warna') !== 'mati'); pasangUkuran(+ingatan('hukumapa-ukuran') || 100);
+  }
+  function muatLokal() {
+    SEMAT = bacaJson('hukumapa-sematan', []); FAVORIT = bacaJson('hukumapa-favorit', []);
+    for (const k of Object.keys(LETAK)) delete LETAK[k]; Object.assign(LETAK, bacaJson('hukumapa-letak', {}));
+    RIWAYAT = bacaJson('hukumapa-riwayat', {});
+  }
+  /* ---------- Halaman menu panel kiri (halaman.js, komunitas.js) ---------- */
+  const LEMBAR = window.buatHalaman({ el: $('lembar'), $, esc, K, simpanan, pesan, link, ikn, uk, rbNorm, rbHi, rbHay, rbKelas, rbJenis, kata, kataPutusan, KATA_UMUM, tanggalAngka, terpasang, kenal, nomorPendek, judulMk, stBaca, ketBaca, terakhir, ubahFavorit, regName,
+    katalog: () => KAT, daftar: () => DAFTAR, putusan: () => PUTUSAN, putusanMk, putusanPn, letak: slug => (LETAK[slug] || [])[0], favorit: () => FAVORIT });
+  function gambarLembar() { LEMBAR.gambar(halaman, sub); }
+  // Kabar untuk lonceng di bilah atas. Isinya hanya yang benar terjadi di komputer ini.
+  function notifikasi() {
+    const o = [], baru = KAT.peraturan.filter(usang), aturan = [...BARU].map(diKatalog).filter(Boolean);
+    if (aplBaru) o.push({ id: 'apl:' + aplBaru.versi, judul: 'HukumApa ' + aplBaru.versi + ' tersedia', ket: 'Buka Setelan untuk memperbarui.', buka: 'setelan/pembaruan' });
+    if (baru.length > 4) o.push({ id: 'versi:' + KAT.terbit, judul: baru.length + ' peraturan punya versi baru', ket: 'Buka Tambah peraturan untuk memperbarui semuanya.', buka: 'paket' });
+    else for (const r of baru) o.push({ id: 'versi:' + r.slug + ':' + r.versi, judul: r.singkatan + ' punya versi baru', ket: r.judul, buka: 'rincian/' + r.slug });
+    if (aturan.length > 8) o.push({ id: 'aturan:' + KAT.terbit, judul: aturan.length + ' peraturan baru di HukumApa', ket: 'Buka Peraturan untuk melihatnya.', buka: 'peraturan' });
+    else for (const r of aturan) o.push({ id: 'aturan:' + r.slug, judul: r.singkatan + ' baru ditambahkan', ket: r.judul, buka: 'rincian/' + r.slug });
+    return o;
+  }
+  window.HA = {
+    notifikasi,
+    lebarkanDaftar() { if (halaman === 'baca') aturDaftar(!daftarLebar(), true); else pesan('Buka sebuah peraturan dulu.'); },
+    buka(h) { if (decodeURIComponent(location.hash.slice(1)) === h) route(); else location.hash = '#' + h; },
+    tampil: pasangTampil,
+    // Apakah layar sedang dibelah.
+    susunan({ belah }) { const d = document.documentElement.dataset; if (belah) d.belah = ''; else delete d.belah; },
+    async sinkron(jenis) {
+      if (jenis === 'muat') { if (!sibuk) { try { terima(await invoke('muat')); } catch (e) { return; } if (halaman === 'belum' || halaman === 'banding') route(); } return; }
+      if (jenis === 'catatan') { const lama = [...CATATAN.values()].filter(t => t.slug === curSlug).map(t => t.anchor); CATATAN.clear(); await muatCatatan(); for (const id of new Set([...lama, ...[...CATATAN.values()].filter(t => t.slug === curSlug).map(t => t.anchor)])) pasangTanda(id); if (halaman === 'catatan' && !document.activeElement.closest('#ctForm')) segarPanel(); return; }
+      muatLokal(); renderSambutan(); if (halaman === 'awal' || halaman === 'baru') renderDepan(); segarFavorit(); if (['terakhir', 'beranda'].includes(halaman)) gambarLembar();
+    },
+    sematan: () => SEMAT.map(kenal).filter(Boolean).map(r => ({ slug: r.slug, nama: r.singkatan })),
+    cari() {
+      if (halaman === 'baca') bukaCariSini(true);
+      else if (halaman === 'awal' || halaman === 'baru') { $('hq').focus(); $('hq').select(); }
+      else if (HALAMAN[halaman] === 'lembar') { const c = $('lembar').querySelector('input[type=search]'); if (c) { c.focus(); c.select(); } }
+      else if (halaman === 'direktori') $('dq').focus();
+      else if (!$('p2C').hidden && !$('p2').hidden) { $('p2Q').focus(); $('p2Q').select(); }
+      else if (halaman === 'banding') pesan('Cari kata bisa dipakai di halaman bacaan.');
+    },
+    cetak() { if (halaman === 'baca') bukaCetak(true); else pesan('Buka sebuah peraturan dulu, lalu pilih Cetak.'); },
+    nama: regName
+  };
+
+  pasangTampil(); renderSambutan();
   boot();
 }

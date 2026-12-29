@@ -11,8 +11,8 @@
   --st-sisip:#7A3FB0; --st-sisip-bg:#F3ECFA;
   --st-mk:#A8480B; --st-mk-bg:#FCEEE3;
   --st-cabut:#B3261E; --st-cabut-bg:#FBEAE8;
-  --sans:'DM Sans',system-ui,sans-serif;
-  --serif:'Newsreader',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+  --serif:var(--sans);
 }
 :root[data-theme=gelap]{
   color-scheme:dark;
@@ -286,7 +286,7 @@ details.asli p{margin:6px 0;font-family:var(--serif)}
 /* --- UU Cipta Kerja: heading bertingkat, lampiran utama, butir sisipan --- */
 .nav .pg{padding:3px 22px 2px 54px;font-size:11.5px;color:color-mix(in srgb,var(--side-hi) 70%,transparent);font-style:italic}
 .lamp-h{margin:40px 0 8px;padding-top:24px;border-top:2px solid var(--accent)}
-.lamp-h h2{font-family:Newsreader,serif;font-size:24px;margin:4px 0 8px}
+.lamp-h h2{font-size:24px;margin:4px 0 8px}
 .lamp-h details summary{cursor:pointer}
 .amd-h{margin:10px 0 4px;padding:6px 10px;border-left:3px solid var(--accent);background:var(--accent-bg)}
 .amd-h .k{font-size:11px;letter-spacing:.08em;color:var(--accent);font-weight:600;text-transform:uppercase}
