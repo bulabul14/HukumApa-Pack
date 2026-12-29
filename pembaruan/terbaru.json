@@ -1,31 +1,31 @@
 {
-  "version": "0.4.9",
-  "notes": "Yang baru: saringan pencarian lintas pasal (jenis & tahun) + Quick Jump Ctrl+K, tautan silang antar-pasal dengan pratinjau melayang, tombol Bandingkan (diff kata) pada riwayat pasal, label catatan lokal, saringan Putusan MK + tampilan Per UU, serta server MCP lokal (hukumapa --mcp) untuk integrasi AI luring.",
-  "pub_date": "2026-12-25T14:52:01.713Z",
+  "version": "0.5.0",
+  "notes": "Yang baru: tampilan baru dengan tab, panel kiri, dan belah layar; simpan PDF peraturan atau putusan milik sendiri di Perpustakaanku (hanya di komputer ini) dan baca langsung di aplikasi; halaman Peraturan dengan pencarian serta saringan jenis dan tahun.",
+  "pub_date": "2026-12-29T13:10:14.483Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2FBMDBmOVk1bnZNdWNIaWo2bjNMUXBSL25BUnRWY0lHczFJcnBHVVZ0b0ZlT2k1djJxODYxRmM3Y00yb040SmtKbFBkQm5vL2dEVXF6Nzk4bWo5VFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4OTU0CWZpbGU6SHVrdW1BcGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45ClRoZ3RTa3ZDTnIwZldRalhBbkh3QVBnd0pWS3l0Zy9WZTRiaTY1YWIwc2p2ZjVwb2VoejJ4L3M3UTBoU1o0dEpGN3hVaXhySUxnNCsybzR0YjZTTEF3PT0K",
-      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2VGMjFjMmdpMVZacmtsYytla25xbHZLekdERVhHcXgxRUtKcmdnRzI3RmZtbWs2aXEwZlhNNUFkamtrY3NPNVlWWGNJSDdwRnBXbHNlU0FnWGc1emdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3NjMwCWZpbGU6SHVrdW1BcGFfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCkQvYTg5OHRoU0ZOdWg0SFlOQ0VUSlJPTHY2Z0I0V1FVdTNtUnJZQjRFd1AyRTZUeVplU0p0czlMdEYvZ284aXhYU2ZKVWlMNzBoK0pSUmFTRjloY0FnPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2FBMDBmOVk1bnZNdWNIaWo2bjNMUXBSL25BUnRWY0lHczFJcnBHVVZ0b0ZlT2k1djJxODYxRmM3Y00yb040SmtKbFBkQm5vL2dEVXF6Nzk4bWo5VFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4OTU0CWZpbGU6SHVrdW1BcGFfMC40LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC45ClRoZ3RTa3ZDTnIwZldRalhBbkh3QVBnd0pWS3l0Zy9WZTRiaTY1YWIwc2p2ZjVwb2VoejJ4L3M3UTBoU1o0dEpGN3hVaXhySUxnNCsybzR0YjZTTEF3PT0K",
-      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2VGMjFjMmdpMVZacmtsYytla25xbHZLekdERVhHcXgxRUtKcmdnRzI3RmZtbWs2aXEwZlhNNUFkamtrY3NPNVlWWGNJSDdwRnBXbHNlU0FnWGc1emdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3NjMwCWZpbGU6SHVrdW1BcGFfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCkQvYTg5OHRoU0ZOdWg0SFlOQ0VUSlJPTHY2Z0I0V1FVdTNtUnJZQjRFd1AyRTZUeVplU0p0czlMdEYvZ284aXhYU2ZKVWlMNzBoK0pSUmFTRjloY0FnPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
-      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2JLTjFIV29NMmVMdFZ2OTVIWDE3d1FxeVFKU2ptQWNBSUdhZmV0TS9OanduNTdKL2lURDJBTlJUV3UwS05NOTc5bU93VWRNaitEaVVmU2NiUnFRcndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5NzkzCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCmZhcis5RDl2THZwYzlOL1l2WmxSMnR2ZVgrL3Q2Ty9VMnk3ejhZdUFTb1dsNENJZmgrMnF2Z3hNZHFjRE5PanVTTXlvdVFYYnM0dEFtUE5zbG1CQ0FRPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
-      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2JLTjFIV29NMmVMdFZ2OTVIWDE3d1FxeVFKU2ptQWNBSUdhZmV0TS9OanduNTdKL2lURDJBTlJUV3UwS05NOTc5bU93VWRNaitEaVVmU2NiUnFRcndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5NzkzCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCmZhcis5RDl2THZwYzlOL1l2WmxSMnR2ZVgrL3Q2Ty9VMnk3ejhZdUFTb1dsNENJZmgrMnF2Z3hNZHFjRE5PanVTTXlvdVFYYnM0dEFtUE5zbG1CQ0FRPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
-      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2JLTjFIV29NMmVMdFZ2OTVIWDE3d1FxeVFKU2ptQWNBSUdhZmV0TS9OanduNTdKL2lURDJBTlJUV3UwS05NOTc5bU93VWRNaitEaVVmU2NiUnFRcndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5NzkzCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCmZhcis5RDl2THZwYzlOL1l2WmxSMnR2ZVgrL3Q2Ty9VMnk3ejhZdUFTb1dsNENJZmgrMnF2Z3hNZHFjRE5PanVTTXlvdVFYYnM0dEFtUE5zbG1CQ0FRPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2ZmUXVyTWJnYTFiQk1XK3NvSW13dkZqUW9yUkQ2LzZGYm9BQmdraklIdi9wbTJTSElQMXN5RUZGc25wRlcrc2QrZnFqcGdzYXVyODJZV1Q0STYzVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEwMzEyCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNC45Ck90SmNjVXFaYlFRYnY1NE82cnJRcHF6Wk1zTXI2ektka2hrdjlTQW9mMXlyLzJhYmpuN2Y0WVhYK2xxemtpY3pKY3RRdnpBMzVuSFNHTUp0enY1UkRnPT0K",
-      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSGlGWE0yZHcrY2JLTjFIV29NMmVMdFZ2OTVIWDE3d1FxeVFKU2ptQWNBSUdhZmV0TS9OanduNTdKL2lURDJBTlJUV3UwS05NOTc5bU93VWRNaitEaVVmU2NiUnFRcndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5NzkzCWZpbGU6SHVrdW1BcGEuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCmZhcis5RDl2THZwYzlOL1l2WmxSMnR2ZVgrL3Q2Ty9VMnk3ejhZdUFTb1dsNENJZmgrMnF2Z3hNZHFjRE5PanVTTXlvdVFYYnM0dEFtUE5zbG1CQ0FRPT0K",
+      "url": "https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_universal.app.tar.gz"
     }
   }
 }

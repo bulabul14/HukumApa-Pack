@@ -129,7 +129,7 @@ jobs:
           - **${JML_PUT}** putusan pengadilan/MK
 
           **Cara pakai:**
-          - Unduh \`semua.hukumapa\` untuk pemasangan offline lewat **Unduh paket -> Pasang dari berkas**.
+          - Unduh \`semua.hukumapa\` untuk pemasangan offline lewat **Tambah peraturan -> Pasang dari berkas**.
           - Jika mode \`semua-berkas\` dipakai, alamat katalog \`https://github.com/${{ github.repository }}/releases/download/${TAG}/katalog.json\` bisa dimasukkan langsung ke **Setelan -> Alamat katalog paket** di aplikasi HukumApa.
           EOF
           )
