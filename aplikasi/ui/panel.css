@@ -242,7 +242,7 @@ a.rw:hover b{text-decoration:underline;text-underline-offset:3px}
 .tag{padding:0;border:0;font-size:14px;letter-spacing:0}
 .tag[class*=" st-"]{background:none}
 .pasal .no .tag.st-ok{display:none}
-.ay{text-align:left;hyphens:none;margin:0 0 12px;column-gap:4px}
+.ay{margin:0 0 12px;column-gap:4px}
 .ay .n{font:inherit;color:var(--muted);padding:0}
 .ay{grid-template-columns:2em 1fr}.ay.l1{grid-template-columns:2em 1.6em 1fr}
 .ay:not(:has(>.n:not(:empty))){grid-template-columns:0 1fr;column-gap:0}
@@ -251,9 +251,7 @@ a.rw:hover b{text-decoration:underline;text-underline-offset:3px}
 .pj-btn,.pj-btn[class*=" st-"]{border:0;border-radius:8px;min-height:36px;padding:0 15px;background:var(--tombol);color:var(--ink);font:500 14px var(--sans)}
 .pj-btn>span{display:none!important}
 .pj,.pj[class*=" st-"]{border:0;background:none;padding:0;margin-top:16px;font-size:15px;line-height:1.6;color:var(--muted)}
-.pj p{text-align:left}
 .ver-btn{width:32px;height:32px;border:0;border-radius:8px;background:var(--tombol);color:var(--ink)}
-.bl,.card.pembukaan p,.card p.pgt{text-align:left;hyphens:none}
 .amd{border-radius:0}
 .amd-q{border:0;border-radius:10px;background:var(--lembut)}
 .content a.xref{color:inherit}
