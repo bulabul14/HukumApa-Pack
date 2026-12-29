@@ -52,6 +52,10 @@ fn e(x: rusqlite::Error) -> String {
 }
 
 impl Perpus {
+    pub fn db(&self) -> &Connection {
+        &self.db
+    }
+
     pub fn buka(berkas: &Path) -> Hasil<Self> {
         Self::siapkan(Connection::open(berkas).map_err(e)?)
     }
@@ -85,6 +89,8 @@ impl Perpus {
         if versi < 3 {
             p.isi_lampiran()?;
         }
+        // Tabel tambahan yang tidak mengubah tabel lama, jadi user_version tetap dan versi lama aplikasi masih bisa membukanya.
+        p.db.execute_batch(crate::milikku::TABEL).map_err(e)?;
         Ok(p)
     }
 

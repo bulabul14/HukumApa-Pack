@@ -106,11 +106,24 @@ jobs:
 
             - **Windows 64-bit:** unduh berkas `*-setup.exe`.
             - **macOS (Intel & Apple Silicon):** unduh berkas `*.dmg`.
-            - **Paket data offline:** unduh `semua.hukumapa` dan pasang melalui **Unduh paket → Pasang dari berkas**.
+            - **Paket data offline:** unduh `semua.hukumapa` dan pasang melalui **Tambah peraturan → Pasang dari berkas**.
 
             > Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/) (kebijakan: `CODE_SIGNING_POLICY.md`). Jika rilis belum ditandatangani sertifikat OS, buka di Windows lewat **More info → Run anyway** atau di macOS lewat **System Settings → Privacy & Security → Open Anyway**.
           releaseDraft: ${{ github.event_name == 'workflow_dispatch' && inputs.draft }}
           prerelease: false
+
+      - name: Ganti .dmg dengan jendela "seret ke Applications"
+        if: matrix.os == 'macos-latest'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.opts.outputs.tag }}
+        run: |
+          # Di GitHub Actions, Tauri membuat .dmg tanpa menata jendelanya. Nama berkasnya sama, jadi tautan unduhan tidak berubah.
+          bundel=aplikasi/src-tauri/target/universal-apple-darwin/release/bundle
+          dmg=$(ls "$bundel"/dmg/*.dmg)
+          bash aplikasi/alat/dmg/buat.sh "$bundel/macos/HukumApa.app" "$dmg"
+          gh release upload "$TAG" "$dmg" --clobber --repo "${{ github.repository }}"
 
       - name: Unggah installer Windows untuk ditandatangani SignPath
         id: upload_unsigned_win

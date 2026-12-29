@@ -4,6 +4,7 @@ mod cetak;
 mod katalog;
 mod mcp;
 mod menu;
+mod milikku;
 mod pembaruan;
 mod perpus;
 
@@ -441,6 +442,7 @@ fn main() {
         .invoke_handler(tauri::generate_handler![
             muat, segarkan, atur_sumber, unduh, batal_unduh, hapus, pasang_berkas, baca, cari, info_mcp, buka_resmi, perbesar, buat_pdf,
             buka_laporan, catatan, simpan_catatan, hapus_semua_catatan, ekspor_catatan,
+            milikku::dokumen, milikku::tambah_dokumen, milikku::ubah_dokumen, milikku::hapus_dokumen, milikku::isi_dokumen, milikku::buka_asal, milikku::buka_dokumen,
             menu::atur_menu, menu::jendela_baru, pembaruan::periksa_aplikasi, pembaruan::perbarui_aplikasi
         ])
         .run(tauri::generate_context!())

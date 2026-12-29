@@ -127,7 +127,7 @@
   }
   async function boot() {
     try { terima(await invoke('muat')); } catch (e) { pesan(e, true); return; }
-    await muatCatatan();
+    await Promise.all([muatCatatan(), muatDokumen()]);
     await route();
     K.siap(window);
     if (utama && K.jendelaUtama) {
@@ -153,11 +153,12 @@
   }
   const link = (slug, anchor) => '#' + slug + (anchor ? '/' + anchor : '');
   const href = anchor => link(curSlug, anchor);
-  const HALAMAN = { awal: 'awal', baru: 'awal', terakhir: 'lembar', favorit: 'lembar', beranda: 'lembar', peraturan: 'lembar', 'putusan-mk': 'lembar', 'putusan-pengadilan': 'lembar', perda: 'lembar', forum: 'lembar', opini: 'lembar', akun: 'akun', banding: 'banding', paket: 'paket', direktori: 'dir', setelan: 'setelan', catatan: 'catatan', kontribusi: 'kontribusi', rincian: 'rinci', belum: 'belum', baca: 'reader' };
+  const HALAMAN = { awal: 'awal', baru: 'awal', terakhir: 'lembar', favorit: 'lembar', beranda: 'lembar', peraturan: 'lembar', 'putusan-mk': 'lembar', 'putusan-pengadilan': 'lembar', perda: 'lembar', forum: 'lembar', opini: 'lembar', akun: 'akun', banding: 'banding', paket: 'paket', direktori: 'dir', setelan: 'setelan', catatan: 'catatan', kontribusi: 'kontribusi', rincian: 'rinci', belum: 'belum', pdf: 'pdf', baca: 'reader' };
   function tampil(nama, bagian = '') {
     if (nama === 'catatan') renderCatatan();
     tutupSorotBar();
     for (const id of new Set([...Object.values(HALAMAN), 'mk'])) $(id).hidden = id !== (nama === 'putusan-mk' && bagian ? 'mk' : HALAMAN[nama]);
+    if (nama !== 'pdf') PDF.tutup();
     tampilPanel(nama, bagian);
   }
   /* ---------- Halaman awal ---------- */
@@ -180,6 +181,7 @@
       if (anchor && DIR) dirGo(+anchor);
       return;
     }
+    if (awal === 'pdf') { tampil('pdf'); PDF.buka(+anchor || 0); return; }
     if (awal === 'banding') { tampil('banding'); scrollTo(0, 0); await renderBanding(anchor, lagi); return; }
     if (awal === 'rincian') { tampil('rincian'); scrollTo(0, 0); await renderRinci(anchor || ''); return; }
     if (awal in HALAMAN && !['baca', 'belum'].includes(awal)) { const lama = halaman; tampil(awal, h.slice(awal.length + 1)); if (lama !== awal || sub) scrollTo(0, 0); return; }
@@ -498,7 +500,8 @@
     try { r = await invoke('cari', { teks: query, batas, berlaku: $('hBerlaku').checked, jenis, tahun }); } catch (e) { pesan(e, true); return; }
     if (ke !== cariKe) return;   // sudah ada ketikan yang lebih baru
     box.hidden = false;
-    box.innerHTML = '<h3>' + (r.jumlah ? r.jumlah.toLocaleString('id-ID') + ' pasal cocok dengan “' + esc(query) + '”' : 'Tidak ada pasal yang cocok dengan “' + esc(query) + '” di peraturan yang sudah diunduh.' + ($('hBerlaku').checked ? ' Hilangkan centang “Hanya yang masih berlaku” untuk melihat yang sudah dicabut.' : '')) + '</h3>'
+    const pdf = jenis ? [] : cariDok(query).filter(d => !tahun || +d.tahun === tahun).slice(0, 10);
+    box.innerHTML = (pdf.length ? '<h3>PDF milikmu</h3>' + pdf.map(d => '<button type="button" class="hit" data-dok="' + d.id + '"><b>' + esc(namaDok(d)) + '</b><p>' + esc(ketDok(d)) + '</p></button>').join('') : '') + '<h3>' + (r.jumlah ? r.jumlah.toLocaleString('id-ID') + ' pasal cocok dengan “' + esc(query) + '”' : 'Tidak ada pasal yang cocok dengan “' + esc(query) + '” di peraturan yang sudah diunduh.' + ($('hBerlaku').checked ? ' Hilangkan centang “Hanya yang masih berlaku” untuk melihat yang sudah dicabut.' : '')) + '</h3>'
       + r.temuan.map(x => '<a class="hit" href="' + esc(link(x.slug, x.anchor)) + '"><b>' + (x.anchor.startsWith('lampiran-') ? '' : 'Pasal ') + esc(x.nomor) + ' · ' + esc(x.singkatan) + '</b>' + hitStatus(x) + '<small>' + esc(x.letak) + '</small><p>' + kutip(x.kutipan) + '</p></a>').join('')
       + (r.jumlah > r.temuan.length && batas < 200 ? '<button class="hit more" id="hMore">Tampilkan lebih banyak</button>' : '');
   }
@@ -508,7 +511,7 @@
   $('hBerlaku').addEventListener('change', () => homeSearch($('hq').value));
   if ($('hJenis')) $('hJenis').addEventListener('change', () => homeSearch($('hq').value));
   if ($('hTahun')) $('hTahun').addEventListener('input', () => { clearTimeout(hT); hT = setTimeout(() => homeSearch($('hq').value), 220); });
-  $('hResults').addEventListener('click', e => { if (e.target.id === 'hMore') homeSearch($('hq').value, 200); });
+  $('hResults').addEventListener('click', e => { const b = e.target.closest('[data-dok]'); if (b) { bukaDok(b.dataset.dok); return; } if (e.target.id === 'hMore') homeSearch($('hq').value, 200); });
 
   /* ---------- Paket unduhan ---------- */
   const uk = n => n >= 1e6 ? (n / 1e6).toLocaleString('id-ID', { maximumFractionDigits: 1 }) + ' MB' : Math.max(1, Math.round(n / 1e3)) + ' KB';
@@ -1480,6 +1483,24 @@
   async function muatCatatan() {
     try { for (const x of await invoke('catatan')) CATATAN.set(kunciT(x.slug, x.anchor), x); } catch (e) { pesan(e, true); }
   }
+  /* ---------- PDF milik pengguna di Perpustakaanku: src-tauri/src/milikku.rs. Tidak pernah dikirim ke mana pun. ---------- */
+  let DOKUMEN = [];
+  async function muatDokumen() { try { DOKUMEN = await invoke('dokumen'); } catch (e) { pesan(e, true); } }
+  // Semua keterangan boleh kosong, jadi sebutannya diambil dari yang terisi; paling akhir dari nama berkasnya.
+  const nomorDok = d => [d.jenis, d.nomor && d.tahun ? d.nomor + '/' + d.tahun : d.nomor || d.tahun].filter(Boolean).join(' ');
+  const namaDok = d => d.nama || (d.nomor || d.tahun ? nomorDok(d) : '') || d.singkatan || d.tentang || d.berkas.replace(/\.pdf$/i, '');
+  const ketDok = d => [nomorDok(d), d.singkatan, d.tentang].filter(x => x && x !== namaDok(d)).join(' · ');
+  // Singkatan yang biasa diketik untuk jenis yang disimpan dengan nama lengkap.
+  const SINGKAT = { 'peraturan menteri': 'permen', 'peraturan daerah': 'perda', 'peraturan gubernur': 'pergub', 'peraturan bupati': 'perbup', 'peraturan wali kota': 'perwali perwako', 'peraturan desa': 'perdes', 'surat edaran': 'se' };
+  const cariDok = q => { const t = rbNorm(q).split(/[\s/]+/).filter(Boolean); return DOKUMEN.filter(d => { const h = rbNorm([d.jenis, SINGKAT[d.jenis.toLowerCase()], d.nama, d.nomor, d.tahun, d.tentang, d.singkatan, d.lembaran, d.berkas].join(' ')); return t.every(x => h.includes(x)); }); };
+  const bukaDok = id => K.buka('pdf/' + +id);
+  // f() mengubah daftar; hasilnya langsung tampil di semua tab dan jendela.
+  async function ubahDok(f, ok) { try { await f(); } catch (e) { pesan(e, true); return false; } await muatDokumen(); K.sinkron('dokumen', window); gambarLembar(); pesan(ok); return true; }
+  const tambahDok = async (berkas, ket) => {
+    const j = new TextEncoder().encode(JSON.stringify({ ...ket, asal: berkas.name })), isi = new Uint8Array(await berkas.arrayBuffer()), d = new Uint8Array(4 + j.length + isi.length);
+    new DataView(d.buffer).setUint32(0, j.length, true); d.set(j, 4); d.set(isi, 4 + j.length);
+    return invoke('tambah_dokumen', d);
+  };
   const namaPasal = id => { const x = PASAL.find(y => y.id === id); return (x ? sebut(x.p) : id) + ', ' + regName(curSlug); };
   // Simpan perubahan satu pasal; pasal tanpa catatan dan sorotan tidak disimpan.
   async function simpanTanda(slug, id, ubah) {
@@ -1701,7 +1722,7 @@
   $('fBantu').addEventListener('submit', async e => { e.preventDefault(); const f = e.target; if (await keGitHub(f.bentuk.value + (f.bagian.value.trim() ? ': ' + f.bagian.value.trim().slice(0, 150) : ''), baris([['Bentuk', f.bentuk.value], ['Bagian', f.bagian.value], ['Keterangan', f.cerita.value]]))) f.reset(); });
 
   /* ---------- Tiga panel: menu, daftar, bacaan ---------- */
-  const IKN = {"panel": "<path d=\"M4 5.5h16v13H4zM9.5 5.5v13\"/>", "bintang": "<path d=\"m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z\"/>", "gembok": "<rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10\" rx=\"2.2\"/><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2\"/>", "surel": "<path d=\"M3.5 5.5h17v13h-17zM4 6l8 7 8-7\"/>", "cari": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5 21 21\"/>", "buku": "<path d=\"M5 4h13v16H5zM9 4v16\"/>", "mk": "<path d=\"M3 9.5 12 4l9 5.5zM5.5 9.5V18M10 9.5V18M14 9.5V18M18.5 9.5V18M3 20h18\"/>", "dir": "<path d=\"M8 6h13M8 12h13M8 18h13M3 6h1.5M3 12h1.5M3 18h1.5\"/>", "turun": "<path d=\"M6 4v13h6M6 9h6M15 7h6v4h-6zM15 15h6v4h-6z\"/>", "catat": "<path d=\"M4 20l1-4.5L16.5 4 20 7.5 8.5 19z\"/>", "unduh": "<path d=\"M12 4v11M7.5 11 12 15.5 16.5 11M4 20h16\"/>", "cetak": "<path d=\"M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z\"/>", "minta": "<path d=\"M6 3h9l4 4v14H6zM12 10v7M8.5 13.5h7\"/>", "lapor": "<path d=\"M5 21V4h13l-3 4.5 3 4.5H5\"/>", "ai": "<path d=\"M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3\"/>", "atur": "<path d=\"M4 7h9M17 7h3M4 17h3M11 17h9\"/><circle cx=\"15\" cy=\"7\" r=\"2\"/><circle cx=\"9\" cy=\"17\" r=\"2\"/>", "lain": "<path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"3\"/>", "banding": "<path d=\"M4 4h6v16H4zM14 4h6v16h-6z\"/>", "salin": "<path d=\"M8 8h12v12H8zM16 8V4H4v12h4\"/>", "pdf": "<path d=\"M6 3h9l4 4v14H6zM9 12h7M9 16h7\"/>", "sorot": "<path d=\"M9 15 5 19h6M9 15l-1-3 8-8 4 4-8 8z\"/>", "jelas": "<path d=\"M4 5h16v11H11l-5 4v-4H4z\"/>", "menu": "<path d=\"M4 5h16v14H4zM9.5 5v14\"/>", "tema": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v16\"/>", "jam": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7v5l3.5 2\"/>", "naik": "<path d=\"M5 15l7-7 7 7\"/>", "turunk": "<path d=\"M5 9l7 7 7-7\"/>", "lipat": "<path d=\"M9 6l6 6-6 6\"/>", "opini": "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.900c.6.5 1 1.2 1 2.100h5c0-.9.4-1.6 1-2.100A6 6 0 0 0 12 3z\"/>", "semat": "<path d=\"M8.5 3.5h7M9.5 3.5v6L6.5 13v1.5h11V13l-3-3.5v-6M12 14.5V21\"/>", "banding": "<path d=\"M12 5v15M4 5h16v14H4z\"/>", "silang": "<path d=\"M6 6l12 12M18 6 6 18\"/>", "kiri": "<path d=\"M15 5l-7 7 7 7\"/>", "orang": "<circle cx=\"12\" cy=\"8.5\" r=\"4\"/><path d=\"M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6\"/>"};
+  const IKN = {"panel": "<path d=\"M4 5.5h16v13H4zM9.5 5.5v13\"/>", "bintang": "<path d=\"m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z\"/>", "gembok": "<rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10\" rx=\"2.2\"/><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3M12 14.5v2\"/>", "surel": "<path d=\"M3.5 5.5h17v13h-17zM4 6l8 7 8-7\"/>", "cari": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5 21 21\"/>", "buku": "<path d=\"M5 4h13v16H5zM9 4v16\"/>", "mk": "<path d=\"M3 9.5 12 4l9 5.5zM5.5 9.5V18M10 9.5V18M14 9.5V18M18.5 9.5V18M3 20h18\"/>", "dir": "<path d=\"M8 6h13M8 12h13M8 18h13M3 6h1.5M3 12h1.5M3 18h1.5\"/>", "turun": "<path d=\"M6 4v13h6M6 9h6M15 7h6v4h-6zM15 15h6v4h-6z\"/>", "catat": "<path d=\"M4 20l1-4.5L16.5 4 20 7.5 8.5 19z\"/>", "unduh": "<path d=\"M12 4v11M7.5 11 12 15.5 16.5 11M4 20h16\"/>", "cetak": "<path d=\"M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z\"/>", "minta": "<path d=\"M6 3h9l4 4v14H6zM12 10v7M8.5 13.5h7\"/>", "lapor": "<path d=\"M5 21V4h13l-3 4.5 3 4.5H5\"/>", "ai": "<path d=\"M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3\"/>", "atur": "<path d=\"M4 7h9M17 7h3M4 17h3M11 17h9\"/><circle cx=\"15\" cy=\"7\" r=\"2\"/><circle cx=\"9\" cy=\"17\" r=\"2\"/>", "lain": "<path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"3\"/>", "banding": "<path d=\"M4 4h6v16H4zM14 4h6v16h-6z\"/>", "salin": "<path d=\"M8 8h12v12H8zM16 8V4H4v12h4\"/>", "pdf": "<path d=\"M6 3h9l4 4v14H6zM9 12h7M9 16h7\"/>", "sorot": "<path d=\"M9 15 5 19h6M9 15l-1-3 8-8 4 4-8 8z\"/>", "jelas": "<path d=\"M4 5h16v11H11l-5 4v-4H4z\"/>", "menu": "<path d=\"M4 5h16v14H4zM9.5 5v14\"/>", "tema": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v16\"/>", "jam": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7v5l3.5 2\"/>", "naik": "<path d=\"M5 15l7-7 7 7\"/>", "turunk": "<path d=\"M5 9l7 7 7-7\"/>", "lipat": "<path d=\"M9 6l6 6-6 6\"/>", "opini": "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.900c.6.5 1 1.2 1 2.100h5c0-.9.4-1.6 1-2.100A6 6 0 0 0 12 3z\"/>", "semat": "<path d=\"M8.5 3.5h7M9.5 3.5v6L6.5 13v1.5h11V13l-3-3.5v-6M12 14.5V21\"/>", "banding": "<path d=\"M12 5v15M4 5h16v14H4z\"/>", "tambah": "<path d=\"M12 5v14M5 12h14\"/>", "ket": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 11v5.500M12 7.800v.01\"/>", "kurang": "<path d=\"M5 12h14\"/>", "luar": "<path d=\"M14 4h6v6M20 4l-9 9M18 14v6H4V6h6\"/>", "silang": "<path d=\"M6 6l12 12M18 6 6 18\"/>", "kiri": "<path d=\"M15 5l-7 7 7 7\"/>", "orang": "<circle cx=\"12\" cy=\"8.5\" r=\"4\"/><path d=\"M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6\"/>"};
   const ikn = (k, z = 18) => '<svg class="ik" width="' + z + '" height="' + z + '" viewBox="0 0 24 24" aria-hidden="true">' + IKN[k] + '</svg>';
   document.querySelectorAll('[data-ikon]').forEach(el => el.insertAdjacentHTML('afterbegin', ikn(el.dataset.ikon, +el.dataset.z || 18)));
   const JP = { 'Undang-Undang Dasar': 'UUD', 'Undang-Undang': 'UU', 'Peraturan Pemerintah': 'PP', 'Peraturan Presiden': 'Perpres', 'Peraturan Pemerintah Pengganti Undang-Undang': 'Perppu', 'Peraturan Mahkamah Konstitusi': 'Peraturan MK' };
@@ -1806,7 +1827,7 @@
     const pindah = baru !== modus;
     if (pindah) { p2Cari = ''; $('p2Q').value = ''; }
     halaman = nama; modus = PANEL[baru] ? baru : ''; sub = s || '';
-    $('p2').hidden = !modus; $('kbB').hidden = nama === 'baca' || nama === 'banding' || utama && !(modus || ['rincian', 'belum'].includes(nama) || nama === 'putusan-mk' && sub); $('kbBj').textContent = JUDUL_HAL[nama] || ''; $('menuBtn2').hidden = !modus;
+    $('p2').hidden = !modus; $('kbB').hidden = nama === 'baca' || nama === 'banding' || nama === 'pdf' || utama && !(modus || ['rincian', 'belum'].includes(nama) || nama === 'putusan-mk' && sub); $('kbBj').textContent = JUDUL_HAL[nama] || ''; $('menuBtn2').hidden = !modus;
     document.documentElement.classList.toggle('ada-daftar', !!modus);
     if ((nama === 'awal' || nama === 'baru') && pindah && $('hq').value) { $('hq').value = ''; }
     if (nama === 'awal' || nama === 'baru') cariDepan();
@@ -1903,6 +1924,7 @@
     const h = decodeURIComponent(location.hash.slice(1)).split('/');
     if (halaman === 'baca') return REG ? REG.singkatan : h[0];
     if (halaman === 'banding') return (BANDING[h[1]] || {}).nama || 'Bandingkan ' + regName(h[1]);
+    if (halaman === 'pdf') { const d = DOKUMEN.find(x => x.id === +h[1]); return d ? namaDok(d) : 'PDF'; }
     if (halaman === 'belum') return regName(h[0]);
     if (halaman === 'rincian') return 'Rincian ' + (/^\d+$/.test(h[1]) ? '' : regName(h[1]));
     return JUDUL_HAL[halaman] || 'HukumApa';
@@ -2137,7 +2159,9 @@
   }
   /* ---------- Halaman menu panel kiri (halaman.js, komunitas.js) ---------- */
   const LEMBAR = window.buatHalaman({ el: $('lembar'), $, esc, K, simpanan, pesan, link, ikn, uk, rbNorm, rbHi, rbHay, rbKelas, rbJenis, kata, kataPutusan, KATA_UMUM, tanggalAngka, terpasang, kenal, nomorPendek, judulMk, stBaca, ketBaca, terakhir, ubahFavorit, regName,
-    katalog: () => KAT, daftar: () => DAFTAR, putusan: () => PUTUSAN, putusanMk, putusanPn, letak: slug => (LETAK[slug] || [])[0], favorit: () => FAVORIT });
+    katalog: () => KAT, daftar: () => DAFTAR, putusan: () => PUTUSAN, putusanMk, putusanPn, letak: slug => (LETAK[slug] || [])[0], favorit: () => FAVORIT,
+    dokumen: () => DOKUMEN, namaDok, ketDok, cariDok, bukaDok, tambahDok: (b, k) => ubahDok(() => tambahDok(b, k), 'PDF disimpan di Perpustakaanku.'), gantiDok: (id, k) => ubahDok(() => invoke('ubah_dokumen', { id, keterangan: k }), 'Keterangan disimpan.'), hapusDok: id => ubahDok(() => invoke('hapus_dokumen', { id }), 'PDF dihapus dari komputer ini.') });
+  const PDF = window.buatPdf({ $, ikn, simpanan, dokumen: () => DOKUMEN, namaDok, ketDok, esc, asal: id => invoke('buka_asal', { id }).catch(e => pesan(e, true)), isi: id => invoke('isi_dokumen', { id }), luar: id => invoke('buka_dokumen', { id }).catch(e => pesan(e, true)), alamat: () => location.hash.split('/')[1] || 0 });
   function gambarLembar() { LEMBAR.gambar(halaman, sub); }
   // Kabar untuk lonceng di bilah atas. Isinya hanya yang benar terjadi di komputer ini.
   function notifikasi() {
@@ -2158,19 +2182,21 @@
     susunan({ belah }) { const d = document.documentElement.dataset; if (belah) d.belah = ''; else delete d.belah; },
     async sinkron(jenis) {
       if (jenis === 'muat') { if (!sibuk) { try { terima(await invoke('muat')); } catch (e) { return; } if (halaman === 'belum' || halaman === 'banding') route(); } return; }
+      if (jenis === 'dokumen') { await muatDokumen(); if (halaman === 'beranda') gambarLembar(); if (halaman === 'pdf') { PDF.buka(+location.hash.split('/')[1] || 0); kabarkan(); } return; }
       if (jenis === 'catatan') { const lama = [...CATATAN.values()].filter(t => t.slug === curSlug).map(t => t.anchor); CATATAN.clear(); await muatCatatan(); for (const id of new Set([...lama, ...[...CATATAN.values()].filter(t => t.slug === curSlug).map(t => t.anchor)])) pasangTanda(id); if (halaman === 'catatan' && !document.activeElement.closest('#ctForm')) segarPanel(); return; }
       muatLokal(); renderSambutan(); if (halaman === 'awal' || halaman === 'baru') renderDepan(); segarFavorit(); if (['terakhir', 'beranda'].includes(halaman)) gambarLembar();
     },
     sematan: () => SEMAT.map(kenal).filter(Boolean).map(r => ({ slug: r.slug, nama: r.singkatan })),
     cari() {
       if (halaman === 'baca') bukaCariSini(true);
+      else if (halaman === 'pdf') PDF.cari();
       else if (halaman === 'awal' || halaman === 'baru') { $('hq').focus(); $('hq').select(); }
       else if (HALAMAN[halaman] === 'lembar') { const c = $('lembar').querySelector('input[type=search]'); if (c) { c.focus(); c.select(); } }
       else if (halaman === 'direktori') $('dq').focus();
       else if (!$('p2C').hidden && !$('p2').hidden) { $('p2Q').focus(); $('p2Q').select(); }
       else if (halaman === 'banding') pesan('Cari kata bisa dipakai di halaman bacaan.');
     },
-    cetak() { if (halaman === 'baca') bukaCetak(true); else pesan('Buka sebuah peraturan dulu, lalu pilih Cetak.'); },
+    cetak() { if (halaman === 'baca') bukaCetak(true); else if (halaman === 'pdf') pesan('Untuk mencetak, buka dulu di aplikasi PDF lewat tombol di kanan atas.'); else pesan('Buka sebuah peraturan dulu, lalu pilih Cetak.'); },
     nama: regName
   };
 

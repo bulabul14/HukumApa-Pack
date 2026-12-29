@@ -45,7 +45,7 @@
   const tab = id => TAB.find(t => t.id === id), dariBingkai = w => TAB.find(t => t.f && t.f.contentWindow === w);
   const aktif = () => tab(depan || !sisi.length ? 0 : sisi[fokus]), HA = t => t && t.f && t.siap ? t.f.contentWindow.HA : null;
   const terlihat = () => (depan || !sisi.length ? [0] : sisi).map(tab);
-  const pokok = a => { const [x, y] = a.split('/'); return x === 'rincian' || x === 'banding' ? x + '/' + y : x; };
+  const pokok = a => { const [x, y] = a.split('/'); return x === 'rincian' || x === 'banding' || x === 'pdf' ? x + '/' + y : x; };
   // Halaman yang dibuka dari panel kiri tampil di tab HukumApa (tab 0), bukan di tab sendiri.
   const HAL_MENU = ['awal', 'terakhir', 'favorit', 'beranda', 'peraturan', 'putusan-mk', 'putusan-pengadilan', 'perda', 'forum', 'opini', 'paket', 'direktori', 'kontribusi', 'setelan', 'catatan', 'rincian', 'akun'];
   const diDepan = a => HAL_MENU.includes(a.split('/')[0]);
