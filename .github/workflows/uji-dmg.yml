@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - "aplikasi/alat/dmg/**"
+      - "aplikasi/src-tauri/tauri.conf.json"
       - ".github/workflows/uji-dmg.yml"
   workflow_dispatch:
 
@@ -33,10 +34,11 @@ jobs:
         run: |
           mkdir -p aplikasi/src-tauri/paket hasil
           cp -r paket/* aplikasi/src-tauri/paket/
-          (cd aplikasi/src-tauri && cargo build --release --target x86_64-apple-darwin --features tauri/custom-protocol)
-          bash aplikasi/alat/bungkus_mac.sh aplikasi/src-tauri/target/x86_64-apple-darwin/release/hukumapa "$RUNNER_TEMP"
-          codesign --force --deep --sign - "$RUNNER_TEMP/HukumApa.app"
-          bash aplikasi/alat/dmg/buat.sh "$RUNNER_TEMP/HukumApa.app" hasil/HukumApa_Mac-Intel.dmg
+          npm install -g @tauri-apps/cli@^2
+          (cd aplikasi && tauri build --target x86_64-apple-darwin --bundles app)
+          app=aplikasi/src-tauri/target/x86_64-apple-darwin/release/bundle/macos/HukumApa.app
+          codesign --verify --deep --strict --verbose=2 "$app"
+          bash aplikasi/alat/dmg/buat.sh "$app" hasil/HukumApa_Mac-Intel.dmg
 
       - name: Periksa isi dan potret jendelanya
         run: |
