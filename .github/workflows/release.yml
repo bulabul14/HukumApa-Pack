@@ -26,7 +26,7 @@ jobs:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
             extra_args: ""
-          - os: macos-latest
+          - os: macos-26-intel # Intel: antrean macos-latest (Apple Silicon) sering penuh; hasilnya tetap universal
             target: universal-apple-darwin
             extra_args: "--target universal-apple-darwin"
 
@@ -47,7 +47,7 @@ jobs:
       - name: Install Rust stable
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: ${{ matrix.os == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || 'x86_64-pc-windows-msvc' }}
+          targets: ${{ runner.os == 'macOS' && 'aarch64-apple-darwin,x86_64-apple-darwin' || 'x86_64-pc-windows-msvc' }}
 
       - name: Cache Rust build
         uses: swatinem/rust-cache@v2
@@ -113,7 +113,7 @@ jobs:
           prerelease: false
 
       - name: Ganti .dmg dengan jendela "seret ke Applications"
-        if: matrix.os == 'macos-latest'
+        if: runner.os == 'macOS'
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
