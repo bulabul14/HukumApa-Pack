@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440">
   <rect width="660" height="440" fill="#fff"/>
-  <g fill="none" stroke="#1C2233" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M277 184c32-14 72-14 104 0"/>
-    <path d="M366 168c5 6 10 11 16 16-8 1-15 4-22 8"/>
+  <!-- timbangan -->
+  <g transform="translate(330 180)" fill="none" stroke="#1C2233" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0-30V34M-17 34H17M-34-22H34"/>
+    <path d="M-34-22-48 8M-34-22-20 8M34-22 20 8M34-22 48 8"/>
+    <path d="M-50 8h32a16 13 0 0 1-32 0zM18 8h32a16 13 0 0 1-32 0z" fill="#E8C872"/>
+    <circle cy="-33" r="4.500" fill="#E8C872"/>
   </g>
+  <g fill="#C3C7D0"><circle cx="250" cy="180" r="2.500"/><circle cx="262" cy="180" r="2.500"/><circle cx="398" cy="180" r="2.500"/><circle cx="410" cy="180" r="2.500"/></g>
   <g font-family="Inter" text-anchor="middle">
     <text x="330" y="330" font-size="14.500" font-weight="600" fill="#1C2233">Seret HukumApa ke Applications</text>
     <text x="330" y="353" font-size="12" fill="#5C6270">Kalau macOS menolak membukanya, buka System Settings,</text>
