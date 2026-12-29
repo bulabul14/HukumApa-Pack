@@ -2089,6 +2089,8 @@
   /* ---------- Masuk (opsional, belum tersambung) ---------- */
   // Layarnya sudah ada, layanannya belum. Tidak ada alamat email atau data lain yang dikirim atau disimpan.
   const belumMasuk = cara => pesan('Masuk dengan ' + cara + ' belum aktif di versi ini. Semua fitur tetap bisa dipakai tanpa akun.');
+  // Layar masuk disembunyikan sampai ada layanannya. Untuk melihatnya saat mengembangkan: localStorage hukumapa-masuk = 'buka'.
+  $('ms').hidden = simpanan.ambil('hukumapa-masuk') !== 'buka';
   $('akun').addEventListener('click', e => { const b = e.target.closest('.ms-t'); if (b) belumMasuk(b.dataset.masuk); });
   $('msForm').addEventListener('submit', e => { e.preventDefault(); $('msSurel').value = ''; belumMasuk('email'); });
   $('msTanpa').addEventListener('click', () => K.depan());

@@ -18,7 +18,7 @@ Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, 
 - Gaya (0.5.0): `panel.css` (warna dan huruf bersama), `baca.css` (bacaan), `halaman.css` (halaman menu). `style.css` dan `aplikasi.css` adalah dasar lama yang masih dipakai isi bacaan.
 - Halaman menu (0.5.0): `ui/halaman.js` berisi Terakhir dibaca, Favorit, Perpustakaanku, Peraturan, Putusan MK, Putusan Pengadilan, dan Peraturan Daerah. Putusan pengadilan dan perda belum ada isinya, jadi halamannya menampilkan keterangan kosong. Favorit disimpan di localStorage `hukumapa-favorit`, sematan di `hukumapa-sematan`.
 - Forum dan Opini (0.5.0): rancangannya ada di `ui/komunitas.js`, tetapi yang tampil hanya gembok "Coming soon". Untuk melihat rancangannya saat mengembangkan, isi localStorage `hukumapa-komunitas` dengan `buka`. Isinya contoh dan tidak tersambung ke mana pun.
-- Akun (0.5.0): layar masuk dengan Google, GitHub, dan email sudah ada, tetapi belum tersambung ke layanan apa pun. Tidak ada yang dikirim atau disimpan. Aplikasi tetap bisa dipakai penuh tanpa akun.
+- Akun (0.5.0): halamannya hanya berisi nama sapaan. Layar masuk dengan Google, GitHub, dan email sudah dirancang, tetapi disembunyikan karena belum tersambung ke layanan apa pun. Untuk melihatnya saat mengembangkan, isi localStorage `hukumapa-masuk` dengan `buka`.
 - Peta perda (0.5.0): `ui/data/peta.json` disusun `alat/susun_peta.py` dari paket npm `@nusawilayah/geo-data` (BPS 2020 lewat HDX, CC BY 3.0 IGO). Atribusinya di bawah peta wajib tetap ada.
 - Menu asli (0.5.0): `src-tauri/src/menu.rs`. Di Mac tampil di bilah menu; di Windows perintah yang sama ada di tombol ⋯.
 - Sambutan di halaman awal (0.4.4): nama pengguna diisi sendiri dan hanya tersimpan di localStorage `hukumapa-nama`.
