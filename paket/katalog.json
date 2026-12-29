@@ -86,7 +86,8 @@
     "pp-92-2015",
     "pp-32-1999",
     "pp-28-2006",
-    "pp-99-2012"
+    "pp-99-2012",
+    "perpres-54-2018"
    ]
   },
   {
@@ -472,7 +473,9 @@
     "uu-13-2018",
     "pp-71-2019",
     "pp-80-2019",
-    "pp-56-2021"
+    "pp-56-2021",
+    "perpres-27-2026",
+    "perpres-95-2018"
    ]
   },
   {
@@ -592,7 +595,9 @@
     "pp-17-2020",
     "pp-12-2019",
     "pp-18-2016",
-    "pp-72-2019"
+    "pp-72-2019",
+    "perpres-95-2018",
+    "perpres-54-2018"
    ]
   },
   {
@@ -752,7 +757,8 @@
     "perppu-51-1960",
     "pp-24-1997",
     "pp-37-1998",
-    "pp-24-2016"
+    "pp-24-2016",
+    "perpres-4-2026"
    ]
   },
   {
@@ -837,7 +843,8 @@
     "uu-27-2003",
     "uu-20-2002",
     "uu-5-1983",
-    "uu-16-1964"
+    "uu-16-1964",
+    "perpres-94-2026"
    ]
   },
   {
@@ -876,7 +883,8 @@
     "uu-4-2006",
     "uu-16-2006",
     "uu-18-2004",
-    "uu-16-1964"
+    "uu-16-1964",
+    "perpres-4-2026"
    ]
   },
   {
@@ -917,7 +925,8 @@
     "uu-21-2013",
     "uu-16-2002",
     "uu-33-1964",
-    "uu-34-1964"
+    "uu-34-1964",
+    "perpres-27-2026"
    ]
   },
   {
@@ -33332,6 +33341,121 @@
    "ukuran": 3539,
    "ukuran_asli": 15937,
    "sha256": "7052482c732a99ee8a3481e527a9c521da13278fad5a10f21c047feaa9ceda9d",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perpres-54-2018",
+   "jenis": "Peraturan Presiden",
+   "nomor": "54",
+   "tahun": 2018,
+   "singkatan": "Perpres Stranas Pencegahan Korupsi",
+   "judul": "Strategi Nasional Pencegahan Korupsi",
+   "status": "Berlaku",
+   "perubahan": "Mencabut Perpres 55/2012",
+   "pasal": 15,
+   "angka": "15 pasal",
+   "bpk_id": 85918,
+   "pdf": "https://peraturan.bpk.go.id/Details/85918",
+   "versi": 1,
+   "berkas": "perpres-54-2018-v1.json.gz",
+   "ukuran": 2971,
+   "ukuran_asli": 10609,
+   "sha256": "dfe18908ed1e8c9681c84a8433ef4ac812dcb7cc72571b883c8bdc8064bed3dc",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perpres-95-2018",
+   "jenis": "Peraturan Presiden",
+   "nomor": "95",
+   "tahun": 2018,
+   "singkatan": "Perpres SPBE",
+   "judul": "Sistem Pemerintahan Berbasis Elektronik",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 77,
+   "angka": "9 bab",
+   "bpk_id": 96913,
+   "pdf": "https://peraturan.bpk.go.id/Details/96913",
+   "versi": 1,
+   "berkas": "perpres-95-2018-v1.json.gz",
+   "ukuran": 11541,
+   "ukuran_asli": 85861,
+   "sha256": "5d464a98229b7f9c866d1647c4a757c372e8d70a7dd8dcba469e789a4e5298d5",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perpres-4-2026",
+   "jenis": "Peraturan Presiden",
+   "nomor": "4",
+   "tahun": 2026,
+   "singkatan": "Perpres Alih Fungsi Lahan Sawah",
+   "judul": "Pengendalian Alih Fungsi Lahan Sawah",
+   "status": "Berlaku",
+   "perubahan": "Mencabut Perpres 59/2019",
+   "pasal": 29,
+   "angka": "11 bab",
+   "bpk_id": 347928,
+   "pdf": "https://peraturan.bpk.go.id/Details/347928",
+   "versi": 1,
+   "berkas": "perpres-4-2026-v1.json.gz",
+   "ukuran": 5756,
+   "ukuran_asli": 29512,
+   "sha256": "928d36e118c76be759bba0acb466cb73f1f14254f661c5b1770f90753e532f5c",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perpres-27-2026",
+   "jenis": "Peraturan Presiden",
+   "nomor": "27",
+   "tahun": 2026,
+   "singkatan": "Perpres Ojek dan Transportasi Online",
+   "judul": "Pelindungan Ekosistem Transportasi Berbasis Platform Digital",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 28,
+   "angka": "11 bab",
+   "bpk_id": null,
+   "pdf": "https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=Salinan%20Perpres%20Nomor%2027%20Tahun%202026.pdf&fl=P20643",
+   "versi": 1,
+   "berkas": "perpres-27-2026-v1.json.gz",
+   "ukuran": 6304,
+   "ukuran_asli": 30493,
+   "sha256": "33fab6edc16b2060e54679d067b15855f472264da0a87d1e7533bca0bded9f73",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perpres-94-2026",
+   "jenis": "Peraturan Presiden",
+   "nomor": "94",
+   "tahun": 2026,
+   "singkatan": "Perpres Hak Masyarakat Adat",
+   "judul": "Pemenuhan Hak Masyarakat Adat Berbasis Kebudayaan",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 27,
+   "angka": "11 bab",
+   "bpk_id": null,
+   "pdf": "https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=Salinan%20Perpres%20Nomor%2094%20Tahun%202026.pdf&fl=P20712",
+   "versi": 1,
+   "berkas": "perpres-94-2026-v1.json.gz",
+   "ukuran": 5343,
+   "ukuran_asli": 27512,
+   "sha256": "1628e95741d2fc639e6dc8d2b35ca4580790cd3ca457baac47e0bdb6fcd46571",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-29"
