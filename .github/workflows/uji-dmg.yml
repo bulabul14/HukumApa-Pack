@@ -1,6 +1,6 @@
 name: Uji jendela pemasang Mac
 
-# Membuat .dmg sungguhan (Mac Intel) dan memotret jendelanya. Hasilnya ada di bagian Artifacts, bukan rilis.
+# Membuat .dmg sungguhan (universal, runner Intel seperti rilis) dan memotret jendelanya. Hasilnya ada di bagian Artifacts, bukan rilis.
 on:
   pull_request:
     branches:
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   dmg:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,21 +28,22 @@ jobs:
       - name: Install Rust stable
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: x86_64-apple-darwin
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
 
       - name: Bangun aplikasi dan .dmg
         run: |
           mkdir -p aplikasi/src-tauri/paket hasil
           cp -r paket/* aplikasi/src-tauri/paket/
           npm install -g @tauri-apps/cli@^2
-          (cd aplikasi && tauri build --target x86_64-apple-darwin --bundles app)
-          app=aplikasi/src-tauri/target/x86_64-apple-darwin/release/bundle/macos/HukumApa.app
+          (cd aplikasi && tauri build --target universal-apple-darwin --bundles app)
+          app=aplikasi/src-tauri/target/universal-apple-darwin/release/bundle/macos/HukumApa.app
           codesign --verify --deep --strict --verbose=2 "$app"
-          bash aplikasi/alat/dmg/buat.sh "$app" hasil/HukumApa_Mac-Intel.dmg
+          lipo "$app"/Contents/MacOS/* -verify_arch x86_64 arm64
+          bash aplikasi/alat/dmg/buat.sh "$app" hasil/HukumApa_Mac.dmg
 
       - name: Periksa isi dan potret jendelanya
         run: |
-          hdiutil attach hasil/HukumApa_Mac-Intel.dmg
+          hdiutil attach hasil/HukumApa_Mac.dmg
           test "$(readlink /Volumes/HukumApa/Applications)" = /Applications
           test -f /Volumes/HukumApa/.DS_Store && test -f /Volumes/HukumApa/.background.tiff && test -f /Volumes/HukumApa/.VolumeIcon.icns
           codesign --verify --deep --strict /Volumes/HukumApa/HukumApa.app
