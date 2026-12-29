@@ -191,12 +191,12 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="kicker"><span id="heroVer">v0.4.9</span> · GPL-3.0 · <span data-i18n="kicker_off">100% Luring</span></div>
+        <div class="kicker"><span id="heroVer">v0.5.0</span> · GPL-3.0 · <span data-i18n="kicker_off">100% Luring</span></div>
         <h1 data-i18n="hero_h1">Perpustakaan hukum Indonesia yang cepat dicari dan bekerja tanpa internet.</h1>
         <p class="lead" data-i18n="hero_lead">Baca 1.274 peraturan perundang-undangan (UU 2000 sampai 2026 lengkap) dan 120 Putusan MK sebagai teks bersih, lengkap dengan status keberlakuan, riwayat perubahan pasal, catatan lokal, dan server MCP untuk AI.</p>
         <div class="cta-row">
-          <a class="btn-primary" id="heroDl" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe">
-            <span id="heroDlText">Unduh untuk Windows (v0.4.9)</span>
+          <a class="btn-primary" id="heroDl" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe">
+            <span id="heroDlText">Unduh untuk Windows (v0.5.0)</span>
           </a>
           <a class="btn-sec" href="https://github.com/bulabul14/HukumApa-Pack" data-i18n="hero_gh">Lihat kode di GitHub ↗</a>
         </div>
@@ -295,27 +295,27 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
       <div class="dl-grid">
         <div class="dl-card" id="cardWin">
           <div>
-            <div class="dl-ver" data-ver-label>Versi 0.4.9</div>
+            <div class="dl-ver" data-ver-label>Versi 0.5.0</div>
             <h3>Windows 64-bit</h3>
             <p data-i18n="dl_win_p">Installer NSIS untuk Windows 10 dan Windows 11 (x64). Pembaruan otomatis aktif.</p>
           </div>
-          <a class="btn-primary" id="dlWin" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe" data-i18n="dl_win_b">Unduh .exe</a>
+          <a class="btn-primary" id="dlWin" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe" data-i18n="dl_win_b">Unduh .exe</a>
         </div>
         <div class="dl-card" id="cardMac">
           <div>
-            <div class="dl-ver" data-ver-label>Versi 0.4.9</div>
+            <div class="dl-ver" data-ver-label>Versi 0.5.0</div>
             <h3>macOS Universal</h3>
             <p data-i18n="dl_mac_p">Mendukung Apple Silicon (M1–M4) dan Intel, macOS 11 ke atas. Pindahkan ke Applications.</p>
           </div>
-          <a class="btn-primary" id="dlMac" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_universal.dmg" data-i18n="dl_mac_b">Unduh .dmg</a>
+          <a class="btn-primary" id="dlMac" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_universal.dmg" data-i18n="dl_mac_b">Unduh .dmg</a>
         </div>
         <div class="dl-card">
           <div>
             <div class="dl-ver">1.394 dokumen · ~28 MB</div>
             <h3 data-i18n="dl_off_t">Paket data luring</h3>
-            <p data-i18n="dl_off_p">Bundel semua peraturan &amp; Putusan MK dalam satu berkas untuk dipasang tanpa internet lewat Unduh paket → Pasang dari berkas.</p>
+            <p data-i18n="dl_off_p">Bundel semua peraturan &amp; Putusan MK dalam satu berkas untuk dipasang tanpa internet lewat Tambah peraturan → Pasang dari berkas.</p>
           </div>
-          <a class="btn-sec" id="dlPak" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/semua.hukumapa" data-i18n="dl_off_b">Unduh semua.hukumapa</a>
+          <a class="btn-sec" id="dlPak" href="https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/semua.hukumapa" data-i18n="dl_off_b">Unduh semua.hukumapa</a>
         </div>
       </div>
       <div class="dl-note" data-i18n="dl_note">
@@ -377,11 +377,11 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
 
   // Deteksi OS pengunjung untuk menyorot tombol unduh utama
   const isMac = /Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent);
-  let latestVer = 'v0.4.9';
+  let latestVer = 'v0.5.0';
   let urls = {
-    win: 'https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe',
-    mac: 'https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_universal.dmg',
-    pak: 'https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/semua.hukumapa'
+    win: 'https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe',
+    mac: 'https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_universal.dmg',
+    pak: 'https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/semua.hukumapa'
   };
 
   function syncDownloadLinks() {
@@ -404,7 +404,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);font-size:13.5px;col
     }
   }
 
-  // Ambil versi rilis terbaru otomatis dari GitHub Releases API (fallback tetap ke v0.4.9)
+  // Ambil versi rilis terbaru otomatis dari GitHub Releases API (fallback tetap ke v0.5.0)
   fetch('https://api.github.com/repos/bulabul14/HukumApa-Pack/releases/latest')
     .then(r => r.ok ? r.json() : null)
     .then(rel => {

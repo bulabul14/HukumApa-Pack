@@ -6,13 +6,13 @@ Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya 
 
 ## Unduh aplikasi
 
-| Komputer | Berkas (v0.4.9) |
+| Komputer | Berkas (v0.5.0) |
 | --- | --- |
-| Windows 64-bit | [HukumApa_0.4.9_x64-setup.exe](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_x64-setup.exe) |
-| Mac (Intel & Apple Silicon, macOS 11 ke atas) | [HukumApa_0.4.9_universal.dmg](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/HukumApa_0.4.9_universal.dmg) |
-| Paket data luring (semua peraturan & putusan) | [semua.hukumapa](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.4.9/semua.hukumapa) |
+| Windows 64-bit | [HukumApa_0.5.0_x64-setup.exe](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe) |
+| Mac (Intel & Apple Silicon, macOS 11 ke atas) | [HukumApa_0.5.0_universal.dmg](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_universal.dmg) |
+| Paket data luring (semua peraturan & putusan) | [semua.hukumapa](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/semua.hukumapa) |
 
-Versi 0.4.9, masih prototipe. Semua berkas rilis, sidik SHA-256, dan catatan rilis tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases/tag/v0.4.9).
+Versi 0.5.0, masih prototipe. Semua berkas rilis, sidik SHA-256, dan catatan rilis tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases/tag/v0.5.0).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
@@ -21,7 +21,7 @@ Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan
 
 Mulai versi 0.3.0, aplikasi memeriksa versi baru sendiri dan menawarkan tombol **Perbarui**. Tidak ada yang diunduh sebelum tombol itu ditekan, dan pembaruan yang tanda tangannya tidak cocok ditolak. Versi yang lebih lama perlu dipasang ulang sekali dari halaman ini. Di Mac, pindahkan HukumApa ke folder **Applications** dulu supaya bisa diperbarui.
 
-Di dalam aplikasi, buka **Unduh paket** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
+Di dalam aplikasi, buka **Tambah peraturan** dan pilih peraturan yang diperlukan. Bila ada aturan baru atau perubahan, aplikasi memberi tahu saat ada internet.
 
 Putusan MK ada di bagian **Putusan MK** di halaman awal. Katalog saat ini memuat **1.275 peraturan** (termasuk seluruh Undang-Undang tahun 2000 sampai 2026) dan **122 Putusan MK** yang terhubung langsung ke pasal-pasal undang-undang yang diuji.
 
