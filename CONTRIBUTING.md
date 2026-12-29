@@ -136,17 +136,68 @@ AI boleh membantu, tetapi hasilnya bisa terlihat rapi padahal salah. Penyebab ya
 
 Karena itu pekerjaannya dibagi menjadi empat langkah. Jangan digabung.
 
+| Naskahnya | Cara menyalin (langkah 1 dan 2) |
+| --- | --- |
+| Lebih dari sekitar 20 halaman, sampai ribuan halaman | [Pakai alat](#naskah-panjang-pakai-alat). Semua halaman dibaca otomatis di komputermu |
+| Pendek, atau tidak bisa memasang alat | [Pakai AI chat](#langkah-1-siapkan-gambar-halaman), beberapa halaman sekali kirim |
+
+### Naskah panjang: pakai alat
+
+Alat `salin_pdf.py` membaca PDF dari gambarnya, halaman demi halaman, dengan program OCR Tesseract. Alat ini gratis, berjalan tanpa internet, dan tidak memakai AI, jadi tidak meringkas atau mengarang kalimat. UU 6/2023 yang tebalnya 1.127 halaman selesai dalam sekitar 8 menit di komputer 4 inti.
+
+1. Pasang Python 3.9 ke atas, Poppler, dan Tesseract dengan bahasa Indonesia:
+
+   ```sh
+   # Mac, dengan Homebrew
+   brew install poppler tesseract tesseract-lang
+
+   # Ubuntu, atau Windows lewat WSL
+   sudo apt install poppler-utils tesseract-ocr tesseract-ocr-ind
+   ```
+
+2. Jalankan dari folder repositori. Simpan PDF-nya di luar folder repositori supaya tidak ikut terkirim:
+
+   ```sh
+   python3 aplikasi/alat/salin_pdf.py ~/Downloads/peraturan.pdf
+   ```
+
+   Kalau terhenti, jalankan perintah yang sama. Halaman yang sudah selesai dilewati. Untuk mencoba sebagian, tambahkan `--halaman 1-50`.
+
+3. Hasilnya ada di folder `peraturan-salinan` di sebelah PDF:
+
+   | Berkas | Isinya |
+   | --- | --- |
+   | `semua.txt` | Seluruh teks, dengan tanda `[Halaman N]` |
+   | `halaman/` | Teks tiap halaman |
+   | `periksa.md` | Halaman yang meragukan dan alasannya, misalnya nomor ayat yang melompat |
+
+Alat ini tetap bisa salah, terutama pada nomor ayat, label huruf, tanda `;` yang terbaca `,`, tabel, dan rumus. Lanjutkan ke [langkah 3](#langkah-3-cocokkan-dengan-gambar), mulai dari halaman di `periksa.md`, lalu halaman lainnya.
+
+**Dengan AI yang bisa membuka folder di komputermu** (misalnya Gemini CLI, Codex, atau Claude Code), pencocokan ratusan halaman tidak perlu dikirim satu per satu. Tempel perintah ini:
+
+```text
+Baca bagian "Memakai AI" di CONTRIBUTING.md. Cocokkan salinan di folder
+peraturan-salinan dengan gambar halaman PDF-nya.
+
+1. Mulai dari halaman yang tercatat di periksa.md, lalu semua halaman lain berurutan.
+2. Kerjakan paling banyak 5 halaman per putaran. Buat gambar halamannya dari PDF, buka
+   gambarnya, lalu bandingkan dengan halaman/NNNN.txt. Jangan memakai teks tersembunyi PDF.
+3. Betulkan berkas halaman itu hanya bila gambarnya jelas. Kalau ragu, tulis
+   [TIDAK TERBACA]. Jangan memperbaiki kata menurut ingatanmu.
+4. Setelah tiap putaran, catat nomor halaman yang selesai dan perubahannya di kemajuan.md.
+   Lanjutkan sampai semua halaman selesai. Kalau dimulai lagi, baca kemajuan.md dulu.
+5. Jangan melaporkan selesai sebelum semua nomor halaman ada di kemajuan.md.
+```
+
+Setelah itu jalankan lagi `salin_pdf.py` supaya `semua.txt` memuat perbaikannya. Perbaikanmu di `halaman/` tidak ditimpa.
+
+**Kalau hanya punya AI chat**, kirim halaman yang tercatat di `periksa.md` lebih dulu. Halaman lain bisa kamu baca sendiri di samping PDF. Peraturan yang tebal juga boleh dibagi: tulis di issue bab mana yang kamu kerjakan supaya orang lain bisa mengambil bab lain.
+
 ### Langkah 1: siapkan gambar halaman
 
 1. Unduh PDF resmi. Jangan hanya memberi tautan atau nama peraturan, karena AI bisa menjawab dari ingatan.
 2. Ubah halamannya menjadi gambar (PNG atau JPG), atau ambil tangkapan layar satu halaman penuh yang hurufnya terbaca jelas. Pastikan halamannya tegak.
-3. Kirim **paling banyak 5 halaman** sekali jalan. Untuk halaman yang buram, berisi tabel, atau berisi rumus, kirim satu per satu.
-
-Kalau AI-nya bisa menjalankan perintah di komputermu dan Poppler terpasang, gambar bisa dibuat begini:
-
-```sh
-pdftoppm -r 200 -png peraturan.pdf halaman
-```
+3. Kirim **paling banyak 5 halaman** sekali kirim, lalu lanjutkan dengan halaman berikutnya. Batas ini untuk tiap pesan, bukan untuk seluruh peraturan. Untuk halaman yang buram, berisi tabel, atau berisi rumus, kirim satu per satu.
 
 ### Langkah 2: salin apa adanya
 
@@ -181,7 +232,7 @@ Jangan menulis ulang salinannya. Buat daftar perbedaan saja:
 halaman | letak | di salinan | di gambar
 
 Periksa terutama: ayat, huruf, atau angka yang hilang; nomor pasal, tahun, persen,
-dan jumlah uang; kata "tidak", "dapat", "wajib", "dan", "atau", "dan/atau".
+dan jumlah uang; tanda ; dan ,; kata "tidak", "dapat", "wajib", "dan", "atau", "dan/atau".
 Kalau ragu, tulis RAGU. Kalau tidak ada perbedaan, sebutkan halaman yang sudah diperiksa.
 ```
 
@@ -199,7 +250,7 @@ Keterangan yang tidak ada di salinan jangan dikarang. Sebutkan apa yang belum ad
 Di akhir, sebutkan jumlah pasal dan ayat yang disusun.
 ```
 
-Gabungkan bab-babnya ke `isi`, cocokkan jumlah pasalnya dengan PDF, lalu jalankan [pemeriksa otomatis](#pemeriksa-otomatis).
+AI yang bisa membuka folder di komputermu bisa mengerjakan bab-babnya berurutan, dengan satu berkas untuk tiap bab. Gabungkan bab-babnya ke `isi`, cocokkan jumlah pasalnya dengan PDF, lalu jalankan [pemeriksa otomatis](#pemeriksa-otomatis).
 
 Di pull request, sebutkan AI yang dipakai, halaman yang sudah kamu cocokkan sendiri dengan PDF, dan bagian yang masih meragukan. Mengirim beberapa bab yang sudah dicocokkan lebih berguna daripada satu peraturan penuh yang belum diperiksa.
 
