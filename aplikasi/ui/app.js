@@ -465,7 +465,7 @@
   const rbJenis = r => RB_JENIS[r.jenis] || r.jenis;
   const RB_SINGKAT = { 'Undang-Undang': 'uu', 'Peraturan Pemerintah': 'pp', 'Peraturan Presiden': 'perpres', 'Peraturan Mahkamah Konstitusi': 'pmk' };
   function rbHay(r) {
-    if (!r._hay) r._hay = rbNorm([r.singkatan, r.judul, r.jenis, r.status, r.perubahan, r.angka,
+    if (!r._hay) r._hay = rbNorm([r.singkatan, r.judul, r.daerah, r.jenis, r.status, r.perubahan, r.angka,
       r.nomor ? 'nomor ' + r.nomor + ' tahun ' + r.tahun + ' ' + r.nomor + '/' + r.tahun + ' no ' + r.nomor : r.tahun,
       RB_SINGKAT[r.jenis] && r.nomor ? RB_SINGKAT[r.jenis] + ' ' + r.nomor + '/' + r.tahun + ' ' + RB_SINGKAT[r.jenis] + ' ' + r.nomor + ' ' + r.tahun : ''].join(' '));
     return r._hay;
@@ -723,7 +723,7 @@
     $('pdfBtn').href = pdf.url; $('pdfBtn').title = 'Buka ' + pdf.judul + ' di situs resmi (perlu internet)';
     $('regTitle').textContent = REG.singkatan;
     const putusan = !!REG.jenis_dokumen;
-    $('regSub').textContent = putusan ? 'Diucapkan ' + REG.tanggal : REG.nomor ? REG.jenis + ' No. ' + REG.nomor + ' Tahun ' + REG.tahun : REG.jenis + ' · ' + REG.tahun;
+    $('regSub').textContent = putusan ? 'Diucapkan ' + REG.tanggal : REG.daerah ? nomorPendek(REG) : REG.nomor ? REG.jenis + ' No. ' + REG.nomor + ' Tahun ' + REG.tahun : REG.jenis + ' · ' + REG.tahun;
     $('q').placeholder = 'Cari di ' + (putusan ? 'putusan' : REG.singkatan); $('q').title = putusan ? 'Kata, atau nomor seperti 3.15' : 'Kata, atau nomor pasal';
     $('lnPdf').href = pdf.url; $('lnRinci').hidden = putusan; $('lnRinci').href = '#rincian/' + curSlug;
     $('ckSemua').textContent = putusan ? 'Seluruh putusan' : 'Seluruh peraturan'; $('ckPjL').hidden = putusan;
@@ -1120,7 +1120,7 @@
   const COPY = new Map();
   function rujukan() {
     if (/Dasar/.test(REG.jenis || '') && REG.judul) return REG.judul;
-    const dasar = (REG.lampiran_utama ? 'Lampiran ' : '') + REG.jenis + (REG.nomor ? ' Nomor ' + REG.nomor + ' Tahun ' + REG.tahun : ' Tahun ' + REG.tahun) + (REG.judul ? ' tentang ' + REG.judul : '');
+    const dasar = (REG.lampiran_utama ? 'Lampiran ' : '') + (REG.daerah ? REG.sebutan : REG.jenis + (REG.nomor ? ' Nomor ' + REG.nomor + ' Tahun ' + REG.tahun : ' Tahun ' + REG.tahun)) + (REG.judul ? ' tentang ' + REG.judul : '');
     const perub = (REG.status && REG.status.perubahan || []).filter(u => u.peraturan && !/Putusan MK/i.test(u.peraturan) && !/Mencabut/i.test(u.catatan || ''));
     if (perub.length && !/Perubahan/i.test(REG.judul || '')) {
       return dasar + ' (sebagaimana terakhir diubah oleh ' + perub[perub.length - 1].peraturan + ')';
@@ -1743,7 +1743,7 @@
   const ikn = (k, z = 18) => '<svg class="ik" width="' + z + '" height="' + z + '" viewBox="0 0 24 24" aria-hidden="true">' + IKN[k] + '</svg>';
   document.querySelectorAll('[data-ikon]').forEach(el => el.insertAdjacentHTML('afterbegin', ikn(el.dataset.ikon, +el.dataset.z || 18)));
   const JP = { 'Undang-Undang Dasar': 'UUD', 'Undang-Undang': 'UU', 'Peraturan Pemerintah': 'PP', 'Peraturan Presiden': 'Perpres', 'Peraturan Pemerintah Pengganti Undang-Undang': 'Perppu', 'Peraturan Mahkamah Konstitusi': 'Peraturan MK' };
-  const nomorPendek = r => r.nomor && r.tahun ? (JP[r.jenis] || r.jenis) + ' ' + r.nomor + '/' + r.tahun : (JP[r.jenis] || r.jenis) + ' ' + (r.tahun || '');
+  const nomorPendek = r => r.daerah ? 'Perda ' + r.daerah + ' ' + r.nomor + '/' + r.tahun : r.nomor && r.tahun ? (JP[r.jenis] || r.jenis) + ' ' + r.nomor + '/' + r.tahun : (JP[r.jenis] || r.jenis) + ' ' + (r.tahun || '');
   // Status hanya ditulis bila ada yang perlu diperhatikan.
   function stReg(r) {
     if (r.jenis_dokumen) return '';

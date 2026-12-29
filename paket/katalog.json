@@ -1613,6 +1613,16 @@
     "uu-1-1979",
     "uu-2-1948"
    ]
+  },
+  {
+   "id": "perda",
+   "nama": "Peraturan Daerah",
+   "deskripsi": "Peraturan Daerah provinsi, kabupaten, dan kota.",
+   "isi": [
+    "perda-33-02-10-2026",
+    "perda-34-71-8-2026",
+    "perda-35-11-2026"
+   ]
   }
  ],
  "peraturan": [
@@ -33456,6 +33466,84 @@
    "ukuran": 5343,
    "ukuran_asli": 27512,
    "sha256": "1628e95741d2fc639e6dc8d2b35ca4580790cd3ca457baac47e0bdb6fcd46571",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perda-33-02-10-2026",
+   "jenis": "Peraturan Daerah",
+   "nomor": "10",
+   "tahun": 2026,
+   "singkatan": "Perda Banyumas 10/2026 Pasar Satria",
+   "judul": "Pembubaran Perusahaan Umum Daerah Pasar Satria",
+   "wilayah": "33.02",
+   "daerah": "Kabupaten Banyumas",
+   "sebutan": "Peraturan Daerah Kabupaten Banyumas Nomor 10 Tahun 2026",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 11,
+   "angka": "7 bab",
+   "bpk_id": null,
+   "pdf": "https://jdih.banyumaskab.go.id/produk-hukum/4960/peraturan-daerah-kabupaten-banyumas-nomor-10-tahun-2026-tentang-pembubaran-perusahaan-umum-daerah-pasar-satria",
+   "versi": 1,
+   "berkas": "perda-33-02-10-2026-v1.json.gz",
+   "ukuran": 4048,
+   "ukuran_asli": 14794,
+   "sha256": "8d37c4c59e8abb63f7f3d454c021f97b24bf311f5ad0fdc9e4e06874d403d97f",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perda-34-71-8-2026",
+   "jenis": "Peraturan Daerah",
+   "nomor": "8",
+   "tahun": 2026,
+   "singkatan": "Perda Yogyakarta 8/2026 Ideologi Pancasila",
+   "judul": "Pembinaan Ideologi Pancasila dan Pendidikan Wawasan Kebangsaan",
+   "wilayah": "34.71",
+   "daerah": "Kota Yogyakarta",
+   "sebutan": "Peraturan Daerah Kota Yogyakarta Nomor 8 Tahun 2026",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 17,
+   "angka": "11 bab",
+   "bpk_id": null,
+   "pdf": "https://jdih.jogjakota.go.id/home/produk_hukum/detail/3908",
+   "versi": 1,
+   "berkas": "perda-34-71-8-2026-v1.json.gz",
+   "ukuran": 5125,
+   "ukuran_asli": 20900,
+   "sha256": "430d353091ca9e15c9b46980e27787cd0e52e72966e47079b31b3de4c80232e1",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perda-35-11-2026",
+   "jenis": "Peraturan Daerah",
+   "nomor": "11",
+   "tahun": 2026,
+   "singkatan": "Perda Jatim 11/2026 Dana Cadangan Pilgub",
+   "judul": "Pembentukan Dana Cadangan Pemilihan Gubernur dan Wakil Gubernur Jawa Timur",
+   "wilayah": "35",
+   "daerah": "Provinsi Jawa Timur",
+   "sebutan": "Peraturan Daerah Provinsi Jawa Timur Nomor 11 Tahun 2026",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 12,
+   "angka": "9 bab",
+   "bpk_id": null,
+   "pdf": "https://jdih.jatimprov.go.id/peraturan/peraturan-daerah/peraturan-daerah-provinsi-jawa-timur-nomor-11-tahun-2026-tentang-pembentukan-dana-cadangan-pemilihan-gubernur-dan-wakil-gubernur-jawa-timur",
+   "versi": 1,
+   "berkas": "perda-35-11-2026-v1.json.gz",
+   "ukuran": 4224,
+   "ukuran_asli": 18662,
+   "sha256": "a076db9874efa9f2d3fb86469051ec60f8e06309ef917bd09f262183d9136354",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-29"
