@@ -83,7 +83,10 @@
     "uu-20-1946",
     "pp-27-1983",
     "pp-58-2010",
-    "pp-92-2015"
+    "pp-92-2015",
+    "pp-32-1999",
+    "pp-28-2006",
+    "pp-99-2012"
    ]
   },
   {
@@ -436,7 +439,11 @@
     "uu-7-1984",
     "uu-9-1961",
     "uu-8-1990",
-    "pp-9-1975"
+    "pp-9-1975",
+    "pp-42-2006",
+    "pp-25-2018",
+    "pp-10-1983",
+    "pp-45-1990"
    ]
   },
   {
@@ -464,7 +471,8 @@
     "uu-4-2021",
     "uu-13-2018",
     "pp-71-2019",
-    "pp-80-2019"
+    "pp-80-2019",
+    "pp-56-2021"
    ]
   },
   {
@@ -1054,7 +1062,9 @@
     "pp-51-2022",
     "pp-53-2022",
     "pp-54-2022",
-    "pp-3-2023"
+    "pp-3-2023",
+    "pp-44-2005",
+    "pp-72-2016"
    ]
   },
   {
@@ -1099,7 +1109,12 @@
     "uu-8-1995",
     "uu-32-1997",
     "uu-24-1999",
-    "uu-34-1964"
+    "uu-34-1964",
+    "pp-36-2023",
+    "pp-8-2025",
+    "pp-2-2026",
+    "pp-21-2026",
+    "pp-44-2026"
    ]
   },
   {
@@ -32972,6 +32987,351 @@
    "ukuran": 32159,
    "ukuran_asli": 201080,
    "sha256": "66e080c2e480f86f66d1a4ec5925e39e657eefd299d655e1b5ea482252b36662",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-10-1983",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "10",
+   "tahun": 1983,
+   "singkatan": "PP Izin Perkawinan dan Perceraian PNS",
+   "judul": "Izin Perkawinan dan Perceraian bagi Pegawai Negeri Sipil",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 45/1990",
+   "pasal": 23,
+   "angka": "23 pasal",
+   "bpk_id": 64898,
+   "pdf": "https://peraturan.bpk.go.id/Details/64898",
+   "versi": 1,
+   "berkas": "pp-10-1983-v1.json.gz",
+   "ukuran": 7426,
+   "ukuran_asli": 53601,
+   "sha256": "9fa0fa4a67e95ae84ab64bb5061d0848d7f3e4c543acd8b8d8f183337f63f806",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-45-1990",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "45",
+   "tahun": 1990,
+   "singkatan": "PP Perubahan PP Perkawinan PNS",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 1983 tentang Izin Perkawinan dan Perceraian bagi Pegawai Negeri Sipil",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 10/1983",
+   "pasal": 2,
+   "angka": "13 butir perubahan",
+   "bpk_id": 60959,
+   "pdf": "https://peraturan.bpk.go.id/Details/60959",
+   "versi": 1,
+   "berkas": "pp-45-1990-v1.json.gz",
+   "ukuran": 5037,
+   "ukuran_asli": 26352,
+   "sha256": "588e8393b1e3fbe05b46df32067de6ecc82fefc3bfc0ab154f513180405571b2",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-32-1999",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "32",
+   "tahun": 1999,
+   "singkatan": "PP Hak Warga Binaan",
+   "judul": "Syarat dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyarakatan",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 28/2006 dan PP 99/2012",
+   "pasal": 64,
+   "angka": "4 bab",
+   "bpk_id": 54301,
+   "pdf": "https://peraturan.bpk.go.id/Details/54301",
+   "versi": 1,
+   "berkas": "pp-32-1999-v1.json.gz",
+   "ukuran": 14297,
+   "ukuran_asli": 101927,
+   "sha256": "cc28462de928820a2a156eafc6578281d5a6b8a1ea1edb4392940b5cab937597",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-44-2005",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "44",
+   "tahun": 2005,
+   "singkatan": "PP Penyertaan Modal Negara",
+   "judul": "Tata Cara Penyertaan dan Penatausahaan Modal Negara Pada Badan Usaha Milik Negara dan Perseroan Terbatas",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 72/2016",
+   "pasal": 28,
+   "angka": "6 bab",
+   "bpk_id": 49641,
+   "pdf": "https://peraturan.bpk.go.id/Details/49641",
+   "versi": 1,
+   "berkas": "pp-44-2005-v1.json.gz",
+   "ukuran": 7385,
+   "ukuran_asli": 51958,
+   "sha256": "7ebf270172b6b3867263c3db6b6c3b91ecc7f87df40409f48b1b069d0bafd8a2",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-28-2006",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "28",
+   "tahun": 2006,
+   "singkatan": "PP Perubahan PP Hak Warga Binaan",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 32 Tahun 1999 tentang Syarat dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyarakatan",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 32/1999",
+   "pasal": 2,
+   "angka": "10 butir perubahan",
+   "bpk_id": 49105,
+   "pdf": "https://peraturan.bpk.go.id/Details/49105",
+   "versi": 1,
+   "berkas": "pp-28-2006-v1.json.gz",
+   "ukuran": 3559,
+   "ukuran_asli": 19017,
+   "sha256": "e828fb8730cf924bb0561d7720a228ec41e3dab5ae6bfceaddbf8e85da60e78a",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-42-2006",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "42",
+   "tahun": 2006,
+   "singkatan": "PP Wakaf",
+   "judul": "Pelaksanaan Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 25/2018",
+   "pasal": 63,
+   "angka": "11 bab",
+   "bpk_id": 49182,
+   "pdf": "https://peraturan.bpk.go.id/Details/49182",
+   "versi": 1,
+   "berkas": "pp-42-2006-v1.json.gz",
+   "ukuran": 16738,
+   "ukuran_asli": 98805,
+   "sha256": "43023713d62fa0ed16321f1ef9be4d4c39c84e170cbd9355e195d019645337ce",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-99-2012",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "99",
+   "tahun": 2012,
+   "singkatan": "PP Perubahan Kedua PP Hak Warga Binaan",
+   "judul": "Perubahan Kedua atas Peraturan Pemerintah Nomor 32 Tahun 1999 tentang Syarat dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyarakatan",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 32/1999",
+   "pasal": 2,
+   "angka": "10 butir perubahan",
+   "bpk_id": 5314,
+   "pdf": "https://peraturan.bpk.go.id/Details/5314",
+   "versi": 1,
+   "berkas": "pp-99-2012-v1.json.gz",
+   "ukuran": 4817,
+   "ukuran_asli": 28301,
+   "sha256": "20ba0d8de6dd2e46e05d1d6f52f714eb150faca3903c26860c7cb6ea7a646c75",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-72-2016",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "72",
+   "tahun": 2016,
+   "singkatan": "PP Perubahan PP Penyertaan Modal Negara",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 44 Tahun 2005 tentang Tata Cara Penyertaan dan Penatausahaan Modal Negara Pada Badan Usaha Milik Negara dan Perseroan Terbatas",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 44/2005",
+   "pasal": 2,
+   "angka": "5 butir perubahan",
+   "bpk_id": 5793,
+   "pdf": "https://peraturan.bpk.go.id/Details/5793",
+   "versi": 1,
+   "berkas": "pp-72-2016-v1.json.gz",
+   "ukuran": 4525,
+   "ukuran_asli": 22197,
+   "sha256": "654b88e6e62b5c1c32af7dc7873fb6cad61e33048b4e95cff43e8446d56d7855",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-25-2018",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "25",
+   "tahun": 2018,
+   "singkatan": "PP Perubahan PP Wakaf",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2006 tentang Pelaksanaan Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 42/2006",
+   "pasal": 2,
+   "angka": "8 butir perubahan",
+   "bpk_id": 85186,
+   "pdf": "https://peraturan.bpk.go.id/Details/85186",
+   "versi": 1,
+   "berkas": "pp-25-2018-v1.json.gz",
+   "ukuran": 4342,
+   "ukuran_asli": 20736,
+   "sha256": "e2bc90e24b49cf2faa6d2b2ae201a9d47b68ba40f557639bef76efd9442bede6",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-56-2021",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "56",
+   "tahun": 2021,
+   "singkatan": "PP Royalti Lagu dan/atau Musik",
+   "judul": "Pengelolaan Royalti Hak Cipta Lagu dan/atau Musik",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 23,
+   "angka": "6 bab",
+   "bpk_id": 164434,
+   "pdf": "https://peraturan.bpk.go.id/Details/164434",
+   "versi": 1,
+   "berkas": "pp-56-2021-v1.json.gz",
+   "ukuran": 5474,
+   "ukuran_asli": 24609,
+   "sha256": "168b9356983f051b9e3be988157288303c9141fc999e06e561c6929c8299598c",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-36-2023",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "36",
+   "tahun": 2023,
+   "singkatan": "PP Devisa Hasil Ekspor SDA",
+   "judul": "Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam",
+   "status": "Berlaku, dengan perubahan",
+   "perubahan": "Dikonsolidasi dengan PP 8/2025 dan PP 2/2026 dan PP 21/2026 dan PP 44/2026",
+   "pasal": 25,
+   "angka": "9 bab",
+   "bpk_id": 255125,
+   "pdf": "https://peraturan.bpk.go.id/Details/255125",
+   "versi": 1,
+   "berkas": "pp-36-2023-v1.json.gz",
+   "ukuran": 12240,
+   "ukuran_asli": 104713,
+   "sha256": "29e968f73fa16bdfbdffa07b252f6ce7d1e6a3b8cc1657da39437bb7d279d5a0",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-8-2025",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "8",
+   "tahun": 2025,
+   "singkatan": "PP Perubahan PP DHE SDA",
+   "judul": "Perubahan atas Peraturan Pemerintah Nomor 36 Tahun 2023 tentang Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 36/2023",
+   "pasal": 2,
+   "angka": "9 butir perubahan",
+   "bpk_id": 314625,
+   "pdf": "https://peraturan.bpk.go.id/Details/314625",
+   "versi": 1,
+   "berkas": "pp-8-2025-v1.json.gz",
+   "ukuran": 6223,
+   "ukuran_asli": 40415,
+   "sha256": "9e784467ce6872839fa536159d9c4c82d0fe53cc3bbcb9fc4d6779e615a28090",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-2-2026",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "2",
+   "tahun": 2026,
+   "singkatan": "PP Perubahan Kedua PP DHE SDA",
+   "judul": "Perubahan Kedua atas Peraturan Pemerintah Nomor 36 Tahun 2023 tentang Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 36/2023",
+   "pasal": 2,
+   "angka": "8 butir perubahan",
+   "bpk_id": 349943,
+   "pdf": "https://peraturan.bpk.go.id/Details/349943",
+   "versi": 1,
+   "berkas": "pp-2-2026-v1.json.gz",
+   "ukuran": 6624,
+   "ukuran_asli": 36147,
+   "sha256": "7a3daf0cd87793f58930b1d906c022456b22ae19c2d77a67f4ad579065398c44",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-21-2026",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "21",
+   "tahun": 2026,
+   "singkatan": "PP Perubahan Ketiga PP DHE SDA",
+   "judul": "Perubahan Ketiga atas Peraturan Pemerintah Nomor 36 Tahun 2023 tentang Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 36/2023",
+   "pasal": 2,
+   "angka": "1 butir perubahan",
+   "bpk_id": 349944,
+   "pdf": "https://peraturan.bpk.go.id/Details/349944",
+   "versi": 1,
+   "berkas": "pp-21-2026-v1.json.gz",
+   "ukuran": 3532,
+   "ukuran_asli": 13734,
+   "sha256": "21f2af9eaad414dd81323d0e596c297904b63016b276d9f4b8f61721c4249f00",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "pp-44-2026",
+   "jenis": "Peraturan Pemerintah",
+   "nomor": "44",
+   "tahun": 2026,
+   "singkatan": "PP Perubahan Keempat PP DHE SDA",
+   "judul": "Perubahan Keempat atas Peraturan Pemerintah Nomor 36 Tahun 2023 tentang Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam",
+   "status": "Sudah masuk ke PP yang diubah",
+   "perubahan": "Mengubah PP 36/2023",
+   "pasal": 2,
+   "angka": "1 butir perubahan",
+   "bpk_id": null,
+   "pdf": "https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=Salinan%20PP%20Nomor%2044%20Tahun%202026.pdf&fl=P20683",
+   "versi": 1,
+   "berkas": "pp-44-2026-v1.json.gz",
+   "ukuran": 3539,
+   "ukuran_asli": 15937,
+   "sha256": "7052482c732a99ee8a3481e527a9c521da13278fad5a10f21c047feaa9ceda9d",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-29"
