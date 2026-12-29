@@ -50,19 +50,50 @@ window.buatHalaman = I => {
   const barisPeraturan = toks => r => baris(I.terpasang(r.slug) ? link(r.slug, I.letak(r.slug)) : '#rincian/' + r.slug, { html: I.rbHi(namaReg(r), toks) }, { html: I.rbHi(ketReg(r), toks) }, status(r));
   const barisMk = r => baris(I.terpasang(r.slug) ? link(r.slug, I.letak(r.slug)) : '#putusan-mk/' + r.slug, 'Putusan MK ' + r.nomor, [I.judulMk(r), r.tanggal].filter(Boolean).join(', '), status(r));
 
+  /* PDF milik pengguna. Memilih berkas membuka formulir keterangannya; beberapa berkas diisi bergiliran. */
+  const jenisDok = d => /^putusan/i.test(d.jenis) ? 'putusan' : d.jenis || 'Lainnya';
+  const pensil = '<svg class="ik" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.5L16.5 4 20 7.5 8.5 19z"/></svg>';
+  const barisDok = (d, q) => { const toks = I.rbNorm(q).split(/[\s/]+/).filter(Boolean); return '<li class="lb"><button type="button" data-dok="' + d.id + '" title="Buka PDF"><span><b>' + I.rbHi(I.namaDok(d), toks) + '</b><i>' + I.rbHi(I.ketDok(d), toks) + '</i></span><em>PDF milikmu</em></button><button type="button" class="ab" data-ubah-dok="' + d.id + '" title="Ubah atau hapus" aria-label="Ubah atau hapus ' + esc(I.namaDok(d)) + '">' + pensil + '</button></li>'; };
+  // F: formulir yang sedang terbuka. antre = berkas yang belum disimpan, id = dokumen yang sedang diubah.
+  let F = null;
+  const bukaForm = f => { F = f; ulang(f ? '[name=jenis]' : '[data-cari]'); };
+  const berikut = (antre, dari) => bukaForm(antre.length ? { antre, dari, v: {} } : null);
+  // Semua isian teks bebas dan boleh kosong, untuk peraturan maupun putusan.
+  const ISIAN = [['jenis', 'Jenis', 'Misalnya Peraturan Menteri atau Putusan', 200], ['nomor', 'Nomor', '', 200], ['tahun', 'Tahun', '', 50], ['nama', 'Nama', '', 500], ['tentang', 'Tentang', '', 1000],
+    ['singkatan', 'Singkatan', '', 200], ['lembaran', 'Lembaran atau berita negara/daerah', 'Misalnya LN 2021 No. 45', 500], ['tautan', 'Tautan asal', 'https://', 2000]];
+  function formulir() {
+    if (!F) return '';
+    return '<form class="dk" data-form-dok><h2>' + (F.id ? 'Ubah keterangan' : 'Tambah PDF') + (F.dari > 1 ? ' <small>' + (F.dari - F.antre.length + 1) + ' dari ' + F.dari + '</small>' : '') + '</h2><p class="ks">' + esc(F.id ? F.berkas : F.antre[0].name) + '</p>'
+      + '<div class="dk-b">' + ISIAN.map(([n, t, ph, maks]) => '<label class="f-' + n + '">' + t + '<input name="' + n + '" value="' + esc(F.v[n] || '') + '" placeholder="' + ph + '" maxlength="' + maks + '" autocomplete="off" spellcheck="false"></label>').join('') + '</div>'
+      + '<div class="dk-t"><button class="ai-go">Simpan</button><button type="button" class="tb" data-batal>' + (F.antre && F.antre.length > 1 ? 'Lewati' : 'Batal') + '</button>' + (F.id ? '<button type="button" class="tb" data-hapus-dok>Hapus PDF</button>' : '') + '<small>Semua boleh dikosongkan. Hanya disimpan di komputer ini.</small></div></form>';
+  }
+  async function simpanForm(f) {
+    const w = F, v = Object.fromEntries(ISIAN.map(([n]) => [n, f.elements[n].value.trim()]));
+    if (w.sibuk) return; w.sibuk = true; w.v = v;
+    const ok = w.id ? await I.gantiDok(w.id, v) : await I.tambahDok(w.antre[0], v); w.sibuk = false;
+    if (!ok || F !== w) return;
+    if (w.id) bukaForm(null); else berikut(w.antre.slice(1), w.dari);
+  }
+
   /* ---------- Tiap halaman: susun() membuat kepala dan kotak carinya, isi() daftarnya ---------- */
   const HAL = {
     terakhir: { isi() { const xs = I.terakhir(); return kepala('Terakhir dibaca', 'Tersimpan di komputer ini saja. Riwayatnya bisa dihapus di <a href="#setelan/data">Setelan</a>.') + daftar(xs, r => baris(link(r.slug, I.letak(r.slug)), r.jenis_dokumen ? r.singkatan : r.judul, I.ketBaca(r), I.stBaca(r)), 40, '<b>Belum ada yang dibaca.</b><p>Peraturan dan putusan yang kamu buka akan muncul di sini.</p>'); } },
     favorit: { isi() { const xs = I.favorit(); return kepala('Favorit', 'Pasal dan putusan yang kamu beri bintang.') + daftar(xs, f => baris(link(f.s, f.p), f.n, f.k, '', '<button type="button" class="ab fv" data-lepas="' + esc(f.s) + ' ' + esc(f.p) + '" aria-pressed="true" title="Hapus dari favorit" aria-label="Hapus ' + esc(f.n) + ' dari favorit">' + I.ikn('bintang', 17) + '</button>'), 500, '<b>Belum ada favorit.</b><p>Saat membaca, tekan bintang di samping nomor pasal. Untuk putusan, pakai menu ⋯ di atas bacaan.</p>'); } },
     beranda: {
-      susun(s) { const xs = [...I.daftar(), ...I.putusan()]; return kepala('Perpustakaanku', 'Peraturan dan putusan yang sudah ada di komputer ini, bisa dibaca tanpa internet.') + '<div class="lm-b">' + kotakCari('Cari di perpustakaanku', s.q) + pilih('tahun', 'Semua tahun', tahunDari(xs), s.tahun) + '</div><div data-isi></div>'; },
+      susun(s) {
+        const xs = [...I.daftar(), ...I.putusan(), ...I.dokumen()];
+        return kepala('Perpustakaanku', 'Peraturan dan putusan yang sudah ada di komputer ini, bisa dibaca tanpa internet.') + '<div class="lm-b">' + kotakCari('Cari di perpustakaanku', s.q) + pilih('tahun', 'Semua tahun', tahunDari(xs), s.tahun)
+          + '<label class="lm-t" title="Tambah PDF sendiri"><svg class="ik" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><input type="file" data-pdf accept="application/pdf,.pdf" multiple aria-label="Tambah PDF sendiri"></label></div>' + formulir() + '<div data-isi></div>';
+      },
       isi(s) {
         const rg = cariReg(I.daftar().filter(r => cocokTahun(r, s.tahun)), s.q), pt = cariPutusan(I.putusan().filter(r => cocokTahun(r, s.tahun)), s.q).sort((a, b) => I.tanggalAngka(b) - I.tanggalAngka(a));
-        const jn = jenisAda(rg[0]); if (pt.length) jn.push(['putusan', 'Putusan', pt.length]);
+        const jn = jenisAda(rg[0]), kl = new Map(), dk = I.cariDok(s.q).filter(d => cocokTahun(d, s.tahun));
+        if (pt.length) jn.push(['putusan', 'Putusan', pt.length]);
+        for (const d of dk) { const j = jenisDok(d), sm = t => String(t).toLowerCase() === j.toLowerCase(), x = jn.find(y => sm(y[0]) || sm(y[1])); if (x) x[2]++; else jn.push([j, j === 'putusan' ? 'Putusan' : j, 1]); kl.set(d, x ? x[0] : j); }
         if (s.jenis && !jn.some(x => x[0] === s.jenis)) s.jenis = '';
-        const reg = s.jenis === 'putusan' ? [] : rg[0].filter(r => !s.jenis || I.rbJenis(r) === s.jenis), xs = [...(s.q ? reg : reg.slice().sort(terbaru)), ...(!s.jenis || s.jenis === 'putusan' ? pt : [])];
-        if (!I.daftar().length && !I.putusan().length) return '<div class="lm-k"><b>Perpustakaanmu masih kosong.</b><p>Unduh topik yang kamu perlukan. Setelah itu semuanya bisa dibaca tanpa internet.</p><p><a class="ai-go" href="#paket">Tambah peraturan</a></p></div>';
-        const g = barisPeraturan(rg[1]); return chip('jenis', s.jenis, [['', 'Semua', rg[0].length + pt.length], ...jn]) + daftar(xs, r => r.jenis_dokumen ? barisMk(r) : g(r), s.n, kosongCari);
+        const reg = s.jenis === 'putusan' ? [] : rg[0].filter(r => !s.jenis || I.rbJenis(r) === s.jenis), xs = [...dk.filter(d => !s.jenis || kl.get(d) === s.jenis), ...(s.q ? reg : reg.slice().sort(terbaru)), ...(!s.jenis || s.jenis === 'putusan' ? pt : [])];
+        if (!I.daftar().length && !I.putusan().length && !I.dokumen().length) return '<div class="lm-k"><b>Perpustakaanmu masih kosong.</b><p>Unduh topik yang kamu perlukan. Setelah itu semuanya bisa dibaca tanpa internet. PDF milikmu sendiri bisa ditambahkan dengan tombol +.</p><p><a class="ai-go" href="#paket">Tambah peraturan</a></p></div>';
+        const g = barisPeraturan(rg[1]); return chip('jenis', s.jenis, [['', 'Semua', rg[0].length + pt.length + dk.length], ...jn]) + daftar(xs, r => r.berkas && r.id ? barisDok(r, s.q) : r.jenis_dokumen ? barisMk(r) : g(r), s.n, kosongCari);
       }
     },
     peraturan: {
@@ -129,7 +160,8 @@ window.buatHalaman = I => {
     const h = HAL[nama], s = st(nama), f = document.activeElement;
     if (!h) return;
     // Selama pengguna mengetik di halaman yang sama, kotak carinya tidak dibuat ulang.
-    if (pindah || !f || !el.contains(f) || !f.matches('[data-cari]')) el.innerHTML = h.susun ? h.susun(s) : h.isi(s);
+    if (pindah) F = null;
+    if (pindah || !(F || f && el.contains(f) && f.matches('[data-cari]'))) el.innerHTML = h.susun ? h.susun(s) : h.isi(s);
     isi();
   }
   function isi() { const w = el.querySelector('[data-isi]'); if (w) w.innerHTML = HAL[kini].isi(st(kini)); }
@@ -141,7 +173,9 @@ window.buatHalaman = I => {
     if (e.key === 'Escape' && e.target.matches('[data-cari]') && e.target.value) { e.preventDefault(); e.target.value = st(kini).q = ''; isi(); }
     else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-w]')) { e.preventDefault(); wilayah(e.target.dataset.w); }
   });
+  el.addEventListener('submit', e => { if (!e.target.matches('[data-form-dok]')) return; e.preventDefault(); simpanForm(e.target); });
   el.addEventListener('change', e => {
+    if (milikku() && e.target.matches('[data-pdf]')) { const xs = [...e.target.files]; if (xs.length) berikut(xs, xs.length); return; }
     if (!milikku() || !e.target.matches('[data-s]')) return;
     const s = st(kini), k = e.target.dataset.s; s[k] = e.target.value; s.n = LANGKAH; if (k === 'prov') s.kab = '';
     if (kini === 'perda') ulang('[data-s="' + k + '"]'); else { e.target.parentElement.classList.toggle('on', !!s[k]); isi(); }
@@ -158,6 +192,10 @@ window.buatHalaman = I => {
     else if ('ulang' in b.dataset) { S[kini] = null; ulang('[data-cari]'); }
     else if ('indo' in b.dataset) { s.prov = s.kab = ''; ulang('[data-mata]'); }
     else if ('mata' in b.dataset) { s.tutup = !s.tutup; ulang('[data-mata]'); }
+    else if (b.dataset.dok) I.bukaDok(b.dataset.dok);
+    else if (b.dataset.ubahDok) { const d = I.dokumen().find(x => x.id === +b.dataset.ubahDok); if (d) { bukaForm({ id: d.id, berkas: d.berkas, v: { ...d } }); el.querySelector('.dk').scrollIntoView({ block: 'nearest' }); } }
+    else if ('batal' in b.dataset) { if (F && F.antre) berikut(F.antre.slice(1), F.dari); else bukaForm(null); }
+    else if ('hapusDok' in b.dataset) { if (!b.dataset.yakin) { b.dataset.yakin = 1; b.textContent = 'Tekan lagi untuk menghapus'; setTimeout(() => { if (b.isConnected) { delete b.dataset.yakin; b.textContent = 'Hapus PDF'; } }, 4000); } else { const id = F.id; I.hapusDok(id).then(ok => { if (ok) bukaForm(null); }); } }
     else if (b.dataset.lepas !== undefined) { const i = b.dataset.lepas.indexOf(' '); I.ubahFavorit(b.dataset.lepas.slice(0, i), b.dataset.lepas.slice(i + 1)); }
   });
   return { gambar };
