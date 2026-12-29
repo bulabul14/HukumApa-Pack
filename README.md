@@ -6,13 +6,13 @@ Perpustakaan peraturan perundang-undangan dan putusan MK untuk komputer. Isinya 
 
 ## Unduh aplikasi
 
-| Komputer | Berkas (v0.5.0) |
+| Komputer | Berkas (v0.5.1) |
 | --- | --- |
-| Windows 64-bit | [HukumApa_0.5.0_x64-setup.exe](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_x64-setup.exe) |
-| Mac (Intel & Apple Silicon, macOS 11 ke atas) | [HukumApa_0.5.0_universal.dmg](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/HukumApa_0.5.0_universal.dmg) |
-| Paket data luring (semua peraturan & putusan) | [semua.hukumapa](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.0/semua.hukumapa) |
+| Windows 64-bit | [HukumApa_0.5.1_x64-setup.exe](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.1/HukumApa_0.5.1_x64-setup.exe) |
+| Mac (Intel & Apple Silicon, macOS 11 ke atas) | [HukumApa_0.5.1_universal.dmg](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.1/HukumApa_0.5.1_universal.dmg) |
+| Paket data luring (semua peraturan & putusan) | [semua.hukumapa](https://github.com/bulabul14/HukumApa-Pack/releases/download/v0.5.1/semua.hukumapa) |
 
-Versi 0.5.0, masih prototipe. Semua berkas rilis, sidik SHA-256, dan catatan rilis tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases/tag/v0.5.0).
+Versi 0.5.1, masih prototipe. Semua berkas rilis, sidik SHA-256, dan catatan rilis tersedia di halaman [GitHub Releases](https://github.com/bulabul14/HukumApa-Pack/releases/tag/v0.5.1).
 
 Aplikasi ini belum ditandatangani secara digital, jadi komputer akan menampilkan peringatan saat pertama dibuka. Lanjutkan hanya bila berkasnya kamu unduh dari halaman ini.
 
