@@ -2604,14 +2604,14 @@
    "angka": "+5 pasal sisipan",
    "bpk_id": 45373,
    "pdf": "https://peraturan.bpk.go.id/Details/45373",
-   "versi": 4,
-   "berkas": "uu-41-1999-v4.json.gz",
-   "ukuran": 31327,
-   "ukuran_asli": 173865,
-   "sha256": "d3bbdcd34072c1852c3337bd1d8a7dd86b6cd4fca96bde48f219b734329d7973",
+   "versi": 6,
+   "berkas": "uu-41-1999-v6.json.gz",
+   "ukuran": 31945,
+   "ukuran_asli": 190845,
+   "sha256": "913d32aa632bc5453f5c7588e80f3939c324212cb05881ac93339bc3b1e758e3",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-28"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -4708,14 +4708,14 @@
    "angka": "+9 pasal sisipan",
    "bpk_id": 37589,
    "pdf": "https://peraturan.bpk.go.id/Details/37589",
-   "versi": 4,
-   "berkas": "uu-11-2008-v4.json.gz",
-   "ukuran": 26298,
-   "ukuran_asli": 206538,
-   "sha256": "00abb4cf68386e142af4339b088864c083917085e22fdec468faa9e8aa2fe288",
+   "versi": 6,
+   "berkas": "uu-11-2008-v6.json.gz",
+   "ukuran": 26769,
+   "ukuran_asli": 211447,
+   "sha256": "676e54fc47c4cbd292eef866c82a9be4d60c4936a0500c4f922f816a3807168a",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-28"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -4777,14 +4777,14 @@
    "angka": "+10 pasal sisipan",
    "bpk_id": 45350,
    "pdf": "https://peraturan.bpk.go.id/Details/45350",
-   "versi": 3,
-   "berkas": "uu-31-1999-v3.json.gz",
-   "ukuran": 16284,
-   "ukuran_asli": 105118,
-   "sha256": "0b786b1404158e601f77366b4b46ad296d42af7e23346f8dc401ca4cf11ede9d",
+   "versi": 5,
+   "berkas": "uu-31-1999-v5.json.gz",
+   "ukuran": 16492,
+   "ukuran_asli": 107761,
+   "sha256": "c4e044fd0100920cf561874436658438a69e54922f13b987b4080b3af27f1f91",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-28"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -4961,14 +4961,14 @@
    "angka": "+1 pasal sisipan",
    "bpk_id": 47406,
    "pdf": "https://peraturan.bpk.go.id/Details/47406",
-   "versi": 1,
-   "berkas": "uu-1-1974-v1.json.gz",
-   "ukuran": 11898,
-   "ukuran_asli": 52139,
-   "sha256": "c570be070ff908ecd3bf0d71e02de2d4e7bee38d565493b14c5537e2763026e5",
+   "versi": 5,
+   "berkas": "uu-1-1974-v5.json.gz",
+   "ukuran": 12611,
+   "ukuran_asli": 58020,
+   "sha256": "656b2c852eb78599764af0c3b253dcb121ee58a2693d6043778854b664a20216",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -5007,14 +5007,14 @@
    "angka": "+24 pasal sisipan",
    "bpk_id": 44493,
    "pdf": "https://peraturan.bpk.go.id/Details/44493",
-   "versi": 3,
-   "berkas": "uu-30-2002-v3.json.gz",
-   "ukuran": 23864,
-   "ukuran_asli": 189091,
-   "sha256": "72a9c3054bdd9bb92a7b91d121b7422a5d5e8a4a406839f50c64117bbc4d99e2",
+   "versi": 6,
+   "berkas": "uu-30-2002-v6.json.gz",
+   "ukuran": 23988,
+   "ukuran_asli": 192470,
+   "sha256": "25b7b5521fddc3a72aca812b2229188fd27cc110bbc1fb68f66f470c0cfe463d",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-28"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -5053,14 +5053,14 @@
    "angka": "37 butir perubahan",
    "bpk_id": 122028,
    "pdf": "https://peraturan.bpk.go.id/Details/122028",
-   "versi": 3,
-   "berkas": "uu-19-2019-v3.json.gz",
-   "ukuran": 11819,
-   "ukuran_asli": 69566,
-   "sha256": "573c459b9d5223bbfe53a613f057c95b686be735911de36cb2cab16bc4dcbd81",
+   "versi": 4,
+   "berkas": "uu-19-2019-v4.json.gz",
+   "ukuran": 11873,
+   "ukuran_asli": 70006,
+   "sha256": "f305af5a01db4b68593adcf14e7a66cb6e9246b96948309ccd610d5a2db93b79",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-23"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -15317,14 +15317,14 @@
    "angka": "",
    "bpk_id": 45374,
    "pdf": "https://peraturan.bpk.go.id/Details/45374",
-   "versi": 2,
-   "berkas": "uu-42-1999-v2.json.gz",
-   "ukuran": 8962,
-   "ukuran_asli": 39218,
-   "sha256": "d9438132aed6f963f3c5770a7cffc0afc8d4367eca3a7412a6734a7a15ef717d",
+   "versi": 4,
+   "berkas": "uu-42-1999-v4.json.gz",
+   "ukuran": 9564,
+   "ukuran_asli": 44569,
+   "sha256": "b3cfd69d8bc9b240c08400ef7a6d49b251bdab210586bb881fa1fa16c695f64d",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -27881,14 +27881,14 @@
    "angka": 0,
    "bpk_id": 40202,
    "pdf": "https://peraturan.bpk.go.id/Details/40202",
-   "versi": 2,
-   "berkas": "uu-23-2006-v2.json.gz",
-   "ukuran": 21782,
-   "ukuran_asli": 128692,
-   "sha256": "bb27ec2e85fbbfb7180837ac6833a5888a416d224a7d3e4c129e189199b7dcce",
+   "versi": 4,
+   "berkas": "uu-23-2006-v4.json.gz",
+   "ukuran": 22393,
+   "ukuran_asli": 136888,
+   "sha256": "a8cd045737a4f04ceaa33762090cef58dfaba056dd72556b76ece387e26491e4",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-29"
    }
   },
   {
@@ -35534,6 +35534,186 @@
    "ukuran": 159971,
    "ukuran_asli": 629252,
    "sha256": "e1dfc222d33871969fb580e85b8f48cdb2a22014cd22d3234cd66ab9c363f9e1"
+  },
+  {
+   "slug": "mk-90-puu-xxi-2023",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "90/PUU-XXI/2023",
+   "tahun": 2023,
+   "tanggal": "16 Oktober 2023",
+   "singkatan": "Putusan MK 90/PUU-XXI/2023",
+   "judul": "Pengujian Undang-Undang Nomor 7 Tahun 2017 tentang Pemilihan Umum",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Syarat usia calon Presiden dan Wakil Presiden. Yang diuji Pasal 169 huruf q UU 7/2017.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_9332_1697427438.pdf",
+   "versi": 1,
+   "berkas": "mk-90-puu-xxi-2023-v1.json.gz",
+   "ukuran": 70333,
+   "ukuran_asli": 295601,
+   "sha256": "32b789113039d71eddce4c275aad2d71490dfb93dfeee8102fe4254c92896fac"
+  },
+  {
+   "slug": "mk-112-puu-xx-2022",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "112/PUU-XX/2022",
+   "tahun": 2022,
+   "tanggal": "25 Mei 2023",
+   "singkatan": "Putusan MK 112/PUU-XX/2022",
+   "judul": "Pengujian Undang-Undang Komisi Pemberantasan Tindak Pidana Korupsi (UU 30/2002 dan UU 19/2019)",
+   "hasil": "Dikabulkan seluruhnya",
+   "pokok": "Syarat usia dan masa jabatan pimpinan KPK. Yang diuji Pasal 29 huruf e UU 19/2019 dan Pasal 34 UU 30/2002.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_9021_1684993548.pdf",
+   "versi": 1,
+   "berkas": "mk-112-puu-xx-2022-v1.json.gz",
+   "ukuran": 66982,
+   "ukuran_asli": 306223,
+   "sha256": "26e3fc66b3b513e39fe2c8eb93589db3d7a40457ec81ba4d7f1d0883facc8ba8"
+  },
+  {
+   "slug": "mk-70-puu-xvii-2019",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "70/PUU-XVII/2019",
+   "tahun": 2019,
+   "tanggal": "4 Mei 2021",
+   "singkatan": "Putusan MK 70/PUU-XVII/2019",
+   "judul": "Pengujian Undang-Undang Nomor 19 Tahun 2019 tentang Perubahan Kedua Atas Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Independensi KPK dan izin Dewan Pengawas untuk penyadapan, penggeledahan, dan penyitaan. Yang diuji secara formil dan materiil UU 19/2019.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_7834.pdf",
+   "versi": 1,
+   "berkas": "mk-70-puu-xvii-2019-v1.json.gz",
+   "ukuran": 177580,
+   "ukuran_asli": 753762,
+   "sha256": "5a927329cf91eb4a644d5f9651b22fd8741274484093938aa29941a2903bf10b"
+  },
+  {
+   "slug": "mk-18-puu-xvii-2019",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "18/PUU-XVII/2019",
+   "tahun": 2019,
+   "tanggal": "6 Januari 2020",
+   "singkatan": "Putusan MK 18/PUU-XVII/2019",
+   "judul": "Pengujian Undang-Undang Nomor 42 Tahun 1999 tentang Jaminan Fidusia",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Eksekusi jaminan fidusia. Yang diuji Pasal 15 ayat (2) dan ayat (3) UU 42/1999.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_6694.pdf",
+   "versi": 1,
+   "berkas": "mk-18-puu-xvii-2019-v1.json.gz",
+   "ukuran": 61896,
+   "ukuran_asli": 268960,
+   "sha256": "dd0e1502457b64bbed1f242a83ee7a13f62e8242a5eb389bd5ce90616d67da90"
+  },
+  {
+   "slug": "mk-22-puu-xv-2017",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "22/PUU-XV/2017",
+   "tahun": 2017,
+   "tanggal": "13 Desember 2018",
+   "singkatan": "Putusan MK 22/PUU-XV/2017",
+   "judul": "Pengujian Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Batas usia kawin perempuan. Yang diuji Pasal 7 ayat (1) UU 1/1974.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/22_PUU-XV_2017.pdf",
+   "versi": 1,
+   "berkas": "mk-22-puu-xv-2017-v1.json.gz",
+   "ukuran": 35556,
+   "ukuran_asli": 138788,
+   "sha256": "8a3278d72b9b783d13d8754193cc7f89feb7c41f9c2d582d728b5cc1c6f20aa6"
+  },
+  {
+   "slug": "mk-97-puu-xiv-2016",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "97/PUU-XIV/2016",
+   "tahun": 2016,
+   "tanggal": "7 November 2017",
+   "singkatan": "Putusan MK 97/PUU-XIV/2016",
+   "judul": "Pengujian Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana diubah dengan Undang-Undang Nomor 24 Tahun 2013",
+   "hasil": "Dikabulkan seluruhnya",
+   "pokok": "Penghayat kepercayaan di kartu keluarga dan KTP. Yang diuji Pasal 61 dan Pasal 64 UU Administrasi Kependudukan.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/97_PUU-XIV_2016.pdf",
+   "versi": 1,
+   "berkas": "mk-97-puu-xiv-2016-v1.json.gz",
+   "ukuran": 90726,
+   "ukuran_asli": 367350,
+   "sha256": "ed63127761b09a1013ecb142125e8deee6137efb0e3a3f1f85dd6720f1180d59"
+  },
+  {
+   "slug": "mk-20-puu-xiv-2016",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "20/PUU-XIV/2016",
+   "tahun": 2016,
+   "tanggal": "7 September 2016",
+   "singkatan": "Putusan MK 20/PUU-XIV/2016",
+   "judul": "Pengujian Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik dan Undang-Undang Nomor 20 Tahun 2001",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Rekaman dan informasi elektronik sebagai alat bukti. Yang diuji Pasal 5 dan Pasal 44 UU 11/2008 serta Pasal 26A UU 20/2001.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/20_PUU-XIV_2016.pdf",
+   "versi": 1,
+   "berkas": "mk-20-puu-xiv-2016-v1.json.gz",
+   "ukuran": 55006,
+   "ukuran_asli": 244991,
+   "sha256": "f1a91cc5124b3388eee6cf220bea93a1cb5e435b94cc1eb6e0f9563cdaebc73d"
+  },
+  {
+   "slug": "mk-69-puu-xiii-2015",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "69/PUU-XIII/2015",
+   "tahun": 2015,
+   "tanggal": "27 Oktober 2016",
+   "singkatan": "Putusan MK 69/PUU-XIII/2015",
+   "judul": "Pengujian Undang-Undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria dan Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Perjanjian perkawinan dan hak milik atas tanah bagi pelaku perkawinan campuran. Yang dikabulkan Pasal 29 ayat (1), (3), dan (4) UU 1/1974.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/69_PUU-XIII_2015.pdf",
+   "versi": 1,
+   "berkas": "mk-69-puu-xiii-2015-v1.json.gz",
+   "ukuran": 85002,
+   "ukuran_asli": 359707,
+   "sha256": "ab61ba313f4d5b2e387cb1f7b0e8644bcfe95b4f05e7dffa3e2991e3e1242723"
+  },
+  {
+   "slug": "mk-35-puu-x-2012",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "35/PUU-X/2012",
+   "tahun": 2012,
+   "tanggal": "16 Mei 2013",
+   "singkatan": "Putusan MK 35/PUU-X/2012",
+   "judul": "Pengujian Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Hutan adat bukan hutan negara. Yang diuji antara lain Pasal 1 angka 6, Pasal 4 ayat (3), dan Pasal 5 UU 41/1999.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_sidang_35%20PUU%202012-Kehutanan-telah%20ucap%2016%20Mei%202013.pdf",
+   "versi": 1,
+   "berkas": "mk-35-puu-x-2012-v1.json.gz",
+   "ukuran": 108319,
+   "ukuran_asli": 427923,
+   "sha256": "190644bd4702c0f02b5d60c20270f6e373ba015a6e234573d028ad26c4177560"
+  },
+  {
+   "slug": "mk-46-puu-viii-2010",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "46/PUU-VIII/2010",
+   "tahun": 2010,
+   "tanggal": "17 Februari 2012",
+   "singkatan": "Putusan MK 46/PUU-VIII/2010",
+   "judul": "Pengujian Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Hubungan perdata anak luar kawin dengan ayahnya. Yang dikabulkan Pasal 43 ayat (1) UU 1/1974.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_sidang_46%20PUU%202010-TELAH%20BACA.pdf",
+   "versi": 1,
+   "berkas": "mk-46-puu-viii-2010-v1.json.gz",
+   "ukuran": 22703,
+   "ukuran_asli": 100297,
+   "sha256": "1fdbb45bb58943fbe12eecf4a6781e82ff9b686e70cf2c1da007a957c5d6144e"
   }
  ]
 }
