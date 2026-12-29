@@ -122,6 +122,7 @@ jobs:
           # Di GitHub Actions, Tauri membuat .dmg tanpa menata jendelanya. Nama berkasnya sama, jadi tautan unduhan tidak berubah.
           bundel=aplikasi/src-tauri/target/universal-apple-darwin/release/bundle
           dmg=$(ls "$bundel"/dmg/*.dmg)
+          codesign --verify --deep --strict "$bundel/macos/HukumApa.app"
           bash aplikasi/alat/dmg/buat.sh "$bundel/macos/HukumApa.app" "$dmg"
           gh release upload "$TAG" "$dmg" --clobber --repo "${{ github.repository }}"
 
