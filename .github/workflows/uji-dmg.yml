@@ -1,0 +1,56 @@
+name: Uji jendela pemasang Mac
+
+# Membuat .dmg sungguhan (Mac Intel) dan memotret jendelanya. Hasilnya ada di bagian Artifacts, bukan rilis.
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "aplikasi/alat/dmg/**"
+      - ".github/workflows/uji-dmg.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: uji-dmg-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  dmg:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-apple-darwin
+
+      - name: Bangun aplikasi dan .dmg
+        run: |
+          mkdir -p aplikasi/src-tauri/paket hasil
+          cp -r paket/* aplikasi/src-tauri/paket/
+          (cd aplikasi/src-tauri && cargo build --release --target x86_64-apple-darwin --features tauri/custom-protocol)
+          bash aplikasi/alat/bungkus_mac.sh aplikasi/src-tauri/target/x86_64-apple-darwin/release/hukumapa "$RUNNER_TEMP"
+          codesign --force --deep --sign - "$RUNNER_TEMP/HukumApa.app"
+          bash aplikasi/alat/dmg/buat.sh "$RUNNER_TEMP/HukumApa.app" hasil/HukumApa_Mac-Intel.dmg
+
+      - name: Periksa isi dan potret jendelanya
+        run: |
+          hdiutil attach hasil/HukumApa_Mac-Intel.dmg
+          test "$(readlink /Volumes/HukumApa/Applications)" = /Applications
+          test -f /Volumes/HukumApa/.DS_Store && test -f /Volumes/HukumApa/.background.tiff
+          codesign --verify --deep --strict /Volumes/HukumApa/HukumApa.app
+          open /Volumes/HukumApa
+          sleep 8
+          screencapture -x hasil/jendela.png || true
+
+      - name: Simpan hasil
+        uses: actions/upload-artifact@v4
+        with:
+          name: pemasang-mac-uji
+          path: hasil/
+          retention-days: 14
