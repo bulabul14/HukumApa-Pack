@@ -8,14 +8,15 @@ mod milikku;
 mod pembaruan;
 mod perpus;
 
-use katalog::{Hasil, Katalog, Sumber};
+use katalog::{Hasil, Katalog, Sumber, UNDUH_SEJAJAR};
 use perpus::{Catatan, HasilCari, Perpus};
 use serde::Serialize;
 use serde_json::Value;
 use std::io::{Cursor, Read};
 use std::path::PathBuf;
-use std::sync::atomic::{AtomicBool, Ordering};
-use std::sync::Mutex;
+use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
+use std::sync::{mpsc, Mutex};
+use std::thread;
 use tauri::{ipc::InvokeBody, Emitter, Manager, State};
 
 /// Halaman kode sumber dan panduan kontribusi. Selain sumber resmi, hanya ini dan isian laporan yang boleh dibuka.
@@ -129,53 +130,83 @@ fn unduh(app: tauri::AppHandle, a: State<Aplikasi>, slug: Vec<String>) -> Hasil<
     a.batal_unduh.store(false, Ordering::SeqCst);
     let (sumber, bawaan, kat) = (a.sumber()?, a.bawaan(), a.katalog()?);
     let mut gagal: Vec<String> = Vec::new();
-    for (i, s) in slug.iter().enumerate() {
-        if a.batal_unduh.load(Ordering::SeqCst) {
-            return Err("Unduhan dibatalkan. Peraturan yang sudah selesai dan bagian yang terunduh tetap tersimpan.".into());
-        }
-        let e = match kat.cari(s) {
-            Some(e) => e,
+    let mut antre = Vec::with_capacity(slug.len());
+    for s in &slug {
+        match kat.cari(s) {
+            Some(e) => antre.push(e),
             None if slug.len() == 1 => return Err(format!("{s} tidak ada di katalog.")),
-            None => {
-                gagal.push(s.clone());
-                continue;
-            }
-        };
-        let _ = app.emit(
-            "kemajuan",
-            Kemajuan { selesai: i, jumlah: slug.len(), slug: s, byte_selesai: 0, byte_jumlah: e.ukuran },
-        );
-        let mut terakhir = 0u64;
-        let hasil = sumber
-            .berkas_dengan(e, Some(&a.cache_unduh), Some(&a.batal_unduh), &mut |done, total| {
-                if done == total || done.saturating_sub(terakhir) >= 32 * 1024 {
-                    terakhir = done;
-                    let _ = app.emit(
-                        "kemajuan",
-                        Kemajuan { selesai: i, jumlah: slug.len(), slug: s, byte_selesai: done, byte_jumlah: total },
-                    );
-                }
-            })
-            .or_else(|galat| {
-                if a.batal_unduh.load(Ordering::SeqCst) {
-                    Err(galat)
-                } else {
-                    // Tanpa internet, pakai salinan yang ikut di aplikasi bila isinya sama persis dengan katalog.
-                    bawaan.berkas(e).map_err(|_| galat)
+            None => gagal.push(s.clone()),
+        }
+    }
+    let jumlah = slug.len();
+    if let Some(e) = antre.first() {
+        let _ = app.emit("kemajuan", Kemajuan { selesai: 0, jumlah, slug: &e.slug, byte_selesai: 0, byte_jumlah: e.ukuran });
+    }
+    let (aplikasi, app, giliran) = (a.inner(), &app, &AtomicUsize::new(0));
+    let (sumber, bawaan, antre) = (&sumber, &bawaan, &antre);
+    // Berkas diambil bersamaan, lalu dipasang satu per satu di sini.
+    thread::scope(|lingkup| -> Hasil<()> {
+        let (kirim, terima) = mpsc::sync_channel(UNDUH_SEJAJAR);
+        for _ in 0..antre.len().min(UNDUH_SEJAJAR) {
+            let kirim = kirim.clone();
+            lingkup.spawn(move || {
+                while !aplikasi.batal_unduh.load(Ordering::SeqCst) {
+                    let Some(&e) = antre.get(giliran.fetch_add(1, Ordering::SeqCst)) else { break };
+                    let mut terakhir = 0u64;
+                    let hasil = sumber
+                        .berkas_dengan(e, Some(&aplikasi.cache_unduh), Some(&aplikasi.batal_unduh), &mut |done, total| {
+                            // Kemajuan per byte hanya berarti bila yang diunduh satu berkas.
+                            if jumlah == 1 && (done == total || done.saturating_sub(terakhir) >= 32 * 1024) {
+                                terakhir = done;
+                                let _ = app.emit(
+                                    "kemajuan",
+                                    Kemajuan { selesai: 0, jumlah, slug: &e.slug, byte_selesai: done, byte_jumlah: total },
+                                );
+                            }
+                        })
+                        .or_else(|galat| {
+                            if aplikasi.batal_unduh.load(Ordering::SeqCst) {
+                                Err(galat)
+                            } else {
+                                // Pemasang tidak membawa isi peraturan; salinan ini hanya ada di build uji
+                                // atau sisa pemasangan lama, dan hanya dipakai bila isinya sama dengan katalog.
+                                bawaan.berkas(e).map_err(|_| galat)
+                            }
+                        });
+                    if kirim.send((e, hasil)).is_err() {
+                        break;
+                    }
                 }
             });
-        match hasil {
-            Ok(isi) => a.perpus().pasang(e, &isi)?,
-            Err(galat) => {
-                if a.batal_unduh.load(Ordering::SeqCst) {
-                    return Err("Unduhan dibatalkan. Peraturan yang sudah selesai dan bagian yang terunduh tetap tersimpan.".into());
+        }
+        drop(kirim);
+        let mut beruntun = 0;
+        for (i, (e, hasil)) in terima.into_iter().enumerate() {
+            match hasil {
+                Ok(isi) => {
+                    beruntun = 0;
+                    if jumlah > 1 {
+                        let _ = app.emit("kemajuan", Kemajuan { selesai: i, jumlah, slug: &e.slug, byte_selesai: 0, byte_jumlah: 0 });
+                    }
+                    aplikasi.perpus().pasang(e, &isi)?;
                 }
-                if slug.len() == 1 {
-                    return Err(galat);
+                Err(galat) => {
+                    if aplikasi.batal_unduh.load(Ordering::SeqCst) {
+                        break;
+                    }
+                    beruntun += 1;
+                    // Gagal terus-menerus biasanya berarti tidak ada internet, jadi sisanya tidak perlu dicoba.
+                    if jumlah == 1 || beruntun >= UNDUH_SEJAJAR {
+                        return Err(galat);
+                    }
+                    gagal.push(e.slug.clone());
                 }
-                gagal.push(s.clone());
             }
         }
+        Ok(())
+    })?;
+    if aplikasi.batal_unduh.load(Ordering::SeqCst) {
+        return Err("Unduhan dibatalkan. Peraturan yang sudah selesai dan bagian yang terunduh tetap tersimpan.".into());
     }
     if !gagal.is_empty() {
         let cuplikan: Vec<&str> = gagal.iter().take(5).map(|x| x.as_str()).collect();

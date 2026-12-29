@@ -560,7 +560,7 @@
     }
     return hasil;
   }
-  const unduh = slug => kerja(() => invoke('unduh', { slug }), slug.length + (slug.every(s => diKatalog(s)?.jenis_dokumen) ? ' putusan' : ' peraturan') + ' sudah ada di komputer ini.');
+  const unduh = slug => kerja(() => invoke('unduh', { slug }), slug.length + (slug.every(s => diKatalog(s)?.jenis_dokumen) ? ' putusan' : slug.some(s => diKatalog(s)?.jenis_dokumen) ? ' dokumen' : ' peraturan') + ' sudah ada di komputer ini.');
   $('pkIsi').addEventListener('click', e => { if (e.target.closest('summary') && !e.target.closest('button,a')) e.preventDefault(); });
   $('pkIsi').addEventListener('toggle', e => { const id = e.target.dataset.p; if (id) e.target.open ? dibuka.add(id) : dibuka.delete(id); }, true);
   document.addEventListener('click', async e => {

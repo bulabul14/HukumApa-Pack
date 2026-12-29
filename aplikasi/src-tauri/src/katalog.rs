@@ -15,6 +15,8 @@ const MAKS_BERKAS: u64 = 32 << 20;
 const MAKS_ISI: u64 = 128 << 20;
 const MAKS_COBA: usize = 3;
 const POTONGAN: usize = 16 * 1024;
+/// Jumlah berkas yang diunduh bersamaan.
+pub const UNDUH_SEJAJAR: usize = 8;
 
 pub type Hasil<T> = Result<T, String>;
 
@@ -190,8 +192,15 @@ fn aman(u: &Url) -> bool {
     u.scheme() == "https" || (u.scheme() == "http" && matches!(u.host_str(), Some("localhost" | "127.0.0.1")))
 }
 
+/// Satu agen dipakai bersama supaya sambungan HTTPS dipakai ulang antarberkas.
 fn buat_agen() -> ureq::Agent {
+    static AGEN: std::sync::OnceLock<ureq::Agent> = std::sync::OnceLock::new();
+    AGEN.get_or_init(agen_baru).clone()
+}
+
+fn agen_baru() -> ureq::Agent {
     ureq::Agent::config_builder()
+        .max_idle_connections_per_host(UNDUH_SEJAJAR)
         .timeout_connect(Some(Duration::from_secs(15)))
         .timeout_recv_response(Some(Duration::from_secs(30)))
         .timeout_per_read(Some(Duration::from_secs(30)))

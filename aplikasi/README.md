@@ -3,7 +3,7 @@
 Aplikasi Tauri 2: `ui/` (tampilan, tanpa framework), `src-tauri/` (Rust, SQLite FTS5), `alat/` (pembuat paket).
 Kode programnya berlisensi GPL-3.0 ([LICENSE](LICENSE)). © 2026 KP-Alternatif, AKL Aby, ibnuasyi, dan Novalino. Huruf di `ui/font/` dan `src-tauri/font/` berlisensi SIL OFL.
 
-- Buat paket: `python3 alat/buat_paket.py <folder prototipe>/data src-tauri/paket [--sebelum katalog-lama.json] [--satu-berkas semua.hukumapa]`. Paket tidak ikut disimpan di folder ini. Di klon HukumApa-Pack, cukup salin yang sudah terbit sebelum membangun: `mkdir -p src-tauri/paket && cp ../paket/* src-tauri/paket/`. Peraturan baru harus dimasukkan ke daftar `PAKET`.
+- Buat paket: `python3 alat/buat_paket.py <folder prototipe>/data src-tauri/paket [--sebelum katalog-lama.json] [--satu-berkas semua.hukumapa]`. Paket tidak ikut disimpan di folder ini. Di klon HukumApa-Pack, cukup salin yang sudah terbit sebelum membangun: `mkdir -p src-tauri/paket && cp ../paket/* src-tauri/paket/`. Peraturan baru harus dimasukkan ke daftar `PAKET`. Pemasang hanya membawa `katalog.json`; isinya diunduh pengguna di aplikasi atau dipasang dari `semua.hukumapa`.
 - Tes: `cargo test` di `src-tauri`.
 - Bangun di Mac: `cargo tauri build`. 
 - Bangun untuk Mac dari Linux (dipakai untuk prototipe 0.1.0): `ziglang` (pip) sebagai linker, target x86_64-apple-darwin, kerangka macOS diwakili berkas .tbd buatan sendiri di `alat/mac-dari-linux/`, lalu `alat/bungkus_mac.sh` dan `rcodesign sign`. Hanya untuk prototipe; rilis sungguhan lewat Mac atau GitHub Actions.
