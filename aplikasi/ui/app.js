@@ -1176,6 +1176,8 @@
     if (x.efek) h += '<small>' + putusanDiHukumApa(x.oleh) + (x.tautan ? '<a href="' + esc(x.tautan) + '">Buka ' + ({ risalah: 'risalah sidang', ikhtisar: 'ikhtisar putusan', anotasi: 'buku Anotasi' }[x.dasar] || 'putusan') + ' di situs MK ↗</a> ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small>';
     return h + '</div>';
   }
+  // p.uji = putusan MK yang menolak permohonan. Bunyi pasal tidak berubah, jadi dicatat terpisah dari riwayat.
+  const renderUji = x => '<div class="riwayat"><b>Diuji MK, permohonan ditolak</b> lewat ' + esc(x.oleh) + (x.tanggal ? ' (' + esc(x.tanggal) + ')' : '') + (x.catatan ? '. ' + esc(x.catatan) : '') + '<small>' + putusanDiHukumApa(x.oleh) + (x.tautan ? '<a href="' + esc(x.tautan) + '">Buka putusan di situs MK ↗</a> ' : '') + esc(MK_DASAR[x.dasar] || MK_DASAR.belum) + '</small></div>';
   function renderPasal(p) {
     const id = pid(p);
     if (p.blok) {
@@ -1216,7 +1218,7 @@
       });
       h += '</div></div>';
       // Putusan yang sudah punya versi sendiri dibaca di versinya.
-      h += r.filter(x => !V.some(v => versiMK(v) && v.sumber === x.oleh)).map(renderRiwayat).join('');
+      h += r.filter(x => !V.some(v => versiMK(v) && v.sumber === x.oleh)).map(renderRiwayat).join('') + (p.uji || []).map(renderUji).join('');
       return h + '</article>';
     }
     if (last && last.catatan) h += '<div class="ver-note">' + esc(last.catatan) + (last.tautan ? ' <a href="#' + esc(last.tautan) + '">Lihat ketentuan pengubahnya →</a>' : '') + '</div>';
@@ -1226,7 +1228,7 @@
     for (const c of p.perubahan || []) h += renderPerubahan(p, c);
     h += renderAyat(p.ayat);
     if (p.ke) h += '<div class="amd-go"><a href="#' + esc(p.ke) + '">' + esc(p.ke_teks || 'Lihat ' + (p.ke.includes('/peralihan-') ? 'Aturan Peralihan ' : p.ke.includes('/tambahan-') ? 'Aturan Tambahan ' : '') + 'Pasal ' + (p.ke.split(/pasal-|peralihan-|tambahan-/)[1] || p.nomor) + ' dalam ' + regName(p.ke.split('/')[0])) + ' (semua versi) →</a></div>';
-    h += r.map(renderRiwayat).join('');
+    h += r.map(renderRiwayat).join('') + (p.uji || []).map(renderUji).join('');
     if (p.penjelasan && p.penjelasan.length) h += renderPenjelasan(p.penjelasan, 'pj-' + id);
     return h + '</article>';
   }

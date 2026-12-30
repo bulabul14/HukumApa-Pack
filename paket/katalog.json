@@ -758,7 +758,8 @@
     "pp-24-1997",
     "pp-37-1998",
     "pp-24-2016",
-    "perpres-4-2026"
+    "perpres-4-2026",
+    "perppu-56-1960"
    ]
   },
   {
@@ -33598,6 +33599,29 @@
    "ukuran": 4104,
    "ukuran_asli": 16622,
    "sha256": "ebd67134315ee8479b36e9cfb9d808a48a5674add0126206b5271246519113fd",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-30"
+   }
+  },
+  {
+   "slug": "perppu-56-1960",
+   "jenis": "Peraturan Pemerintah Pengganti Undang-Undang",
+   "nomor": "56",
+   "tahun": 1960,
+   "singkatan": "UU 56 Prp Tahun 1960 Penetapan Luas Tanah Pertanian",
+   "judul": "Penetapan Luas Tanah Pertanian",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 13,
+   "angka": "",
+   "bpk_id": 53641,
+   "pdf": "https://peraturan.bpk.go.id/Details/53641",
+   "versi": 1,
+   "berkas": "perppu-56-1960-v1.json.gz",
+   "ukuran": 10875,
+   "ukuran_asli": 39066,
+   "sha256": "8055e651a648434db002d2938b5e7c970daadb3e06eb8a3692f2b57f35d10e6b",
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-30"
