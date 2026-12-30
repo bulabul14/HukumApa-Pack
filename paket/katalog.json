@@ -36340,6 +36340,24 @@
    "ukuran": 22703,
    "ukuran_asli": 100297,
    "sha256": "1fdbb45bb58943fbe12eecf4a6781e82ff9b686e70cf2c1da007a957c5d6144e"
+  },
+  {
+   "slug": "mk-11-puu-v-2007",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "11/PUU-V/2007",
+   "tahun": 2007,
+   "tanggal": "20 September 2007",
+   "singkatan": "Putusan MK 11/PUU-V/2007",
+   "judul": "Pengujian Undang-Undang Nomor 56 Prp Tahun 1960 tentang Penetapan Luas Tanah Pertanian",
+   "hasil": "Ditolak",
+   "pokok": "Batas maksimum tanah pertanian dan tanah kelebihan yang jatuh pada negara tanpa ganti kerugian. Yang diuji Pasal 10 ayat (3) dan ayat (4) serta Penjelasan Pasal 10 dan Pasal 11 UU 56/1960.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan11PUUV2007ttgPLTPtgl20September2007.pdf",
+   "versi": 1,
+   "berkas": "mk-11-puu-v-2007-v1.json.gz",
+   "ukuran": 43912,
+   "ukuran_asli": 174725,
+   "sha256": "e62706b7f252aaae10162dd927ff5f4b2bc99ab241bbb547548737c68add719f"
   }
  ]
 }
