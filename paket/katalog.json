@@ -2306,14 +2306,14 @@
    "angka": "+15 pasal sisipan",
    "bpk_id": 39911,
    "pdf": "https://peraturan.bpk.go.id/Details/39911",
-   "versi": 5,
-   "berkas": "uu-27-2007-v5.json.gz",
-   "ukuran": 34355,
-   "ukuran_asli": 239450,
-   "sha256": "506b1c95fe14df57cc83ab4dfe781aae20ba3b4984644be20b3e267bc3c7e9b0",
+   "versi": 7,
+   "berkas": "uu-27-2007-v7.json.gz",
+   "ukuran": 35561,
+   "ukuran_asli": 261327,
+   "sha256": "de7b9ff4d78729fe01ea98d3713eaf151baf8800ab6cfa2c588e2dd87213eea6",
    "bukti": {
     "tingkat": "belum",
-    "tanggal": "2026-12-28",
+    "tanggal": "2026-12-30",
     "temuan": [
      "Pasal 35 huruf f lalu i"
     ]
@@ -36364,6 +36364,24 @@
    "ukuran": 22703,
    "ukuran_asli": 100297,
    "sha256": "1fdbb45bb58943fbe12eecf4a6781e82ff9b686e70cf2c1da007a957c5d6144e"
+  },
+  {
+   "slug": "mk-3-puu-viii-2010",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "3/PUU-VIII/2010",
+   "tahun": 2010,
+   "tanggal": "16 Juni 2011",
+   "singkatan": "Putusan MK 3/PUU-VIII/2010",
+   "judul": "Pengujian Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Hak Pengusahaan Perairan Pesisir (HP-3) dan pelibatan masyarakat dalam perencanaan wilayah pesisir. Yang diuji antara lain Pasal 1 angka 18, Pasal 14 ayat (1), Pasal 16, Pasal 20, Pasal 23, dan Pasal 60 UU 27/2007.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/putusan_sidang_Nomor%203%20PUU%20pesisir%202010-TELAH%20BACA.pdf",
+   "versi": 1,
+   "berkas": "mk-3-puu-viii-2010-v1.json.gz",
+   "ukuran": 96233,
+   "ukuran_asli": 380625,
+   "sha256": "67f1873f421dc64e01a9905afc9217006e6eaaaab4986d5c71d96e1398bda1e1"
   },
   {
    "slug": "mk-11-puu-v-2007",
