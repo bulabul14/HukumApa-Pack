@@ -1,0 +1,705 @@
+{
+ "id": "perda-11-1-2026",
+ "slug": "perda-11-1-2026",
+ "format": 1,
+ "jenis": "Peraturan Daerah",
+ "nomor": "1",
+ "tahun": 2026,
+ "wilayah": "11",
+ "daerah": "Aceh",
+ "sebutan": "Qanun Aceh Nomor 1 Tahun 2026",
+ "judul": "Anggaran Pendapatan dan Belanja Aceh Tahun Anggaran 2026",
+ "singkatan": "Qanun Aceh 1/2026 APBA 2026",
+ "lembaran_negara": "Lembaran Aceh Tahun 2026 Nomor 1",
+ "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+ "pdf_resmi": [
+  {
+   "judul": "Qanun Aceh Nomor 1 Tahun 2026",
+   "peran": "naskah",
+   "url": "https://jdih.acehprov.go.id/dih/detail/21758048-6818-4a2f-a0fd-57454615f990"
+  }
+ ],
+ "status": {
+  "berlaku": true,
+  "catatan": "Berlaku sejak 12 Februari 2026.",
+  "perubahan": []
+ },
+ "konsideran": {
+  "pembuka": [
+   "BISMILLAHIRRAHMANIRRAHIM",
+   "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+   "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+   "GUBERNUR ACEH,"
+  ],
+  "menimbang": [
+   "bahwa berdasarkan ketentuan Pasal 42 ayat (1) huruf d Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Gubernur mempunyai tugas dan wewenang menyusun dan mengajukan rancangan Qanun Aceh tentang Anggaran Pendapatan dan Belanja Aceh Tahun Anggaran 2026 yang disampaikan kepada Dewan Perwakilan Rakyat Aceh untuk dibahas, disetujui dan ditetapkan bersama;",
+   "bahwa berdasarkan ketentuan Pasal 317 ayat (1) Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang dan Pasal 104 ayat (1) Peraturan Pemerintah Nomor 12 Tahun 2019 tentang Pengelolaan Keuangan Daerah, Gubernur Wajib mengajukan Rancangan Qanun Aceh tentang Anggaran Pendapatan dan Belanja Aceh Tahun Anggaran 2026 kepada Dewan Perwakilan Rakyat Aceh untuk memperoleh Persetujuan Bersama;",
+   "bahwa rancangan Qanun Aceh tentang Anggaran Pendapatan dan Belanja Aceh Tahun Anggaran 2026 yang diajukan sebagaimana dimaksud dalam huruf a dan huruf b, merupakan perwujudan dari Rencana Kerja Pemerintah Aceh Tahun 2026 yang dijabarkan ke dalam Kebijakan Umum Anggaran serta Prioritas dan Plafon Anggaran Sementara;",
+   "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu membentuk Qanun Aceh tentang Anggaran Pendapatan dan Belanja Aceh Tahun Anggaran 2026;"
+  ],
+  "mengingat": [
+   "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+   "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Aceh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+   "Undang-Undang Nomor 28 Tahun 1999 tentang Penyelenggara Negara yang Bersih dan Bebas dari Korupsi, Kolusi dan Nepotisme (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3851)",
+   "Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 3874)sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan atas Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 134, Tambahan Lembaran Negara Republik Indonesia Nomor 4150);",
+   "Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3851);",
+   "Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);",
+   "Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355);",
+   "Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggungjawab Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 66, Tambahan Lembaran Negara Republik Indonesia Nomor 4400);",
+   "Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 4421);",
+   "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+   "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);",
+   "Undang-Undang Nomor 1 Tahun 2022 tentang tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 6757);",
+   "Peraturan Pemerintah Nomor 109 Tahun 2000 tentang Kedudukan Keuangan Kepala Daerah dan Wakil Kepala Daerah (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 210, Tambahan Lembaran Negara Republik Indonesia Nomor 4028);",
+   "Peraturan Pemerintah Nomor 56 Tahun 2005 tentang Sistem Informasi Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 138, Tambahan Lembaran Negara Republik Indonesia Nomor 4576) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 65 Tahun 2010 tentang Perubahan Atas Peraturan Pemerintah Nomor 56 Tahun 2005 tentang Sistem Informasi Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 110, Tambahan Lembaran Negara Republik Indonesia Nomor 5155);",
+   "Peraturan Pemerintah Nomor 8 Tahun 2006 tentang Pelaporan Keuangan dan Kinerja Instansi Pemerintah (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 25, Tambahan Lembaran Negara Republik Indonesia Nomor 4614);",
+   "Peraturan Pemerintah Nomor 71 Tahun 2010 tentang Standar Akuntansi Pemerintahan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 123, Tambahan Lembaran Negara Republik Indonesia Nomor 5163);",
+   "Peraturan Pemerintah Nomor 2 Tahun 2012 tentang Hibah Daerah (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 5272);",
+   "Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 72 Tahun 2019 tentang Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 187, Tambahan Lembaran Negara Republik Indonesia Nomor 6402);",
+   "Peraturan Pemerintah Nomor 12 Tahun 2017 tentang Pembinaan dan Pengawasan Penyelenggaraan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 6041);",
+   "Peraturan Pemerintah Nomor 18 Tahun 2017 tentang Hak Keuangan dan Administratif Pimpinan dan Anggota Dewan Perwakilan Rakyat Daerah, sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 1 Tahun 2023 Perubahan atas Peraturan Pemerintah Nomor 18 Tahun 2017 tentang Hak Keuangan dan Administratif Pimpinan dan Anggota Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 106, Tambahan Lembaran Negara Republik Indonesia Nomor 6057);",
+   "Peraturan Pemerintah Nomor 2 Tahun 2018 tentang Standar Pelayanan Minimal (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 6178);",
+   "Peraturan Pemerintah Nomor 33 Tahun 2018 tentang Pelaksanaan Tugas dan Wewenang Gubernur Sebagai Wakil Pemerintah Pusat (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 6224);",
+   "Peraturan Pemerintah Nomor 12 Tahun 2019 tentang Pengelolaan Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 42, Tambahan Lembaran Negara Republik Indonesia Nomor 6322);",
+   "Peraturan Pemerintah Nomor 35 Tahun 2023 tentang Ketentuan Umum Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 85, Tambahan Lembaran Negara Republik Indonesia Nomor 6881);",
+   "Peraturan Pemerintah Nomor 37 Tahun 2023 tentang Pengelolaan Transfer ke Daerah (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 100, Tambahan Lembaran Negara Republik Indonesia Nomor 6883);",
+   "Peraturan Presiden Nomor 12 Tahun 2025 tentang Rencana Pembangunan Jangka Menengah Nasional Tahun 2025-2029 (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 19);",
+   "Peraturan Presiden Nomor 72 Tahun 2025 tentang Standar Harga Satuan Regional (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 105);",
+   "Peraturan Menteri Dalam Negeri Nomor 15 Tahun 2008 tentang Pedoman Umum Pelaksanaaan Pengarusutamaan Gender di Daerah;",
+   "Peraturan Menteri Dalam Negeri Nomor 95 Tahun 2016 tentang Perangkat Daerah Aceh Daerah (Berita Negara Republik Indonesia Tahun 2016 Nomor 1774);",
+   "Peraturan Menteri Dalam Negeri Nomor 62 Tahun 2017 tentang Pengelompokan Kemampuan Keuangan Daerah Serta Pelaksanaan dan Pertanggungjawaban Dana Operasional (Berita Negara Republik Indonesia Tahun 2017 Nomor 1067);",
+   "Peraturan Menteri Dalam Negeri Nomor 86 Tahun 2017 tentang Tata Cara Perencanaan, Pengendalian Dan Evaluasi Pembangunan Daerah, Tata Cara Evaluasi Rancangan Peraturan Daerah tentang Rencana Pembangunan Jangka Panjang Daerah Dan Rencana Pembangunan Jangka Menengah Daerah, Serta Tata Cara Perubahan Rencana Pembangunan Jangka Panjang Daerah, Rencana Pembangunan Jangka Menengah Daerah, Dan Rencana Kerja Pemerintah Daerah (Berita Negara Republik Indonesia Tahun 2017 Nomor 1312);",
+   "Peraturan Menteri Dalam Negeri Nomor 70 Tahun 2019 tentang Sistem Informasi Pemerintah Daerah (Berita Negara Republik Indonesia Tahun 2019 Nomor 1114);",
+   "Peraturan Menteri Dalam Negeri Nomor 90 Tahun 2019 tentang Klasifikasi, Kodefikasi, dan Nomenklatur Perencanaan Pembangunan dan Keuangan Daerah (Berita Negara Republik Indonesia Tahun 2019 Nomor 1447);",
+   "Peraturan Menteri Dalam Negeri Nomor 77 Tahun 2020 tentang Pedoman Teknis Pengelolaan Keuangan Daerah (Berita Negara Republik Indonesia Tahun 2020 Nomor 1781);",
+   "Peraturan Menteri Dalam Negeri Nomor 14 Tahun 2025 tentang Pedoman Penyusunan Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2026 (Berita Negara Republik Indonesia Tahun 2025 Nomor 648);",
+   "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi Dan Penggunaan Dana Otonomi Khusus (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2008 Nomor 2 Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 12) sebagaimana telah diubah beberapa kali terakhir dengan Qanun Aceh Nomor 6 Tahun 2024 tentang Perubahan Keempat Atas Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus (Lembaran Aceh Tahun 2024 Nomor 6, Tambahan Lembaran Aceh Nomor 143);",
+   "Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Organisasi Perangkat Aceh (Lembaran Aceh Tahun 2016 Nomor 13, Tambahan Lembaran Aceh Nomor 87), sebagaimana telah diubah dengan Qanun Aceh Nomor 13 Tahun 2019 tentang Perubahan Atas Qanun Aceh Nomor 13 Tahun 2016 Tentang Pembentukan dan Susunan Perangkat Aceh (Lembaran Aceh Tahun 2019 Nomor 21);",
+   "Qanun Aceh Nomor 3 Tahun 2024 tentang Pengelolaan Keuangan Aceh (Lembaran Aceh Tahun 2024 Nomor 3, Tambahan Lembaran Aceh Nomor 141);",
+   "Qanun Aceh Nomor 4 Tahun 2024 tentang Pajak Aceh dan Retribusi Aceh (Lembaran Aceh Tahun 2024 Nomor 4, Tambahan Lembaran Aceh Nomor 142);",
+   "Qanun Aceh Nomor 6 Tahun 2025 tentang Dana Abadi Aceh Bidang Pendidikan (Lembaran Aceh Tahun 2025 Nomor 6, Tambahan Lembaran Aceh Nomor 149)",
+   "Qanun Aceh Nomor 8 Tahun 2025 tentang Rencana Pembangunan Jangka Panjang Aceh Tahun 2025-2045 (Lembaran Aceh Tahun 2025 Nomor 8);"
+  ],
+  "persetujuan": [
+   "Dengan persetujuan bersama",
+   "DEWAN PERWAKILAN RAKYAT ACEH",
+   "dan",
+   "GUBERNUR ACEH"
+  ],
+  "memutuskan": "QANUN ACEH TENTANG ANGGARAN PENDAPATAN DAN BELANJA ACEH TAHUN ANGGARAN 2026."
+ },
+ "isi": [
+  {
+   "jenis": "pasal",
+   "nomor": "1",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Dalam Qanun ini yang dimaksud dengan:",
+     "huruf": [
+      {
+       "label": "1",
+       "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+      },
+      {
+       "label": "2",
+       "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+      },
+      {
+       "label": "3",
+       "teks": "Gubernur adalah Kepala Pemerintah Aceh."
+      },
+      {
+       "label": "4",
+       "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui Pemilihan Umum."
+      },
+      {
+       "label": "5",
+       "teks": "Anggaran Pendapatan dan Belanja Aceh yang selanjutnya disingkat APBA adalah Rencana Keuangan Tahunan Pemerintahan Aceh yang ditetapkan dengan Qanun Aceh."
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "2",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "APBA terdiri atas pendapatan Aceh, belanja Aceh, dan pembiayaan Aceh."
+    },
+    {
+     "nomor": 2,
+     "teks": "Anggaran Pendapatan, Belanja, dan Pembiayaan Aceh Tahun Anggaran 2026 berjumlah Rp12.233.266.574.973,00 (dua belas triliun dua ratus tiga puluh tiga miliar dua ratus enam puluh enam juta lima ratus tujuh puluh empat ribu sembilan ratus tujuh puluh tiga rupiah) terdiri atas pendapatan Aceh, belanja Aceh, dan pembiayaan Aceh dengan rincian sebagai berikut:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Pendapatan Aceh Rp11.682.353.912.048,00"
+      },
+      {
+       "label": "b",
+       "teks": "Belanja Aceh Rp10.776.703.271.580,00",
+       "penutup": "Surplus/(Defisit) Rp 905.650.640.468,00"
+      },
+      {
+       "label": "c",
+       "teks": "Pembiayaan Aceh",
+       "angka": [
+        {
+         "label": "1",
+         "teks": "Penerimaan Rp 550.912.662.925,00"
+        },
+        {
+         "label": "2",
+         "teks": "Pengeluaran Rp 1.456.563.303.393,00"
+        }
+       ],
+       "penutup": "Pembiayaan Netto Rp (905.650.640.468,00)"
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "3",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Pendapatan Aceh direncanakan sebesar Rp11.682.353.912.048,00 (sebelas triliun enam ratus delapan puluh dua miliar tiga ratus lima puluh tiga juta sembilan ratus dua belas ribu empat puluh delapan rupiah), yang bersumber dari:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Pendapatan Asli Aceh;"
+      },
+      {
+       "label": "b",
+       "teks": "Pendapatan Transfer; dan"
+      },
+      {
+       "label": "c",
+       "teks": "Lain-lain pendapatan Aceh yang sah."
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "4",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Pendapatan Asli Aceh sebagaimana dimaksud dalam Pasal 3 huruf a direncanakan sebesar Rp4.648.857.324.508,00 (empat triliun enam ratus empat puluh delapan miliar delapan ratus lima puluh tujuh juta tiga ratus dua puluh empat ribu lima ratus delapan rupiah), yang terdiri atas:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Pajak Aceh;"
+      },
+      {
+       "label": "b",
+       "teks": "Retribusi Aceh;"
+      },
+      {
+       "label": "c",
+       "teks": "Hasil pengelolaan kekayaan Aceh yang dipisahkan; dan"
+      },
+      {
+       "label": "d",
+       "teks": "Lain-lain Pendapatan Asli Aceh yang sah."
+      }
+     ]
+    },
+    {
+     "nomor": 2,
+     "teks": "Pajak Aceh sebagaimana dimaksud pada ayat (1) huruf a direncanakan sebesar Rp1.971.946.210.642,00 (satu triliun sembilan ratus tujuh puluh satu miliar sembilan ratus empat puluh enam juta dua ratus sepuluh ribu enam ratus empat puluh dua rupiah)."
+    },
+    {
+     "nomor": 3,
+     "teks": "Retribusi Aceh sebagaimana dimaksud pada ayat (1) huruf b direncanakan sebesar Rp751.907.776.848,00 (tujuh ratus lima puluh satu miliar sembilan ratus tujuh juta tujuh ratus tujuh puluh enam ribu delapan ratus empat puluh delapan rupiah)."
+    },
+    {
+     "nomor": 4,
+     "teks": "Hasil pengelolaan kekayaan Aceh yang dipisahkan sebagaimana dimaksud pada ayat (1) huruf c direncanakan sebesar Rp329.563.729.463,00 (tiga ratus dua puluh sembilan miliar lima ratus enam puluh tiga juta tujuh ratus dua puluh sembilan ribu empat ratus enam puluh tiga rupiah)."
+    },
+    {
+     "nomor": 5,
+     "teks": "Lain-lain Pendapatan Asli Aceh yang sah sebagaimana dimaksud pada ayat (1) huruf d direncanakan sebesar Rp1.595.439.607.555,00 (satu triliun lima ratus sembilan puluh lima miliar empat ratus tiga puluh sembilan juta enam ratus tujuh ribu lima ratus lima puluh lima rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "5",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Pendapatan transfer sebagaimana dimaksud dalam Pasal 3 huruf b direncanakan sebesar Rp7.031.400.187.540,00 (tujuh triliun tiga puluh satu miliar empat ratus juta seratus delapan puluh tujuh ribu lima ratus empat puluh rupiah), yang terdiri atas pendapatan transfer pemerintah pusat."
+    },
+    {
+     "nomor": 2,
+     "teks": "Pendapatan transfer pemerintah pusat sebagaimana dimaksud pada ayat (1) direncanakan sebesar Rp7.031.400.187.540,00 (tujuh triliun tiga puluh satu miliar empat ratus juta seratus delapan puluh tujuh ribu lima ratus empat puluh rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "6",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Lain-lain pendapatan Aceh yang sah sebagaimana dimaksud dalam Pasal 3 huruf c direncanakan sebesar Rp2.096.400.000,00 (dua miliar sembilan puluh enam juta empat ratus ribu rupiah), yang terdiri atas pendapatan hibah."
+    },
+    {
+     "nomor": 2,
+     "teks": "Pendapatan hibah sebagaimana dimaksud pada ayat (1) direncanakan sebesar Rp2.096.400.000,00 (dua miliar sembilan puluh enam juta empat ratus ribu rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "7",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Anggaran Belanja Aceh Tahun Anggaran 2026 direncanakan sebesar Rp10.776.703.271.580,00 (sepuluh triliun tujuh ratus tujuh puluh enam miliar tujuh ratus tiga juta dua ratus tujuh puluh satu ribu lima ratus delapan puluh rupiah), yang terdiri atas:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Belanja operasi;"
+      },
+      {
+       "label": "b",
+       "teks": "Belanja modal;"
+      },
+      {
+       "label": "c",
+       "teks": "Belanja tidak terduga; dan"
+      },
+      {
+       "label": "d",
+       "teks": "Belanja transfer."
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "8",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Anggaran belanja operasi sebagaimana dimaksud dalam Pasal 7 huruf a direncanakan sebesar Rp8.359.017.875.925,00 (delapan triliun tiga ratus lima puluh sembilan miliar tujuh belas juta delapan ratus tujuh puluh lima ribu sembilan ratus dua puluh lima rupiah), yang terdiri atas:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Belanja pegawai;"
+      },
+      {
+       "label": "b",
+       "teks": "Belanja barang dan jasa;"
+      },
+      {
+       "label": "c",
+       "teks": "Belanja subsidi;"
+      },
+      {
+       "label": "d",
+       "teks": "Belanja hibah; dan"
+      },
+      {
+       "label": "e",
+       "teks": "Belanja bantuan sosial."
+      }
+     ]
+    },
+    {
+     "nomor": 2,
+     "teks": "Belanja pegawai sebagaimana dimaksud pada ayat (1) huruf a direncanakan sebesar Rp3.910.568.302.136,20 (tiga triliun sembilan ratus sepuluh miliar lima ratus enam puluh delapan juta tiga dua ribu seratus tiga puluh enam koma dua puluh rupiah)."
+    },
+    {
+     "nomor": 3,
+     "teks": "Belanja barang dan jasa sebagaimana dimaksud pada ayat (1) huruf b direncanakan sebesar Rp3.972.231.368.093,43 (tiga triliun sembilan ratus tujuh puluh dua miliar dua ratus tiga puluh satu juta tiga ratus enam puluh delapan ribu sembilan puluh tiga ribu koma empat puluh tiga rupiah)."
+    },
+    {
+     "nomor": 4,
+     "teks": "Belanja subsidi sebagaimana dimaksud pada ayat (1) huruf c direncanakan sebesar Rp8.325.600.000,00 (delapan miliar tiga ratus dua puluh lima juta enam ratus ribu rupiah)."
+    },
+    {
+     "nomor": 5,
+     "teks": "Belanja hibah sebagaimana dimaksud pada ayat (1) huruf d direncanakan sebesar Rp467.892.605.696,00 (empat ratus enam puluh tujuh miliar delapan ratus sembilan puluh dua juta enam ratus lima ribu enam ratus sembilan puluh enam rupiah)."
+    },
+    {
+     "nomor": 6,
+     "teks": "Belanja bantuan sosial sebagaimana dimaksud pada ayat (1) huruf e direncanakan sebesar Rp0,00 (Nol rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "9",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Anggaran belanja modal sebagaimana dimaksud dalam Pasal 7 huruf b direncanakan sebesar Rp695.828.424.739,70 (enam ratus sembilan puluh lima miliar delapan ratus dua puluh delapan juta empat ratus dua puluh empat ribu tujuh ratus tiga puluh sembilan koma tujuh puluh rupiah), yang terdiri atas:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Belanja modal tanah;"
+      },
+      {
+       "label": "b",
+       "teks": "Belanja modal peralatan dan mesin;"
+      },
+      {
+       "label": "c",
+       "teks": "Belanja modal gedung dan bangunan;"
+      },
+      {
+       "label": "d",
+       "teks": "Belanja modal jalan, jaringan dan irigasi;"
+      },
+      {
+       "label": "e",
+       "teks": "Belanja modal aset tetap lainnya; dan"
+      },
+      {
+       "label": "f",
+       "teks": "Belanja modal aset lainnya."
+      }
+     ]
+    },
+    {
+     "nomor": 2,
+     "teks": "Belanja modal tanah sebagaimana dimaksud pada ayat (1) huruf a direncanakan sebesar Rp5.254.047.616,00 (lima miliar dua ratus lima puluh empat juta empat puluh tujuh ribu enam ratus enam belas rupiah)."
+    },
+    {
+     "nomor": 3,
+     "teks": "Belanja modal peralatan dan mesin sebagaimana dimaksud pada ayat (1) huruf b direncanakan sebesar Rp407.574.944.767,20 (empat ratus tujuh miliar lima ratus tujuh puluh empat juta sembilan ratus empat puluh empat ribu tujuh ratus enam puluh tujuh koma dua puluh rupiah)."
+    },
+    {
+     "nomor": 4,
+     "teks": "Belanja modal gedung dan bangunan sebagaimana dimaksud pada ayat (1) huruf c direncanakan sebesar Rp110.347.249.339,50 (seratus sepluh miliar tiga ratus empat puluh tujuh juta dua ratus empat puluh sembilan ribu tiga ratus tiga puluh sembilan koma lima puluh rupiah)."
+    },
+    {
+     "nomor": 5,
+     "teks": "Belanja modal jalan, jaringan dan irigasi sebagaimana dimaksud pada ayat (1) huruf d direncanakan sebesar Rp122.235.775.746,00 (seratus dua puluh dua miliar dua ratus tiga puluh lima juta tujuh ratus tujuh puluh lima ribu tujuh ratus empat puluh enam rupiah)."
+    },
+    {
+     "nomor": 6,
+     "teks": "Belanja modal aset tetap lainnya sebagaimana dimaksud pada ayat (1) huruf e direncanakan sebesar Rp50.258.582.571,00 (lima puluh miliar dua ratus lima puluh delapan juta lima ratus delapan puluh dua ribu lima ratus tujuh puluh satu rupiah)."
+    },
+    {
+     "nomor": 7,
+     "teks": "Belanja modal aset lainnya sebagaimana dimaksud pada ayat (1) huruf f direncanakan sebesar Rp157.824.700,00 (seratus lima puluh tujuh juta delapan ratus dua puluh empat ribu tujuh ratus rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "10",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Anggaran Belanja tidak terduga sebagaimana dimaksud dalam Pasal 7 huruf c direncanakan sebesar Rp40.053.918.092,00 (empat puluh miliar lima puluh tiga juta sembilan ratus delapan belas ribu sembilan puluh dua rupiah), yang terdiri atas belanja tidak terduga."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "11",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Anggaran belanja transfer sebagaimana dimaksud dalam Pasal 7 huruf d direncanakan sebesar Rp1.681.803.052.822,67 (satu triliun enam ratus delapan puluh satu miliar delapan ratus tiga juta lima puluh dua ribu delapan ratus dua puluh dua koma enam puluh tujuh rupiah), yang terdiri atas:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Belanja bagi hasil; dan"
+      },
+      {
+       "label": "b",
+       "teks": "Belanja bantuan keuangan."
+      }
+     ]
+    },
+    {
+     "nomor": 2,
+     "teks": "Belanja bagi hasil sebagaimana dimaksud pada ayat (1) huruf a direncanakan sebesar Rp696.305.565.620,67 (enam ratus sembilan puluh miliar tiga ratus lima juta lima ratus enam puluh lima ribu enam ratus dua puluh koma enam puluh rupiah)."
+    },
+    {
+     "nomor": 3,
+     "teks": "Belanja bantuan keuangan sebagaimana dimaksud pada ayat (1) huruf b direncanakan sebesar Rp985.497.487.202,00 (sembilan ratus delapan puluh lima miliar empat ratus sembilan puluh tujuh juta empat ratus delapan puluh tujuh ribu dua ratus dua rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "12",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Anggaran pembiayaan daerah tahun anggaran 2026 direncanakan sebesar Rp905.650.640.468,00 (sembilan ratus lima miliar enam ratus lima puluh juta enam ratus empat puluh ribu empat ratus enam puluh delapan rupiah), yang terdiri atas:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "Penerimaan pembiayaan; dan"
+      },
+      {
+       "label": "b",
+       "teks": "Pengeluaran Pembiayaan."
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "13",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Anggaran penerimaan pembiayaan sebagaimana dimaksud dalam Pasal 12 huruf a direncanakan sebesar Rp550.912.662.925,00 (lima ratus lima puluh miliar sembilan ratus dua belas juta enam ratus enam puluh dua ribu sembilan ratus dua puluh lima rupiah), yang terdiri atas sisa lebih perhitungan anggaran tahun sebelumnya."
+    },
+    {
+     "nomor": 2,
+     "teks": "Sisa lebih perhitungan anggaran tahun sebelumnya sebagaimana dimaksud pada ayat (1) direncanakan sebesar Rp550.912.662.925,00 (lima ratus lima puluh miliar sembilan ratus dua belas juta enam ratus enam puluh dua ribu sembilan ratus dua puluh lima rupiah)"
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "14",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Anggaran pengeluaran pembiayaan sebagaimana dimaksud dalam Pasal 12 huruf b direncanakan sebesar Rp1.456.563.303.393,00 (satu triliun empat ratus lima puluh enam miliar lima ratus enam puluh tiga juta tiga ratus tiga ribu tiga ratus sembilan puluh tiga rupiah), yang terdiri atas pembentukan dana abadi daerah."
+    },
+    {
+     "nomor": 2,
+     "teks": "Pembentukan dana abadi daerah sebagaimana dimaksud pada ayat (1) huruf a direncanakan sebesar Rp1.456.563.303.393,00 (satu triliun empat ratus lima puluh enam miliar lima ratus enam puluh tiga juta tiga ratus tiga ribu tiga ratus sembilan puluh tiga rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "15",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Selisih antara anggaran pendapatan daerah dengan anggaran belanja daerah mengakibatkan terjadinya surplus sebesar Rp905.650.640.468,00 (sembilan ratus lima miliar enam ratus lima puluh juta enam ratus empat puluh ribu empat ratus enam puluh delapan rupiah)."
+    },
+    {
+     "nomor": 2,
+     "teks": "Pembiayaan netto yang merupakan selisih penerimaan pembiayaan terhadap pengeluaran pembiayaan direncanakan sebesar (Rp905.650.640.468,00) (minus sembilan ratus lima miliar enam ratus lima puluh juta enam ratus empat puluh ribu empat ratus enam puluh delapan rupiah)."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "16",
+   "ayat": [
+    {
+     "nomor": 1,
+     "teks": "Dalam keadaan darurat termasuk keperluan mendesak, serta karena adanya perintah peraturan perundang-undangan, Pemerintah Aceh dapat melakukan pengeluaran yang belum tersedia anggarannya dan/atau pengeluaran melebihi pagu yang ditetapkan dalam Qanun ini, dengan cara terlebih dahulu melakukan perubahan atas Peraturan Gubernur tentang Penjabaran APBA Tahun Anggaran 2026, dan pemberitahuan kepada Pimpinan DPRA."
+    },
+    {
+     "nomor": 2,
+     "teks": "Perubahan atas Peraturan Gubernur tentang Penjabaran APBA Tahun Anggaran 2026 sebagaimana dimaksud pada ayat (1) selanjutnya ditampung dalam Qanun Aceh tentang Perubahan APBA atau dituangkan dalam Laporan Realisasi Anggaran (LRA) apabila tidak melakukan perubahan APBA atau telah melakukan perubahan APBA."
+    },
+    {
+     "nomor": 3,
+     "teks": "Keadaan darurat sebagaimana dimaksud pada ayat (1) meliputi:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "bencana alam, bencana non-alam, bencana sosial, dan/atau kejadian luar biasa;"
+      },
+      {
+       "label": "b",
+       "teks": "pelaksanaan operasi pencarian dan pertolongan; dan/atau"
+      },
+      {
+       "label": "c",
+       "teks": "kerusakan sarana/prasarana yang dapat mengganggu kegiatan pelayanan publik."
+      }
+     ]
+    },
+    {
+     "nomor": 4,
+     "teks": "Keperluan mendesak sebagaimana dimaksud pada ayat (1) meliputi:",
+     "huruf": [
+      {
+       "label": "a",
+       "teks": "kebutuhan daerah dalam rangka pelayanan dasar masyarakat yang anggarannya belum tersedia dalam tahun anggaran berjalan;"
+      },
+      {
+       "label": "b",
+       "teks": "belanja daerah yang bersifat mengikat dan belanja yang bersifat wajib;"
+      },
+      {
+       "label": "c",
+       "teks": "pengeluaran daerah yang berada di luar kendali pemerintah daerah dan tidak dapat diprediksikan sebelumnya, serta amanat peraturan perundang-undangan; dan/atau"
+      },
+      {
+       "label": "d",
+       "teks": "pengeluaran daerah lainnya yang apabila ditunda akan menimbulkan kerugian yang lebih besar bagi pemerintah daerah dan/atau masyarakat."
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "17",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Uraian lebih lanjut Anggaran Pendapatan dan Belanja Aceh sebagaimana dimaksud dalam Pasal 2, tercantum dalam Lampiran yang merupakan bagian yang tidak terpisahkan dari Qanun ini, terdiri dari:",
+     "huruf": [
+      {
+       "label": "1",
+       "teks": "Lampiran I Ringkasan APBA yang diklasifikasi menurut kelompok dan jenis pendapatan, belanja, dan pembiayaan;"
+      },
+      {
+       "label": "2",
+       "teks": "Lampiran II Ringkasan APBA yang diklasifikasi menurut Urusan Pemerintahan Daerah dan Organisasi;"
+      },
+      {
+       "label": "3",
+       "teks": "Lampiran III Rincian APBA menurut Urusan Pemerintahan Daerah, Organisasi, Program, Kegiatan, Sub Kegiatan, Kelompok, Jenis Pendapatan, Belanja dan Pembiayaan;"
+      },
+      {
+       "label": "4",
+       "teks": "Lampiran IV Rekapitulasi Belanja menurut Urusan Pemerintahan Daerah, Organisasi, Program, Kegiatan beserta hasil dan Sub Kegiatan beserta keluaran;"
+      },
+      {
+       "label": "5",
+       "teks": "Lampiran V Rekapitulasi Belanja Daerah Untuk Keselarasan dan Keterpaduan Urusan Pemerintahan Daerah dan Fungsi dalam Kerangka Pengelolaan Keuangan Negara;"
+      },
+      {
+       "label": "6",
+       "teks": "Lampiran VI Rekapitulasi Belanja untuk pemenuhan SPM;"
+      },
+      {
+       "label": "7",
+       "teks": "Lampiran VII Sinkronisasi Program pada RPJMD dengan rancangan APBA;"
+      },
+      {
+       "label": "8",
+       "teks": "Lampiran VIII Sinkronisasi Program, Kegiatan, dan Sub Kegiatan pada RKPD dan PPAS dengan Rancangan;"
+      },
+      {
+       "label": "9",
+       "teks": "Lampiran IX Sinkronisasi Program Prioritas Nasional dengan Program Prioritas Daerah;"
+      },
+      {
+       "label": "10",
+       "teks": "Lampiran X Daftar Jumlah pegawai per golongan dan per jabatan;"
+      },
+      {
+       "label": "11",
+       "teks": "Lampiran XI Daftar Piutang Daerah;"
+      },
+      {
+       "label": "12",
+       "teks": "Lampiran XII Daftar Penyertaan Modal Daerah dan Investasi Daerah Lainnya;"
+      },
+      {
+       "label": "13",
+       "teks": "Lampiran XIII Daftar Perkiraan Penambahan dan Pengurangan Aset Tetap Daerah dan Aset Lain-Lain;"
+      },
+      {
+       "label": "14",
+       "teks": "Lampiran XIV Daftar Sub Kegiatan Tahun Anggaran Sebelumnya yang diselesaikan dan dianggarkan kembali dalam tahun anggaran yang direncanakan;"
+      },
+      {
+       "label": "15",
+       "teks": "Lampiran XV Daftar Dana Cadangan Aceh; dan"
+      },
+      {
+       "label": "16",
+       "teks": "Lampiran XVI Daftar Pinjaman Aceh."
+      }
+     ]
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "18",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Gubernur menetapkan Peraturan Gubernur Aceh tentang Penjabaran Anggaran Pendapatan dan Belanja Aceh sebagai landasan operasional pelaksanaan APBA."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  },
+  {
+   "jenis": "pasal",
+   "nomor": "19",
+   "ayat": [
+    {
+     "nomor": null,
+     "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+    }
+   ],
+   "penjelasan": [],
+   "riwayat": []
+  }
+ ],
+ "penjelasan_umum": [],
+ "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+ "pengesahan": {
+  "disahkan": {
+   "tempat": "Banda Aceh",
+   "tanggal": "12 Februari 2026 M / 24 Sya'ban 1447 H",
+   "jabatan": "GUBERNUR ACEH",
+   "nama": "MUZAKIR MANAF"
+  },
+  "diundangkan": {
+   "tempat": "Banda Aceh",
+   "tanggal": "12 Februari 2026 M / 24 Sya'ban 1447 H",
+   "jabatan": "SEKRETARIS DAERAH ACEH",
+   "nama": "M. NASIR"
+  }
+ }
+}
