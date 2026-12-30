@@ -30189,20 +30189,20 @@
    "tahun": 2002,
    "singkatan": "UU Ketenagalistrikan 2002",
    "judul": "Ketenagalistrikan",
-   "status": "Berlaku",
-   "perubahan": "",
+   "status": "Dibatalkan MK, tidak berlaku (Putusan 001-021-022/PUU-I/2003)",
+   "perubahan": "Dibatalkan Putusan MK 001-021-022/PUU-I/2003",
    "pasal": 71,
    "angka": 0,
    "bpk_id": 44467,
    "pdf": "https://peraturan.bpk.go.id/Details/44467",
-   "versi": 2,
-   "berkas": "uu-20-2002-v2.json.gz",
-   "ukuran": 20313,
-   "ukuran_asli": 106476,
-   "sha256": "6999b0ede35a490c8c7b9e4f25e21d0c8239c9b820a6c9fdff550f697b0f5cb1",
+   "versi": 3,
+   "berkas": "uu-20-2002-v3.json.gz",
+   "ukuran": 20863,
+   "ukuran_asli": 108151,
+   "sha256": "a3d10e8e2a59065cf13d22a34b56badfe5d809787e70e6cec976624a38b3bb8a",
    "bukti": {
     "tingkat": "otomatis",
-    "tanggal": "2026-12-25"
+    "tanggal": "2026-12-30"
    }
   },
   {
@@ -36382,6 +36382,24 @@
    "ukuran": 43912,
    "ukuran_asli": 174725,
    "sha256": "e62706b7f252aaae10162dd927ff5f4b2bc99ab241bbb547548737c68add719f"
+  },
+  {
+   "slug": "mk-001-021-022-puu-i-2003",
+   "jenis_dokumen": "putusan-mk",
+   "jenis": "Putusan Mahkamah Konstitusi",
+   "nomor": "001-021-022/PUU-I/2003",
+   "tahun": 2003,
+   "tanggal": "15 Desember 2004",
+   "singkatan": "Putusan MK 001-021-022/PUU-I/2003",
+   "judul": "Pengujian Undang-Undang Nomor 20 Tahun 2002 tentang Ketenagalistrikan",
+   "hasil": "Dikabulkan sebagian",
+   "pokok": "Penguasaan negara atas listrik, pemecahan usaha (unbundling), dan kompetisi. Seluruh UU 20/2002 dibatalkan.",
+   "pdf": "https://s.mkri.id/public/content/persidangan/putusan/Putusan001PUUI2003.pdf",
+   "versi": 1,
+   "berkas": "mk-001-021-022-puu-i-2003-v1.json.gz",
+   "ukuran": 176205,
+   "ukuran_asli": 713722,
+   "sha256": "567dfc102abb21f2b83464310a5f3dbf65f93ecdea971b053754af1544380682"
   }
  ]
 }
