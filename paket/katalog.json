@@ -1,6 +1,6 @@
 {
  "format": 1,
- "terbit": "2026-12-29",
+ "terbit": "2026-12-30",
  "paket": [
   {
    "id": "dasar",
@@ -1621,7 +1621,9 @@
    "isi": [
     "perda-33-02-10-2026",
     "perda-34-71-8-2026",
-    "perda-35-11-2026"
+    "perda-35-11-2026",
+    "perda-11-1-2026",
+    "perda-11-2-2026"
    ]
   }
  ],
@@ -33547,6 +33549,58 @@
    "bukti": {
     "tingkat": "otomatis",
     "tanggal": "2026-12-29"
+   }
+  },
+  {
+   "slug": "perda-11-1-2026",
+   "jenis": "Peraturan Daerah",
+   "nomor": "1",
+   "tahun": 2026,
+   "singkatan": "Qanun Aceh 1/2026 APBA 2026",
+   "judul": "Anggaran Pendapatan dan Belanja Aceh Tahun Anggaran 2026",
+   "wilayah": "11",
+   "daerah": "Aceh",
+   "sebutan": "Qanun Aceh Nomor 1 Tahun 2026",
+   "status": "Berlaku",
+   "perubahan": "",
+   "pasal": 19,
+   "angka": "",
+   "bpk_id": null,
+   "pdf": "https://jdih.acehprov.go.id/dih/detail/21758048-6818-4a2f-a0fd-57454615f990",
+   "versi": 1,
+   "berkas": "perda-11-1-2026-v1.json.gz",
+   "ukuran": 6567,
+   "ukuran_asli": 31137,
+   "sha256": "ea29bb64fff0c90568ec181fa4733049c30f1da52a160f495e30a44cfefaab49",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-30"
+   }
+  },
+  {
+   "slug": "perda-11-2-2026",
+   "jenis": "Peraturan Daerah",
+   "nomor": "2",
+   "tahun": 2026,
+   "singkatan": "Qanun Aceh 2/2026 Perubahan Kedua Perangkat Aceh",
+   "judul": "Perubahan Kedua atas Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh",
+   "wilayah": "11",
+   "daerah": "Aceh",
+   "sebutan": "Qanun Aceh Nomor 2 Tahun 2026",
+   "status": "Berlaku",
+   "perubahan": "Mengubah Qanun Aceh Nomor 13 Tahun 2016",
+   "pasal": 2,
+   "angka": "4 butir perubahan",
+   "bpk_id": null,
+   "pdf": "https://jdih.acehprov.go.id/dih/detail/3a55e9bd-f6d1-4cfa-b0e7-0846aebe55f4",
+   "versi": 1,
+   "berkas": "perda-11-2-2026-v1.json.gz",
+   "ukuran": 4104,
+   "ukuran_asli": 16622,
+   "sha256": "ebd67134315ee8479b36e9cfb9d808a48a5674add0126206b5271246519113fd",
+   "bukti": {
+    "tingkat": "otomatis",
+    "tanggal": "2026-12-30"
    }
   }
  ],
