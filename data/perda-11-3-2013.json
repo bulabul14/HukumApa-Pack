@@ -1,0 +1,1746 @@
+{
+  "id": "perda-11-3-2013",
+  "slug": "perda-11-3-2013",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2013,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 3 Tahun 2013",
+  "judul": "Bendera dan Lambang Aceh",
+  "singkatan": "Qanun Aceh 3/2013 Bendera dan Lambang Aceh",
+  "lembaran_negara": "Lembaran Aceh Tahun 2013 Nomor 3, Tambahan Lembaran Aceh Nomor 49",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 3 Tahun 2013",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/822eacc9-eb5f-4143-9084-29e49a829838"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 25 Maret 2013. Ketentuan adzan pengibaran Bendera Aceh (Pasal 27) dicabut oleh Qanun Aceh Nomor 2 Tahun 2018 tentang Himne Aceh.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 2 Tahun 2018",
+        "slug": "perda-11-2-2018",
+        "tanggal": "2018-10-08",
+        "catatan": "Mencabut ketentuan adzan pengibaran Bendera Aceh (diganti Himne Aceh Mulia)."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa Bendera dan Lambang Aceh merupakan sarana pemersatu, identitas, dan wujud eksistensi Aceh yang mencerminkan keistimewaan dan kekhususan Aceh sebagaimana diamanatkan dalam MoU Helsinki dan Undang-Undang Republik Indonesia Nomor 11 Tahun 2006 tentang Pemerintahan Aceh;",
+      "bahwa Bendera dan Lambang Aceh, merupakan manifestasi kebudayaan yang berakar pada sejarah perjuangan Rakyat Aceh, keragaman budaya, dan kesamaan dalam mewujudkan kesejahteraan dan kemakmuran Rakyat Aceh;",
+      "bahwa seiring dengan adanya Kesepahaman Damai antara Pemerintah Republik Indonesia dengan Gerakan Aceh Merdeka yang tertuang dalam butir 1.1.5 MoU Helsinki dan dipertegas kembali dalam pasal 246 Ayat (2) dan Pasal 247 Ayat (1) Undang-Undang Ayat 11 Tahun 2006 tentang Pemerintahan Aceh, maka Peraturan Daerah Istimewa Aceh Nomor 39 Tahun 1961 tentang Lambang Daerah Istimewaan Aceh, perlu diganti;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf d, perlu membentuk Qanun Aceh tentang Bendera dan Lambang Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Republik Indonesia Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Republik Indonesia Nomor 11 Tahun 2006 tentang Pemerintah Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Republik Indonesia Nomor 24 Tahun 2009 tentang Bendera, Bahasa dan Lambang Negara serta Lagu Kebangsaan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 5035);",
+      "Peraturan Pemerintah Nomor 42 Tahun 1958 tentang Panji dan Bendera Jabatan (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 1635);",
+      "Peraturan Pemerintah Nomor 43 Tahun 1958 tentang Penggunaan Lambang Negara (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 71, Tambahan Lembaran Negara Republik Indonesia Nomor 1636);",
+      "Peraturan Pemerintah Nomor 20 Tahun 2007 tentang Partai Politik Lokal di Aceh (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 46, Tambahan Lembaran Negara Republik Indonesia Nomor 4711);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG BENDERA DAN LAMBANG ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah Provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/Walikota."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh Pemerintah Kabupaten/Kota dan Dewan Perwakilan Rakyat Daerah Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "6",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Bupati/Walikota adalah kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "8",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui Pemilihan Umum."
+                },
+                {
+                  "label": "9",
+                  "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota dan selanjutnya disingkat DPRK adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui Pemilihan Umum."
+                },
+                {
+                  "label": "10",
+                  "teks": "Bendera Merah Putih adalah bendera Nasional dalam Negara Kesatuan Republik Indonesia berdasarkan Undang Undang Dasar Negara Republik Indonesia Tahun 1945;"
+                },
+                {
+                  "label": "11",
+                  "teks": "Bendera Aceh adalah salah satu simbol pemersatu masyarakat Aceh sebagai lambang yang mencerminkan keistimewaan dan kekhususan Aceh."
+                },
+                {
+                  "label": "12",
+                  "teks": "Lambang Aceh adalah salah satu simbol keistimewaan dan kekhususan Aceh."
+                }
+              ],
+              "teks": "Dalam Qanun Aceh ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Islam;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kepastian hukum;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kepentingan umum;"
+                },
+                {
+                  "label": "d",
+                  "teks": "ketertiban, ketentraman dan kedamaian;"
+                },
+                {
+                  "label": "e",
+                  "teks": "persatuan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kehormatan; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "keserasian dan keselarasan."
+                }
+              ],
+              "teks": "Pengaturan Bendera dan Lambang Aceh sebagai simbol identitas wujud eksistensi Aceh dilaksanakan berdasarkan asas:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melambangkan syiar Islam;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memastikan bahwa Aceh berhak menentukan dan menetapkan bendera dan lambang yang mencerminkan keistimewaan dan kekhususan."
+                },
+                {
+                  "label": "c",
+                  "teks": "mengutamakan kepentingan umum di atas kepentingan pribadi dan golongan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan ketentraman dan ketertiban dalam mewujudkan kedamaian Aceh;"
+                },
+                {
+                  "label": "e",
+                  "teks": "memperkuat persatuan dan kesatuan masyarakat Aceh dalam kebhinnekaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "menjunjung tinggi kehormatan dan martabat rakyat Aceh; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "menjadikan kilas baru sejarah perjalanan kehidupan masyarakat Aceh yang serasi, selaras dan seimbang dengan daerah-daerah lain menuju keadaan yang damai, adil, makmur, sejahtera dan bahagia."
+                }
+              ],
+              "teks": "Pengaturan Bendera dan Lambang Aceh bertujuan untuk:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "BENDERA ACEH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "4",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bendera Aceh berbentuk empat persegi panjang dengan ukuran lebar 2/3 (dua pertiga) dari panjang, dua buah garis lurus putih di bagian atas, dua buah garis lurus putih di bagian bawah, satu garis hitam di bagian atas, satu garis hitam di bagian bawah, dan di bagian tengah bergambar bulan bintang dengan warna dasar merah, putih dan hitam."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Satu garis hitam di bagian atas dan satu garis hitam di bagian bawah sebagaimana dimaksud pada ayat (1), besarnya dua kali dari ukuran garis putih yang mengapitnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dua buah garis lurus warna putih pada bagian atas dan dua buah garis lurus warna putih pada bagian bawah sebagaimana dimaksud pada ayat (1) berukuran sama yang besarnya setengah dari garis warna hitam."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Satu garis warna hitam pada bagian atas dan satu garis warna hitam pada bagian bawah sebagaimana dimaksud pada ayat (1) berukuran dua kali lebih besar dari garis warna putih."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dasar warna merah pada bagian atas dan dasar warna merah pada bagian bawah berukuran sama besar dengan garis warna hitam."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dasar warna merah pada bagian tengah menyesuaikan dengan besarnya bendera sebagaimana dimaksud pada ayat (1)."
+                },
+                {
+                  "nomor": 7,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dasar warna merah, melambangkan jiwa keberanian dan kepahlawanan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "garis warna putih, melambangkan perjuangan suci;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "garis warna hitam, melambangkan duka cita perjuangan rakyat Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Bulan sabit berwana putih, melambangkan lindungan cahaya iman; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Bintang bersudut lima berwarna putih, melambangkan rukun Islam."
+                    }
+                  ],
+                  "teks": "Makna Bendera Aceh sebagaimana dimaksud pada ayat (1) adalah sebagai berikut:"
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Bendera Aceh sebagaimana dimaksud pada ayat (1) dibuat dari kain yang warnanya tidak mudah luntur."
+                },
+                {
+                  "nomor": 9,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ukuran 150 cm x 225 cm untuk penggunaan di halaman"
+                    },
+                    {
+                      "label": "1",
+                      "teks": "kantor Gubernur;"
+                    },
+                    {
+                      "label": "2",
+                      "teks": "kantor DPRA;"
+                    },
+                    {
+                      "label": "3",
+                      "teks": "istana Wali Nanggroe Aceh;"
+                    },
+                    {
+                      "label": "4",
+                      "teks": "meuligoe Gubernur/Wakil Gubernur;"
+                    },
+                    {
+                      "label": "5",
+                      "teks": "meuligoe Bupati/Wakil Bupati, dan Walikota/Wakil Walikota;"
+                    },
+                    {
+                      "label": "6",
+                      "teks": "kantor Bupati/Walikota, kantor DPRK dan kantor-kantor pemerintahan lainnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "ukuran 120 cm x 180 cm untuk penggunaan di lapangan umum;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "ukuran 100 cm x 150 cm untuk penggunaan di ruangan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "ukuran 36 cm x 54 cm untuk penggunaan di mobil Gubenur /Wakil Gubernur, Bupati/Wakil Bupati dan Walikota /Wakil Walikota;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "ukuran 30 cm x 45 cm untuk penggunaan di mobil pejabat Pemerintah Aceh, Pemerintah Kabupaten/kota; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "ukuran 10 cm x 15 cm untuk penggunaan di meja."
+                    }
+                  ],
+                  "teks": "Bendera Aceh sebagaimana dimaksud pada ayat (1) dibuat dengan ketentuan:"
+                },
+                {
+                  "nomor": 10,
+                  "teks": "Untuk keperluan selain sebagaimana dimaksud pada ayat (9), bendera yang merepresentasikan Bendera Aceh dapat dibuat dari bahan yang berbeda dengan bahan sebagaimana dimaksud pada ayat (8) dan ukuran yang berbeda dengan ukuran sebagaimana dimaksud pada ayat (9)."
+                },
+                {
+                  "nomor": 11,
+                  "teks": "Bentuk dan warna Bendera Aceh sebagaimana dimaksud pada ayat (1) sampai dengan ayat (9) adalah sebagaimana tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penggunaan Bendera Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Penggunaan Bendera Aceh dapat berupa pengibaran dan/atau pemasangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dalam “keadaan tertentu” adalah: a. keadaan menghormati kunjungan Kepala Negara atau Pemerintahan negara lain; b. keadaan menghormati kunjungan Gubernur Provinsi lain ; c. perlombaan olah raga; d. renungan suci; e. keadaan sangat bersuka cita; atau f. keadaan sangat berduka cita."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Termasuk dalam pengertian Peringatan Hari Besar Aceh atau hari bersejarah lainnya seperti Peringatan Hari Tsunami Aceh, Hari Penandatangangan Kesepahaman Bersama (MoU Helsinki) antara Pemerintah dan Gerakan Aceh Merdeka, serta Hari Pendidikan Aceh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengibaran dan/atau pemasangan Bendera Aceh sebagaimana dimaksud dalam Pasal 5 dilakukan pada waktu antara matahari terbit atau pukul 07.00 WIB sampai dengan matahari terbenam atau pukul 18.00 WIB."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam keadaan tertentu pengibaran dan/atau pemasangan Bendera Aceh dapat dilakukan pada malam hari."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bendera Aceh wajib dikibarkan pada setiap Peringatan Hari Besar Aceh (PHBA) atau peringatan hari bersejarah lainnya di samping Bendera Merah Putih."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengibaran Bendera Aceh pada Peringatan Hari Besar Aceh atau hari bersejarah lainnya sebagaimana dimaksud pada ayat (3) diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Istana Wali Nanggroe Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kantor Gubernur Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kantor bupati/walikota;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "gedung atau kantor lembaga Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "gedung atau kantor lembaga instansi vertikal di Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "gedung atau kantor lembaga Pemerintah Kabupaten/Kota di Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "gedung atau kantor DPRA;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "gedung atau kantor DPRK;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "gedung atau kantor penghubung dan/atau perwakilan Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "gedung atau kantor Badan Usaha Milik Negara;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "gedung atau kantor Badan Usaha Milik Aceh;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "gedung atau kantor Badan Usaha Milik Pemerintah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "gedung atau kantor Camat;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "gedung atau kantor Mukim atau nama lain;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "gedung atau kantor Keuchik atau nama lain;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "gedung atau halaman satuan pendidikan;"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "gedung atau kantor swasta;"
+                    },
+                    {
+                      "label": "r",
+                      "teks": "rumah jabatan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "s",
+                      "teks": "rumah jabatan pimpinan DPRA;"
+                    },
+                    {
+                      "label": "t",
+                      "teks": "rumah jabatan Bupati/Walikota dan Wakil Bupati/Wakil Walikota;"
+                    },
+                    {
+                      "label": "u",
+                      "teks": "rumah jabatan pimpinan DPRK;"
+                    },
+                    {
+                      "label": "v",
+                      "teks": "gedung atau kantor atau rumah jabatan lainnya; dan/atau"
+                    },
+                    {
+                      "label": "w",
+                      "teks": "pos perbatasan dan pulau-pulau terdepan/terluar di wilayah Aceh."
+                    }
+                  ],
+                  "teks": "Di samping Bendera Merah Putih, Bendera Aceh sebagaimana dimaksud dalam Pasal 4 dikibarkan pada:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengibaran Bendera Aceh dilakukan disamping kiri Bendera Merah Putih dengan ukuran tidak lebih tinggi dari Bendera Merah Putih."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pertemuan resmi Pemerintah Aceh dan/atau organisasi pemerintah/swasta;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kendaraan dinas;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "perayaan keagamaan atau adat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pertandingan olahraga; dan/atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "perayaan/peristiwa bersejarah lainnya."
+                    }
+                  ],
+                  "teks": "Bendera Aceh dapat dikibarkan dan/atau dipasang pada:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Disamping Bendera Merah Putih, Bendera Aceh dipasang pada mobil dinas Wali Nanggroe, Gubernur/Wakil Gubernur, Pimpinan DPR Aceh, Bupati/Wakil Bupati, Walikota/Wakil Walikota, Pimpinan DPR Kabupaten/Kota, sebagai tanda kedudukan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bendera Aceh sebagai tanda kedudukan sebagaimana dimaksud pada ayat (2), dipasang di samping kiri bagian depan mobil."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Dalam hal Bendera Aceh sebagai tanda berkabung bersamaan pengibarannya dengan Bendera Merah Putih dalam rangka peringatan hari-hari besar nasional, maka dua Bendera dikibarkan berdampingan, yang sebelah kiri dipasang setengah tiang dan yang sebelah kanan dipasang penuh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "tanda perdamaian; dan/atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tanda berkabung."
+                    }
+                  ],
+                  "teks": "Bendera Aceh dapat dikibarkan sebagai:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bendera Aceh sebagai tanda perdamaian sebagaimana dimaksud pada ayat (1) huruf a, digunakan apabila terjadi perselisihan antara kelompok masyarakat, antara warga masyarakat satu Kabupaten/Kota dengan Kabupaten/Kota lainnya di Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bendera Aceh sebagai tanda perdamaian dikibarkan pada saat terjadi perselisihan sebagaimana dimaksud pada ayat (2), setiap pihak yang berselisih wajib menghentikan perselisihan tersebut."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Bendera Aceh sebagai tanda berkabung sebagaimana dimaksud pada ayat (1) huruf b dikibarkan apabila Wali Nanggroe, Waliul’ahdi, pejabat Pemerintahan Aceh, Pejabat Pemerintahan Kabupaten/Kota, Alim ulama, tokoh nasional asal Aceh, tokoh adat dan tokoh masyarakat Aceh yang kharismatik meninggal dunia."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Bendera Aceh sebagai tanda berkabung sebagaimana dimaksud pada ayat (4), dikibarkan setengah tiang selama 3 (tiga) hari berturut-turut terhitung mulai tanggal yang bersangkutan meninggal dunia."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan mengenai kriteria pejabat Pemerintahan Aceh, Pejabat Pemerintahan Kabupaten/Kota, Alim ulama, tokoh nasional asal Aceh, tokoh adat dan tokoh masyarakat Aceh yang kharismatik, diatur lebih lanjut dengan Peraturan Gubernur."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Penetapan pejabat Pemerintahan Aceh, Pejabat Pemerintahan Kabupaten/Kota, Alim ulama, tokoh nasional asal Aceh, tokoh adat dan tokoh masyarakat Aceh yang kharismatik sesuai dengan kriteria sebagaimana dimaksud pada ayat (6), ditetapkan dengan Keputusan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "ketiga",
+          "judul": "Tata Cara Penggunaan Bendera Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bendera Aceh dikibarkan dan/atau dipasang pada tiang yang tingginya tidak lebih tinggi dari Bendera Merah Putih"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tali Bendera Aceh dipasang pada sisi kanan bendera dan diikat pada tali tiang bendera sebagaimana dimaksud pada ayat (1)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bendera Aceh yang dipasang pada dinding, dipasang membujur rata."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengibaran Bendera Aceh dinaikkan atau diturunkan pada tiang secara perlahan-lahan, dengan khidmat, dan tidak menyentuh tanah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bendera Aceh yang dikibarkan setengah tiang, dinaikkan hingga ke ujung tiang, dihentikan sebentar dan kemudian diturunkan tepat setengah tiang."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal Bendera Aceh sebagaimana dimaksud pada ayat (2) hendak diturunkan, terlebih dahulu dinaikkan hingga ujung tiang, dihentikan sebentar, dan kemudian diturunkan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengibaran Bendera Aceh pada Peringatan Hari Besar Aceh sebagaimana dimaksud dalam Pasal 6 Ayat (3) diiringi dengan Himne Aceh."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Himne Aceh sebagaimana dimaksud pada ayat (4) dinyanyikan oleh kelompok oubade dan/atau peserta upacara."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pengaturan lebih lanjut mengenai Himne Aceh akan diatur dengan Qanun Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pada waktu pengibaran atau penurunan Bendera Aceh, setiap orang yang hadir memberi hormat dengan berdiri tegak dan khidmat sambil menghadap pada Bendera Aceh sampai pengibaran atau penurunannya selesai."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam hal penandatanganan perjanjian internasional antara Wali Nanggroe atau pejabat Pemerintahan Aceh dengan pejabat negara lain, disamping Bendera Merah Putih dan Bendera Negara lain, dipasang Bendera Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengibaran Bendera Aceh sebagaimana dimaksud dalam Pasal 8 ayat (1), ditempatkan di sisi kiri Bendera Merah Putih, pada halaman depan gedung, kantor, rumah, dan satuan pendidikan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dipasang pada meja rapat bagian kiri pimpinan rapat dengan ketinggian tidak lebih tinggi dari Bendera Merah Putih atau bendera nasional negara lain;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "dipasang pada dinding, di atas sebelah belakang pimpinan rapat bagian kiri;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Di pasang pada tiang, ditempatkan di sebelah kanan pimpinan rapat atau mimbar, yang posisinya di sebelah kiri dengan ketinggian tidak lebih tinggi dari Bendera Merah Putih atau bendera nasional negara lainnya."
+                    }
+                  ],
+                  "teks": "Dalam hal Bendera Aceh dipasang pada pertemuan atau rapat maka pengaturannya dilakukan sebagai berikut:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bendera Aceh tidak dipasang bersilang dengan Bendera Merah Putih atau bendera nasional negara lain atau panji organisasi massa dan organisasi politik."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "apabila terdapat sebuah bendera atau panji organisasi massa dan organisasi politik, maka Bendera Aceh dipasang di sebelah kanan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "apabila terdapat dua atau lebih bendera atau panji organisasi massa dan organisasi politik, maka Bendera Aceh ditempatkan di depan baris bendera atau panji organisasi di posisi tengah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "apabila Bendera Aceh dibawa dengan tiang bersama dengan bendera atau panji organisasi massa dan organisasi politik dalam pawai atau defile, maka Bendera Aceh dibawa di depan rombongan dan berada dibelakang Bendera Merah Putih."
+                    }
+                  ],
+                  "teks": "Dalam hal Bendera Aceh dipasang bersama dengan bendera atau panji organisasi massa dan organisasi politik, maka Bendera Aceh ditempatkan dengan ketentuan:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bendera Aceh sebagaimana dimaksud pada ayat (1) dibuat lebih besar dan dipasang lebih tinggi dari bendera atau panji organisasi massa dan organisasi politik."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Bendera Aceh yang digunakan sebagai lencana dipasang pada pakaian di dada sebelah kiri."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "LAMBANG ACEH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Singa;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bintang lima;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "bulan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "perisai;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "rencong;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "buraq;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "rangkaian bunga;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "daun padi;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "semboyan Hudep Beu Sare Mate Beu Sajan dalam tulisan Jawi;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "huruf ta dalam tulisan arab; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "jangkar."
+                    }
+                  ],
+                  "teks": "Lambang Aceh berbentuk gambar yang terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Singa, melambangkan adat bak Poteu Meureuhom;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Bintang lima, melambangkan Rukun Islam;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Bulan, melambangkan tjahaya iman;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Perisai, melambangkan Aceh menguasai laut, darat dan udara;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Rencong, melambangkan Reusam Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Burak, melambangkan hukum-hukum bak Syiah Kuala;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "Rangkaian bunga, melambangkan Qanun bak Putroe Phang;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Daun padi, melambangkan kemakmuran;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "Semboyan hudep beusare mate beu sajan, bermakna kerukunan hidup rakyat Aceh;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "Kemudi, melambangkan kepemimpinan Aceh berasaskan musyawarah dan mufakat oleh Majelis Tuha Peuet dan Majelis Tuha Lapan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "Huruf ta, dalam tulisan aksara arab bermakna pemimpin Aceh adalah umara dan ulama yang diberi gelar Tuanku, Teuku, Tengku dan Teungku; dan"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "Jangkar, melambangkan Aceh daerah kepulauan;"
+                    }
+                  ],
+                  "teks": "Makna lambang Aceh sebagaimana dimaksud pada ayat (1) adalah sebagai berikut:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kuning;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kuning keemasan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "hitam; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "biru."
+                    }
+                  ],
+                  "teks": "Lambang Aceh sebagaimana dimaksud pada ayat (1) menggunakan warna dasar yang terdiri atas:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Bentuk dan warna Lambang Aceh sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) sebagaimana tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penggunaan Lambang Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dalam gedung atau kantor; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "luar gedung atau kantor."
+                    }
+                  ],
+                  "teks": "Lambang Aceh digunakan di:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": "Angka 1",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Angka 2",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Angka 3",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Angka 4",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Angka 5",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Lembaga Teknis” adalah Satuan Kerja Perangkat Aceh yang meliputi Badan, Kantor, RumahSakit, Inspektorat Aceh, Satuan Polisi Pamong Praja dan Wilayatul Hisbah serta Sekretariat Koprs Pegawai Republik Indonesia (KORPRI) di lingkunganPemerintah Aceh. Yang dimaksud dengan “Lembaga Aceh” adalah Satuan Kerja Perangkat Aceh yang meliputi Sekretariat Majelis Permusyawaratan Ulama, Sekretariat Majelis Adat, Sekretariat Majelis Pendidikan Daerah, dan Sekretariat Baitul Mal;"
+                    }
+                  ]
+                },
+                {
+                  "label": "Angka 6",
+                  "isi": [
+                    {
+                      "teks": ". Yang dimaksud dengan “Lembaga Non Struktural Aceh” adalah lembaga fungsional sebagai penyelenggara kesistimewaan Aceh yang meliputi Majelis Permusyawaratan Ulama, Majelis Adat, Majelis Pendidikan Daerah, dan Baitul Mal;"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "Wali Nanggroe;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "Kepala Pemerintah Aceh;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "DPRA;"
+                        },
+                        {
+                          "label": "4",
+                          "teks": "Keurukon Katibul Wali;"
+                        },
+                        {
+                          "label": "5",
+                          "teks": "Sekretariat Aceh, Sekretariat DPRA, Dinas, Lembaga Teknis, dan Lembaga Aceh; dan"
+                        },
+                        {
+                          "label": "6",
+                          "teks": "Lembaga Non Struktural Aceh;"
+                        }
+                      ],
+                      "teks": "pada kop naskah dinas:"
+                    },
+                    {
+                      "label": "b",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "Wali Nanggroe;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "Kepala Pemerintah Aceh;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "DPR Aceh;"
+                        },
+                        {
+                          "label": "4",
+                          "teks": "Keurukon Katibul Wali"
+                        },
+                        {
+                          "label": "5",
+                          "teks": "Sekretariat Aceh, Sekretariat DPR Aceh, Dinas, Lembaga Teknis, dan Lembaga Aceh;"
+                        }
+                      ],
+                      "teks": "sebagai cap/stempel kop naskah dinas:"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pada Lembaran Aceh, Tambahan Lembaran Aceh, Berita Aceh, dan Tambahan Berita Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pada dokumen resmi yang diterbitkan Pemerintahan Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "sebagai atribut atau simbol Pakaian Dinas Harian (PDH) Pegawai Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pada surat tanda jasa dan tanda kehormatan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pada lencana gelar kehormatan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "dalam penyelenggaraan peristiwa resmi; dan/atau"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "dalam buku dan majalah yang diterbitkan oleh Pemerintah Aceh;"
+                    }
+                  ],
+                  "teks": "Selain digunakan sebagaimana dimaksud dalam Pasal 18, Lambang Aceh juga digunakan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "istana Wali Nanggroe;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "meuligoe Gubernur/Wakil Gubernur, Bupati/Wakil Bupati dan Walikota/Wakil Walikota;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kantor Lembaga Wali Nanggroe/Keurukon Katibul Wali Wali;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kantor Kepala Pemerintah Aceh/kabupaten/kota;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kantor DPRA/DPRK;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "kantor Dinas Aceh/kabupaten/kota;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "kantor Lembaga Teknis Aceh/kabupaten/kota;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "kantor Lembaga Aceh/kabupaten/kota;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "kantor Lembaga Non Struktural Aceh/kabupaten/kota;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "kantor penghubung dan perwakilan Aceh;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "Kantor Camat, mukim dan Keuchik atau nama lain;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "gedung dan ruang lembaga pendidikan; dan"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "gedung atau kantor resmi Pemerintahan Aceh lainnya"
+                    }
+                  ],
+                  "teks": "Gedung atau kantor sebagaimana dimaksud dalam Pasal 18 huruf a dan huruf b adalah:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penggunaan Lambang Aceh di dalam dan di luar gedung atau kantor sebagaimana dimaksud dalam Pasal 18 huruf a dan huruf b diletakkan pada tempat yang strategis dan mudah terlihat."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penggunaan lambang Aceh pada kop naskah dinas sebagaimana dimaksud dalam Pasal 19 huruf a angka 1 sampai dengan angka 5, diletakkan pada bagian tengah atas halaman pertama dokumen."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penggunaan lambang Aceh pada kop naskah dinas lembaga non struktural Aceh sebagaimana dimaksud dalam Pasal 19 huruf a angka 6, diletakkan pada bagian kanan atas halaman pertama dokumen."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penggunaan lambang Aceh pada cap/stempel sebagaimana dimaksud dalam Pasal 19 huruf b, diletakkan pada bagian tengah cap/stempel."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penggunaan Lambang Aceh pada Lembaran Aceh, Tambahan Lembaran Aceh, Berita Aceh, dan Tambahan Berita Aceh sebagaimana dimaksud dalam Pasal 19 huruf c, diletakkan di bagian tengah atas halaman pertama dokumen."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penggunaan Lambang Aceh pada dokumen resmi yang diterbitkan Pemerintah Aceh sebagaimana dimaksud dalam Pasal 19 huruf d, diletakkan di bagian kiri halaman dokumen."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Lambang Aceh sebagai atribut atau simbol sebagaimana dimaksud dalam Pasal 19 huruf e, dipasang pada lengan sebelah kiri."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Lambang Aceh yang digunakan pada surat tanda jasa dan tanda kehormatan sebagaimana dimaksud dalam Pasal 19 huruf f, dipasang pada bagian tengah atas halaman pertama dokumen."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Lambang Aceh yang digunakan sebagai lencana gelar kehormatan sebagaimana dimaksud dalam Pasal 19 huruf g, dipasang pada bagian dada sebelah kanan."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Lambang Aceh yang digunakan dalam penyelenggaraan peristiwa resmi sebagaimana dimaksud dalam Pasal 19 huruf h, dipasang pada prasasti, gapura dan/atau bangunan lain yang layak dan pantas."
+                },
+                {
+                  "nomor": 10,
+                  "teks": "Lambang Aceh yang digunakan dalam buku dan majalah yang diterbitkan oleh Pemerintah Aceh sebagaimana dimaksud dalam Pasal 19 huruf i, dipasang pada bagian tengah atau sudut kiri halaman depan dokumen."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ukuran Lambang Aceh disesuaikan dengan ukuran ruangan dan tempat atau halaman dokumen yang akan diterbitkan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Lambang Aceh sebagaimana dimaksud dalam Pasal 17 dibuat dari bahan yang kuat, tahan lama dan tidak mudah rusak, luntur dan patah."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "KEWAJIBAN DAN LARANGAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kewajiban",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap orang yang berdomisili di Aceh wajib memelihara, menjaga, dan menggunakan Bendera dan Lambang Aceh sebagai simbol keistimewaan dan kekhususan serta kehormatan rakyat Aceh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Larangan terhadap Bendera Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "merusak, merobek, menginjak-injak, membakar, atau melakukan perbuatan lain dengan maksud menodai, menghina, atau merendahkan kehormatan Bendera Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memakai Bendera Aceh untuk reklame atau iklan komersial;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengibarkan Bendera Aceh yang rusak, robek, luntur, kusut, atau kusam; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memakai Bendera Aceh untuk langit-langit, atap, pembungkus barang, dan penutup barang yang dapat menurunkan kehormatan Bendera Aceh."
+                    }
+                  ],
+                  "teks": "Setiap orang dilarang:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Larangan terhadap Lambang Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mencoret, menulis, menggambar, atau membuat rusak Lambang Aceh dengan maksud menodai, menghina atau merendahkan kehormatan Lambang Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menggunakan Lambang Aceh yang rusak dan tidak sesuai dengan bentuk, warna, dan ukuran yang sesuai;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membuat lambang untuk kepentingan perseorangan, partai politik, perkumpulan, organisasi dan/atau perusahaan yang sama atau menyerupai Lambang Aceh; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menggunakan Lambang Aceh untuk keperluan selain yang diatur dalam Qanun ini."
+                    }
+                  ],
+                  "teks": "Setiap orang dilarang:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Setiap orang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 24 dan Pasal 25 diancam dengan pidana kurungan paling lama 6 (enam) bulan dan/atau denda paling banyak Rp. 50.000.000,00 (lima puluh juta rupiah)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Sebelum Qanun Aceh tentang Hymne Aceh disahkan/ditetapkan dan diundangkan, Pengibaran Bendera Aceh pada Peringatan Hari Besar Aceh sebagaimana dimaksud dalam Pasal 11 Ayat (4) diiringi Adzan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada saat berlakunya Qanun ini, maka Peraturan Daerah Istimewa Aceh Nomor 39 Tahun 1961 tentang Lambang Daerah Istimewa Aceh (Lembaran Daerah Istimewa Aceh Nomor 97 Tahun 1961), dicabut dan dinyatakan tidak berlaku."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hal-hal yang belum diatur dalam Qanun ini sepanjang mengenai peraturan pelaksanaannya, akan diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement Helsinki yang ditandatangani pada tanggal 15 Agustus 2005 menandakan kilas baru sejarah perjalanan Provinsi Aceh dan kehidupan masyarakatnya menuju keadaan yang damai, adil, makmur, sejahtera, dan bermartabat. Hal yang patut dipahami bahwa Nota Kesepahaman tersebut adalah suatu bentuk rekonsiliasi secara bermartabat menuju pembangunan sosial, ekonomi, dan politik di Aceh secara berkelanjutan.",
+    "Sistem Pemerintahan Negara Kesatuan Republik Indonesia berdasarkan Undang Undang Dasar Negara Republik Indonesia Tahun 1945 mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa. Dalam perjalanan ketatanegaraan Negara Republik Indonesia telah menempatkan Aceh sebagai satuan pemerintahan daerah yang bersifat istimewa dan khusus terkait dengan karakter khas sejarah perjuangan masyarakat Aceh yang memiliki ketahanan dan daya juang tinggi.",
+    "Salah satu bentuk dari pengakuan terhadap keistimewaan dan kekhususan Aceh sebagaimana tercantum dalam angka 1.1.5 MoU Helsinki dan Pasal 246 ayat (2) dan pasal 247 ayat (1) Undang-Undang Republik Indonesia Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, adalah dengan diberikannya hak kepada Pemerintah Aceh untuk menentukan dan menetapkan Bendera dan Lambang Aceh sebagai simbol keistimewaan dan kekhususan tersebut. Dasar hukum terhadap pengakuan kedua simbol keistimewaan dan kekhususan Aceh tersebut perlu diatur dalam suatu Qanun Aceh."
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran I — Bentuk dan Warna Bendera Aceh (hlm. 20)",
+      "isi": [
+        "Gambar bentuk dan warna Bendera Aceh terdapat pada halaman 20 salinan resmi PDF. Makna: 1. Dasar merah, melambangkan jiwa keberanian dan kepahlawanan; 2. Garis putih, melambangkan perjuangan suci; 3. Garis hitam, melambangkan mengenang para syuhada yang telah gugur; 4. Bulan, melambangkan lindungan cahaya iman; 5. Bintang lima, melambangkan rukun Islam."
+      ],
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/822eacc9-eb5f-4143-9084-29e49a829838"
+    },
+    {
+      "judul": "Lampiran II — Bentuk dan Lambang Aceh (hlm. 21)",
+      "isi": [
+        "Gambar bentuk dan Lambang Aceh serta rincian 12 makna unsur lambang (Singa, Bintang lima, Bulan, Perisai, Rencong, Padi, Kapas, Lidah api, Semboyan hudep beusare mate beu sajan, Kemudi, Huruf ta, dan Jangkar) terdapat pada halaman 21 salinan resmi PDF."
+      ],
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/822eacc9-eb5f-4143-9084-29e49a829838"
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Maret 2013 / 13 Jumadil Awal 1434",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Maret 2013 / 13 Jumadil Awal 1434",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

@@ -1,0 +1,3680 @@
+{
+  "id": "perda-11-3-2022",
+  "slug": "perda-11-3-2022",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2022,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 3 Tahun 2022",
+  "judul": "Rencana Induk Pembangunan Kepariwisataan Aceh Tahun 2022-2037",
+  "singkatan": "Qanun Aceh 3/2022 RIPKA 2022-2037",
+  "lembaran_negara": "Lembaran Aceh Tahun 2022 Nomor 131, Tambahan Lembaran Daerah Aceh Nomor 131",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 3 Tahun 2022",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/cf6c30ea-06c5-4cd3-a20c-f78147035fd8"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 25 April 2022 untuk jangka waktu 2022 sampai 2037.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa Aceh memiliki keunggulan komperatif dibidang kepariwisataan dikarenakan letak posisinya yang strategis dijatur pelayaran internasional, keindahan panorama alam, keunikan budaya dan peninggalan sejarah yang merupakan aset Aceh, sehingga perlu ditumbuh kembangkan sebagai pendorong pembangunan dan peningkatan perekonomian;",
+      "bahwa pembangunan kepariwisataan Aceh diperlukan untuk mewujudkan pemerataan kesempatan berusaha dan memperoleh manfaat serta mampu menghadapi tantangan perubahan global;",
+      "bahwa berdasarkan ketentuan Pasal 9 ayat (2) Undang-Undang Nomor 10 Tahun 2009 tentang Kepariwisataan dan Pasal S5 Qanun Aceh Nomor 8 Tahun 2013 tentang Kepariwisataan, Pemerintah Aceh berwenang menyusun dan menetapkan Rencana Induk Pembangunan Kepariwisataan Aceh yang diatur dengan Qanun Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Qanun Aceh tentang Rencana Induk Pembangunan Kepariwisataan Aceh Tahun 2022 -— 2037;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 17 Tahun 2007 tentang Rencana Pembangunan Jangka Panjang Nasional Tahun 2005-2025 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 33, Tambahan Lembaran Negara Republik Indonesia Nomor 4700);",
+      "Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman Modal (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 4724);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 84, Tambahan Lembaran Negara Republik Indonesia Nomor 4739) sebagaimana telah diubah dengan Undang-Undang Nomor 1 Tahun 2014 tentang Perubahan Atas Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 5490);",
+      "Undang-Undang Nomor 10 Tahun 2009 tentang Kepariwisataan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 4966);",
+      "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 5038);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059);",
+      "Undang-Undang Nomor 11 Tahun 2010 tentang Cagar Budaya (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 5168);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 1 Tahun 2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 224, Tambahan Lembaran Negara Republik Indonesia Nomor 5587): 4",
+      "Undang-Undang Nomor 33 Tahun 2014 tentang Jaminan Produk Halal (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 295, Tambahan Lembaran Negara Republik Indonesia Nomor 5604);",
+      "Undang-Undang Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 6055);",
+      "Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 26 Tahun 2008 tentang Rencana Tata Ruang Wilayah Nasional (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 77, Tambahan Lembaran Negara Republik Indonesia Nomor 6042);",
+      "Peraturan Pemerintah Nomor 36 Tahun 2010 tentang Pengusahaan Pariwisata Alam di Suaka Margasatwa, Taman Nasional, Taman Hutan Raya, dan Taman Wisata Alam (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 44, Tambahan Lembaran Negara Republik Indonesia Nomor 5116);",
+      "Peraturan Pemerintah Nomor 50 Tahun 2011 tentang Rencana Induk Pembangunan Kepariwisataan Nasional Tahun 2010-2025 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 5262);",
+      "Qanun Aceh Nomor 9 Tahun 2012 tentang Rencana Pembangunan Jangka Panjang Aceh Tahun 2012-2032 (Lembaran Aceh Tahun 2012 Nomor 9, Tambahan Lembaran Aceh Nomor 9);",
+      "Qanun Aceh Nomor 8 Tahun 2013 tentang Kepariwisataan (Lembaran Aceh Tahun 2013 Nomor 8, Tambahan Lembaran Aceh Nomor 52);",
+      "Qanun Aceh Nomor 19 Tahun 2013 tentang Rencana Tata Ruang Wilayah Aceh 2013-2033 (Lembaran Aceh Tahun 2014 Nomor 1, Tambahan Lembaran Aceh Nomor 62);",
+      "Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-Pokok Syariat Islam (Lembaran Aceh Tahun 2014 Nomor 9, Tambahan Lembaran Aceh Nomor 9);",
+      "Qanun Aceh Nomor 8 Tahun 2016 tentang Sistem Jaminan Produk Halal (Lembaran Aceh Tahun 2016 Nomor 11, Tambahan Lembaran Aceh Nomor 83);",
+      "Qanun Aceh Nomor 1 Tahun 2020 tentang Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil Aceh Tahun 2020-2040 (Lembaran Aceh Tahun 2020 Nomor 1, Tambahan Lembaran Aceh Nomor 122);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG RENCANA INDUK PEMBANGUNAN KEPARIWISATAAN ACEH TAHUN 2022-2037."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Rencana Induk Pembangunan Kepariwisataan Aceh Tahun 2022-2037 yang selanjutnya disebut RIPKA adalah dokumen perencanaan pembangunan kepariwisataan Aceh untuk periode 15 (lima belas) tahun terhitung sejak tahun 2022 sampai dengan tahun 2037."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pembangunan Kepariwisataan adalah suatu proses perubahan kearah yang lebih baik yang meliputi upaya perencanaan, implementasi dan pengendalian dalam rangka penciptaan nilai tambah."
+                },
+                {
+                  "label": "3",
+                  "teks": "Kepariwisataan adalah seluruh kegiatan yang terkait dengan Pariwisata dan bersifat multidimensi serta multi disiplin yang muncul sebagai wujud kebutuhan setiap orang dan negara serta interaksi antara wisatawan, Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota dan pengusaha."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pariwisata adalah berbagai macam kegiatan wisata dan didukung berbagai fasilitas serta layanan yang disediakan oleh masyarakat, pengusaha, Pemerintah Pusat dan Pemerintah Daerah."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan Menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "6",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "7",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/ Walikota."
+                },
+                {
+                  "label": "8",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri dari Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "9",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur dan adil."
+                },
+                {
+                  "label": "10",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara pemerintahan daerah Kabupaten/Kota yang terdiri atas Bupati/ Walikota dan perangkat daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "11",
+                  "teks": "Wisata adalah kegiatan perjalanan yang dilakukan oleh seseorang atau sekelompok orang dengan mengunjungi tempat tertentu atau tujuan rekreasi, pengembangan pribadi, atau mempelajari keunikan daya tarik wisata yang dikunjungi dalam jangka waktu sementara."
+                },
+                {
+                  "label": "12",
+                  "teks": "Pasar Wisatawan adalah sekumpulan orang yang melakukan atau akan melakukan Wisata termasuk permintaan/kebutuhannya selama melakukan Wisata."
+                },
+                {
+                  "label": "13",
+                  "teks": "Wisatawan adalah orang yang melakukan kunjungan Wisata."
+                },
+                {
+                  "label": "14",
+                  "teks": "Destinasi Pariwisata adalah kawasan geografis yang berada dalam satu atau lebih wilayah administratif yang terdapat daya tarik Wisata, fasilitas umum, fasilitas Pariwisata, aksesibilitas serta masyarakat yang saling terkait dan melengkapi terwujudnya Kepariwisataan."
+                },
+                {
+                  "label": "15",
+                  "teks": "Destinasi Pariwisata Aceh yang selanjutnya disingkat DPA adalah Destinasi Pariwisata yang berskala Aceh."
+                },
+                {
+                  "label": "16",
+                  "teks": "Kawasan Pengembangan Pariwisata Aceh yang selanjutnya disingkat KPPA adalah suatu ruang Pariwisata yang mencakup luasan area tertentu sebagai suatu kawasan dengan komponen kepariwisataannya serta memiliki karakter atau tema produk Pariwisata tertentu yang dominan dan melekat kuat sebagai kekhasan dan keunggulan Aceh."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kawasan Strategis Pariwisata Aceh yang selanjutnya disingkat KSPA adalah kawasan yang memiliki fungsi utama Pariwisata atau memiliki potensi untuk pengembangan Pariwisata provinsi yang mempunyai pengaruh penting dalam satu atau lebih aspek, seperti pertumbuhan ekonomi, sosial dan budaya, pemberdayaan sumber daya alam, daya dukung lingkungan hidup serta pertahanan dan keamanan."
+                },
+                {
+                  "label": "18",
+                  "teks": "Kawasan Strategis Pariwisata Nasional yang selanjutnya disingkat KSPN adalah kawasan yang memiliki fungsi utama Pariwisata atau memiliki potensi untuk pengembangan Pariwisata nasional yang mempunyai pengaruh penting dalam satu atau lebih aspek. 4"
+                },
+                {
+                  "label": "19",
+                  "teks": "Pariwisata Halal adalah berbagai macam kegiatan Wisata yang terintegrasi dengan seperangkat layanan tambahan amenitas, atraksi, dan aksesibilitas yang ditujukan dan diberikan untuk memenuhi pengalaman, kebutuhan, keinginan dan ramah Wisatawan muslim."
+                },
+                {
+                  "label": "20",
+                  "teks": "Pariwisata Budaya adalah salah satu jenis kegiatan Wisata yang menitikberatkan pada daya tarik Wisata berupa hasil olah cipta, rasa dan karsa manusia sebagai makhluk budaya dan didukung berbagai fasilitas serta layanan yang disediakan oleh masyarakat, pengusaha, Pemerintah Pusat dan Pemerintah Daerah."
+                },
+                {
+                  "label": "21",
+                  "teks": "Daya Tarik Wisata adalah segala sesuatu yang memiliki keunikan, keindahan, dan nilai yang berupa keanekaragaman kekayaan alam, budaya dan hasil buatan manusia yang menjadi sasaran atau tujuan kunjungan Wisatawan."
+                },
+                {
+                  "label": "22",
+                  "teks": "Fasilitas Pariwisata adalah semua jenis sarana yang ditujukan untuk mendukung penciptaan kemudahan, kenyamanan, keselamatan Wisatawan dalam melakukan kunjungan pada Destinasi Pariwisata."
+                },
+                {
+                  "label": "23",
+                  "teks": "Aksesibilitas Pariwisata adalah semua jenis sarana dan prasarana transportasi yang mendukung pergerakan Wisatawan dari wilayah asal Wisatawan ke Destinasi Periwisata maupun pergerakan di dalam wilayah Destinasi Pariwisata dalam kaitan dengan motivasi kunjungan Wisata."
+                },
+                {
+                  "label": "24",
+                  "teks": "Prasarana Umum adalah kelengkapan dasar fisik suatu lingkungan yang pengadaannya memungkinkan suatu lingkungan dapat beroperasi dan berfungsi sebagaimana semestinya."
+                },
+                {
+                  "label": "25",
+                  "teks": "Industri Pariwisata adalah kumpulan usaha Pariwisata yang saling terkait dalam rangka menghasilkan barang dan/atau jasa bagi pemenuhan kebutuhan Wisatawan dalam penyelenggaraan Pariwisata Aceh."
+                },
+                {
+                  "label": "26",
+                  "teks": "Pemasaran Pariwisata adalah serangkaian proses untuk menciptakan, mengkomunikasikan, menyampaikan produk Wisata dan mengelola relasi dengan Wisatawan untuk mengembangkan Kepariwisataan dan seluruh pemangku kepentingannya di Aceh."
+                },
+                {
+                  "label": "27",
+                  "teks": "Kelembagaan Kepariwisataan adalah kesatuan unsur beserta jaringannya yang dikembangkan secara terorganisasi, meliputi Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota, swasta, masyarakat, sumber daya manusia, regulasi dan mekanisme operasional yang secara berkesinambungan guna menghasilkan perubahan ke arah pencapaian tujuan di bidang Kepariwisataan."
+                },
+                {
+                  "label": "28",
+                  "teks": "Organisasi Kepariwisataan adalah institusi baik di lingkungan pemerintah maupun swasta yang berhubungan dengan penyelenggaraan kegiatan Kepariwisataan."
+                },
+                {
+                  "label": "29",
+                  "teks": "Usaha Pariwisata adalah usaha yang menyediakan barang dan/atau jasa bagi pemenuhan kebutuhan Wisatawan dan penyelenggaraan Pariwisata. /"
+                },
+                {
+                  "label": "30",
+                  "teks": "Pengusaha Pariwisata adalah orang atau sekelompok orang yang melakukan kegiatan Usaha Pariwisata."
+                },
+                {
+                  "label": "31",
+                  "teks": "Sumber Daya Manusia Pariwisata yang selanjutnya disebut SDM Pariwisata adalah tenaga kerja yang pekerjaannya terkait secara langsung dan tidak langsung dengan kegiatan Kepariwisataan."
+                },
+                {
+                  "label": "32",
+                  "teks": "Kompetensi adalah seperangkat pengetahuan, keterampilan dan perilaku yang harus dimiliki, dihayati dan dikuasai oleh pekerja Pariwisata untuk mengembangkan profesionalitas kerja."
+                },
+                {
+                  "label": "33",
+                  "teks": "Sertifikasi adalah proses pemberian sertifikat kepada usaha dan pekerja Pariwisata untuk mendukung peningkatan mutu produk Pariwisata, pelayanan dan pengelolaan Kepariwisataan."
+                },
+                {
+                  "label": "34",
+                  "teks": "Gampong Wisata adalah suatu bentuk integrasi antara atraksi, akomodasi dan fasilitas pendukung yang disajikan dalam suatu struktur kehidupan masyarakat yang menyatu dengan tata cara dan tradisi yang berlaku."
+                },
+                {
+                  "label": "35",
+                  "teks": "Ekonomi Kreatif adalah perwujudan nilai tambah dari kekayaan intelektual yang bersumber dari kreativitas manusia yang berbasis warisan budaya, ilmu pengetahuan dan/atau teknologi."
+                },
+                {
+                  "label": "36",
+                  "teks": "Investasi adalah segala bentuk kegiatan penanaman modal baik oleh penanam modal dalam negeri maupun penanam modal asing untuk melakukan usaha di wilayah Indonesia."
+                },
+                {
+                  "label": "37",
+                  "teks": "Sistem Informasi adalah kombinasi dari teknologi informasi dan aktivitas orang yang menggunakan teknologi untuk mendukung operasi dan manajemen."
+                },
+                {
+                  "label": "38",
+                  "teks": "Data adalah sekumpulan informasi atau juga keterangan-keterangan dari suatu hal yang diperoleh dengan melalui pengamatan atau juga pencarian ke sumber-sumber tertentu."
+                },
+                {
+                  "label": "39",
+                  "teks": "Pusat Pelayanan Pariwisata adalah lokasi konsentrasi Usaha Pariwisata skala nasional dan internasional yang berfungsi sebagai pintu gerbang Destinasi Pariwisata, pusat penyediaan Fasilitas Pariwisata dan pusat penyebaran kegiatan Wisata."
+                },
+                {
+                  "label": "40",
+                  "teks": "Pusat Kegiatan Wisata adalah konsentrasi Daya Tarik Wisata dengan keragaman kegiatan Wisata yang memiliki keterkaitan tema."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "ketertiban dan kepastian hukum;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kearifan lokal;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "partisipatif;"
+                },
+                {
+                  "label": "g",
+                  "teks": "keseimbangan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "keberlanjutan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "keterpaduan; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "kemitraan."
+                }
+              ],
+              "teks": "RIPKA diselenggarakan berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "sebagai dasar pertimbangan di dalam menyusun Rencana Pembangunan Jangka Menengah sektor Pariwisata dan rencana strategis Satuan Kerja Perangkat Aceh yang menyelenggarakan urusan pemerintahan di bidang Kepariwisataan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "sebagai dasar perencanaan, pelaksanaan dan pengendalian Pembangunan Kepariwisataan Aceh."
+                }
+              ],
+              "teks": "RIPKA berfungsi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “menjunjung tinggi norma agama” adalah pembangunan kepariwisataan yang dilakukan harus berpegang pada syariat Islam yang menjadi nilai utama kehidupan masyarakat Aceh. Yang dimaksud dengan “menjunjung tinggi nilai budaya, keragaman etnis dan kearifan lokal” adalah pembangunan kepariwisataan harus menghargai dan mampu melestarikan budaya masyarakat Aceh dan budaya lain yang menjadi bagian dari kehidupan masyarakat di Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Keterpaduan antara Pemerintah Pusat, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota serta antarsektor” adalah pembangunan kepariwisataan yang menyelaraskan pembangunan yang dilakukannya dengan pembangunan wilayah, pembangunan sektor lain terkait, kabupaten/kota di wilayahnya, komponen-komponen pariwisata, dan para pemangku kepentingan serta sebaliknya, yaitu pembangunan kepariwisataan yang mendapatkan dukungan lintas sektor, lintas kabupaten/kota, Pemerintah, komponen-komponen pariwisata, dan para pemangku kepentingan untuk mencapai tujuan bersama., 4 (empat) hal penting yang harus diperhatikan dalam menerapkan prinsip keterpaduan dalam Pembangunan Kepariwisataan adalah: 1. kepemimpinan yang berpihak pada kepariwisataan, 2. komitmen untuk mencapai tujuan bersama, 3. koordinasi dan komunikasi yang intensif dan efektif, dan 4. pemantauan dan pengendalian pembangunan kepariwisataan yang konsisten dan tegas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menjunjung tinggi norma agama, budaya, keragaman etnis dan kearifan lokal;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mendorong pengelolaan Pariwisata Halal;"
+                },
+                {
+                  "label": "c",
+                  "teks": "memberi kemanfaatan untuk kesejahteraan rakyat, keadilan dan partisipatif;"
+                },
+                {
+                  "label": "d",
+                  "teks": "memelihara keseimbangan dan keberlanjutan, baik dalam kelestarian lingkungan serta tanggungjawab kepada generasi masa kini dan yang akan datang;"
+                },
+                {
+                  "label": "e",
+                  "teks": "mengelola lahan sesuai dengan status dan fungsi lahan yang telah ditetapkan dalam Rencana Tata Ruang Wilayah Aceh;"
+                },
+                {
+                  "label": "f",
+                  "teks": "menciptakan keterpaduan antar Pemerintah Pusat, Pemerintah Aceh dan Pemerintah Kabupaten/Kota serta antarsektor, dani"
+                },
+                {
+                  "label": "g",
+                  "teks": "mendorong kemitraan antara pemerintah, media, Pengusaha Pariwisata, akademisi dan komunitas/masyarakat."
+                }
+              ],
+              "teks": "Prinsip Pembangunan Kepariwisataan Aceh, meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Pembangunan Destinasi Pariwisata meliputi: pemberdayaan masyarakat, pembangunan daya tarik wisata, pembangunan prasarana, penyediaan fasilitas umum serta pembangunan fasilitas pariwisata secara terpadu dan berkesinambungan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Pembangunan Industri Pariwisata meliputi: pembangunan struktur (fungsi, hierarki dan hubungan) industri pariwisata, daya saing produk pariwisata, kemitraan usaha pariwisata, kredibilitas bisnis, serta tanggung jawab terhadap lingkungan alam dan sosial budaya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Pembangunan Pemasaran Pariwisata meliputi: pemasaran pariwisata bersama, terpadu dan berkesinambungan dengan melibatkan seluruh pemangku kepentingan serta pemasaran yang bertanggung jawab dalam membangun citra Indonesia sebagai destinasi pariwisata yang berdaya saing."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Pembangunan Kelembagaan Kepariwisataan meliputi: pengembangan organisasi Pemerintah, Pemerintah Daerah, swasta dan masyarakat, pengembangan sumber daya manusia, regulasi serta mekanisme operasional di bidang kepariwisataan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "visi, misi, tujuan, sasaran dan jangka waktu;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pembangunan Destinasi Pariwisata;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pembangunan Industri Pariwisata;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembangunan Pemasaran Pariwisata; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembangunan Kelembagaan Kepariwisataan. ,/ .9-"
+                }
+              ],
+              "teks": "Ruang lingkup pengaturan RIPKA meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "VISI, MISI, TUJUAN, SASARAN, DAN JANGKA WAKTU",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Visi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Visi Pembangunan Kepariwisataan Aceh menjadikan Aceh sebagai Destinasi Pariwisata Halal kelas dunia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Misi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "membangun destinasi Pariwisata Halal yang berkelanjutan berbasis keislaman, budaya, sejarah, alam dan mitigasi bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "membangun industri Pariwisata Halal dan berstandar internasional yang mampu mendorong pertumbuhan usaha mikro, kecil dan menengah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membangun citra destinasi Pariwisata Halal yang ramah wisatawan untuk pasar wisatawan yang lebih luas; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "membangun SDM pariwisata Aceh yang berkompetensi internasional didukung kelembagaan yang andal."
+                    }
+                  ],
+                  "teks": "Misi Pembangunan Kepariwisataan Aceh, meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Tujuan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas,"
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “aksesibilitas pariwisata berstandar internasional” adalah sarana dan prasarana untuk mendukung peningkatan aksesibilitas pariwisata yang memiliki kualitas fisik sesuai dengan standar internasional serta pelayanan dan pengelolaannya mengacu pada standar-standar internasional."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf c",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “sarana dan prasarana pariwisata halal berstandar internasional” adalah sarana dan prasarana pariwisata halal yang memiliki kualitas fisik sesuai dengan standar internasional, serta pelayanan dan pengelolaannya mengacu pada standar-standar internasional. Yang dimaksud dengan “Sarana dan prasarana pariwisata halal bercirikan khas Aceh” diwujudkan melalui penyediaan sarana dan prasarana halal yang menerapkan nilai-nilai budaya Aceh, gaya arsitektur khas Aceh, ataupun ornamen khas Aceh dan sebagainya untuk melestarikan kearifan lokal dan mengangkat identitas lokal."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf d",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “masyarakat sadar wisata” adalah: 1. masyarakat menyadari peran dan tanggung jawabnya sebagai tuan rumah yang baik bagi tamu atau wisatawan yang berkunjung untuk mewujudkan lingkungan dan suasana yang kondusif sesuai Sapta Pesona (aman, tertib, bersih, sejuk, indah, ramah dan kenangan), dan 2. masyarakat menyadari hak dan kebutuhannya untuk menjadi pelaku wisata atau wisatawan untuk melakukan perjalanan ke suatu daerah tujuan wisata sebagai wujud kebutuhan dasar untuk berekreasi, khususnya dalam mengenal dan mencintai tanah air. Yang dimaksud dengan “masyarakat sadar wisata yang inovatif dan kreatif” adalah masyarakat sadar wisata yang memiliki ide dan/atau gagasan yang baru, lebih berkualitas, dengan memanfaatkan berbagai sumber daya yang ada, serta mampu mengikuti perkembangan teknologi dan memanfaatkannya dalam pengembangan dan pengelolaan pariwisata. Huruf e Y “G-"
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf h",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas. Hurufj Yang dimaksud dengan “pemasaran pariwisata terpadu” adalah pemasaran pariwisata yang terintegrasi dengan program pemasaran pariwisata daerah kabupaten/kota di dalam provinsi maupun dengan nasional. Yang dimaksud dengan “pemasaran pariwisata yang efektif dan efisien” adalah pemasaran pariwisata yang tepat sasaran, memasarkan pariwisata kepada pasar wisatawan yang memiliki minat besar terhadap produk pariwisata yang dikembangkan, tidak membutuhkan sumber daya dan biaya yang besar dalam menjalankannya, tetapi mampu mendatangkan kunjungan wisatawan yang memberikan manfaat besar dan luas bagi masyarakat dan daerah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf k",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “sumber daya manusia berkompetensi internasional” adalah sumber daya manusia pariwisata yang memiliki keahlian dan/atau keterampilan dengan standar kompetensi, dibuktikan dengan sertifikasi kompetensi yang dikeluarkan oleh lembaga sertifikasi yang diakui secara internasional."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas. Mu"
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf m",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “tata kelola pariwisata” adalah serangkaian proses pengelolaan pariwisata yang terstruktur dan sinergis, mencakup fungsi koordinasi, perencanaan, implementasi, dan pengendalian."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mewujudkan Daya Tarik Wisata Halal yang berkualitas dan berdaya saing internasional;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mewujudkan Aksesibilitas Pariwisata berstandar internasional yang dapat meningkatkan kualitas konektivitas Aceh dengan negara dan daerah sumber Pasar Wisatawan serta menyebarkan pergerakan Wisatawan ke seluruh DPAj"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mewujudkan sarana dan prasarana Pariwisata Halal berstandar internasional bercirikan budaya Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mewujudkan masyarakat sadar Wisata yang ramah, inovatif dan kreatif sebagai pelaku utama Pembangunan Kepariwisataan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mewujudkan Investasi Pariwisata Halal skala nasional dan internasional: ,/"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mewujudkan Industri Pariwisata Halal berkredibilitas tinggi;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mewujudkan produk dan pelayanan Industri Pariwisata yang berstandar internasional dan beridentitas lokal;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mewujudkan rantai nilai Industri Pariwisata antar Kabupaten/Kota dengan melibatkan usaha mikro, kecil dan menengah serta memperkuat jejaring industri secara nasional dan internasional;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "mewujudkan Pemasaran Pariwisata untuk memperkuat citra sebagai Destinasi Pariwisata Halal dunia;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "mewujudkan Pemasaran Pariwisata terpadu yang efektif dan efisien berbasis teknologi informasi;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "mewujudkan SDM Pariwisata berkompetensi internasional;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "mewujudkan Kelembagaan Kepariwisataan yang andal di lingkungan pemerintah, pengusaha dan masyarakat; dan"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "mewujudkan tata kelola Pariwisata yang mampu mendorong keterpaduan Pembangunan Kepariwisataan dan kolaborasi antara pemerintah, pengusaha, masyarakat, akademisi dan media."
+                    }
+                  ],
+                  "teks": "Tujuan Pembangunan Kepariwisataan Aceh, meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Sasaran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kontribusi produk domestik regional bruto bidang Pariwisata;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "nilai devisa Pariwisata;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jumlah tenaga kerja Pariwisata yang berkualitas;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "jumlah kunjungan Wisatawan mancanegera;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "jumlah perjalanan Wisatawan nusantara;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "larna tinggal Wisatawan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengeluaran Wisatawan; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "jumlah lokasi yang menerapkan pengembangan Pariwisata berkelanjutan."
+                    }
+                  ],
+                  "teks": "Sasaran Pembangunan Kepariwisataan Aceh mencakup peningkatan :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Indikator sasaran Pembangunan Kepariwisataan Aceh, sebagaimana dimaksud pada ayat (1) tercantum pada Lampiran I yang merupakan bagian tidak terpisahkan dari Qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Jangka waktu",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "RIPKA berlaku selama 15 (lima belas) tahun, terhitung Tahun 2022 sampai dengan Tahun 2037. / “LI"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PEMBANGUNAN DESTINASI PARIWISATA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kebijakan dan Strategi Pembangunan Destinasi Pariwisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf h",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas. Hurufj Yang dimaksud dengan “penyediaan prasarana Umum terpadu dan ramah lingkungan” adalah penyediaan dan pengelolaan prasarana umum yang terpadu antarjaringan dan sistem serta memperhatikan perlindungan terhadap lingkungan dan sumber daya alam serta meminimalkan dampak terhadap perubahan iklim."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf k",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas. Huruf 1 Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf m",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf n",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf o",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pembangunan Pariwisata di seluruh wilayah Aceh melalui pengembangan DPA, KPPA dan KSPA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penguatan sinergisitas pengembangan Pariwisata Aceh dengan perwilayahan Pariwisata nasional dan pusat pertumbuhan ekonomi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengembangan Daya Tarik Wisata unggulan yang memenuhi standar internasional dan prinsip pengelolaan Pariwisata Halal;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "peningkatan keterpaduan Daya Tarik Wisata Aceh dengan Daya Tarik Wisata nasional dan internasional;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "peningkatan aksesibilitas internasional melalui jaringan dan sister transportasi udara dan laut;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "peningkatan aksesibilitas domestik bagi Wisatawan mancanegara di Indonesia dan daerah sumber Pasar Wisatawan nusantara;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "peningkatan keterpaduan jaringan dan sistem transportasi yang menghubungkan pintu masuk dengan pusat pelayanan Pariwisata;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "peningkatan Aksesibilitas Pariwisata antar Kabupaten/Kota di Aceh;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "penguatan koordinasi dan sinergitas pembangunan lintas sektor dan lintas wilayah untuk meningkatkan Aksesibilitas Pariwisata;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "penyediaan Prasarana Umum terpadu dan ramah lingkungan pada pusat pelayanan Pariwisata, Daya Tarik Wisata unggulan dan Gampong Wisata berkelanjutan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pengembangan fasilitas dan pelayanan Pariwisata Halal yang bercirikan budaya Aceh dan berstandar internasional;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "peningkatan pemahaman dan kesadaran masyarakat terhadap Kepariwisataan;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "pengembangan pembinaan yang berkesinambungan kepada masyarakat untuk menyiapkan masyarakat yang inovatif dan kreatif sebagai pelaku utama Pariwisata yang berdaya saing;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "peningkatan promosi Investasi yang intensif untuk menjaring Investasi Pariwisata berskala nasional dan internasional; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "pengembangan mekanisme Investasi yang kondusif dalam mendorong penerapan prinsip Pariwisata Halal dan nilai budaya dan kearifan lokal. v 1 19:"
+                    }
+                  ],
+                  "teks": "Kebijakan pembangunan Destinasi Pariwisata Aceh, meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Strategi Kebijakan Pengembangan Destinasi Pariwisata",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "12",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "membangun pengembangan Destinasi Pariwisata berdasarkan perwilayahan; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "meningkatkan infrastruktur Kepariwisataan yang terintegrasi di seluruh wilayah Aceh."
+                        }
+                      ],
+                      "teks": "Strategi untuk pembangunan Pariwisata di seluruh wilayah Aceh melalui pengembangan DPA, KPPA dan KSPA, sebagaimana dimaksud dalarn Pasal 11 huruf a, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Strategi Kebijakan Penguatan Sinergisitas Pengembangan Pariwisata Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "13",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mempercepat pengembangan Banda Aceh sebagai pusat pelayanan primer Pariwisata Aceh, dan Sabang, Lhokseumawe, Takengon, Meulaboh serta Singkil sebagai pusat pelayanan sekunder Pariwisata Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "membangun sinergi pembangunan dan pengelolaan Kepariwisataan antara KSPA dengan KSPN yang berada di wilayah Aceh, dani"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "menciptakan keterpaduan pembangunan antara KSPA dengan Kawasan Strategis Pariwisata Kabupaten/Kota."
+                        }
+                      ],
+                      "teks": "Strategi untuk kebijakan penguatan sinergisitas pengembangan Pariwisata Aceh dengan perwilayahan Pariwisata nasional dan pusat pertumbuhan ekonomi di Aceh, sebagaimana dimaksud dalam Pasal 11 huruf b, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Strategi Pengembangan Daya Tarik Wisata Unggulan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "14",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1) huruf a",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “daya tarik wisata unggulan” ditentukan dengan kriteria sebagai berikut: 1. memiliki keunggulan skala nasional, 2. sudah dikelola dengan baik, 3. sudah dikunjungi oleh wisatawan dari luar daerah (luar provinsi dan/atau luar negeri), 4, merupakan aset provinsi, “Ggs 5. telah masuk dalam Rencana Induk Pembangunan Kepariwisataan Kabupaten/Kota dan/atau Rencana Tata Ruang Wilayah Kabupaten/Kota, dan 6. sudah diulas di media sosial, internet dan media lainnya."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf b",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “Gampong Wisata berkelanjutan” adalah wilayah administratif gampong yang memiliki potensi dan keunikan daya tarik wisata yang khas berupa keunikan budaya kehidupan dan tradisi masyarakat perdesaan dengan segala potensinya serta menerapkan prinsip-prinsip pembangunan kepariwisataan berkelanjutan dalam pengelolaannya."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf c",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf d",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “Interpretasi” adalah suatu kegiatan yang bertujuan untuk mengungkap makna dan hubungan lewat penggunaan obyek asli melalui pengalaman langsung dan media yang ilustratif dengan menyertakan manusia bersama obyek. Teknik interpretasi terdiri dari: mengajukan pertanyaan, bercerita, bayangan/gambaran yang dipandu, penggunaan humor, tayangan, teka-teki, alat bantu boneka dan simulasi/ permainan."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan produk dan pelayanan Pariwisata berkualitas pada Daya Tarik Wisata unggulan berbasis keislaman, budaya, sejarah, bahari, ekowisata hutan, agrowisata dan keragaman geologi melalui penerapan prinsip pengelolaan Pariwisata Halal dan standar internasional, termasuk dalam standar terkait mitigasi bencana dan bahaya kesehatan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan Gampong Wisata berkelanjutan di seluruh Kabupateri/Kota di Aceh untuk meningkatkan keragaman Daya Tarik Wisata yang khas dan memperluas manfaat Pariwisata bagi lingkungan alam, sosial budaya, dan ekonomi masyarakat, /"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "meningkatkan kualitas penyelenggaraan event bertema Pariwisata Halal dalam rangka memperkuat keragaman Daya Tarik Wisata dan identitas Pariwisata Aceh; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "mengembangkan interpretasi pada Daya Tarik Wisata unggulan, Gampong Wisata berkelanjutan, jalur Wisata tematik serta event nasional dan internasional untuk meningkatkan apresiasi Wisatawan dan masyarakat terhadap Pariwisata Halal Aceh."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan Daya Tarik Wisata unggulan yang memenuhi standar internasional dan prinsip pengelolaan Pariwisata Halal, sebagaimana dimaksud dalam Pasal 11 huruf c meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Ketentuan lebih lanjut mengenai Daya Tarik Wisata Unggulan, Gampong Wisata berkelanjutan, penyelenggaraan event bertema pariwisata halal dan jalur tematik diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Strategi Keterpaduan Daya Tarik Wisata Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "15",
+                  "penjelasan": [
+                    {
+                      "label": "Huruf a",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Huruf b",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “alur wisata tematik” adalah suatu jalur yang mengaitkan daya tarik wisata serta komponen pendukungnya untuk membangun suatu tema tertentu yang menjadi unggulan Aceh. Y"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "memadukan upaya pelestarian kekayaan Daya Tarik Wisata Aceh dengan pengembangan Daya Tarik Wisata nasional dan internasional; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "membangun jalur Wisata tematik lintas Kabupaten/Kota di wilayah Aceh, lintas provinsi dan lintas negara untuk memadukan pengembangan produk Pariwisata dan memperkuat jejaring produk Pariwisata dan Pasar Wisatawan."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan keterpaduan Daya Tarik Wisata Aceh dengan Daya Tarik Wisata nasional dan internasional, sebagaimana dimaksud dalam Pasal 11 huruf d, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "Strategi Peningkatan Aksesibilitas Internasional",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "16",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan kualitas fasilitas dan pelayanan bagi penumpang di Bandar Udara Internasional Sultan Iskandar Muda dan Pelabuhan Sabang sesuai dengan standar pelayanan internasional, termasuk dalam mitigasi bencana dan bahaya kesehatan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "meningkatkan kualitas fasilitas dan pelayanan Bandar Udara Syekh Hamzah Fansuri di Kabupaten Aceh Singkil menjadi bandar udara internasional;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "merencanakan pembangunan bandar udara baru di Kota Sabang sebagai bandara international, 1 K3"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "meningkatkan kualitas fasilitas dan pelayanan bagi penumpang di Pelabuhan Ulee Lheue di Kota Banda Aceh, Pelabuhan Siraeulue di Kabupaten Simuelu, Pelabuhan Singkil di Kabupaten Aceh Singkil, Pelabuhan Kuala Bubon di Kabupaten Aceh Barat, Pelabuhan Labuhan Haji di Kabupaten Aceh Selatan, Pelabuhan Lamteng di Kabupaten Aceh Besar dan Pelabuhan Kuala Langsa di Kota Langsa sesuai dengan standar pelayanan internasional, termasuk dalam mitigasi bencana dan bahaya kesehatan; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "mengembangkan kerja sana dengan maskapai penerbangan dan perusahaan pelayaran dalam dan luar negeri."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan aksesibilitas internasional melalui jaringan dan sistem transportasi udara dan laut, sebagaimana dimaksud dalam Pasal 11 huruf e, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "6",
+              "judul": "Strategi Peningkatan Aksesibilitas Domestik",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "17",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan kualitas fasilitas dan pelayanan Bandar Udara Maimun Saleh di Kota Sabang, Malikussaleh di Kabupaten Aceh Utara, Cut Nyak Dhien di Kabupaten Nagan Raya, Rembele di Kabupaten Bener Meriah, Lasikin di Kabupaten Simeulue, Syekh Hamzah Fansuri di Kabupaten Aceh Singkil, Alas Leuser di Kabupaten Aceh Tenggara, Senubung di Kabupaten Gayo Lues, Kuala Batee di Kabupaten Aceh Barat Daya, Teuku Cut Ali Tapaktuan di Kabupaten Aceh Selatan dan Batee Giungkue di Kabupaten Bireuen;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan angkutan Wisata laut berstandar internasional yang menghubungkan pelabuhan utama di Aceh dengan pelabuhan utama di provinsi lain dalam rangka pengembangan produk Pariwisata bahari terpadu;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mendukung pembangunan angkutan Wisata kereta api berstandar internasional yang menghubungkan pusat pelayanan Pariwisata; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "mengembangkan kerja sama dengan maskapai penerbangan dan perusahaan pelayaran untuk meningkatkan rute dan frekuensi perjalanan dari wilayah Indonesia lainnya ke wilayah Aceh."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan aksesibilitas domestik bagi Wisatawan mancanegara di Indonesia dan daerah sumber Pasar Wisatawan nusantara, sebagaimana dimaksud dalam Pasal 11 huruf f, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "7",
+              "judul": "Strategi Peningkatan Keterpaduan Jaringan dan Sistem Transportasi",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "18",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Strategi untuk peningkatan keterpaduan jaringan dan sistem transportasi yang menghubungkan pintu masuk dengan Pusat Pelayanan Pariwisata Aceh, sebagaimana dimaksud dalam Pasal il huruf g, meliputi: y 4 a. meningkatkan kualitas pelayanan jalan yang menghubungkan bandar udara, pelabuhan, terminal, pintu keluar jalan bebas hambatan di Aceh dengan Pusat Pelayanan Pariwisata dan Pusat Kegiatan Wisata di Aceh, b. mengembangkan kerja sama antara pengelola bandar udara, pelabuhan laut, pelabuhan penyeberangan, stasiun kereta api, pengelola terminal dengan penyedia dan pengelola angkutan darat untuk meningkatkan keterpaduan antarmoda di Aceh, dan c. meningkatkan ketersediaan papan petunjuk arah dari bandar udara, pelabuhan, stasiun kereta api, terminal, pintu keluar jalan bebas hambatan di Aceh menuju pusat pelayanan Pariwisata, pusat kegiatan Wisata, Daya Tarik Wisata unggulan, dan Gampong Wisata berkelanjutan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "8",
+              "judul": "Strategi Peningkatan Aksesibilitas Pariwisata Antar Kabupaten/Kota",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "19",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan kualitas pelayanan dan kapasitas jalan yang menghubungkan Pusat Pelayanan Pariwisata dan Pusat Kegiatan Wisata di seluruh Kabupaten/Kota;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan angkutan Wisata yang menghubungkan Kabupaten/Kota di wilayah Aceh sesuai tema jalur Wisata;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan fasilitas dan pelayanan penumpang berstandar internasional pada angkutan Wisata kereta api; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "meningkatkan kualitas fasilitas dan pelayanan Pelabuhan Calang di Kabupaten Aceh Jaya, Kuala Bubon di Kabupaten Aceh Barat, Sinabang di Kabupaten Simeulue, Singkil dan Pulau Banyak di Kabupaten Aceh Singkil, Lamteng di Kabupaten Aceh Besar dan Labuhan Haji di Kabupaten Aceh Selatan untuk mengembangkan konektivitas laut yang lebih luas dan berkualitas di dalam wilayah Aceh."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan Aksesibilitas Pariwisata antar Kabupaten/Kota di Aceh, sebagaimana dimaksud dalam Pasal 11 huruf h, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "9",
+              "judul": "Strategi Penguatan Koordinasi dan Sinergitas Pembangunan Lintas Sektor dan Lintas Wilayah",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "20",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas. NN"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Strategi untuk penguatan koordinasi dan sinergitas pembangunan lintas sektor dan lintas wilayah untuk meningkatkan Aksesibilitas Pariwisata Aceh, sebagaimana dimaksud dalam Pasal 11 huruf i, meliputi: / a. mengembangkan mekanisme koordinasi dan sinergitas program pembangunan Aksesibilitas Pariwisata antara Pemerintah Aceh dengan Pemerintah Kabupaten/Kota dan Pemerintah Gampong atau nama lain secara berjenjang untuk meningkatkan aksesibilitas menuju Daya Tarik Wisata unggulan dan Gampong Wisata berkelanjutan, b. mengembangkan kerja sama dengan pengelola jaringan, prasarana dan sarana transportasi darat, laut, udara dalam menerapkan prinsip pengelolaan Pariwisata Halal dan pelayanan berbasis budaya Aceh, dan c. mengembangkan kerja sama antara Pemerintah Aceh dan Pemerintah Kabupaten/Kota dengan Pengusaha Pariwisata dan masyarakat untuk meningkatkan aksesibilitas menuju Daya Tarik Wisata unggulan dan Gampong Wisata berkelanjutan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "10",
+              "judul": "Strategi Peningkatan Kualitas Penyediaan Prasarana Umum Terpadu dan Ramah Lingkungan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "21",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan sistem penyediaan air minum terpadu dan ramah lingkungan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan sistem pengelolaan sampah terpadu dan ramah lingkungan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "meningkatkan kualitas jaringan dan pelayanan listrik yang hemat energi dalam penggunaannya;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "meningkatkan kualitas jaringan dan pelayanan telekomunikasi berbasis digital; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "meningkatkan kualitas jaringan dan sistem pengelolaan limbah dari Industri Pariwisata dan kegiatan Wisatawan."
+                        }
+                      ],
+                      "teks": "Strategi untuk penyediaan Prasarana. Umum terpadu dan ramah lingkungan pada pusat pelayanan pariwisata, Daya Tarik Wisata unggulan, dan Gampong Wisata berkelanjutan, sebagaimana dimaksud dalam Pasal 11 huruf j, meliputi :"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "11",
+              "judul": "Strategi Pengerabangan Fasilitas dan Pelayanan Pariwisata Halal",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "22",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "memperkuat dan memperkaya penerapan ragam hias budaya Aceh pada Fasilitas Pariwisata dan Fasilitas Umum pendukung Pariwisata, , Y"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan penerapan pelayanan Pariwisata Halal yang berkarakter nilai budaya dan kearifan lokal Aceh;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan pembinaan dan pendampingan dalam penerapan standar internasional pada Fasilitas Pariwisata;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "mengembangkan pusat informasi Pariwisata Aceh berbasis digital yang terintegrasi dengan pusat informasi Pariwisata Kabupaten / Kota;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "mengembangkan penyediaan fasilitas dan pelayanan untuk Wisatawan keluarga; dan"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "mengembangkan penyediaan fasilitas dan pelayanan untuk Wisatawan berkebutuhan khusus, meliputi penyandang disabilitas, warga usia lanjut, ibu hamil dan/atau ibu menyusui."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan fasilitas dan pelayanan Pariwisata Halal yang bercirikan budaya Aceh dan berstandar internasional, sebagaimana dimaksud dalam Pasal 11 huruf k, meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Ketentuan lebih lanjut mengenai penyediaan fasilitas dan pelayanan untuk wisatawan berkebutuhan khusus, sebagaimana dimaksud pada ayat (1) huruf f diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "12",
+              "judul": "Strategi Peningkatan Pemahaman dan Kesadaran Masyarakat",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "23",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan pembinaan sadar Wisata dan pengelolaan Pariwisata Halal kepada masyarakat pengelola Pariwisata; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan gerakan sadar Wisata dan Pariwisata Halal yang diinisiasi oleh masyarakat."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan pemahaman dan kesadaran masyarakat terhadap Kepariwisataan Aceh, sebagaimana dimaksud dalam Pasal 11 huruf l, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "13",
+              "judul": "Strategi Pengembangan Pembinaan yang Berkesinambungan Kepada Masyarakat",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "24",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan pelatihan, pendampingan, dan pemagangan bagi masyarakat pengelola untuk meningkatkan inovasi dan kreativitas dalam pengelolaan dan pengembangan Kepariwisataan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan mekanisme pembiayaan bagi program inovatif dan kreatif masyarakat pengelola Daya Tarik Wisata, Fasilitas Pariwisata, dan Gampong Wisata berkelanjutan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "memberikan penghargaan kepada masyarakat yang telah melakukan inovasi dalam pengelolaan dan pengembangan Kepariwisataan; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "memperkuat koordinasi lintas sektor serta kerja sama dengan Pengusaha Pariwisata dan akademisi dalam meningkatkan kapasitas masyarakat pengelola sebagai pelaku utama Pariwisata yang berdaya saing."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan pembinaan yang berkesinambungan kepada masyarakat untuk menyiapkan masyarakat yang inovatif dan kreatif sebagai pelaku utama Pariwisata yang berdaya saing, sebagaimana dimaksud dalam Pasal 11 huruf m, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "14",
+              "judul": "Strategi Peningkatan Promosi Investasi",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "25",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "menyelenggarakan forum komunikasi Investasi pariwisata secara reguler untuk menjaring investor baru berskala nasional dan internasional;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "memperkuat koordinasi lintas sektor dalam mengembangkan program promosi Investasi Pariwisata terpadu; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan pusat informasi Investasi Pariwisata berbasis teknologi informasi dan komunikasi di Pusat Pelayanan Pariwisata Aceh, di Destinasi Pariwisata unggulan nasional dan di negara potensi investor."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan promosi Investasi yang intensif untuk menjaring Investasi Pariwisata berskala nasional dan internasional, sebagaimana dimaksud dalam Pasal 11 huruf n, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "15",
+              "judul": "Strategi Pengembangan Mekanisme Investasi yang Kondusif",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "26",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan kemudahan Investasi dan perizinan berusaha;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan pembinaan kepada investor;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan media informasi dan komunikasi berbasis teknologi digital; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "mengembangkan pemberian penghargaan kepada investor yang secara konsisten berkontribusi terhadap pengembangan Pariwisata Halal dan pelestarian nilai budaya Aceh."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan mekanisme Investasi yang kondusif dalam mendorong penerapan prinsip Pariwisata Halal dan nilai budaya dan kearifan lokal, sebagaimana dimaksud dalam Pasal 11 huruf o, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Perwilayahan Pariwisata Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “keterpaduan dengan sektor terkait” adalah pengembangan DPA harus didukung oleh sektor lain artinya dalami menentukan DPA juga harus mempertimbangkan lokasi prioritas dalam perencanaan sektor lain sesuai potensi sumber daya alam dan budaya yang dimiliki, seperti sektor kebudayaan, pertanian, perikanan, kelautan, perindustrian, dan UMKM serta dukungan pembangunan aksesibilitas dan infrastruktur lainnya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "DPA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "KPPA; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "KSPA. 4 AO."
+                    }
+                  ],
+                  "teks": "Perwilayahan Pariwisata Aceh meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "merupakan kawasan geografis dengan cakupan wilayah Kabupaten/Kota dan/atau lintas Kabupaten/Kota yang di dalamnya terdapat KPPA, yang di antaranya merupakan KSPA)"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki Daya Tarik Wisata yang dikenal luas di Aceh dan nasional serta dapat meningkatkan jejaring produk Pariwisata dan Pasar Wisatawan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki kesesuaian tema Daya Tarik Wisata;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki jejaring aksesibilitas dan infrastruktur yang mendukung pergerakan Wisatawan dan kegiatan Wisata; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memiliki keterpaduan dengan rencana sektor terkait."
+                    }
+                  ],
+                  "teks": "DPA, sebagairaana dimaksud pada ayat (1) huruf a ditentukan dengan kriteria:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memiliki fungsi utama Pariwisata atau potensi pengembangan Pariwisata;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki karakter atau tema produk Pariwisata tertentu yang dominan dan melekat kuat sebagai kekhasan Aceh sehingga dapat meningkatkan keunggulan dan diversifikasi produk Pariwisata Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki potensi pasar, baik skala Aceh maupun nasional;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki fasilitas dan prasarana dasar untuk memenuhi kebutuhan wisatawan dan masyarakat; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "dapat meningkatkan kesejahteraan masyarakat di dalam kawasan."
+                    }
+                  ],
+                  "teks": "KPPA, sebagaimana dimaksud pada ayat (1) huruf b ditentukan dengan kriteria:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "merupakan KPPA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki pengaruh penting dalam satu atau lebih aspek, seperti pertumbuhan ekonomi, sosial dan budaya, pemberdayaan sumber daya alam, daya dukung lingkungan hidup serta pertahanan dan keamanan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki posisi dan peran potensial sebagai penggerak Investasi di sektor Pariwisata; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki potensi produk Pariwisata sesuai dengan kecenderungan Pasar Wisatawan."
+                    }
+                  ],
+                  "teks": "KSPA, sebagaimana dimaksud pada ayat (1) huruf c ditentukan dengan kriteria:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Rencana Pengembangan KPPA dan KSPA sebagaimana dimaksud pada ayat (1) huruf b dan huruf c diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "DPA Meukuta Alam, mencakup Kota Banda Aceh, Kota Sabang dan Kabupaten Aceh Besar, v"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "DPA Pesisir Timur Aceh, mencakup Kabupaten Pidie, Kabupaten Pidie Jaya, Kabupaten Bireuen, Kota Lhokscumawe, Kabupaten Aceh Utara, Kabupaten Aceh Timur, Kota Langsa dan Kabupaten Aceh Tamiang;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "DPA Dataran Tinggi Gayo Alas, mencakup Kabupaten Aceh Tengah, Kabupaten Bener Meriah, Kabupaten Gayo Lues dan Kabupaten Aceh Tenggara; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "DPA Pesisir Barat-Selatan Aceh, mencakup Kabupaten Aceh Jaya, Kabupaten Aceh Barat, Kabupaten Nagan Raya, Kabupaten Aceh Barat Daya, Kabupaten Aceh Selatan, Kota Subulussalam, Kabupaten Aceh Singkil dan Kabupaten Simeulue."
+                    }
+                  ],
+                  "teks": "DPA, sebagaimana dimaksud dalam Pasal 27 ayat (1) huruf a, meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Destinasi Pariwisata Aceh Meukuta Alam",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "29",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf a",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan \"tema pengembangan produk” adalah jenis produk pariwisata yang akan menjadi fokus utama pengembangan kawasan."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf b",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf c",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “fungsi strategis” adalah fungsi penting yang harus diemban oleh kawasan dalam satu atau lebih aspek, seperti pertumbuhan ekonomi, sosial dan budaya, pemberdayaan sumber daya alam, daya dukung lingkungan hidup serta pertahanan dan keamanan sesuai yang telah ditentukan dalam peraturan perundang-undangan."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf d",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “sasaran” adalah kondisi yang akan dicapai disuatu kawasan melalui pembangunan kepariwisataan yang dilakukan. Yang dimaksud dengan “wisatawan lokal” adalah wisatawan nusantara yang berasal dari wilayah Aceh."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (4)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (5)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "KSPA Pariwisata Cagar Budaya Banda Aceh dan sekitarnya;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "KSPA Bahari Sabang dan Pulo Aceh;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "KSPA Petualangan Lhoknga dan sekitarnya; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "KPPA Pariwisata Ekowisata dan Wisata Petualangan Seulawah."
+                        }
+                      ],
+                      "teks": "DPA Meukuta Alam, sebagaimana dimaksud dalam Pasal 28 huruf a meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Pariwisata Cagar Budaya;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: seluruh Kecamatan di Kota Banda Aceh, sebagian Kecamatan dalam Kabupaten Aceh Besar (Peukan Bada, Ingin Jaya, Blang Bintang, Kuta Baro, Darussalam, Baitussalam, Krueng Barona Jaya, Simpang Tiga, Kuta Malaka, Indrapuri, Darul Imarah, Darul Kamal, Montasik, Suka Makmur, Kuta Cot Glie, Mesjid Raya);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: memberikan perlindungan terhadap cagar budaya bernilai penting bagi Aceh dan nasional melalui pembangunan kepariwisataan; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya pariwisata cagar budaya untuk meningkatkan kunjungan wisatawan lokal, wisatawan nusantara dan rnancanegara."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KSPA Cagar Budaya Banda Aceh dan sekitarnya, sebagaimana dimaksud pada ayat (1) huruf a adalah sebagai berikut:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Pariwisata Bahari;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: Sabang (Kecamatan Sukajaya dan Kecamatan Sukakaryah dan Kecamatan Pulo Aceh Kabupaten Aceh Besar;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: merniliki pengaruh penting dalam pertumbuhan ekonomi, sosial dan budaya, pemberdayaan sumber daya alam, pertahanan dan keamanan, dan 5"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya pariwisata bahari yang menjadi unggulan nasional berbasis masyarakat dan berstandar internasional untuk mendukung pertumbuhan ekonomi di kawasan perbatasan negara."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KSPA Bahari Sabang dan Pulo Aceh, sebagaimana dimaksud pada ayat (1) huruf b sebagai berikut:"
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Pariwisata Petualangan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Besar (Lhoknga, Leupung, Pulau Bunta, Lhoong), dan sebagian Kecamatan dalam Kabupaten Aceh Jaya (Jaya, Indra Jaya, Sampoiniet, Darul Hikmah, Krueng Sabee, Setia Bakti);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: menggerakkan perekonomian melalui Pembangunan Kepariwisataan; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya pariwisata petualangan berbasis masyarakat, berkelanjutan dan berdaya saing."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KSPA Petualangan Lhoknga dan sekitarnya, sebagaimana dimaksud pada ayat (1) huruf c sebagai berikut:"
+                    },
+                    {
+                      "nomor": 5,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Ekowisata dan Wisata Petualangan Seulawah;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Besar (Seulimum, Lembah Seulawah, Kota Jantho), dan Sebagian Kecamatan dalam Kabupaten Pidie (Padang Tiji, Tangse, Mane); dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya ekowisata dan wisata petualangan pegunungan."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA Ekowisata dan Wisata Petualangan Seulawah, sebagaimana dimaksud pada ayat (1) huruf d sebagai berikut:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Destinasi Pariwisata Aceh Pesisir Timur Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "30",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "KPPA Pariwisata Budaya Tradisi Pidie;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "KPPA Seni Budaya Jeumpa Pase;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "KSPA Pariwisata Sejarah Samudera Pasai; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "KPPA Ekowisata Mangrove, Sejarah dan Petualangan."
+                        }
+                      ],
+                      "teks": "DPA Pesisir Timur Aceh, sebagaimana dimaksud dalam Pasal 28 huruf b meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Pariwisata Budaya Tradisi Pidie; DI-"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Pidie (Batee, Delima, Geulumpang Baro, Geulumpang Tiga, Geumpang, Grong-Grong, Indra Jaya, Kembang Tanjong, Keumala, Kota Sigli, Mila, Muara Tiga, Mutiara, Mutiara Timur, Peukan Baro, Pidie, Sakti, Simpang Tiga, Tiro/Trusep, Titeu), dan seluruh Kecamatan di Kabupaten Pidie Jaya (Bandar Baru, Bandar Dua, Jangka Buya, Meurah Dua, Meureudu, Pante Raja, Trienggadeng, Ulim); dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya Pariwisata Budaya yang mendukung kekhasan tradisi Pidie."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA Pariwisata Budaya Tradisi, sebagaimana dimaksud pada ayat (1) huruf a sebagai berikut:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Seni Budaya Jeumpa Pase;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Utara (Baktiya, Baktiya Barat, Banda Baro, Cot Girek, Dewantara, Geureundong Pase, Kuta Makmur, Langkahan, Lapang, Lhoksukon, Matang Kuli, Muara Batu, Nibong, Nisam, Nisam Antara, Paya Bakong, Pirak Timu, Sawang, Seunuddon, Simpang Keuramat, Syamtalira Aron, Tanah Jambo Ayee, Tanah Luas, Tanah Pasir), sebagian wilayah dalam Kecamatan Meurah Mulia Kabupaten Aceh Utara, seluruh Kecamatan dalam Kabupaten Bireuen (Gandapura, Jangka, Jeumpa, Jeunib, Juli, Kota Juang, Kuala, Kuta Blang, Makmur, Pandrah, Peudada, Peulimbang, Peusangan, Peusangan Selatan, Peusangan Siblah Krueng, Samalanga, Simpang Mamplam), seluruh Kecamatan dalam Kota Lhokseumawe (Banda Sakti, Blang Mangat, Muara Dua, Muara Satu); dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya Pariwisata berbasis seni budaya khas Jeumpa Pase."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA Seni Budaya Jeumpa Pase, sebagaimana dimaksud pada ayat (1) huruf b sebagai berikut:"
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Pariwisata sejarah Samudera Pasai;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Utara (Samudera dan Syamtalira Bayu), sebagian wilayah dalam Kecamatan Meurah Mulia Kabupaten Aceh Utara;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: menjaga kelestarian peninggalan sejarah kerajaan Islam tertua di Indonesia dalam mendukung Aceh sebagai destinasi wisata halal dunia; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya Pariwisata sejarah yang menjadi unggulan nasional."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KSPA Pariwisata Sejarah Samudera Pasai, sebagaimana dimaksud pada ayat (1) huruf c sebagai berikut:"
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Arah pembangunan KPPA Ekowisata Manggrove, Sejarah dan Petualangan, sebagaimana dimaksud pada ayat (1) huruf d sebagai berikut: u D3. a. tema pengembangan produk: Ekowisata Manggrove, Sejarah dan Petualangan, b. cakupan wilayah: seluruh Kecamatan dalam Kabupaten Aceh Timur (Banda Alam, Biren Bayeun, Darul Aman, Darul Falah, Darul Ihsan, Idi Rayeuk, Idi Timur, Idi Tunong, Indra Makmur, Julok, Madat, Nurussalam, Pante Bidari, Peudawa, Peunaron, Peureulak, Peureulak Barat, Peureulak Timur, Ranto Seulamat, Ranto Peureulak, Serbajadi, Simpang Jernih, Simpang Ulim, Sungai Raya), seluruh Kecamatan dalam Kabupaten Aceh Tamiang (Banda Mulia, Bandar Pusaka, Bendahara, Karang Baru, Kejuruan Muda, Kuala Simpang, Manyak Payed, Rantau, Sekerak, Suruway, Tamiang Hulu, Tenggulun),seluruh Kecamatan dalam Kota Langsa (Langsa Barat, Langsa Baro, Langsa Kota, Langsa Lama, Langsa Timur), dan c. sasaran: berkembangnya ekowisata Manggrove, sejarah dari Kerajaan Peureulak dan petualangan untuk membantu perlindungan lingkungan dan peningkatan perekonomian masyarakat."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Destinasi Pariwisata Aceh Dataran Tinggi Gayo Alas",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "31",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "DPA Dataran Tinggi Gayo Alas, sebagaimana dimaksud dalam Pasal 28 huruf c meliputi: Pa a. KSPA Ekowisata dan Geowisata Danau Lut Tawar, b. KSPA Ekowisata Taman Nasional Gunung Leuser, c. KPPA Agrowisata dan Pariwisata Budaya Dataran Tinggi Gayo, dan d. KPPA Ekowisata Petualangan Alas."
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: ekowisata dan geowisata Danau Juit Tawar;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Tengah (Kebayakan, Bebesen, Lut Tawar, Bintang);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: ekowisata dan perlindungan keragaman geologi dan sejarah arkeologi yang bernilai penting; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya ekowisata dan geowisata yang menjadi unggulan nasional."
+                        }
+                      ],
+                      "teks": "Arah Pembangunan KSPA ekowisata dan geowisata Danau Laut Tawar, sebagaimana dimaksud pada ayat (1) huruf a sebagai berikut:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: ekowisata Leuser;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: Sebagian wilayah dalam Kecamatan (Babul Rahmah, Darul Hasanah, Ketambe, Lauser, Lawe Alas, Tanoh Alas) Kabupaten Aceh Tenggara, dan sebagian wilayah daiam Kecamatan (Blangjerango, Blangkejeren, Blangpegayon, Dabun Gelang, Kuta Panjang, Pining, Putri Betung, Terangun) Kabupaten Gayo Lues, sebagian wilayah dalam Kecamatan (Blang Pidie, Jeumpa, Kuala Batee, Manggeng, Setia, Tangan-Tangan) Kabupaten Aceh Barat Daya, sebagian wilayah dalam Kecamatan (Bakongan, Kluet Selatan, Kluet Tengah, Kluet Timur, Kota Bahagia, Labuhan Haji, Labuhan Haji Barat, Labuhan Haji Timur, Meukek) Kabupaten Aceh Selatan; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: memberikan perlindungan terhadap kawasan lindung dan kawasan konservasi; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya destinasi ekowisata yang berkelanjutan."
+                        }
+                      ],
+                      "teks": "Arah Pembangunan KSPA ekowisata Taman Nasional Gunung Leuser, sebagaimana dimaksud pada ayat (1) huruf b adalah:"
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: agrowisata Kopi Arabika Gayo dan hortikultura serta Wisata Seni Budaya;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Tengah (Atu Lintang, Bies, Celala, Jagong Jeget, Ketol, Kute Panang, Linge, Pegasing, Rusip Antara, Silih Nara), Seluruh Kecamatan dalam Kabupaten Bener Meriah (Bandar, Bener Kelipah, Bukit, Gajah Putih, Mesidah, Permata, Pintu Rime Gayo, Syiah Utama, Timang Gajah, Wih Pesam), sebagian Kecamatan dalam Kabupaten Aceh Tenggara (Babul Makmur, Badar, Bambel, Bukit Tusam, Deleng Pokhisen, Lawe Bulan, Lawe Sigala-Gala, Lawe Sumur, Semadam, Babussalam), Sebagian wilayah dalam Kecamatan (Babul Rahmah, Lauser, Tanoh Alas, Ketambe, Lawe Alas, darul hasanah) Kabupaten Aceh Tenggara, sebagian Kecamatan dalam Kabupaten Gayo Lues (Pantan Cuaca, Rikit Gaib, Tripe Jaya), sebagian wilayah dalam Kecamatan (Dabun Gelang, Pining, Terangun) Kabupaten Gayo Lues; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya agrowisata Kopi Arabika Gayo dan hortikultura serta wisata seni budaya."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA agrowisata dan Pariwisata Budaya Dataran Tinggi Gayo, sebagaimana dimaksud pada ayat (1) huruf c adalah:"
+                    },
+                    {
+                      "nomor": 5,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: Wisata Petualangan Alas;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: Sebagian wilayah dalam Kecamatan (Blangjerango, Blangkejeren, Blangpegayon, Kuta Panjang, Putri Betung) Kabupaten Gayo Lues; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya destinasi petualangan (rafting, tracking, hiking) yang rekreatif, berbasis masyarakat dan berkelanjutan."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA Wisata Petualangan Alas, sebagaimana dimaksud pada ayat (1) huruf d adalah:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Destinasi Pariwisata Aceh Pesisir Barat-Selatan Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "32",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "KPPA ekowisata pesisir Barat-Selatan Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "KPPA ekowisata rawa; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "KSPA ekowisata Bahari Simeulue-Pulau Banyak."
+                        }
+                      ],
+                      "teks": "DPA pesisir Barat Aceh, sebagaimana dimaksud dalam Pasal 28 huruf d meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: ekowisata pesisir;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: seluruh kecamatan dalam Kabupaten Aceh Barat (Arongan Lambalek, Bubon, Johanpahlawan, Kaway Enambelas, Meurebo, Pante Ceureumen, Panton Reu, Samatiga, Sungaimas, Woyla, Woyla Barat, Woyla Timur), sebagian Kecamatan dalam Kabupaten Aceh Barat Daya (Babah Rot, Lembah Sabil, Susoh), sebagian wilayah dalam Kecamatan (Blang Pidie, Jeumpa, Kuala Batee, Manggeng, Setia, Tangan-Tangan) Kabupaten Aceh Barat Daya, sebagian Kecamatan dalam kabupaten Aceh Jaya (Panga, Pasie Raya, Teunom), sebagian Kecamatan dalam Kabupaten Aceh Selatan (Kluet Utara, Pasie Raja, Samadua, Sawang, Tapaktuan, Trumon Tengah, Trumon Timur), sebagian wilayah dalam Kecamatan (Bakongan, Kluet Selatan, Kluet Tengah, Kluet Timur, Kota Bahagia, Labuhan Haji, Labuhan Haji Barat, Labuhan Haji Timur, Meukek) Kabupaten Aceh Selatan, sebagian Kecamatan dalam Kota Subulussalam (Rundeng, Sultan Daulat), seluruh kecamatan dalam Kabupaten Nagan Raya (Beutong, Beutong Ateuh Benggala, Darul Makmur, Kuala, Kuala Pesisir, Seunagan, Seunagan Timur, Suka Makmue, Tadu Raya, Tripa Makmur), sebagian wilayah dalam Kecamatan (Lawe Alas dan Darul Hasanah) Kabupaten Aceh Tenggara); dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya ekowisata pesisir yang berbasis masyarakat dan berkelanjutan."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA ekowisata pesisir Barat-Selatan Aceh, sebagaimana dimaksud pada ayat (1) huruf a sebagai berikut:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: ekowisata rawa;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: sebagian Kecamatan dalam Kabupaten Aceh Selatan (Trumon, Bakongan Timur), Sebagian Kecamatan dalam Kota Subulussalam (Longkib, Penanggalan, Simpang Kiri), Sebagian Kecamatan dalam Kabupaten Aceh Singkil (Singkohor, Danau Paris, Gunung Meuria, Kota Baru, Kuala Baru, Simpang Kanan, Singkil, Singkil Utara, Suro Makmur); dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "sasaran: berkembangnya ekowisata berbasis rawa yang berkelanjutan. 4"
+                        }
+                      ],
+                      "teks": "Arah pembangunan KPPA ekowisata rawa, sebagaimana dimaksud pada ayat (1) huruf b sebagai berikut:"
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tema pengembangan produk: ekowisata Bahari Simeulue-Pulau Banyak;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "cakupan wilayah: seluruh Kecamatan dalam Kabupaten Simeulue (Alafan, Salang, Simeulue Barat, Simeulue Cut, Simeulue Tengah, Simeulue Timur, Teluk Dalam, Teupah Barat, Teupah Selatan, Teupah Tengah), sebagian Kecamatan dalam Kabupaten Aceh Singkil (Kecamatan Pulau Banyak dani Kecarnatan Pulau Banyak Barat);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "fungsi strategis: ekowisata bahari dan perlindungan terhadap kawasan konservasi perairan laut; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "sasaran: berkembangnya ekowisata bahari pulau-pulau kecil berbasis masyarakat dan berkelanjutan."
+                        }
+                      ],
+                      "teks": "Arah pembangunan KSPA Ekowisata Bahari Simeulue-Pulau Banyak, sebagaimana dimaksud pada ayat (1) huruf c sebagai berikut:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "33",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Peta kawasan perwilayahan Pariwisata Aceh, sebagaimana dimaksud dalam Pasal 27 ayat (1) tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Qanun ini."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PEMBANGUNAN INDUSTRI PARIWISATA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kebijakan Pembangunan Industri Pariwisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengembangan pembinaan bagi Usaha Pariwisata dalam menerapkan prinsip pengelolaan Pariwisata Halal dan berkelanjutan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengembangan mekanisme tanggung jawab Usaha Pariwisata terhadap lingkungan alam, sosial dan budaya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengembangan pembinaan bagi pengelolaan dan perlindungan usaha di bidang Kepariwisataan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "peningkatan upaya penerapan standar nasional dan internasional pada produk dan pelayanan Pariwisata;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengembangan pembinaan dalam penerapan nilai budaya Aceh pada Usaha Pariwisata;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pengembangan tata kelola Industri Pariwisata yang terstruktur dan terpadu;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengembangan usaha mikro, kecil, menengah di bidang Kepariwisataan, J"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pengembangan kemitraan antara Usaha Pariwisata dengan sektor Ekonomi Kreatif lainya; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "penguatan kemitraan antara Industri Pariwisata di Aceh dengan Industri Pariwisata nasional dan internasional."
+                    }
+                  ],
+                  "teks": "Kebijakan pembangunan Industri Pariwisata meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Strategi Pembangunan Industri Pariwisata",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Pengembangan Pembinaan Bagi Usaha Pariwisata",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "35",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas. Y Ta"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "membangun kesadaran kolektif pelaku Usaha Pariwisata terhadap prinsip pengelolaan Pariwisata Halal dan berkelanjutan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan pendampingan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "meningkatkan Kompetensi Industri Pariwisata Aceh melalui Sertifikasi; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "mengembangkan mekanisme pemberian penghargaan sebagai upaya pemantauan dan evaluasi."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan pembinaan bagi Usaha Pariwisata dalam menerapkan prinsip pengelolaan Pariwisata Halal dan berkelanjutan, sebagaimana dimaksud dalam Pasal 34 huruf a meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Pengembangan Mekanisme Tanggung Jawab Usaha Pariwisata",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "36",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan forum komunikasi antar usaha pariwisata;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan regulasi untuk mendorong tanggung jawab Industri Pariwisata; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan mekanisme pemberian penghargaan bagi Usaha Pariwisata yang telah memberikan kontribusi signifikan terhadap lingkungan alam, sosial dan budaya."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan mekanisme tanggung jawab Usaha Pariwisata terhadap lingkungan alam, sosial dan budaya, sebagaimana dimaksud dalam Pasal 34 huruf b meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Regulasi untuk mendorong tanggungjawab industri pariwisata terhadap lingkungan alam, sosial dan budaya, sebagaimana dimaksud pada ayat (1) huruf b diatur dalam Peraturan Gubernur Aceh. -2N-"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Pengembangan Pembinaan Bagi Usaha Pariwisata",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "37",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan pembinaan perizinan berusaha bagi Usaha Pariwisata;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan regulasi bagi pengelolaan dan perlindungan usaha di bidang Kepariwisataan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan pemantauan dan evaluasi bersama antara Pemerintah Aceh, Pemerintah Kabupaten/Kota dan asosiasi Pariwisata; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "perlindungan usaha sebagaimana dimaksud pada huruf b ditetapkan dalam Peraturan Gubernur."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan pembinaan bagi pengelolaan dan perlindungan usaha di bidang Kepariwisataan, sebagaimana dimaksud dalam Pasal 34 huruf c meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Peningkatan Upaya Penerapan Standar",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "38",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "membangun kesadaran kolektif pelaku Usaha Pariwisata terhadap perlunya penerapan standar nasional dan internasional; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan pembinaan dalam rangka meningkatkan Sertifikasi nasional dan internasional untuk produk dan pelayanan Usaha Pariwisata."
+                        }
+                      ],
+                      "teks": "Strategi untuk peningkatan upaya penerapan standar nasional dan internasional pada produk dan pelayanan pariwisata, sebagaimana dimaksud dalam Pasal 34 huruf d meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "Pengembangan Pembinaan Penerapan Nilai Budaya Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "39",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan pemahaman dan kesadaran kolektif Usaha Pariwisata terhadap nilai budaya Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan acuan dan arahan bagi Usaha Pariwisata dalam menerapkan nilai budaya Aceh; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan mekanisme pemberian penghargaan bagi Usaha Pariwisata yang telah berkontribusi terhadap penerapan nilai budaya Aceh pada produk dan pelayanan yang diberikan. ,/ .29-"
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan pembinaan dalam penerapan nilai budaya Aceh pada Usaha Pariwisata, sebagaimana dimaksud dalam Pasal 34 huruf e meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "6",
+              "judul": "Pengembangan Tata Kelola Industri Pariwisata",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "40",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meningkatkan dan memperkuat basis Data dan informasi Industri Pariwisata;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan regulasi untuk mendorong terbangunnya tata kelola Industri Pariwisata yang terstruktur dan terpadu; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengembangkan sistem pelayanan berbasis teknologi informasi dan komunikasi."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan tata kelola Industri Pariwisata yang terstruktur dan terpadu, sebagaimana dimaksud dalam Pasal 34 huruf f meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Ketentuan lebih lanjut mengenai Tata kelola Industri Pariwisata, sebagaimana dimaksud pada ayat (1) huruf b diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "7",
+              "judul": "Pengembangan Usaha Mikro, Kecil dan Menengah",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "41",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "d",
+                          "teks": "mengembangkan koordinasi dengan Pemerintah Kabupaten/Kota dan lintas sektor; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "meningkatkan pembinaan terhadap industri mikro, kecil dan menengah di bidang Kepariwisataan."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan usaha mikro, kecil dan menengah di bidang Kepariwisataan, sebagaimana dimaksud dalam Pasal 34 huruf g, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "8",
+              "judul": "Pengembangan Kemitraan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "42",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan dan melaksanakan model kemitraan berbasis pembinaan; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan mekanisme pemberian penghargaan bagi Usaha Pariwisata yang berhasil membina usaha mikro, kecil . dan menengah dengan sektor Ekonomi Kreatif lainnya."
+                        }
+                      ],
+                      "teks": "Strategi untuk pengembangan kemitraan antara Usaha Pariwisata dengan sektor Ekonomi Kreatif lainnya, sebagaimana dimaksud dalam Pasal 34 huruf h, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "9",
+              "judul": "Penguatan Kemitraan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "43",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mengembangkan forum dan media komunikasi yang efektif; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengembangkan mekanisme pemantauan dan evaluasi."
+                        }
+                      ],
+                      "teks": "Strategi untuk penguatan kemitraan antara Industri Pariwisata di Aceh dengan Industri Pariwisata nasional dan internasional, sebagaimana dimaksud dalam Pasal 34 huruf i meliputi:"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PEMBANGUNAN PEMASARAN PARIWISATA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kebijakan Pembangunan Pemasaran Pariwisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "44",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengembangan sistem pemasaran berbasis teknologi informasi dan komunikasi untuk membangun citra Aceh sebagai Destinasi Pariwisata Halal yang ramah Wisatawan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengembangan sistem Pernasaran Pariwisata terpadu dan sinergi dengan Kabupaten/Kota, pelaku Usaha Pariwisata dan program Pemasaran Pariwisata nasional;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengembangan Pasar Wisatawan yang berkualitas didasarkan pada hasil analisis Data dan segmentasi pasar; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengembangan sistem Pemasaran Pariwisata berbasis teknologi informasi dan komunikasi untuk memperkuat basis Data, memadukan infrastruktur. teknologi, meningkatkan pelayanan dan promosi serta untuk keperluan evaluasi."
+                    }
+                  ],
+                  "teks": "Kebijakan pembangunan Pemasaran Pariwisata meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Strategi Pembangunan Pemasaran Pariwisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "45",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Badan Promosi Pariwisata Aceh memiliki fungsi sebagai: 1. koordinator promosi pariwisata yang dilakukan dunia usaha di pusat dan daerah, dan 2. mitra kerja Pemerintah Pusat dan Pemerintah Daerah. Struktur organisasi Badan Promosi Pariwisata Aceh terdiri dari 2 (dua) unsur, yaitu unsur penentu kebijakan dan unsur pelaksana."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan perangkat teknologi dan SDM Pariwisata yang berkompeten;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menguatkan branding “The Light of Aceh” atau “Cahaya Aceh” melalui promosi pada media publikasi dan event untuk mengenalkan Aceh sebagai Destinasi Pariwisata Halal; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengembangkan upaya pemasaran terintegrasi antara program public relation, periklanan dan penjualan melalui kerja sama dengan dunia usaha, media dan komunitas."
+                    }
+                  ],
+                  "teks": "Strategi untuk pengembangan sistem pemasaran berbasis teknologi informasi dan komunikasi untuk membangun citra Aceh sebagai Destinasi Pariwisata Halal yang ramah Wisatawan, sebagaimana dimaksud dalam Pasal 44 huruf a meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meningkatkan komunikasi dan koordinasi dalam perencanaan, pelaksanaan dan evaluasi Pemasaran Pariwisata antara Pemerintah Aceh dengan Pemerintah Pusat, '\" «9 Im"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembargkan Badan Promosi Pariwisata Aceh untuk mendukung program Pemasaran Pariwisata di dalam dan luar negeri;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengembangkan kemitraan Pemasaran Pariwisata dengan Destinasi Pariwisata Halal di Indonesia dan dunia; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengembangkan kemitraan dengan pengelola pemasaran berbasis media dan aplikasi digital."
+                    }
+                  ],
+                  "teks": "Strategi untuk pengembangan sistem Pemasaran Pariwisata terpadu dan sinergi dengan Kabupaten/Kota, pelaku Usaha Pariwisata dan program Pemasaran Pariwisata nasional, sebagaimana dimaksud dalam Pasal 44 huruf b meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meningkatkan pergerakan Wisatawan nusantara ke Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan Pasar Wisatawan nusantara untuk segmen keluarga;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengembangkan pasar Wisata halal mancanegara untuk segmen keluarga dari negara ASEAN dan Timur Tengah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengoptimalkan peluang pasar Wisata alam dan budaya Aceh bagi Wisatawan mancanegara terutama dari Eropa, Amerika Serikat dan Australia; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengembangkan kerjasama Pemasaran Wisata Aceh untuk menjaring Pasar Wisatawan internasional dalam skema paket kernitraan dengan Malaysia, Singapura dan Thailand."
+                    }
+                  ],
+                  "teks": "Strategi untuk pengembangan Pasar Wisatawan yang berkualitas didasarkan pada hasil analisis Data dan segmentasi pasar, sebagaimana dimaksud dalam Pasal 44 huruf c meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan basis Data Terpadu dengan Kabupaten/Kota dan para pelaku Usaha Pariwisata;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memadukan infrastruktur teknologi informasi dan komunikasi serta analisis Data yang dibangun pada tingkat nasional dengan Sistem Informasi Pemasaran Pariwisata Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengembangkan Sistem Informasi Pemasaran Pariwisata Aceh dalam pelayanan dan promosi untuk memudahkan Wisatawan mendapatkan informasi selama di Aceh; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengembangkan sistem aplikasi untuk mengevaluasi program pengembangan Pemasaran Pariwisata Aceh."
+                    }
+                  ],
+                  "teks": "Strategi untuk pengembangan sistem Pemasaran Pariwisata berbasis teknologi informasi dan komunikasi untuk memperkuat basis Data, memadukan infrastruktur teknologi, meningkatkan pelayanan dan promosi serta untuk keperluan evaluasi, sebagaimana dimaksud dalam Pasal 44 huruf d meliputi:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PEMBANGUNAN KELEMBAGAAN KEPARIWISATAAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kebijakan Pembangunan Kelembagaan Kepariwisataan J f",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "46",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pembangunan sistem Kelembagaan Pariwisata Aceh yang berkualitas di berbagai bidang dan tingkatan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "peningkatan Kompetensi nasional dan internasional bagi SDM Pariwisata;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penguatan kapasitas dan kinerja Kelembagaan Pariwisata di lingkungan pemerintah dan Industri Pariwisata dalam memadukan Pembangunan Kepariwisataan lintas sektor dan wilayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengembangan Kelembagaan Pariwisata multisektor dalam pengelolaan krisis Kepariwisataan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "peningkatan integrasi dan koordinasi dalam pengelolaan Kelembagaan Pariwisata Aceh, Kabupaten/Kota dan lintas sektor; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pengembangan regulasi untuk mendukung Aceh sebagai Destinasi Pariwisata Halal dunia yang ramah Wisatawan."
+                    }
+                  ],
+                  "teks": "Kebijakan pembangunan Kelembagaan Kepariwisataan meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Strategi Pembangunan Kelembagaan Kepariwisataan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "47",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “transformasi organisasi kepariwisataan” adalah perubahan yang inovatif dan fundamental terhadap budaya kerja dan struktur organisasi untuk mendukung terwujudnya. transformasi kepariwisataan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “manajemen risiko kepariwisataan” adalah serangkaian tindakan terukur dan sistematis yang dilakukan pada ekosistem kepariwisataan untuk menilai, menyiapsiagakan, merespon, dan memulihkan diri dari risiko yang dialami akibat krisis yang terjadi."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan lembaga pendidikan bidang Kepariwisataan, baik lembaga formal maupun nonformal untuk mendorong peningkatan kapasitas dan Kompetensi SDM Pariwisata;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan kurikulum muatan lokal atau ekstrakurikuler pada pendidikan menengah tentang nilai budaya dan Pariwisata Halal Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengembangkan kemitraan antara lembaga pendidikan menengah Kepariwisataan dengan Industri Pariwisata untuk menghasilkan SDM Pariwisata yang memenuhi kebutuhan Industri Pariwisata; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengembangkan pendidikan dan pelatihan di bidang perencanaan dan pengelolaan Kepariwisataan untuk SDM Pariwisata di lingkungan Pemerintah Aceh, Pemerintah Kabupaten/Kota dan Industri Pariwisata."
+                    }
+                  ],
+                  "teks": "Strategi untuk pembangunan sistem kelembagaan Pariwisata Aceh yang berkualitas di berbagai bidang dan tingkatan, sebagaimana dimaksud dalam Pasal 46 huruf a, meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan program peningkatan Kompetensi dan Sertifikasi SDM Pariwisata tingkat nasional dan internasional di bidang Pariwisata; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan mekanisme insentif bagi SDM Pariwisata bersertifikasi nasional dan internasional. v"
+                    }
+                  ],
+                  "teks": "Strategi untuk peningkatan Kompetensi nasional dan internasional bagi SDM Pariwisata, sebagaimana dimaksud dalam Pasal 46 huruf b meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan transformasi Organisasi Kepariwisataan di lingkungan Pemerintah Aceh berbasis Kompetensi dan kinerja;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan mekanisme koordinasi kelembagaan Pariwisata lintas sektor dan wilayah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "meningkatkan peran asosiasi Usaha Pariwisata dalam perencanaan, pelaksanaan dan pemantauan serta evaluasi pelaksanaan kebijakan Pembangunan Kepariwisataan terpadu."
+                    }
+                  ],
+                  "teks": "Strategi untuk penguatan kapasitas dan kinerja Kelembagaan Pariwisata di lingkungan pemerintah dan Industri Pariwisata dalam memadukan Pembangunan Kepariwisataan lintas sektor dan wilayah, sebagaimana dimaksud dalam Pasal 46 huruf c meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan regulasi tentang manajemen risiko Kepariwisataan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan lembaga manajemen krisis Kepariwisataan dengan melibatkan unsur pemerintah, Pengusaha Pariwisata, masyarakat, akademisi dan media;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "meningkatkan kapasitas SDM Pariwisata di lingkungan Pemerintah Aceh, Pemerintah Kabupaten/Kota dan Industri Pariwisata dalam penerapan manajemen risiko Kepariwisataan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengembangkan Sistem Informasi dan komunikasi dalam penanganan kondisi darurat."
+                    }
+                  ],
+                  "teks": "Strategi untuk pengembangan Kelembagaan Pariwisata multisektor dalam pengelolaan krisis Kepariwisataan, sebagaimana dimaksud dalam Pasal 46 huruf d meliputi:"
+                },
+                {
+                  "nomor": 5,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melakukan koordinasi dan sinkronisasi program dan kegiatan tahunan antara Kelembagaan Pariwisata Aceh, Kabupaten/Kota dan lintas sektor;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melakukan kerja sama dalam pelaksanaan pemantauan dan evaluasi program pengembangan Kepariwisataan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengembangkan mekanisme operasional bagi pengelolaan Pariwisata Halal berstandar internasional di Daya Tarik Wisata unggulan dan Gampong Wisata berkelanjutan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memperkuat lembaga pengelolaan Pariwisata yang profesional untuk mengelola Daya Tarik Wisata unggulan dan Gampong Wisata berkelanjutan."
+                    }
+                  ],
+                  "teks": "Strategi untuk peningkatan integrasi dan koordinasi dalam pengelolaan Kelembagaan Pariwisata Aceh, Kabupaten/Kota dan lintas sektor, sebagaimana dimaksud dalam Pasal 46 huruf e meliputi:"
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan regulasi penerapan prinsip Pariwisata Halal dan berkelanjutan, dan | J Gg"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan regulasi bagi pengelolaan Usaha Pariwisata Halal dan berkelanjutan."
+                    }
+                  ],
+                  "teks": "Strategi untuk Pengembangan regulasi untuk mendukung Aceh sebagai Destinasi Pariwisata Halal dunia yang ramah Wisatawan, sebagaimana dimaksud dalam Pasal 46 huruf f meliputi:"
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Peningkatan peran asosiasi usaha dan profesi pariwisata, sebagaimana dimaksud pada ayat (3) huruf c ditetapkan dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Manajemen resiko kepariwisataan, sebagaimana dimaksud pada ayat (4) hiuruf a ditetapkan dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Pedoman penerapan prinsip dan pengelolaan usaha pariwisata halal dan berkelanjutan, sebagaimana dimaksud pada ayat (6) ditetapkan dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PELAKSANAAN DAN PENGENDALIAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pelaksanaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "48",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaksanaan RIPKA diwujudkan melalui indikasi program dan kegiatan Pembangunan Kepariwisataan Aceh, baik di tingkat Pemerintah Aceh, Pemerintah Kabupaten/Kota, pihak swasta maupun masyarakat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Rincian Indikasi Program dan Kegiatan Pembangunan Kepariwisataan Aceh, sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dari Qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pengendalian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "49",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengendalian pelaksanaan RIPKA diselenggarakan melalui pemantauan, evaluasi dan pelaporan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengendalian sebagaimana dimaksud pada ayat (1) dilakukan oleh Gubernur melalui Satuan Kerja Perangkat Aceh yang menyelenggaran urusan pemerintahan di bidang perencanaan pembangunan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "50",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "sumber lainnya yang sah dan tidak mengikat."
+                }
+              ],
+              "teks": "Anggaran pembiayaan pelaksanaan dan pengendalian RIPKA bersumber dari:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PENINJAUAN KEMBALI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "51",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "RIPKA dapat ditinjau kembali 1 (satu) kali dalam 5 (lima) tahun. PA"
+            },
+            {
+              "nomor": 2,
+              "teks": "Dalam hal terjadi bencana alam skala besar dan/atau perubahan batas wilayah, maka RIPKA dapat ditinjau lebih dari 1 (satu) kali dalam kurun waktu 5 (lima) tahun."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "RIPKA tetap berlaku sesuai dengan masa berlakunya; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "RIPKA perlu dilakukan perubahan."
+                }
+              ],
+              "teks": "Hasil peninjauan kembali RIPKA, sebagaimana dimaksud pada ayat (1) dapat menghasilkan rekomendasi berupa:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "52",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran",
+      "isi": "Lampiran memuat peta, jalur wisata, dan matriks program RIPPARDA Aceh Tahun 2022-2037 (halaman 51 sampai 223 pada PDF resmi). Silakan unduh berkas resmi dari tautan JDIH Pemerintah Aceh.",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/cf6c30ea-06c5-4cd3-a20c-f78147035fd8"
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Kepariwisataan telah terbukti memberikan kontribusi yang signifikan terhadap perekonomian Indonesia dalam dua dekade terakhir ini. Kepariwisataan juga telah terbukti mampu memulihkan perekonomian Indonesia, dan juga banyak negara di dunia, dari krisis ekonomi, bencana alam, bahaya kesehatan, dan kondisi krisis lainnya. Oleh karena itu, kepariwisataan menjadi sektor andaian bagi hampir sebagian besar negara di dunia.",
+    "Pemerintah Indonesia terus mendorong pembangunan kepariwisataan sebagai prioritas pembangunan nasional. Pembangunan kepariwisataan di Indonesia dilakukan untuk mendorong pemerataan kesempatan berusaha dan memperoleh manfaat bagi kesejahteraan masyarakat, serta menghadapi tantangan perubahan kehidupan lokal, nasional, dan global.",
+    "Pembangunan kepariwisataan harus dilaksanakan secara sistematis, terencana, terpadu, berkelanjutan dan bertanggung jawab. Hal ini telah diatur dalam Pasal 6 Undang-Undang Nomor 10 Tahun 2009 tentang Kepariwisataan, mengamanatkan bahwa pembangunan kepariwisataan dilakukan melalui pelaksanaan rencana pembangunan kepariwisataan dengan memperhatikan keanekaragam, keunikan dan kekhasan budaya dan alam, serta kebutuhan manusia untuk berwisata. Selanjutnya Pasal 8 Undang-Undang Nomor 10 Tahun 2009 tentang Kepariwisataan, menjelaskan bahwa pembangunan kepariwisataan di tingkat provinsi dilakukan berdasarkan Rencana Induk Pembangunan Kepariwisataan Provinsi.",
+    "Rencana Induk Pembangunan Kepariwisataan Provinsi menjadi pedoman utama untuk membangun keterpaduan langkah berbagai sektor dan juga antarwilayah kabupaten/kota dalam mewujudkan tujuan pembangunan kepariwisataan provinsi khususnya, dan pembangunan daerah pada umumnya. Y",
+    "Begitu juga dengan kepariwisataan Aceh yang telah menjadi prioritas pembangunan dalam Rencana Pembangunan Jangka Panjang (RPJP) Aceh Tahun 2012-2032. Dalam RPJP Aceh, pengembangan kepariwisataan diarahkan agar mampu mendorong pembangunan ekonomi melalui pencitraan Aceh yang bernuansa islami dengan memanfaatkan keragaman pesona keindahan alam, adat, budaya lokalitas, situs islami, situs tsunami, dan nuansa kehidupan Aceh yang bersyariat Islam sebagai daya tarik bagi wisatawan sehingga membuka lapangan pekerjaan dan meningkatkan kesejahteraan masyarakat Aceh.",
+    "Kepariwisataan Aceh juga diharapkan dapat mendorong peningkatan dan percepatan pembangunan daerah perbatasan, serta pulau-pulau kecil dan terluar, sehingga harus terus didorong agar dapat berdaya saing nasional dan internasional.",
+    "Rencana Induk Pembangunan Kepariwisataan Aceh yang memuat prinsip, visi, misi, tujuan, sasaran, kebijakan, strategi, indikasi program dan kegiatan akan menjadi acuan, tidak hanya bagi Pemerintah Aceh, tetapi juga bagi dunia usaha, masyarakat, dan pemangku kepentingan lainnya dalam melaksanakan pembangunan kepariwisataan Aceh yang terpadu dan berkelanjutan, sinergi dengan RPJP Aceh dan nasional. Rencana Induk Pembangunan Kepariwisataan Aceh juga mengatur pembagian peran para pemangku kepentingan agar dapat menyatukan langkah dalam mempercepat pembangunan kepariwisataan Aceh yang berdaya saing, berkelanjutan, serta menjunjung tinggi norma agama dan nilai budaya."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 April 2022 M / 23 Ramadhan 1443 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 April 2022 M / 23 Ramadhan 1443 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "TAQWALLAH"
+    }
+  }
+}

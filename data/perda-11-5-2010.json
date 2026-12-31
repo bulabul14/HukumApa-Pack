@@ -1,0 +1,1911 @@
+{
+  "id": "perda-11-5-2010",
+  "slug": "perda-11-5-2010",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "5",
+  "tahun": 2010,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 5 Tahun 2010",
+  "judul": "Penanggulangan Bencana",
+  "singkatan": "Qanun Aceh 5/2010 Penanggulangan Bencana",
+  "lembaran_negara": "Lembaran Daerah Aceh Tahun 2011 Nomor 02, Tambahan Lembaran Daerah Aceh Tahun 2011 Nomor 31",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 5 Tahun 2010",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/a8ca2a33-f35c-4a27-8221-eba1f6cf5cc4"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 3 Januari 2011 (ditetapkan 31 Desember 2010).",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHAKUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Memorandum of Understanding (MoU) Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (GAM) menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa bencana dapat menghancurkan tatanan kehidupan masyarakat dan pemerintah baik yang bersifat fisik maupun non fisik, oleh karenanya perlu dilakukan upaya mencegah atau memperkecil akibat bencana serta melindungi masyarakat sesuai dengan cita-cita MoU Helsinki 15 Agustus 2005;",
+      "bahwa Aceh secara geografis, geologis, hidrologis, klimatologis dan demografis terletak pada kawasan rawan bencana sehingga diperlukan penanggulangan bencana;",
+      "bahwa berdasarkan Undang-Undang Nomor 11 tahun 2006 tentang Pemerintahan Aceh dan Undang-Undang Nomor 24 tahun 2007 tentang Penanggulangan Bencana, pemerintah Aceh menjadi penanggung jawab dalam penanggulangan bencana Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d perlu membentuk Qanun Aceh tentang Penanggulangan Bencana;"
+    ],
+    "mengingat": [
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Nomor 4633);",
+      "Undang-Undang Nomor 24 tahun 2007 tentang Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 66, Tambahan Lembaran Negara Nomor 4723);",
+      "Peraturan Pemerintah Nomor 21 Tahun 2008 tentang Penyelenggaraan Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 42: Tambahan Lembaran Negara Nomor 4828);",
+      "Peraturan Pemerintah Nomor 22 Tahun 2008 tentang Pendanaan dan Pengelolaan Bantuan Bencana (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 43, Tambahan Lembaran Negara Nomor 4829);",
+      "Peraturan Pemerintah Nomor 23 Tahun 2008 tentang Peran Serta Lembaga Internasional dan Lembaga Asing Nonpemerintah Dalam Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 44: Tambahan Lembaran Negara Nomor 4830);",
+      "Peraturan Presiden Nomor 11 Tahun 2010 tentang Kerjasama Pemerintah Aceh dengan Lembaga atau Badan di Luar Negeri;",
+      "Qanun Aceh Nomor 3 Tahun 2007 tentang Tata Cara Pembentukan Qanun (Lembaran Daerah Tahun 2007 Nomor 03, Tambahan Lembaran Daerah Aceh Nomor 03);",
+      "Qanun Aceh Nomor 8 Tahun 2008 tentang Pelayanan Publik (Lembaran Daerah Tahun 2008 Nomor 08, Tambahan Lembaran Daerah Aceh Nomor 18);",
+      "Qanun Aceh Nomor 10 Tahun 2008 tentang Lembaga Adat (Lembaran Daerah Tahun 2008 Nomor 10, Tambahan Lembaran Daerah Aceh Nomor 20);",
+      "Qanun Aceh Nomor 11 Tahun 2008 tentang Perlindungan Anak (Lembaran Daerah Tahun 2008 Nomor 11, Tambahan Lembaran Daerah Aceh Nomor 21);",
+      "Qanun Aceh Nomor 6 Tahun 2009 tentang Pemberdayaan dan Perlindungan Perempuan (Lembaran Daerah Tahun 2009 Nomor 06, Tambahan Lembaran Daerah Aceh Nomor 28);"
+    ],
+    "persetujuan": [
+      "Dengan persetujuan bersama:",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENANGGULANGAN BENCANA."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Kabupaten/kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Aceh adalah pemerintahan provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintahan kabupaten/kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh pemerintah kabupaten/kota dan Dewan Perwakilan Rakyat Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "6",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas gubernur dan perangkat Aceh."
+                },
+                {
+                  "label": "7",
+                  "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "8",
+                  "teks": "Pemerintah kabupaten/kota adalah unsur penyelenggara pemerintahan kabupaten/kota yang terdiri atas bupati/walikota dan perangkat kabupaten/kota."
+                },
+                {
+                  "label": "9",
+                  "teks": "Bupati/walikota adalah kepala pemerintah kabupaten/kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "10",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "11",
+                  "teks": "Dewan Perwakilan Rakyat kabupaten/kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara pemerintahan kabupaten/kota yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "12",
+                  "teks": "Bencana adalah peristiwa atau rangkaian ,peristiwa yang mengancam dan mengganggu kehidupan dan penghidupan masyarakat yang disebabkan, baik oleh faktor alam dan/atau faktor nonalam maupun faktor manusia sehingga mengakibatkan timbulnya korban jiwa manusia, kerusakan lingkungan, (Kerugian harta benda, dan dampak psikologis."
+                },
+                {
+                  "label": "13",
+                  "teks": "Bencana alam adalah bencana yang diakibatkan oleh peristiwa atau serangkaian peristiwa yang disebabkan oleh alam antara lain berupa gempa bumi, tsunamis-gunung meletus, banjir, kekeringan, angin topan, dan tanah langsor."
+                },
+                {
+                  "label": "14",
+                  "teks": "Bencana nonalam adalah bencana yang diakibatkan oleh peristiwa atau rangkaian peristiwa nonalam yang antara lain berupa gagal teknologi, gagal modernisasi dan wabah penyakit."
+                },
+                {
+                  "label": "15",
+                  "teks": "Bencana sosial adalah bencana yang diakibatkan oleh peristiwa atau serangkaian peristiwa yang diakibatkan oleh manusia yang meliputi konflik sosial antarkelompok atau antarkomunitas masyarakat, dan perbuatan lain yang meresahkan masyarakat. T6.Penanggulangan bencana adalah suatu rangkaian kegiatan yang bersifat pencegahan, tanggap darurat, rehabilitasi dan rekonstruksi yang diselenggarakan secara koordinatif, konprehensif, serentak, cepat, tepat dan akurat dengan melibatkan lintas sektor dan lintas wilayah."
+                },
+                {
+                  "label": "16",
+                  "teks": "Penanggulangan bencana adalah suatu rangkaian kegiatan yang bersifat pencegahan, tanggap darurat, rehabilitasi dan rekonstruksi yang diselenggarakan secara koordinatif, konprehensif, serentak, cepat, tepat dan akurat dengan melibatkan lintas sektor dan lintas wilayah."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kegiatan pencegahan bencana adalah serangkaian kegiatan yang dilakukan sebagai upaya untuk menghilangkan dan/atau mengurangi ancaman bencana."
+                },
+                {
+                  "label": "18",
+                  "teks": "Kesiapsiagaan adalah serangkaian kegiatan yang dilakukan untuk mengantisipasi bencana melalui pengorganisasian dan langkah yang tepatguna serta berdayaguna."
+                },
+                {
+                  "label": "19",
+                  "teks": "Peringatan dini adalah serangkaian kegiatan pemberian peringatan sesegera mungkin kepada masyarakat tentang kemungkinan terjadinya bencana pada suatu tempat oleh lembaga yang berwenang."
+                },
+                {
+                  "label": "20",
+                  "teks": "Mitigasi adalah serangkaian upaya untuk mengurangi risiko bencana, baik melalui pembangunan fisik maupun penyadaran dan peningkatan kemampuan menghadapi ancaman bencana."
+                },
+                {
+                  "label": "21",
+                  "teks": "Tanggap darurat bencana adalah serangkaian kegiatan yang dilakukan dengan segera pada saat kejadian bencana untuk menangani dampak buruk yang ditimbulkan, yang meliputi kegiatan penyelamatan dan evakuasi korban, harta benda, pemenuhan kebutuhan dasar, perlindungan, pengurusan pengungsi, penyelamatan, serta pemulihan prasarana dan sarana."
+                },
+                {
+                  "label": "22",
+                  "teks": "Rehabilitasi adalah perbaikan dan pemulihan semua aspek pelayanan publik atau masyarakat sampai tingkat yang memadai pada wilayah pascabencana dengan sasaran utama untuk normalisasi atau berjalannya secara wajar semua aspek pemerintahan dan kehidupan masyarakat pada wilayah pascabencana."
+                },
+                {
+                  "label": "23",
+                  "teks": "Rekonstruksi adalah pembangunan kembali semua prasarana dan sarana, kelembagaan pada wilayah pascabencana, baik pada tingkat pemerintahan maupun masyarakat dengan sasaran utama tumbuh dan berkembangnya kegiatan perekonomian, sosial dan budaya, tegaknya hukum dan ketertiban, dan bangkitnya peran serta masyarakat dalam segala aspek kehidupan bermasyarakat pada wilayah pascabencana."
+                },
+                {
+                  "label": "24",
+                  "teks": "Ancaman bencana adalah suatu perbuatan atau kejadian atau peristiwa yang bisa menimbulkan bencana."
+                },
+                {
+                  "label": "25",
+                  "teks": "Rawan bencana adalah kondisi atau Karakteristik geologis, biologis, hidrologis, klimatologis, geografis, sosial, budaya, politik, ekonomi, dan teknologi pada suatu wilayah untiik jangka waktu tertentu yang mengurangi kemampuan mencegah, meredam, mencapai kesiapan, dan mengurangi kemampuan untuk \"menanggapi dampak buruk bahaya tertentu."
+                },
+                {
+                  "label": "26",
+                  "teks": "Pemulihan adalah serangkaian kegiatan untuk mengembalikan kondisi masyarakat dan lingkungan hidup yang terkena bencana dengan memfungsikan kembali kelembagaan, prasarana, dan sarana dengan melakukan upaya,rehabilitasi."
+                },
+                {
+                  "label": "27",
+                  "teks": "Pencegahambencana adalah serangkaian kegiatan yang dilakukan untuk mengurangiw atau menghilangkan risiko bencana, baik melalui pengurangan ancaman bencana maupun kerentanan pihak yang terancam bencana."
+                },
+                {
+                  "label": "28",
+                  "teks": "Risiko bencana adalati potensi kerugian yang ditimbulkan akibat bencana pada suatu wilayah dalam kurun waktu tertentu yang dapat berupa kematian, luka, sakit, jiwa terancam, hilangnya rasa aman, mengungsi, kerusakan atau kehilangan harta, dan gangguan kegiatan masyarakat."
+                },
+                {
+                  "label": "29",
+                  "teks": "Bantuan darurat bencana adalah upaya memberikan bantuan untuk memenuhi kebutuhan dasar pada saat keadaan darurat."
+                },
+                {
+                  "label": "30",
+                  "teks": "Status keadaan darurat bencana adalah suatu keadaan yang ditetapkan oleh Pemerintah, Pemerintah Aceh dan/atau pemerintah kabupaten/kota untuk jangka waktu tertentu atas dasar rekomendasi badan yang diberi tugas untuk menanggulangi bencana."
+                },
+                {
+                  "label": "31",
+                  "teks": "Setiap orang adalah orang perseorangan, kelompok orang, dan/atau badan hukum."
+                },
+                {
+                  "label": "32",
+                  "teks": "Korban bencana adalah orang atau sekelompok orang yang menderita atau meninggal dunia akibat bencana."
+                }
+              ],
+              "teks": "Dalam qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "ASAS DAN TUJUAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Ayat (1) huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keislaman” adalah dalam penanggulangan bencana di Aceh harus menjunjung tinggi atau menghormati nilai-nilai keislaman yang dianut oleh masyarakat Aceh"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kemanusiaan” termanifestasi dalam penanggulangan bencana sehingga undang-undang ini memberikan pelindungan dan penghormatan hak-hak asasi manusia, harkat dan martabat setiap warga negara dan penduduk Indonesia secara proporsional."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas keadilan” adalah bahwa setiap materi muatan ketentuan dalam penanggulangan bencana harus mencerminkan keadilan secara proporsional bagi setiap warga negara tanpa kecuali,"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kesamaan kedudukan dalam hukum dan pemerintahan” adalah bahwa materi muatan ketentuan dalam penanggulangan bencana tidak boleh berisi hal-hal yang membedakan latar belakang, antara lain, agama, suku, ras, golongan, gender, atau status sosial."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keseimbangan” adalah bahwa materi muatan ketentuan dalam penanggulangan bencana mencerminkan keseimbangan kehidupan sosial dan lingkungan. Yang dimaksud dengan “asas keselarasan” adalah bahwa materi muatan ketentuan dalam penanggulangan bencana mencerminkan keselarasan tata kehidupan, dan lingkungan. Yang dimaksud dengan \"asas keserasian” adalah bahwa materi muatan ketentuan dalam .apenanggulangan — bencana mencerminkan keserasian lingkungan dan kehidupan sosial masyarakat."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas ketertiban dan kepastian hukum” adalah bahwarmateri muatan ketentuan dalam penanggulangan bencana (harus dapat menimbulkan ketertiban dalam masyarakat melalui jaminan adanya kepastian hukum."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kebersamaan” adalah bahwa penanggulangan bencana pada dasarnya menjadi tugas dan tanggung jawab bersama Pemerintah dan masyarakat yang dilakukan secara gotong royong."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kelestarian lingkungan hidup\" adalah bahwa materi muatan ketentuan dalam penanggulangan bencana mencerminkan kelestarian lingkungan untuk generasi sekarang dan untuk generasi yang akan datang demi kepentingan bangsa dan negara."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas ilmu pengetahuan dan teknologi\" adalah bahwa dalam penanggulangan bencana harus memanfaatkan ilmu pengetahuan dan teknologi secara optimal sehingga mempermudah dan mempercepat proses penanggulangan bencana, baik pada tahap pencegahan, pada saat terjadi bencana, maupun pada tahap pascabencana."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “prinsip cepat dan tepat” adalah bahwa dalam penanggulangan bencana harus dilaksanakan secara cepat dan tepat sesuai dengan tuntutan keadaan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “prinsip prioritas” adalah bahwa apabila terjadi bencana, kegiatan penanggulangan harus mendapat prioritas dan diutamakan pada kegiatan penyelamatan jiwa manusia."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “prinsip koordinasi” adalah bahwa penanggulangan bencana didasarkan pada koordinasi yang baik dan saling mendukung. Yang dimaksud dengan “prinsip Keterpaduan” adalah bahwa penanggulangan bencana dilakukan oleh berbagai sektor secara terpadu yang didasarkan pada kerja sama yang baik dan saling mendukung."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “prinsip berdayaguna” adalah bahwa dalarmmimengatasi kesulitan masyarakat dilakukan dengan tidak membuang waktu, tenaga, dan biaya yang berlebihan. Yang dimaksud dengan “prinsip berhasilguna” adalah bahwa kegiatan penanggulangan bencana harus berhasilguna, khususnya dalam mengatasi kesulitan masyarakat dengan tidak membuang waktu, tenaga, dan biaya yang berlebihan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “prinsip transparansi” adalah bahwa penanggulangan bencana dilakukan secara terbuka dan dapat dipertanggungjawabkan. Yang dimaksud dengan “prinsip akuntabilitas” adalah bahwa penanggulangan bencana dilakukan secara terbuka dan dapat dipertanggungjawabkan secara etik dan hukum."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas,"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “prinsip nondiskriminasi” adalah bahwa negara dalam penanggulangan bencana tidak memberikan perlakuan yang berbeda terhadap jenis kelamin, suku, agama, ras, dan aliran politik apa pun."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “nonproletisi” adalah bahwa dilarang menyebarkan agama atau keyakinan pada saat keadaan darurat bencana, terutama melalui pemberian bantuan dan pelayanan darurat bencana."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kemanusiaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kesamaan kedudukan dalam hukum dan pemerintahan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keseimbangan, keselarasan, dan keserasian;"
+                },
+                {
+                  "label": "f",
+                  "teks": "ketertiban dan kepastian hukum;"
+                },
+                {
+                  "label": "g",
+                  "teks": "kebersamaan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kelestarian fungsi lingkungan: dan IL ilmu pengetahuan dan teknologi."
+                }
+              ],
+              "teks": "Asas penanggulangan bencana adalah :"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "cepat dan tepat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "prioritas;"
+                },
+                {
+                  "label": "c",
+                  "teks": "koordinasi dan keterpaduan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "berdaya guna dan berhasil.guna;"
+                },
+                {
+                  "label": "e",
+                  "teks": "transparansi dan akuntabilitas;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kemitraan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pemberdayaan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "nondiskriminatif”dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "nonproletisi."
+                }
+              ],
+              "teks": "Prinsip-prinsip dalam penanggulangan bencana,yaitu:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "3",
+                  "teks": "memberikan pelindungan kepada masyarakat dari ancaman bencana;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menjamin terselenggaranya penanggulangan bencana secara . terencana, terpadu, terkoordinasi, profesional dan menyeluruh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menghargai budaya lokal;"
+                },
+                {
+                  "label": "d",
+                  "teks": "membangun partisipasi dan kemitraan publik serta swasta guna mendorong semangat — kebersamaan, kesetiakawanan, dan kedermawanan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "menciptakan perdamaian dalam kehidupan bermasyarakat, berbangsa, dan bernegara."
+                }
+              ],
+              "teks": "Tujuan penanggulangan bencana adalah :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "TANGGUNG JAWAB PENANGGULANGAN BENCANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelenggaraan penanggulangan bencana merupakan tanggung jawab Pemerintah, Pemerintah Aceh dan pemerintah kabupaten/kota yang dilaksanakan secara terencana, terpadu, terkoordinasi, profesional dan menyeluruh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "TUGAS, WEWENANG, DAN KEWAJIBAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pemerintah Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tugas Pemerintah Aceh merumuskan perencanaan, pelaksanaan, dan evaluasi terhadap penanggulangan bencana untuk skala Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penetapan kebijakan penanggulangan bencana selaras dengan kebijakan pembangunan Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penetapan perencanaan pembangunan yang 'memasukan unsur-unsur Kebijakan penanggulangan bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengusulan status dan tingkatan bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "jumlah korban;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "kerugian harta benda;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "kerusakan sarana dan prasarana;"
+                        },
+                        {
+                          "label": "4",
+                          "teks": "cakupan luas yang terkena bencana;"
+                        },
+                        {
+                          "label": "5",
+                          "teks": "dampak sosial ekonomi yang ditimbulkan; dan"
+                        },
+                        {
+                          "label": "6",
+                          "teks": "gangguan terhadap fungsi pelayanan."
+                        }
+                      ],
+                      "teks": "penetapan status darurat bencana skala Aceh dengan memuat indikator yang meliputi:"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penetapan kebijakan kerja sama dalam penanggulangan bencana dengan provinsi lain, lembaga atau badan di luar negeri atau pihak lainnya;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Penetapan kebijakan tentang penggunaan teknologi yang berpotensi sebagai sumber ancaman atau bahaya bencana;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "penetapan kebijakan pencegahan penguasaan dan pengurasan sumber daya alam yang melebihi kemampuan alam untuk melakukan pemulihan; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Pengendalian, pengumpulan, dan penyaluran uang atau barang yang berskala Aceh."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 5, mempunyai kewenangan :"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menetapkan rencana tata ruang Aceh yang menghindari bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan pemetaan daerah rawan bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan daerah evakuasi korban bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyiapkan sarana dan prasarana penanggulangan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menetapkan rambu-rambu di daerah rawan bencana;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menetapkan status darurat bencana skala Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyiapkan personil! penanggulangan bencana;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menetapkan kebijakan koordinasi dengan instansi terkait dalam penanggulangan bencana; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menetapkan anggaran untuk penanggulangan bencana."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam melaksanakan kewenangan sebagaimana dimaksud pada ayat (1), mempunyai kewajiban:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pemerintahan Kabupaten/Kota",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tugas Pemerintah kabupaten/kota merumuskan perencanaan, pelaksanaan, dan evaluasi terhadap penanggulangan bencana untuk skala kabupaten/kota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penetapan kebijakan penanggulangan bencana selaras dengan rencana pembangunan kabupaten/kota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penetapan perencanaan pembangunan kabupaten/kota yang memasukan unsur-unsur kebijakan penanggulangan bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengusulan status dan tingkatan bencana skala kabupaten/kota kepada Pemerintah melalui Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penetapan status darurat bencana skala kabupaten/kota;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penetapan kebijakan kerja sama dalam penanggulangan bencana dengan kabupaten/kota lain, lembaga atau badan di luar kabupaten atau pihak lainnya;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penetapan kebijakan tentang penggunaan teknologi yang berpotensi sebagai sumber ancaman atau bahaya bencana;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "penetapan kebijakan pencegahan penguasaan dan pengurasan sumber daya alam yang melebihi kemampuan alam. untuk melakukan pemulihan; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Pengendalian, pengumpulan, dan penyaluran uang atau barang yang berskala kabupaten/kota."
+                    }
+                  ],
+                  "teks": "Pemerintah “kabupaten/kota dalam melaksanakan tugas sebagaimana dimaksud-dalam Pasal 7, mempunyai kewenangan:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menetapkan rencana tataruang kabupaten/kota yang menghidari bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan pemetaan daerah rawan bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan daerah evakuasi korban bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyiapkan sarana dan prasarana penanggulangan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menetapkan rambu-rambu di daerah rawan bencana;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menetapkan status darurat bencana skala kabupaten/kota;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyiapkan personil penanggulangan bencana;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menetapkan kebijakan koordinasi dengan instansi terkait dalam penanggulangan bencana; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menetapkan anggaran untuk penanggulangan bencana."
+                    }
+                  ],
+                  "teks": "Pemerintah kabupaten/kota dalam melaksanakan kewenangan sebagaimana dimaksud pada ayat (1), mempunyai kewajiban:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PERANSERTA INSTANSI VERTIKAL, LEMBAGA ADAT, LEMBAGA SWADAYA MASYARAKAT, LEMBAGA USAHA DAN MASYARAKAT SERTA LEMBAGA INTERNASIONAL",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Peranserta Instansi Vertikal",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Instansi vertikal di Aceh“wajib berperanserta dalam penanggulangan bencana."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Peranserta instansin,vertikal sebagimana dimaksud pada ayat (1) dilaksanakan. sesuai dengan tugas pokok, dan fungsinya masing-masing."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Peranserta “instansi vertikal sebagaimana dimaksud pada ayat (2) dikoordinasikan oleh Pemerintah Aceh dan/atau pemerintah kabupaten/kota. ,"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Peranserta Lembaga Adat, Lembaga Swadaya Masyarakat, Lembaga Agama, Lembaga Usaha dan Masyarakat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Lembaga adat, lembaga swadaya masyarakat, lembaga agama, lembaga usaha dan masyarakat dapat berperanserta dalam penanggulangan bencana."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Peranserta lembaga adat, lembaga swadaya masyarakat, lembaga agama, lembaga usaha dan masyarakat sebagaimana dimaksud pada ayat (1) dikoordinasikan oleh Pemerintah Aceh dan/atau pemerintah kabupaten/kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam melaksanakan koordinasi terhadap lembaga adat, Pemerintah Aceh dan/atau pemerintah kabupaten/kota berkonsultasi dengan Wali Nanggroe."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melakukan kampanye peduli bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan informasi terhadap situasi dan kondisi bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memberikan informasi sebab akibat bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "membantu penanggulangan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memberikan masukan upaya penyelesaian penanggulangan bencana;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menyesuaikan kegiatannya sesuai dengan kegiatan penanggulangan bencana;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan pengumpulan dan penyaluran Uang atau barang untuk kegiatan penanggulangan bencana; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "kegiatan-kegiatan lain yang berkaitan dengan penanggulangan bencana."
+                    }
+                  ],
+                  "teks": "Peranserta lembaga adat, lembaga swadaya masyarakat, lembaga agama, lembaga usaha, dan masyarakat sebagaimana dimaksud dalam Pasal 10 meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara pengumpulan dan penyaluran dana oleh lembaga swadaya masyarakat, lembaga agama, lembaga usaha, dan masyarakat sebagaimana dimaksud.pada ayat (1) huruf g diatur dengan peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Peranserta Lembaga Internasional",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "(i).Lembaga internasional dan lembaga asing non-Pemerintah dapat berperanserta dalam kegiatan penanggulangan bencana dan mendapat jaminan pelindungan dari Pemerintah, Pemerintah Aceh dan/atau pemerintah kabupaten/kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Lembaga internasional dan lembaga asing non-Pemerintah dalam melaksanakan kegiatan penanggulangan bencana sebagaimana dimaksud pada ayat (1) dapat melakukan secara sendiri-sendiri, bersama-sama, dan/atau bersama dengan mitra kerja dari Indonesia dengan memperhatikan latar belakang sosial, budaya, dan agama masyarakat setempat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Peranserta lembaga internasional dan lembaga asing non-Pemerintah sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan peraturan perundang-undangan dan dikoordinasikan oleh Pemerintah Aceh dan/atau pemerintah kabupaten/kota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas. JA"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melakukan kampanye peduli bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan informasi terhadap situasi dan kondisi bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memberikan informasi sebab akibat bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memberikan masukan upaya penyelesaian penanggulangan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membantu penanggulangan bencana;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menyesuaikan kegiatannya dengan kegiatan penanggulangan bencana; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "kegiatan-kegiatan lain yang berkaitan dengan penanggulangan bencana."
+                    }
+                  ],
+                  "teks": "Peranserta lembaga internasional dan lembaga asing non-Pemerintah sebagaimana dimaksud dalam Pasal 12 meliputi :"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PENANGGULANGAN BENCANA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pra Bencana",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "situasi tidak terjadi-bencana; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "situasi terdapat'potensi terjadinya bencana."
+                    }
+                  ],
+                  "teks": "Penyelenggaraaan penanggulangan bencana dalam situasi pra bencana meliputi tindakan dalam:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perencanaan penanggulangan bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengurangan risiko bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pencegahan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penegakan rencana tataruang;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pelestarian fungsi lingkungan hidup;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pemaduan dalam perencanaan pembangunan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pendidikan, penelitian, dan pelatihan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "persyaratan analisis risiko bencana; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "persyaratan standar teknis penanggulangan bencana."
+                    }
+                  ],
+                  "teks": "Tindakan dalam situasi tidak terjadi bencana sebagimana dimaksud pada ayat (1) huruf a meliputi :"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mitigasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kesiapsiagaan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "peringatan dini."
+                    }
+                  ],
+                  "teks": "Kegiatan dalam situasi terdapat potensi terjadinya bencana sebagaimana dimaksud pada ayat (1) huruf b meliputi :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Kegiatan penanggulangan bencana sebagaimana dimaksud pada ayat (2) dan ayat (3) dilaksanakan di bawah koordinasi Badan Penanggulangan Bencana Aceh dan/atau Badan Penanggulangan Bencana kabupaten/kota sesuai dengan skala bencana."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Tanggap Darurat Bencana",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf h",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan masyarakat rentan bencana adalah anggota — masyarakat yang membutuhkan — bantuan karenakeadaan yang di sandangnya di antaranya masyarakat lanjut usia, penyandang cacat, anak-anak, serta ibu hamil dan menyusui."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf j",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengkajian secara cepat dan tepat terhadap lokasi, kerusakan, sumber daya dan kebutuhan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyebaran informasi lokasi bencana, lokasi evakuasi dan informasi lainnya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penentuan status keadaan darurat bencana dan jangka waktu tanggap darurat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengerahan personil dan peralatan untuk penanggulangan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pendirian posko penanggulangan bencana;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penyelamatan dan evakuasi masyarakat terkena bencana;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pemenuhan kebutuhan dasar;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "perlindungan terhadap kelompok rentan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pemulihan dengan segera prasaranasdan sarana vital; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pendistribusian bantuan logistik bagi korban bencana."
+                    }
+                  ],
+                  "teks": "Tindakan penanggulangan bencana, pada saat terjadi bencana meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan penanggulangan bericana sebagaimana dimaksud pada ayat (1) dilaksanakan di bawah komando Badan Penanggulangan Bencana Aceh dan/atau Badatw /Penanggulangan Bencana kabupaten/kota sesuai dengan skala bencana."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pasca Bencana",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "rehabilitasi; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "rekonstruksi."
+                    }
+                  ],
+                  "teks": "Penanggulangan bencana pasca bencana, meliputi kegiatan:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perbaikan lingkungan daerah bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perbaikan prasarana dan sarana umum;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pemberian bantuan perbaikan rumah masyarakat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pemberian bantuan logistik;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pelayanan kesehatan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pemulihan sosial psikologis;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pemulihan sosial ekonomi budaya;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pemulihan keamanan dan ketertiban;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pemulihan fungsi pelayanan publik;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pemulihan fungsi pemerintahan; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "rekonsiliasi dan resolusi konflik."
+                    }
+                  ],
+                  "teks": "Kegiatan rehabilitasi sebagaimana dimaksud pada ayat (1) huruf a meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "santunan duka cita;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "santunan kecacatan fisik dan mental;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pinjaman lunak untuk usaha produktif;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pemenuhan kebutuhan dasar;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pemberian ganti rugi terhadap korban bencana non alam; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pemulihan hak-hak korban lainnya."
+                    }
+                  ],
+                  "teks": "Selain kegiatan rehabilitasi sebagaimana dimaksud pada ayat (2), kepada korban bencana wajib diberikan sebagai berikut:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pembuatan cetak biru (blue print);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembangunan kembali sarana sosial masyarakat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pembangunan kembali sarana dan prasarana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pembangkitan kembali kehidupan sosial, budaya masyarakat;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penerapan rancangan bangunan yang tepat dan penggunaan peralatan yang tahan bencana;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penerapan konsep pembangunan yang integral, berkualitas dan berkesinambungan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "partisipasi dan peran (serta lembaga dan organisasi kemasyarakatan, dunia usaha dan masyarakat; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "peningkatan pelayanan utama dalam masyarakat."
+                    }
+                  ],
+                  "teks": "Kegiatan rekonstruksi sebagaimana dimaksud pada ayat (1) huruf b adalah :"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Kegiatan sebagaimana.dimaksud pada ayat (2) sampai dengan ayat (4) dilaksanakan di bawah koordinasi Badan Penanggulangan Bencana Aceh “dan/atau Badan Penanggulangan Bencana kabupaten/kota Sesuai dengan skala bencana."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan-lebih lanjut sebagaimana dimaksud pada ayat (2) sampai dengan ayat (5) diatur dengan peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "KERJASAMA DENGAN LEMBAGA ASING",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dapat bekerjasama dengan lembaga internasional atau lembaga asing non-Pemerintah dalam penanggulangan bencana Aceh."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "proposal;"
+                },
+                {
+                  "label": "b",
+                  "teks": "nota kesepahaman; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "rencana kerja."
+                }
+              ],
+              "teks": "Lembaga internasional atau lembaga asing non-Pemerintah yang akan berperan serta dalam penanggulangan bencana Aceh harus menyusun:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Proposal sebagaimana dimaksud pada ayat (2) huruf a, disusun oleh lembaga internasionai atau lembaga asing non pemerintah melalui konsultasi dengan perwakilan Republik Indonesia di luar negeri atau Pemerintah Aceh."
+            },
+            {
+              "nomor": 4,
+              "teks": "Nota kesepahaman sebagaimana dimaksud pada ayat (2) huruf b, disusun secara bersama-sama, antara Badan Penanggulangan Bencana Aceh dan lembaga internasional atau lembaga asing non Pemerintah dengan melibatkan instansi yang bertanggung jawab."
+            },
+            {
+              "nomor": 5,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "para pihak yang bertanggung jawab;"
+                },
+                {
+                  "label": "b",
+                  "teks": "bentuk kegiatan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "tujuan kegiatan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "lokasi kegiatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "jangka waktu;"
+                },
+                {
+                  "label": "f",
+                  "teks": "biaya;"
+                },
+                {
+                  "label": "g",
+                  "teks": "larangan; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "sanksi."
+                }
+              ],
+              "teks": "Nota kesepahaman sebagaimana dimaksud pada ayat (4) paling kurang meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat tanggap darurat, lembaga internasional atau lembaga asing non-Pemerintah dapat unemberikan bantuan secara langsung tanpa melalui prosedur sebagaimana dimaksud dalam Pasal 17 ayat (2)."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Lembaga internasional atau lembaga asing non-Pemerintah sebagaimana dimaksud dalam Pasal 18, harus segera melaporkan kegiatannya kepada Badan Penanggulangan Bencana Aceh untuk memperoleh persetujuan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENDANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dana penanggulangan bencana menjadi tanggung jawab Pemerintah, Pemerintah Aceh dan pemerintah kabupaten/kota"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "APBN;"
+                },
+                {
+                  "label": "b",
+                  "teks": "APBA;"
+                },
+                {
+                  "label": "c",
+                  "teks": "APBK;"
+                },
+                {
+                  "label": "d",
+                  "teks": "sumber lain yang sah dan tidak mengikat."
+                }
+              ],
+              "teks": "Dana penanggulangan bencana sebagaimana dimaksud pada ayat (1) bersumber dari :"
+            },
+            {
+              "nomor": 3,
+              "teks": "Tata cara pengelolaan dana penanggulangan bencana sebagaimana dimaksud pada ayat (2) diatur dengan peraturan gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KEWAJIBAN, LARANGAN DAN SANKSI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "KEWAJIBAN",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menghormati agama yang dianut oleh korban bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menghormati budaya dan adat istiadat setempat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menjaga kelestarian fungsi lingkungan hidup; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memberikan informasi yang, benar kepada publik terhadap kegiatan yang dilakukan."
+                    }
+                  ],
+                  "teks": "Setiap orang, instansi vertikal, lembaga swadaya masyarakat, lembaga agama, lembaga usaha dan masyarakat serta lembaga internasional yang berperanserta dalam penanggulangan bencana wajib.:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "LARANGAN",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melakukan penyebaran ajaran agama lain yang berbeda dengan agama yang dianut oleh korban bencana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mencampuri kebijakan Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan perusakan lingkungan hidup;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan perdagangan manusia (trafficking);"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan kegiatan penanggulangan bencana yang melebihi jangka waktu yang diizinkan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melakukan kegiatan penanggulangan bencana di luar wilayah yang diizinkan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menutupi informasi kegiatan penanggulangan bencana yang dilakukan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan kegiatan di luar kegiatan yang diizinkan."
+                    }
+                  ],
+                  "teks": "Setiap orang, instansi vertikal, lembaga swadaya masyarakat, lembaga agama, lembaga usaha dan masyarakat serta lembaga internasional yang berperanserta dalam penanggulangan bencana dilarang :"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "KETIGA",
+          "judul": "SANKSI",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang, instansi vertikal, lembaga swadaya masyarakat, lembaga agama, lembaga usaha dan masyarakat serta lembaga internasional yang melakukan penanggulangan bencana melakukan pelanggaran terhadap kewajiban sebagaimana dimaksud dalam Pasal 21 dan Pasal 22 dikenakan sanksi pidana dan/atau sanksi administratif."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sanksi pidana sebagaimana dimaksud pada ayatw1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Sanksi administratif sebagaimana dimaksud”pada ayat (1) dikenakan . berupa harus meninggalkan wilayah Aceh'selambat-lambatnya 2 (dua) hari setelah diketahui melakukan kegiatan yang bertentangan dengan ketentuan sebagaimana dimaksud'dalam Pasal 21 dan Pasal 22."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang (tidak diatur di dalam qanun ini tetap berpedoman pada peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup,Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam qanun ini, sepanjang menyangkut kewenangan Pemerintah Aceh diatur lebih lanjut dalam peraturan gubernur dan sepanjang menyangkut kewenangan pemerintah kabupaten/kota diatur lebih tanjut dalam peraturan bupati/walikota sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Aceh merupakan suatu provinsi yang terletak di ujung barat pulau Sumatera dan berbatasan langsung dengan samudera Hindia dan Selat Malaka secara geografis Aceh terletak diujung barat pulau sumatera dan berada pada 2° - 6° Lintang Utara dan 95° - 98° Lintang Selatan dengan ketinggian rata-rata lebih kurang 125 Meter di atas permukaan laut, luas Aceh lebih kurang 57.365,57 km² dengan luas lahan hutan seluas lebih kurang 39.294,20 km² diikuti lahan perkebunan kecil seluas lebih kurang 3.675,01 km².",
+    "Selain itu terdapat 3 gunung api aktif yang terdiri dari Burni Telong dengan ketinggian 2600 meter berada di Aceh Tengah, Seulawah Agam berada di kabupaten Aceh Besar dan Gunung Peut Sagoe berada di kabupaten Pidie yang sewaktu waktu bisa meletus dan pernah meletus sejak tahun 1600. provinsi ini juga terletak diantara 3 lempeng yaitu lempeng Eurasia, lempeng Indo Australia, dan lempeng Pasifik.",
+    "Kondisi tersebut sangat menguntungkan dilihat dari sumber daya mineral, karena terdapat jebakan mineral, antara lain logam dan nonlogam minyak dan gas bumi dan bahan tambang lainnya. Namun hal ini juga menyebabkan dinamika geologis yang dapat menyebabkan bencana.",
+    "Jumlah penduduk Aceh saat ini mencapai 4,2 juta jiwa dengan seragam etnis antara lain, Gayo, Alas, Aneuk Jamee, Melayu Tamieng, Kluet, Devayan Sigulai, Julu Haloban, dan lain-lain, Agama Islam 97,6%, Kristen 1,7%, Hindu 0,08% dan Budha 0,55%, selain itu Aceh memiliki adat istiadat yang berdasarkan pada keislaman.",
+    "Jumlah penduduk Aceh tahun 2009 adalah 4.293.915 orang, tersebar secara tidak merata di 23 wilayah kabupaten/kota Aceh. Dari jumlah tersebut, mereka banyak terkonsentrasi di wilayah Aceh Utara, Pidie, Bireuen, Aceh Timur dan Aceh Besar.",
+    "Musim panas dan hujan yang menandai iklim tropis di Aceh cenderung mengalami perubahan karena adanya perubahan akibat pemanasan global. Hal tersebut diusebabkan efek gas rumah kaca, banyaknya alih fungsi hutan, polusi udara dan lainnya. Hal ini berdampak pada iklim panas dan penghujan yang sangat ekstrem. Dimana pada saat musim panas berlangsung suhu udara menjadi semakin panas dan jika musim hujan, curah hujan cukup tinggi. Hal ini sering mengakibatkan timbulnya bencana gagal panen dan banjir.",
+    "Curah hujan rata-rata yang terjadi di Aceh berkisar 51-200 mm, dengan kisaran terendah menjapai 51 mm sedangkan untuk curah hujan tertinggi berkisar hingga 200 mm, selain itu Aceh memiliki suhu rata udara terendah berkisar pada 22° dan suhu tertinggi dapat mencapai 34°, dan memiliki rata- rata kecepatan angin 5-7 knot. Untuk rata-rata kelembaban udara Aceh mencapai 65% - 82%.",
+    "Aceh memiliki luas wilayah perairan laut 53.452.000 ha dan termasuk kawasan ZEE, diwilayah pantai utara dan timur memiliki panjang garis pantai 761 Km dan pantai barat dan selatan 706 Km, sedangkan untuk wilayah pantai simeulue Garis pantai sepanjang 1000 Km.",
+    "Bahwa untuk penanggulangan bencana alam di Aceh, maka perlu diatur dalam Qanun Aceh, langkah langkah, hak, kewajiban, dan tanggung jawab Pemerintah, Pemerintah Aceh dan Pemerintah Kabupaten/Kota serta masyarakat dalam penanggulangan bencana berdasarkan pedoman peraturan perundang-undangan."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Daerah Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2010 / 25 Muharram 1432",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "3 Januari 2011 / 28 Muharram 1432",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

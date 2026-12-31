@@ -1,0 +1,2006 @@
+{
+  "id": "perda-11-4-2013",
+  "slug": "perda-11-4-2013",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "4",
+  "tahun": 2013,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 4 Tahun 2013",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+  "singkatan": "Qanun Aceh 4/2013 Perubahan Penanaman Modal",
+  "lembaran_negara": "Lembaran Aceh Tahun 2013 Nomor 4, Tambahan Lembaran Aceh Nomor 50",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 4 Tahun 2013",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/b2a648e9-cb37-410d-92e8-e3a6b849f8ad"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+      "oleh": "Pasal I"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut dan dinyatakan tidak berlaku bersama Qanun induk (Qanun Aceh Nomor 5 Tahun 2009) oleh Qanun Aceh Nomor 5 Tahun 2018 tentang Penanaman Modal.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 5 Tahun 2018",
+        "slug": "perda-11-5-2018",
+        "tanggal": "2019-01-04",
+        "catatan": "Mencabut Qanun Aceh Nomor 5 Tahun 2009 jo. Qanun Aceh Nomor 4 Tahun 2013."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa untuk mempercepat pembangunan ekonomi, sosial budaya dan kearifan lokal Aceh guna mewujudkan kesejahteraan yang berkeadilan bagi masyarakat Aceh dibutuhkan sejumlah modal untuk mengolah potensi ekonomi menjadi kekuatan ekonomi riil dengan menggunakan modal dari dalam maupun luar negeri;",
+      "bahwa dalam rangka meningkatkan efektifitas menarik penanam modal untuk melakukan penanaman modal di Aceh dan memberi kepastian pemenuhan hak ekonomi, sosial dan budaya bagi rakyat Aceh, sehingga perlu membentuk peraturan penyelenggaraan penanaman modal untuk terciptanya iklim usaha yang kondusif dan promotif bagi penanaman modal di Aceh.",
+      "bahwa untuk melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 154 sampai dengan Pasal 160, Pasal 165, Pasal 166, Pasal 213 dan Pasal 253 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, perlu pengaturan lebih lanjut mengenai penanaman modal dengan memperhatikan norma, standar dan prosedur yang berlaku secara nasional serta memperhatikan kelangsungan kehidupan usaha masyarakat lokal dan untuk terciptanya iklim usaha yang kondusif bagi pertumbuhan penanaman modal;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf d, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 5 Tahun 2009 Tentang Penanaman Modal;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 2043);",
+      "Undang-Undang Nomor 8 Tahun 1995 tentang Pasar Modal (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 3605);",
+      "Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 33, Tambahan Lembaran Negara Republik Indonesia Nomor 3817);",
+      "Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 39, Tambahan Lembaran Negara Republik Indonesia Nomor 4279);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437), sebagaimana telah beberapa kali diubah dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman Modal (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 4724);",
+      "Peraturan Pemerintah Nomor 24 Tahun 1986 tentang Jangka Waktu Izin Penanaman Modal Asing (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 32, Tambahan Lembaran Negara Republik Indonesia Nomor 3335), sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 9 Tahun 1993 (Lembaran Negara Republik Indonesia Tahun 1993 Nomor 13, Tambahan Lembaran Negara Republik Indonesia Nomor 3515);",
+      "Peraturan Pemerintah Nomor 20 Tahun 1994 tentang Pemilikan Saham Dalam Perusahaan yang didirikan dalam Rangka Penanaman Modal Asing (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 28, Tambahan Lembaran Negara Republik Indonesia Nomor 3552), sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 83 Tahun 2001 tentang Perubahan Atas Peraturan Pemerintah Nomor 20 Tahun 1994 tentang Pemilikan Saham Dalam Perusahaan yang didirikan dalam Rangka Penanaman Modal Asing (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 154, Tambahan Lembaran Negara Republik Indonesia Nomor 4162);",
+      "Peraturan Pemerintah Nomor 1 Tahun 2008 tentang Investasi Pemerintah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 14, Tambahan Lembaran Negara Republik Indonesia Nomor 4812);",
+      "Peraturan Pemerintah Nomor 45 Tahun 2008 tentang Pedoman Pemberian Insentif dan Pemberian Kemudahan Penanaman Modal di Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 88, Tambahan Lembaran Negara Republik Indonesia Nomor 4861);",
+      "Peraturan Presiden Nomor 11 Tahun 2010 tentang Kerjasama Pemerintah Aceh Dengan Lembaga atau Badan di Luar Negeri;"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 5 TAHUN 2009 TENTANG PENANAMAN MODAL."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal (Lembaran Daerah Tahun 2009 Nomor 5, Tambahan Lembaran Daerah Aceh Nomor 27), diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 2 ayat (1) ditambah 3 huruf, yakni diantara huruf a.a dan diantara huruf f dan huruf h disisipkan satu huruf lagi yaitu huruf g.a, dan ayat (2) ditambah satu huruf diantara huruf a dan huruf b disisipkan huruf b baru yakni huruf b.a sehingga Pasal 2 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "2"
+          },
+          "pasal": [
+            {
+              "nomor": "2",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kepastian hukum; a.a.keislaman"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "keterbukaan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "akuntabilitas;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "profesionalitas;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "perlakuan yang sama dan tidak membedakan asal negara;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "kepedulian sosial;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "kemitraan; g.a kesetaraan gender"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "berwawasan lingkungan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "kemandirian;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "kesinambungan usaha; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "keseimbangan kemajuan pembangunan."
+                    }
+                  ],
+                  "teks": "Penyelenggaraan Penanaman Modal di Aceh, meliputi asas:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meningkatkan pembangunan dan pertumbuhan ekonomi secara berkelanjutan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menciptakan lapangan kerja untuk meningkatkan kesejahteraan masyarakat; b.a mengupayakan pemenuhan hak ekonomi, sosial dan budaya rakyat Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "meningkatkan kemampuan daya saing dunia usaha secara global;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "meningkatkan kapasitas dan kemampuan teknologi; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mendorong pengelolaan dan pengembangan ekonomi kerakyatan."
+                    }
+                  ],
+                  "teks": "Tujuan penyelenggaraan Penanaman Modal di Aceh adalah :"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “kepastian hukum” adalah dalam penanaman modal di Aceh harus adanya jaminan dari Pemerintah, Pemerintah Aceh dan Pemerintah Kabupaten/Kota untuk menempatkan hukum dan ketentuan Peraturan Perundang-undangan sebagai landasan utama dalam setiap tindakan dan kebijakan bagi penanam modal. Huruf a.a Yang dimaksud dengan “asas keislaman” adalah dalam penanaman modal di Aceh harus menjunjung tinggi atau menghormati nilai-nilai keislaman yang dianut oleh masyarakat Aceh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas keterbukaan” adalah setiap penerima penanaman modal dapat dengan mudah mengakses dan memperoleh informasi mengenai pelayanan yang diinginkan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas akuntabilitas” adalah proses penyelenggaraan penanaman modal harus dapat dipertanggung jawabkan sesuai dengan ketentuan Peraturan Perundang-undangan. ."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas profesionalitas” adalah aparat penyelenggara penanaman modal harus memiliki kompetensi yang sesuai dengan bidang tugasnya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas perlakuan yang sama dan tidak membedakan asal negara” adalah dalam pemberian penanaman modal tidak diskriminatif dalam arti tidak membedakan suku, ras, agama, golongan, gender dan status ekonomi."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas kepedulian sosial” adalah mementingkan kepentingan masyarakat luas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf g",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas kemitraan” adalah kesepakatan antar sektor dimana individu, kelompok atau organisasi sepakat bekerjasama untuk memenuhi sebuah kewajiban atau melaksanakan kegiatan tertentu. Huruf g.a Yang dimaksud dengan “asas kesetaraan gender” adalah memberikan kesetaraan serta prioritas kepada gender."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf h",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas berwawasan lingkungan” adalah penanaman modal memperhatikan keseimbangan ekosistem dan daya dukung lingkungan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf i",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas kemandirian” adalah hal atau keadaan dimana penanam modal dapat berdiri sendiri."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf j",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas kesinambungan usaha” adalah kegiatan penanaman modal dapat dilaksanakan secara berkelanjutan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf k",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “asas keseimbangan kemajuan pembangunan.” Adalah keadaan seimbang antara kepentingan penanam modal dengan kepentingan masyarakat."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 3 ayat (1) diubah, setelah huruf c ditambah satu huruf yakni huruf c.a, sehingga Pasal 3 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "3"
+          },
+          "pasal": [
+            {
+              "nomor": "3",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mendorong terciptanya iklim usaha yang kondusif bagi penanaman modal untuk penguatan daya saing Aceh dalam perekonomian nasional dan internasional;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mempercepat peningkatan penanaman modal;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memanfaatkan secara optimal peluang penanaman modal sebagaimana diamanatkan dalam Undang-Undang Pemerintahan Aceh; dan c.a Kebijakan sebagaimana tersebut dalam huruf a, huruf b, dan huruf c, tetap memperhatikan dan melindungi kepentingan ekonomi, sosial budaya dan kearifan lokal rakyat Aceh."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota menetapkan kebijakan penanaman modal untuk :"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberi perlakuan yang sama bagi penanaman modal dalam negeri dan penanaman modal asing dengan tetap memperhatikan kepentingan Aceh dan nasional sesuai Peraturan Perundang-undangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menjamin keamanan dan kepastian hukum dalam berusaha bagi penanam modal sejak proses pengurusan perizinan sampai dengan berakhirnya kegiatan penanaman modal sesuai dengan ketentuan Peraturan Perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mendorong dan membuka kesempatan bagi pengembangan dan perlindungan kepada usaha mikro, kecil, menengah, dan koperasi; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "meningkatkan produktivitas dan daya saing demi terwujudnya kemakmuran dan kesejahteraan rakyat dan menjunjung tinggi nilai-nilai Islam, keadilan, kesetaraan, partisipasi rakyat dan efesiensi dalam pola pembangunan berkelanjutan."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan pemerintah kabupaten/kota dalam menetapkan kebijakan sebagaimana dimaksud pada ayat (1):"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kebijakan sebagaimana dimaksud pada ayat (1) dan ayat (2) diwujudkan dalam rencana umum penanaman modal Aceh yang ditetapkan dengan Peraturan Gubernur, dan rencana umum penanaman modal kabupaten/kota yang ditetapkan dengan Peraturan Bupati/Walikota."
+                }
+              ],
+              "penjelasan": []
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 4 ayat (1), ayat (2), dan ayat (4) diubah serta ayat (3) dihapus, sehingga Pasal 3 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "4"
+          },
+          "pasal": [
+            {
+              "nomor": "4",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota memberikan perlakuan yang sama, rasa aman dan nyaman kepada semua penanam modal, baik kepada penanam modal dalam negeri maupun penanam modal asing yang melakukan kegiatan usaha di Aceh sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melindungi dan menjamin hak-hak keperdataan bagi penanam modal yang telah menanam modal di Aceh dengan tetap melindungi hak-hak perdata masyarakat sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Aceh dan pemerintah kabupaten/kota melindungi semua aset penanam modal yang telah menanam modal di Aceh agar terhindar dari tindakan penyerobotan, pendudukan, perampasan dan tindakan kekerasan yang dilakukan pihak ketiga terhadap aset penanaman modal maupun bagi penanam modal."
+                }
+              ],
+              "penjelasan": []
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 5 ayat (1), ayat (2), dan ayat (3) diubah, sehingga Pasal 5 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "5"
+          },
+          "pasal": [
+            {
+              "nomor": "5",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota tidak akan melakukan tindakan pengambilalihan hak kepemilikan penanam modal, kecuali dengan alasan yang sah menurut peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal Pemerintah Aceh atau Pemerintah Kabupaten/Kota melakukan tindakan pengambilalihan hak kepemilikan sebagaimana dimaksud pada ayat (1), Pemerintah Aceh atau Pemerintah Kabupaten/Kota akan memberikan kompensasi sesuai dengan jumlah yang disepakati."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal Pemerintah Aceh atau Pemerintah Kabupaten/ Kota menyepakati untuk memberi kompensasi sebagaimana dimaksud pada ayat (2) harus mendapat persetujuan dari DPRA/DPRK."
+                }
+              ],
+              "penjelasan": []
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Diantara Ketentuan Pasal 6 ayat (1) dan ayat (2) disisipkan 1 (satu) ayat, yakni ayat (1a), serta ayat (2) dan ayat (4) huruf b diubah, sehingga Pasal 6 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "6"
+          },
+          "pasal": [
+            {
+              "nomor": "6",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penanam modal dapat mengalihkan aset yang dimilikinya kepada pihak yang diinginkan oleh penanam modal sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": "1a",
+                  "teks": "Pengalihan aset sebagaimana dimaksud pada ayat (1) harus mendapat persetujuan dari Pemerintah Aceh/ Kabupaten Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengecualian aset sebagaimana dimaksud pada ayat (1) merupakan aset yang ditetapkan oleh undang-undang sebagai aset yang dikuasai oleh negara."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penanam modal diberi hak untuk melakukan transfer dan repatriasi sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "hak Pemerintah Aceh dan Pemerintah Kabupaten/Kota untuk mendapatkan pajak, retribusi dan/atau royalti dan/atau pendapatan daerah lainnya dari penanaman modal sesuai dengan Peraturan Perundang-undangan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pelaksanaan hukum untuk menghindari kerugian Pemerintah Aceh dan/atau Pemerintah Kabupaten Kota."
+                    }
+                  ],
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) tidak mengurangi :"
+                },
+                {
+                  "nomor": 5,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melalui penyidik atau Menteri Keuangan dan/atau Dinas Pengelolaan Keuangan dan Kekayaan Aceh dapat meminta bank atau lembaga lain untuk menunda hak melakukan transfer dan/atau repatriasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengajukan gugatan kepada pengadilan untuk menetapkan penundaan hak untuk melakukan transfer dan/atau repatriasi."
+                    }
+                  ],
+                  "teks": "Dalam hal tanggung jawab hukum yang belum diselesaikan oleh penanam modal, Gubernur atau Bupati/Walikota:"
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Tatacara pelaksanaan ketentuan sebagaimana dimaksud pada ayat (5) dilakukan sesuai dengan Peraturan Perundang-undangan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “transfer” adalah Bagian dari hasil perusahaan yang dipergunakan untuk membiayai perusahaan di dalam negeri. Yang dimaksud dengan “repatriasi” adalah Pengembalian modal yang disimpan diluar negeri kedalam negeri."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 7 ayat (4) diubah, dan diantara ayat (4) dan ayat (5) disisipkan 2 (dua) ayat, yakni ayat (4a) dan ayat (4b), serta ayat (5) huruf a dihapus, sehingga Pasal 7 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "7"
+          },
+          "pasal": [
+            {
+              "nomor": "7",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penanaman modal dalam negeri dapat dilakukan dalam bentuk badan usaha yang berbadan hukum atau tidak berbadan hukum atau usaha perseorangan, sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengesahan pendirian badan usaha penanaman modal dalam negeri dan asing yang berbentuk badan hukum atau tidak berbadan hukum dilakukan sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penanam modal asing wajib dalam bentuk perseroan terbatas berdasarkan hukum Indonesia dan berkedudukan di wilayah Negara Kesatuan Republik Indonesia."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pada tahap persiapan dan kegiatan komersial, penanam modal wajib memiliki kantor pusat atau kantor Perwakilan/operasional di Aceh."
+                },
+                {
+                  "nomor": "4a",
+                  "teks": "Penanam modal dalam negeri dan asing sebagaimana dimaksud pada ayat (2) yang dibentuk setelah Qanun ini disahkan harus berkedudukan di Aceh."
+                },
+                {
+                  "nomor": "4b",
+                  "teks": "Bagi penanam modal yang telah melakukan penanaman modal sebelum Qanun ini diundangkan harus memiliki kantor pusat atau perwakilan/operasional di Aceh paling lama 6 (enam) bulan setelah Qanun ini diundangkan."
+                },
+                {
+                  "nomor": 5,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dihapus;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengambil bagian saham pada saat pendirian perseroan terbatas;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membeli saham; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan cara lain sesuai dengan Peraturan Perundang-undangan."
+                    }
+                  ],
+                  "teks": "Penanam modal asing yang melakukan penanaman modal dalam bentuk perseroan terbatas dilakukan dengan:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 8 ayat (3) dan ayat (4) diubah, sehingga Pasal 8 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "8"
+          },
+          "pasal": [
+            {
+              "nomor": "8",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penanam modal sebagai pelaksana kegiatan usaha dalam memenuhi kebutuhan tenaga kerja wajib mengutamakan dan mengikutsertakan tenaga kerja Warga Negara Indonesia penduduk Aceh yang sesuai dengan kompetensi, kecuali tenaga kerja tersebut tidak tersedia di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penanam modal dapat merekrut dan mempekerjakan tenaga kerja asing sesuai dengan kebutuhan usahanya untuk pekerjaan yang membutuhkan tingkat keahlian tertentu setelah memperoleh izin dari Pemerintah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penanam modal yang mempekerjakan tenaga kerja asing diwajibkan menyelenggarakan pelatihan dan melakukan alih teknologi kepada tenaga kerja Warga Negara Indonesia penduduk Aceh paling lama 2 (dua) tahun dan dapat diperpanjang untuk masa 1 (satu) tahun."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tatacara penggunaan tenaga kerja, pemberian izin, penyelenggaraan pelatihan dan alih teknologi sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) akan diatur lebih lanjut dalam Qanun Aceh bidang Ketenagakerjaan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 10 ayat (1), ayat (2) dan ayat (3) diubah, serta setelah ayat (3) ditambah 1 (satu) ayat, yakni ayat (3a), sehingga Pasal 10 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "10"
+          },
+          "pasal": [
+            {
+              "nomor": "10",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh menetapkan bidang usaha yang dicadangkan untuk usaha kecil, menengah, dan koperasi serta bidang usaha yang terbuka untuk usaha besar dengan syarat harus bekerja sama dengan usaha mikro, kecil, menengah, dan koperasi serta lembaga ekonomi syariah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penanam modal dalam melaksanakan kegiatan usahanya harus bekerja sama dengan usaha mikro, kecil, menengah, dan koperasi serta lembaga ekonomi syariah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh dan pemerintah kabupaten/kota melakukan pembinaan dan pengembangan usaha mikro, kecil, menengah, dan koperasi serta lembaga ekonomi syariah melalui program kemitraan, peningkatan daya saing, pemberian dorongan inovasi dan perluasan pasar, serta penyebaran informasi yang seluas-luasnya."
+                },
+                {
+                  "nomor": "3a",
+                  "teks": "Untuk melakukan kegiatan sebagaimana dimaksud pada ayat (3), penanam modal berkewajiban membantu Pemerintah Aceh dan pemerintah kabupaten/kota."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “lembaga ekonomi syariah” adalah adalah lembaga ekonomi yang menerapkan prinsip-prinsip syariah dalam menjalankan kegiatannya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 11 ayat (1) huruf c diubah, sehingga Pasal 11 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "11"
+          },
+          "pasal": [
+            {
+              "nomor": "11",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kepastian hak, hukum, dan perlindungan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "keterbukaan informasi mengenai bidang usaha yang dijalankannya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelayanan yang cepat, tepat, dan mudah dengan prosedur yang efisien; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "fasilitas penanaman modal dan fiskal atau kemudahan lainnya sesuai dengan Peraturan Perundang-undangan."
+                    }
+                  ],
+                  "teks": "Setiap penanam modal berhak mendapat :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara pelayanan sebagaimana dimaksud pada ayat (1) huruf c diatur lebih lanjut dengan Peraturan Gubernur."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “kepastian hak” adalah jaminan Pemerintah, Pemerintah Aceh dan Pemerintah Kabupaten/Kota bagi penanam modal untuk memperoleh hak sepanjang penanam modal telah melaksanakan kewajiban yang ditentukan. Yang dimaksud dengan “kepastian hukum” adalah jaminan Pemerintah dan Pemerintah Aceh dan Pemerintah Kabupaten/Kota untuk menempatkan hukum dan ketentuan peraturan perundang-undangan sebagai landasan utama dalam setiap tindakan dan kebijakan bagi penanam modal. Yang dimaksud dengan “kepastian perlindungan” adalah jaminan Pemerintah dan Pemerintah Aceh dan Pemerintah Kabupaten/Kota bagi penanam modal untuk memperoleh perlindungan dalam melaksanakan kegiatan penanaman modal"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 12 ayat (1) huruf a sampai dengan huruf e diubah dan setelah ditambah huruf d ditambah 1 (satu) huruf, yakni huruf d.a, serta diantara ayat (1) dan ayat (2) ditambah 1 (satu) ayat, yakni ayat (1a), dan ayat (2) diubah, sehingga Pasal 12 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "12"
+          },
+          "pasal": [
+            {
+              "nomor": "12",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menerapkan prinsip tata kelola perusahaan yang baik (disclosure) serta keterbukaan informasi kepada masyarakat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan tanggung jawab sosial perusahaan (coorporate social responsibility) yang pelaksanaannya diatur lebih lanjut dengan Qanun Aceh."
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menghormati agama, adat dan budaya Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyampaikan tembusan laporan tentang kegiatan penanaman modal sebagaimana diatur dalam Peraturan Perundang-undangan kepada DPRA/DPRK dan Satuan Kerja Perangkat Aceh atau Satuan Kerja Perangkat Kabupaten/Kota yang membidangi bidang teknis dan bidang penanaman modal; d.amenyampaikan laporan kegiatan penanaman modal secara berkala sebagaimana diatur dalam Peraturan Perundang-undangan kepada Gubernur dan Bupati/Walikota;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "sebelum melakukan kegiatan usaha, penanam modal wajib menyediakan dana jaminan reklamasi dan rehabilitasi yang besarnya akan diperhitungkan pada waktu pembicaraan kontrak kerja eksplorasi dan eksploitasi; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mematuhi semua peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Setiap penanam modal berkewajiban:"
+                },
+                {
+                  "nomor": "1a",
+                  "teks": "Setiap penanam modal dapat melaksanakan kegiatan usahanya setelah memperoleh izin terlebih dahulu sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) huruf d, d.a dan huruf e lebih lanjut diatur dengan Peraturan Gubernur."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “tanggung jawab sosial perusahaan” adalah tanggung jawab yang melekat pada setiap perusahaan penanaman modal untuk tetap menciptakan hubungan yang serasi, seimbang, dan sesuai dengan lingkungan, nilai, norma, dan budaya masyarakat setempat."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas huruf d.a Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “kontrak kerja” dalam ketentuan ini antara lain memuat besarnya dana jaminan reklamasi dan rehabilitasi serta jangka waktu jaminan pelaksanaan reklamasi pascatambang."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1a)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 13 huruf b sampai dengan huruf j diubah, sehingga Pasal 13 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "13"
+          },
+          "pasal": [
+            {
+              "nomor": "13",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjamin tersedianya modal yang berasal dari sumber yang tidak bertentangan dengan Peraturan Perundang-undangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menanggung dan menyelesaikan segala kewajiban, baik dengan Pemerintah Aceh, Pemerintah Kabupaten/Kota dan masyarakat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "atas kerugian jika penanam modal menghentikan atau meninggalkan atau menelantarkan kegiatan usahanya secara sepihak sesuai dengan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "terhadap iklim usaha persaingan yang sehat, mencegah praktik monopoli, dan hal lain yang merugikan negara dan masyarakat;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "terhadap kelestarian lingkungan hidup dan sumber-sumber ekonomi masyarakat;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menjamin keselamatan, kesehatan, kenyamanan pekerja;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menjamin upah yang layak dan kesejahteraan pekerja sesuai Peraturan Perundang-undangan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan rehabilitasi, reklamasi dan/atau pemulihan lahan yang dieksplorasi (survey) dan dieksploitasi (operasi produksi);"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menyiapkan dana rehabilitasi, reklamasi dan konpensasi apabila melakukan kegiatan usaha yang berdampak merugikan masyarakat sesuai peraturan perundang-undangan; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "menyiapkan dana pengembangan masyarakat (coorporate social responsibility) yang diatur sesuai dengan Peraturan Perundang-undangan."
+                    }
+                  ],
+                  "teks": "Setiap penanam modal bertanggung jawab:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 15 ayat (1), ayat (3) huruf a diubah, ayat (4) diubah dan dipindahkan menjadi ayat (7), ayat (5) diubah dan dipindahkan menjadi ayat (4), ayat (6) diubah dan menjadi ayat (5), ayat (7) dipindahkan menjadi ayat (6), sehingga Pasal 15 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "15"
+          },
+          "pasal": [
+            {
+              "nomor": "15",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh sesuai dengan kewenangannya mengusulkan kepada Pemerintah untuk mendapat fasilitas kepada penanam modal yang melakukan penanaman modal di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penanaman modal baru; atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perluasan usaha."
+                    }
+                  ],
+                  "teks": "Fasilitas penanaman modal sebagaimana dimaksud pada ayat (1) dapat diberikan kepada penanam modal yang melakukan:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyerap banyak tenaga kerja lokal;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "membangun infrastruktur, pertambangan dan energi, agribisnis, pariwisata serta bidang usaha lainnya yang berprioritas tinggi sebagaimana ditetapkan dalam rencana umum penanaman modal Aceh/rencana umum penanaman modal kabupaten/kota;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan alih teknologi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan industri pionir;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membangun usaha di daerah terpencil, daerah tertinggal dan daerah perbatasan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menjaga kelestarian lingkungan hidup;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menggunakan tekhnologi ramah lingkungan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melaksanakan kegiatan penelitian, pengembangan, dan inovasi;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "bermitra dengan usaha kecil, menengah, koperasi dan lembaga ekonomi syariah; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "industri yang menggunakan barang modal atau mesin atau peralatan yang diproduksi di dalam negeri."
+                    }
+                  ],
+                  "teks": "Penanam modal yang mendapatkan fasilitas sebagaimana dimaksud pada ayat (1) dan ayat (2) adalah yang memenuhi salah satu kriteria sebagai berikut :"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "keringanan pajak;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembebasan bea masuk;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pembebasan pajak-pajak dalam rangka impor barang modal, dan bahan baku ke Aceh dan ekspor barang jadi dari Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "fasilitas investasi, pelayanan keimigrasian; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "fasilitas fiskal."
+                    }
+                  ],
+                  "teks": "Fasilitas yang diberikan kepada penanam modal sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) berupa:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembebasan dan pengurangan pajak penghasilan badan dalam jumlah dan waktu tertentu hanya dapat diberikan kepada penanam modal baru yang merupakan industri pionir, yaitu industri yang memiliki keterkaitan yang luas, memberi nilai tambah dan eksternalitas yang tinggi, memperkenalkan teknologi baru, serta memiliki nilai strategis bagi perekonomian Aceh."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Bagi penanaman modal yang sedang berlangsung yang melakukan penggantian mesin atau barang modal lainnya, dapat diberikan fasilitas berupa keringanan atau pembebasan bea masuk."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai kewenangannya, menyediakan data yang cukup untuk dapat menarik penanam modal, dan memberi izin yang terkait dengan penanaman modal, serta ekspor dan impor, dengan memperhatikan norma, standar dan prosedur."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 13,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 16 ayat (2) diubah, dan diantara ayat (1) dan ayat (2) disisipkan 1 (satu) ayat, yakni ayat (1a), sehingga Pasal 16 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "16"
+          },
+          "pasal": [
+            {
+              "nomor": "16",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Selain fasilitas yang diberikan oleh Pemerintah sebagaimana dimaksud dalam Pasal 15 ayat (4), ayat (5) dan ayat (6), Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat memberikan fasilitas kepada penanam modal yang menjadi kewenangan Aceh/kewenangan kabupaten/kota."
+                },
+                {
+                  "nomor": "1a",
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "keringanan pajak;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "keringanan retribusi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "keringanan penerimaan Aceh bukan pajak; dan/atau"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pemberian insentif lainnya."
+                    }
+                  ],
+                  "teks": "Pemberian fasilitas oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota sebagaimana dimaksud pada ayat (1) dapat berupa:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberian fasilitas oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut dengan Peraturan Gubernur dan/atau Peraturan Bupati/Walikota dengan terlebih dahulu berkoordinasi dengan DPRA/DPRK."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 17 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "17"
+          },
+          "pasal": [
+            {
+              "nomor": "17",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "dihapus"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 15,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 18 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "18"
+          },
+          "pasal": [
+            {
+              "nomor": "18",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "dihapus"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 16,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 19 ayat (2) huruf a dan huruf c, huruf d, dan huruf e diubah, dan ayat (3) dan ayat (4) diubah, sehingga Pasal 19 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "19"
+          },
+          "pasal": [
+            {
+              "nomor": "19",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kemudahan pelayanan dan/atau perizinan hak atas tanah dapat diberikan dan diperpanjang dan dapat diperbarui kembali atas permohonan penanam modal."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penanaman modal yang dilakukan dalam jangka panjang dan terkait dengan perubahan struktur perekonomian Aceh yang lebih berdaya saing;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penanaman modal dengan tingkat risiko penanaman modal yang memerlukan pengembalian modal dalam jangka panjang sesuai dengan jenis kegiatan penanaman modal yang dilakukan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penanaman modal yang tidak memerlukan area yang luas;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penanaman modal dengan menggunakan hak atas tanah yang dikuasai langsung oleh negara; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penanaman modal yang tidak mengganggu hak-hak adat dan tidak merugikan kepentingan umum."
+                    }
+                  ],
+                  "teks": "Hak atas tanah sebagaimana dimaksud pada ayat (1) dapat diberikan dan diperpanjang untuk kegiatan penanaman modal, dengan persyaratan antara lain:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Hak atas tanah dapat diperbarui setelah dilakukan evaluasi oleh Pemerintah Aceh/Pemerintah Kabupaten Kota bahwa tanahnya masih digunakan dan diusahakan dengan baik oleh pihak penanam modal sesuai dengan keadaan, sifat, dan tujuan pemberian hak."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menelantarkan tanah selama 3 (tiga) tahun berturut-turut sejak diterbitkan hak atas tanah yang bersangkutan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "merugikan kepentingan umum;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menggunakan atau memanfaatkan tanah tidak sesuai dengan maksud dan tujuan pemberian hak atas tanahnya; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melanggar ketentuan peraturan perundang-undangan di bidang pertanahan."
+                    }
+                  ],
+                  "teks": "Pemberian dan perpanjangan hak atas tanah yang diberikan dan yang dapat diperbarui sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat dihentikan atau dibatalkan oleh Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota, jika perusahaan penanaman modal:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 17,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 20 ayat (2) dan ayat (3) diubah dan setelah ayat (4) ditambah 1 (satu) ayat, yakni ayat (4a), sehingga Pasal 20 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "20"
+          },
+          "pasal": [
+            {
+              "nomor": "20",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota memberikan izin yang terkait dengan penanaman modal, baik penanaman modal dalam negeri maupun penanaman modal asing."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penanam modal yang akan melakukan kegiatan usaha wajib memperoleh izin dari Pemerintah Aceh atau Pemerintah Kabupaten/Kota setelah memenuhi semua persyaratan sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Izin sebagaimana dimaksud pada ayat (1) dan ayat (2) diberikan oleh Gubernur/Bupati/Walikota melalui Pelayanan Perizinan Terpadu Satu Pintu pada Badan/Kantor Pelayanan Perizinan Terpadu Satu Pintu Pemerintah Aceh dan Pemerintah Kabupaten/Kota setelah mendapat rekomendasi/pertimbangan teknis dari Badan Investasi dan Promosi."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pelayanan terpadu satu pintu sebagaimana dimaksud pada ayat (3) bertujuan membantu penanam modal dalam memperoleh kemudahan pelayanan perizinan, fasilitas fiskal, dan fasilitas lainnya yang berkaitan dengan penanaman modal di Aceh."
+                },
+                {
+                  "nomor": "4a",
+                  "teks": "Untuk kegiatan usaha penanaman modal yang bersifat strategis, pemberian izin sebagaimana dimaksud pada ayat (1) dan ayat (2), dilakukan oleh Gubernur dan/atau Bupati /Walikota setelah mendapat persetujuan dari DPRA/DPRK."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Sebelum izin diterbitkan dapat dipertimbangkan rekomendasi dari asosiasi bidang usaha terkait."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4a)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 18,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 22 ayat (1) huruf f diubah, sehingga Pasal 22 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "22"
+          },
+          "pasal": [
+            {
+              "nomor": "22",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengkaji dan mengusulkan kebijakan pelayanan penanaman modal;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengembangkan peluang dan potensi penanaman modal daerah dengan memberdayakan badan usaha;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membuat peta penanaman modal;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mempromosikan penanaman modal;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengembangkan sektor usaha penanaman modal melalui pembinaan penanaman modal, antara lain meningkatkan kemitraan, meningkatkan daya saing, menciptakan persaingan usaha yang sehat, dan menyebarkan informasi yang seluas-luasnya dalam lingkup penyelenggaraan penanaman modal;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melakukan pengendalian pelaksanaan penanaman modal dan membantu menyelesaikan berbagai hambatan dan konsultasi permasalahan yang dihadapi penanam modal dalam menjalankan kegiatan penanaman modal; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melaksanakan pelayanan terpadu satu pintu sesuai dengan Peraturan Perundang-undangan."
+                    }
+                  ],
+                  "teks": "Dalam rangka koordinasi kebijakan dan pelayanan penanaman modal, Satuan Kerja Perangkat Aceh yang membidangi urusan penanaman modal mempunyai tugas dan fungsi sebagai berikut :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Selain tugas sebagaimana dimaksud pada ayat (1), Satuan Kerja Perangkat Aceh yang membidangi urusan penanaman modal bertugas melaksanakan pelayanan penanaman modal yang menjadi kewenangan Pemerintah Aceh berdasarkan ketentuan Qanun ini."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 19,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 23 ayat (1) huruf l sampai dengan huruf r dan huruf v diubah, sehingga Pasal 23 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "23"
+          },
+          "pasal": [
+            {
+              "nomor": "23",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penetapan kebijakan pengembangan penanaman modal berdasarkan program pembangunan Aceh dalam bentuk Rencana Umum Penanaman Modal Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penetapan bidang usaha yang mendapat prioritas tinggi dalam penanaman modal di Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penetapan pedoman tentang penyelenggaraan penanaman modal di Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pemetaan potensi penanaman modal di Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengusulkan kebijakan pemberian fasilitas fiskal dan non fiskal kepada Pemerintah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "memberikan fasilitas fiskal dan non fiskal yang menjadi kewenangan Pemerintah Aceh kepada penanam modal;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan kerjasama dengan provinsi lain dan/atau kabupaten/kota dalam rangka penanaman modal;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan kerjasama dengan lembaga atau badan baik publik maupun swasta di dalam dan di luar negeri dalam rangka penanaman modal;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pelaksanaan promosi penanaman modal di Aceh, baik di dalam negeri maupun di luar negeri berkoordinasi dengan Pemerintah;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "memberikan bimbingan dan pembinaan terhadap pemerintah kabupaten/kota dalam promosi penanaman modal;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "penetapan petunjuk pelaksanaan tata cara pelayanan penanaman modal di Aceh dengan berpedoman pada peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "penerbitan pendaftaran penanaman modal dalam negeri dan penanaman modal asing;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "penerbitan pendaftaran perluasan penanaman modal dalam negeri dan penanaman modal asing;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "penerbitan pendaftaran perubahan ketentuan dalam surat persetujuan penanaman modal;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "penerbitan pendaftaran perubahan status penanaman modal asing menjadi penanaman modal dalam negeri;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "penerbitan pendaftaran perubahan status penanaman modal dalam negeri atau nonpenanaman modal dalam negeri/ penanaman modal asing menjadi penanaman modal asing;"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "penerbitan perpanjangan waktu penyelesaian proyek;"
+                    },
+                    {
+                      "label": "r",
+                      "teks": "penerbitan penggabungan perusahaan/merger;"
+                    },
+                    {
+                      "label": "s",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "angka pengenalan importir terbatas;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "izin usaha/izin usaha tetap/izin perluasan;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "penerbitan sertifikat hak atas tanah (hak guna usaha, hak guna bangunan dan hak pakai);"
+                        }
+                      ],
+                      "teks": "pemberian izin usaha yang diperlukan untuk kegiatan penanaman modal baik penanaman modal dalam negeri maupun penanaman modal asing, meliputi:"
+                    },
+                    {
+                      "label": "t",
+                      "teks": "penetapan pengaturan kantor perwakilan atau kantor operasional baik perusahaan penanaman modal dalam negeri maupun perusahaan penanaman modal asing;"
+                    },
+                    {
+                      "label": "u",
+                      "teks": "penetapan kebijakan teknis pengendalian pelaksanaan penanaman modal di Aceh dengan memperhatikan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "v",
+                      "teks": "melakukan pengendalian yang meliputi pemantauan, pembinaan, dan pengawasan pelaksanaan penanaman modal di Aceh terhadap aparatur pemerintah dan dunia usaha."
+                    },
+                    {
+                      "label": "w",
+                      "teks": "penetapan pedoman pengembangan sistem informasi penanaman modal di Aceh;"
+                    },
+                    {
+                      "label": "x",
+                      "teks": "pengembangan sistem informasi penanaman modal yang terintegrasi dengan sistem informasi penanaman modal Pemerintah; dan"
+                    },
+                    {
+                      "label": "y",
+                      "teks": "pembinaan dan pengawasan atas penyelenggaraan sistem informasi penanaman modal di kabupaten/kota."
+                    }
+                  ],
+                  "teks": "Urusan yang menjadi kewenangan Pemerintah Aceh di bidang penanaman modal meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "potensi penanaman modal termasuk potensi Sumber Daya Alam, Sumber Daya Manusia, sarana dan prasarana, dan kelembagaan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksudkan dengan fasilitas fiskal adalah fasilitas perpajakan berupa keringanan pajak, pembebasan bea masuk, pembebasan pajak-pajak dalam rangka impor barang modal dan bahan baku ke Aceh, dan ekspor barang jadi dari Aceh, fasilitas penanaman modal, dan fasilitas fiskal lainnya yang menjadi kewenangan Pemerintah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf h",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf j",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf k",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf l",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf m",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf n",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf o",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf p",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf q",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf r",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf s",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf t",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf u",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf v",
+                  "isi": [
+                    {
+                      "teks": "Pembinaan termasuk sosialisasi kebijakan dan pelatihan dalam bidang penanaman modal."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf w",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf x",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf y",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 20,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 24 ayat (1) huruf h angka 4 diubah, sehingga Pasal 24 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "24"
+          },
+          "pasal": [
+            {
+              "nomor": "24",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penetapan kebijakan pengembangan penanaman modal berdasarkan program pembangunan kabupaten/kota dalam bentuk Rencana Umum Penanaman Modal Kabupaten/Kota dengan berpedoman pada rencana umum penanaman modal Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pemetaan potensi penanaman modal di kabupaten/kota dengan berpedoman pada peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memberikan fasilitas fiskal dan non fiskal yang menjadi kewenangan pemerintah kabupaten/kota kepada penanam modal;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan kerjasama dengan provinsi lain dan/atau kabupaten/kota lain dalam rangka penanaman modal;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan kerjasama dengan lembaga atau badan baik publik maupun swasta di dalam negeri dalam rangka penanaman modal;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pelaksanaan promosi penanaman modal di kabupaten/kota baik di dalam negeri maupun di luar negeri berkoordinasi dengan Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "penetapan petunjuk teknis tentang tata cara pelayanan penanaman modal di kabupaten/kota dengan berpedoman pada peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "h",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "izin lokasi;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "hak atas tanah;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "izin mendirikan bangunan; dan"
+                        },
+                        {
+                          "label": "4",
+                          "teks": "izin gangguan/Hinder Ordonantie (HO)."
+                        }
+                      ],
+                      "teks": "pemberian izin yang diperlukan untuk kegiatan penanaman modal baik penanaman modal dalam negeri maupun penanaman modal asing, meliputi:"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "melakukan pengawasan dan pengendalian terhadap pelaksanaan penanaman modal di kabupaten/kota sesuai dengan Peraturan Perundang-undangan;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pengembangan sistem informasi penanaman modal yang terintegrasi dengan sistem informasi penanaman modal Aceh dan Pemerintah;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pelaksanaan sosialisasi dan pelatihan penanaman modal di kabupaten/kota kepada aparatur pemerintah dan dunia usaha."
+                    }
+                  ],
+                  "teks": "Urusan yang menjadi kewenangan pemerintah kabupaten/kota di bidang penanaman modal meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) huruf a, huruf c dan huruf g diatur lebih lanjut dalam Peraturan Bupati/Walikota."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 21,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 25 ayat (1) dan ayat (2) diubah serta ayat (3) dan ayat (4) dihapus, sehingga Pasal 25 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "25"
+          },
+          "pasal": [
+            {
+              "nomor": "25",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal terjadi sengketa antara masyarakat dengan penanam modal, maka Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota memfasilitasi penyelesaiannya melalui musyawarah mufakat, konsultasi, negosiasi, mediasi, konsiliasi dan pendapat ahli."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Apabila penyelesaian sengketa sebagaimana dimaksud pada ayat (1) tidak tercapai kesepakatan, maka Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota mengambil suatu keputusan yang mengikat para pihak yang bersengketa dengan mempertimbangkan prinsip perlindungan kepada masyarakat dan penanam modal."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dihapus"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 22,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 28 ayat (2) dihapus, sehingga Pasal 28 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal",
+            "pasal": "28"
+          },
+          "pasal": [
+            {
+              "nomor": "28",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pada saat Qanun ini berlaku, semua ketentuan Peraturan Perundang-undangan Aceh dan Kabupaten/Kota yang berkaitan secara langsung dengan penanaman modal dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Qanun ini."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "dihapus"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Salah satu kewenangan Pemerintah Aceh berdasarkan Pasal 16 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh adalah menyelenggarakan Administrasi penanaman modal termasuk lintas kabupaten/kota. Oleh karena itu, Pemerintah Aceh berupaya untuk melaksanakan kewenangan tersebut dengan membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 5 Tahun 2009 tentang Penanaman Modal.",
+    "Penanaman modal hanya akan meningkat apabila tercipta iklim investasi yang kondusif dan sehat. Oleh karena itu semua pihak, baik Pemerintah maupun dunia usaha harus mendukung terciptanya hal tersebut sehingga akan menarik investor untuk menanamkan modalnya di Aceh.",
+    "Kegiatan penanaman modal di Aceh harus menjadi bagian dari penyelenggaraan. Perekonomian nasional dan Aceh ditempatkan sebagai upaya untuk meningkatkan pertumbuhan ekonomi berkelanjutan, meningkatkan kapasitas teknologi nasional, mendorong ekonomi kerakyatan, serta mewujudkan kesejahteraan masyarakat dalam suatu sistem perekonomian yang berdaya saing.",
+    "Dalam rangka penanaman modal di Aceh, diperlukan adanya suatu peraturan yang dapat menjamin iklim investasi di Aceh. Bahwa untuk maksud tersebut perlu dikeluarkannya dalam Qanun Aceh dalam rangka pelaksanaan Penanaman Modal di Aceh.",
+    "Dengan adanya Qanun ini diharapkan arus investasi ke Aceh akan meningkat, karena terciptanya kepastian hukum sebagaimana tersebut di atas. Hal tersebut akan berdampak terhadap peningkatan pendapatan masyarakat, terbukanya lapangan kerja baru dan berkurangnya angka kemiskinan serta peningkatan pendapatan Asli Aceh.",
+    "Qanun ini juga bertujuan untuk meningkatkan daya saing Aceh dalam bidang Penanaman modal pada Akhirnya, Qanun ini diharapkan mampu menjawab dan mengakomodasi persaingan antar bangsa dan antar provinsi di Indonesia."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Maret 2013 / 13 Jumadil Awal 1434",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Maret 2013 / 13 Jumadil Awal 1434",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

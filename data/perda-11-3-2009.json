@@ -1,0 +1,1408 @@
+{
+  "id": "perda-11-3-2009",
+  "slug": "perda-11-3-2009",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2009,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 3 Tahun 2009",
+  "judul": "Tata Cara Pemilihan dan Pemberhentian Imum Mukim di Aceh",
+  "singkatan": "Qanun Aceh 3/2009 Pemilihan Imum Mukim",
+  "lembaran_negara": "Lembaran Daerah Aceh Tahun 2009 Nomor 03",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh (salinan PDF 19 halaman tanpa Penjelasan dan Lampiran). Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 3 Tahun 2009",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/e750e6f6-a3c6-449f-8cca-1f0da780d2dc"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 28 Mei 2009. Mencabut Qanun Provinsi NAD Nomor 4 Tahun 2003 sepanjang telah diatur dalam qanun kabupaten/kota tentang pemerintahan mukim.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa imum mukim dipilih melalui musyawarah mukim untuk masa jabatan 5 (lima) tahun, sehingga diperlukan pedoman tatacara pemilihan dan pemberhentian imum mukim yang dilaksanakan secara demokratis, sesuai dengan nilai budaya yang hidup dan tumbuh berkembang dalam masyarakat Aceh;",
+      "bahwa untuk adanya kepastian hukum tentang tata cara pemilihan dan pemberhentian imum mukim berdasarkan Pasal 114 ayat (5) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, perlu diatur mekanisme pemilihan dan pemberhentian imum mukim;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b, perlu membentuk Qanun Aceh tentang tata cara pemilihan dan pemberhentian imum mukim di Aceh;"
+    ],
+    "mengingat": [
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 10 Tahun 2004 tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor 4389);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah dengan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintah Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 59 Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Peraturan Pemerintah Nomor 79 Tahun 2005 tentang Pembinaan dan Pengawasan atas Penyelenggaraan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 165, Tambahan Lembaran Negara Republik Indonesia Nomor 4593);",
+      "Peraturan Pemerintah Nomor 19 Tahun 2008 tentang Kecamatan (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 40, Tambahan Lembaran Negara Republik Indonesia Nomor 4826);",
+      "Qanun Aceh Nomor 3 tahun 2007 tentang Tata Cara Pembentukan Qanun (Lembaran Daerah tahun 2006 Nomor 03, Tambahan Lembaran Daerah Nomor 03)."
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG TATACARA PEMILIHAN DAN PEMBERHENTIAN IMUM MUKIM DI ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan Perundang-Undangan dalam sistem dan prinsip negara kesatuan Republik Indonesia berdasarkan UUD 1945 yang dipimpin oleh seorang Bupati/Walikota."
+                },
+                {
+                  "label": "2",
+                  "teks": "Bupati/walikota adalah kepala pemerintah kabupaten/kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "3",
+                  "teks": "Mukim adalah kesatuan masyarakat hukum di bawah Kecamatan yang terdiri atas gabungan beberapa gampong yang mempunyai batas wilayah tertentu yang dipimpin oleh imum mukim atau nama lain dan berkedudukan langsung di bawah camat."
+                },
+                {
+                  "label": "4",
+                  "teks": "Gampong atau nama lain adalah kesatuan masyarakat hukum yang berada di bawah mukim dan dipimpin oleh keuchik atau nama lain yang berhak menyelenggarakan urusan rumah tangga sendiri."
+                },
+                {
+                  "label": "5",
+                  "teks": "Musyawarah mukim adalah permusyawaratan dan permufakatan dalam berbagai kegiatan adat, pemerintahan, pembangunan dan kemasyarakatan yang dihadiri oleh para keuchik, lembaga-lembaga adat, imum chiek, tuha peut mukim dan para imum gampong yang dipimpin oleh imum mukim;"
+                },
+                {
+                  "label": "6",
+                  "teks": "Imum mukim atau nama lain adalah kepala pemerintahan mukim;"
+                },
+                {
+                  "label": "7",
+                  "teks": "Tuha peuet mukim atau nama lain adalah alat kelengkapan mukim yang berfungsi memberi pertimbangan kepada imum mukim;"
+                },
+                {
+                  "label": "8",
+                  "teks": "Panitia pemilihan imum mukim yang selanjutnya disebut panitia pemilihan yang dibentuk dan ditetapkan dengan keputusan camat atas nama bupati/walikota."
+                },
+                {
+                  "label": "9",
+                  "teks": "Calon adalah bakal calon imum mukim yang telah memenuhi syarat dalam penjaringan dan penyaringan, ditetapkan dengan keputusan panitia pemilihan imum mukim;"
+                },
+                {
+                  "label": "10",
+                  "teks": "Pemilih adalah anggota musyawarah mukim yang terdiri atas imum chiek, para keuchik dalam mukim yang bersangkutan, tuha peuet mukim, imum gampong, dan para ketua lembaga adat yang ada di mukim yang bersangkutan;"
+                },
+                {
+                  "label": "11",
+                  "teks": "Penjaringan adalah upaya yang dilakukan oleh panitia pemilihan imum mukim untuk mendapatkan bakal calon dari warga masyarakat dalam wilayah kemukiman bersangkutan yang memenuhi syarat;"
+                },
+                {
+                  "label": "12",
+                  "teks": "Kampanye adalah kegiatan dalam musyawarah mukim yang dilakukan oleh calon yang berupa penyampaian visi, misi dan program yang akan dilaksanakan apabila yang bersangkutan terpilih menjadi imum mukim."
+                }
+              ],
+              "teks": "Dalam qanun ini yang dimaksud dengan :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "ASAS PEMILIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Imum mukim dipilih melalui musyawarah mukim untuk masa jabatan 5 (lima) tahun dan dapat dipilih kembali untuk satu kali masa jabatan berikutnya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemilihan imum mukim sebagaimana dimaksud pada ayat (1) dilakukan melalui pemilihan yang demokratis, bebas, rahasia serta dilaksanakan secara jujur dan adil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENANGGUNG JAWAB DAN PANITIA PEMILIHAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penanggung Jawab Pemilihan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "3",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Camat karena jabatannya menjadi penanggung jawab pemilihan imum mukim dalam wilayah kerjanya."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "camat sebagai ketua;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "sekretaris kecamatan sebagai sekretaris; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kepala seksi pemerintahan kecamatan sebagai anggota."
+                    }
+                  ],
+                  "teks": "Penanggung jawab pemilihan sebagaimana dimaksud pada ayat (1) terdiri dari:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "4",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan petunjuk pelaksanaan penjaringan dan penyaringan bakal calon imum mukim kepada panitia pemilihan mukim;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyelesaikan permasalahan apabila tidak dapat diselesaikan oleh panitia pemilihan imum mukim;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan biaya pemilihan sesuai dengan yang diajukan oleh panitia pemilihan dengan terlebih dahulu berkonsultasi dengan bupati/walikota;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaksanakan pengawasan terhadap jalannya pemilihan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengambil keputusan apabila timbul permasalahan dalam pelaksanaan pemilihan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengusulkan calon imum mukim terpilih kepada bupati/walikota untuk diangkat dengan surat keputusan bupati/walikota;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyampaikan laporan proses pelaksanaan pemilihan imum mukim kepada bupati/walikota."
+                    }
+                  ],
+                  "teks": "Penanggung jawab pemilihan sebagaimana dimaksud dalam Pasal 3 ayat (1) mempunyai tugas :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam melaksanakan tugasnya, penanggung jawab pemilihan bertanggung jawab kepada bupati/walikota."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Panitia Pemilihan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Panitia pemilihan dibentuk dan ditetapkan oleh camat atas nama bupati/walikota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panitia pemilihan dalam melaksanakan tugas bertanggung jawab kepada penanggung jawab pemilihan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masa kerja panitia pemilihan paling lama dua bulan terhitung sejak tanggal pelantikan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Anggota panitia pemilihan berjumlah 5 (lima) orang yang terdiri dari unsur pemerintah kecamatan, unsur MPU kecamatan, unsur MAA kecamatan dan 2 (dua) orang tokoh masyarakat yang independen."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Keanggotaan panitia pemilihan terdiri atas seorang ketua merangkap anggota dan 4 (empat) orang anggota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketua panitia pemilihan dipilih dari dan oleh anggota panitia."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Untuk mendukung tugas-tugas pemilihan ditunjuk sekretaris mukim sebagai sekretaris pemilihan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "merencanakan dan menyelenggarakan pemilihan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan tahapan pemilihan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengkoordinasikan, menyelenggarakan, dan mengendalikan semua tahapan pemilihan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menetapkan hari dan tanggal pemilihan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menerima pendaftaran calon sebagai peserta pemilihan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "meneliti persyaratan calon imum mukim;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menetapkan calon yang telah memenuhi persyaratan; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menetapkan dan mengumumkan calon yang memperoleh suara terbanyak."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang panitia pemilihan :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan semua tahapan pemilihan secara tepat waktu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memperlakukan calon secara adil dan setara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyampaikan laporan penyelenggaraan pemilihan kepada penanggungjawab pemilihan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mempertanggungjawabkan penggunaan anggaran kepada bupati/walikota melalui camat."
+                    }
+                  ],
+                  "teks": "Panitia pemilihan berkewajiban:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "TAHAPAN PEMILIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Tahapan pemilihan ditetapkan oleh panitia pemilihan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Proses pemilihan imum mukim dilakukan melalui tahap persiapan, identifikasi pemilih, pencalonan, penyampaian visi misi, pelaksanaan pemilihan, serta pengesahan hasil pemilihan dan pelantikan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemberitahuan imum mukim secara tertulis kepada camat tentang berakhirnya masa jabatan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemberitahuan sebagaimana dimaksud pada huruf a dilakukan 6 (enam) bulan sebelum berakhir masa jabatannya;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemberitahuan mengenai berakhirnya masa jabatan imum mukim oleh camat kepada bupati/walikota;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembentukan dan pengesahan panitia pemilihan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "perencanaan penyelenggaraan meliputi penetapan jadwal tahapan pelaksanaan pemilihan imum mukim."
+                }
+              ],
+              "teks": "Tahapan persiapan pemilihan meliputi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembentukan panitia sebagaimana dimaksud pada ayat (1) huruf d dilakukan paling singkat 3 (tiga) bulan sebelum berakhirnya masa jabatan imum mukim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PENETAPAN PEMILIH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "imum chiek;"
+                },
+                {
+                  "label": "b",
+                  "teks": "para keuchik dalam wilayah mukim yang bersangkutan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "tuha peuet mukim;"
+                },
+                {
+                  "label": "d",
+                  "teks": "imum gampong;"
+                },
+                {
+                  "label": "e",
+                  "teks": "para ketua lembaga adat yang ada di mukim bersangkutan; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "3 (tiga) orang tokoh masyarakat yang mencerminkan ulama, tokoh perempuan dan tokoh pemuda."
+                }
+              ],
+              "teks": "Pemilih yang mempunyai hak untuk memilih imum mukim adalah anggota musyawarah mukim, terdiri atas:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Nama pemilih sebagaimana dimaksud pada ayat (1) dicatat oleh panitia pemilihan dalam suatu daftar pemilih."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Daftar nama pemilih sebagaimana dimaksud dalam pasal 11 ayat (2), panitia pemilihan berkewajiban membuat rekapitulasi pemilih."
+            },
+            {
+              "nomor": 2,
+              "teks": "Rekapitulasi jumlah nama pemilih sebagaimana dimaksud pada ayat (1) sebagai bahan penyusunan kebutuhan logistik pemilihan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PENDAFTARAN, SYARAT DAN PENETAPAN CALON",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Peserta Pemilihan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Peserta pemilihan adalah calon yang didukung secara bersama-sama sekurang kurangnya 2 (dua) orang keuchik atau lebih."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dukungan terhadap calon sebagaimana dimaksud pada ayat (1) diusulkan oleh keuchik atau sebutan nama lain berdasarkan kesepakatan dengan tuha peuet gampong yang dinyatakan secara tertulis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Persyaratan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Republik Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berdomisili sekurang-kurangnya 5 (lima) tahun di kemukiman yang bersangkutan dan dibuktikan dengan Kartu Tanda Penduduk (KTP);"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "beriman dan bertaqwa kepada Allah SWT dan menjalankan syariat Islam;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "setia dan taat kepada Negara Kesatuan Republik Indonesia dan pemerintah yang sah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "berpendidikan sekurang-kurangnya lulusan Sekolah Lanjutan Tingkat pertama atau sederajat dan dibuktikan dengan Surat Tanda Tamat Belajar;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "berusia paling rendah 40 (empat puluh) tahun dan pada saat pencalonan sudah berumah tangga/berkeluarga;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "sehat jasmani dan rohani;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mampu membaca Al-Qur’an;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "tidak menjadi pengurus partai politik; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "tidak pernah dihukum karena tindak pidana dan pelanggaran syariat Islam."
+                    }
+                  ],
+                  "teks": "Calon imum mukim yang dapat dipilih sebagaimana dimaksud dalam Pasal 13 yang memenuhi syarat:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pegawai Negeri Sipil, Pegawai BUMN dan BUMD yang mencalonkan diri sebagai calon imum mukim harus memiliki surat izin tertulis dari pejabat yang berwenang."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pendaftaran dan Penelitian Calon",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Calon yang telah memenuhi persyaratan sebagaimana dimaksud dalam pasal 14 mendaftarkan diri kepada panitia pemilihan selama masa pendaftaran."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "surat pernyataan beriman dan bertaqwa kepada Allah SWT dan sanggup menjalankan syari’at Islam;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "surat Keterangan mampu membaca Al-Qur’an yang dikeluarkan oleh kantor urusan agama kecamatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "surat pernyataan setia dan taat kepada Pancasila, Undang-Undang Dasar 1945, Negara dan Pemerintah Republik Indonesia;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "surat dukungan sekurang-kurangnya 2 (dua) orang keuchik;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "surat pernyataan bersedia menjadi calon;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "surat izin dari atasannya yang berwewenang bagi bakal calon dari pegawai negeri Sipil;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "surat keterangan kesehatan dari dokter pemerintah;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "surat keterangan berkelakuan baik dari polsek setempat;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "surat pernyataan tidak sedang menjadi pengurus partai politik;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "surat keterangan berdomisili yang dikeluarkan oleh keuchik;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "daftar riwayat hidup;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "photo copy kartu tanda penduduk;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "photo copy ijazah terakhir yang telah dilegalisir oleh pejabat yang berwenang; dan"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pas foto (warna) ukuran 4x6 cm sebanyak 4 (empat) lembar."
+                    }
+                  ],
+                  "teks": "Pendaftaran calon sebagaimana dimaksud pada ayat (1), melampirkan persyaratan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masa pendaftaran calon sebagaimana dimaksud pada ayat (1) paling lama 14 (empat belas) hari kerja, terhitung sejak pengumuman pendaftaran calon."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Panitia pemilihan melakukan penelitian terhadap surat pencalonan beserta lampirannya sebagaimana dimaksud dalam Pasal 15."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panitia pemilihan memberitahukan secara tertulis hasil penelitian kepada calon sebagaimana dimaksud pada ayat (1) paling lama 7 (tujuh) hari setelah tanggal penutupan pendaftaran."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Apabila dari hasil penelitian, calon yang belum memenuhi syarat diberi kesempatan untuk melengkapi dan/atau memperbaiki surat pencalonan beserta lampirannya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Kesempatan untuk melengkapi dan atau memperbaiki sebagaimana dimaksud pada ayat (3) paling lama 7 (tujuh) hari terhitung sejak diterimanya pemberitahuan hasil penelitian."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Penetapan dan Pengumuman Calon",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Panitia pemilihan menetapkan nama-nama calon yang memenuhi syarat sebagaimana dimaksud dalam Pasal 16 sebagai peserta pemilihan sekurang-kurangnya 2 (dua) orang calon."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penetapan sebagaimana dimaksud pada ayat (1) bersifat final dan mengikat, para calon tidak boleh mengundurkan diri."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal tidak terpenuhinya 2 (dua) orang calon sebagaimana dimaksud pada ayat (1), panitia pemilihan mengumumkan kembali untuk menjaring dan menyaring calon lain yang memenuhi syarat selama 14 (empat belas) hari."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Apabila ketentuan sebagaimana dimaksud pada ayat (3) tidak terpenuhi, maka pemilihan imum mukim diserahkan sepenuhnya kepada musyawarah mukim."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Panitia pemilihan mengumumkan secara luas tentang nama-nama calon yang telah memenuhi syarat di kantor keuchik atau tempat lain dalam wilayah kemukiman yang bersangkutan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panitia pemilihan melakukan penentuan nomor urut masing-masing calon melalui penarikan nomor secara terbuka."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "KAMPANYE",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Calon imum mukim yang telah ditetapkan oleh penitia pemilihan, dapat melaksanakan kampanye."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kampanye sebagaimana dimaksud pada ayat (1) dilakukan dengan menyampaikan visi dan misi serta program kerja dalam musyawarah mukim."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kampanye sebagaimana dimaksud pada ayat (2) bersifat terbuka untuk umum."
+            },
+            {
+              "nomor": 4,
+              "teks": "Jadwal kampanye ditetapkan oleh panitia pemilihan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMUNGUTAN SUARA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan suara dilaksanakan 1 (satu) satu hari setelah kampanye dalam musyawarah mukim."
+            },
+            {
+              "nomor": 2,
+              "teks": "Musyawarah mukim sah jika dihadiri oleh sekurang-kurangnya lima puluh persen tambah satu (50% + 1) dari jumlah pemilih yang terdaftar."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam hal ketentuan sebagaimana dimaksud pada ayat (2) tidak terpenuhi quorum maka pemungutan suara ditunda selambat-lambatnya 2 (dua) hari."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam hal ketentuan sebagaimana dimaksud pada ayat (3) tidak terpenuhi quorum maka musyawarah mukim dapat melakukan pemilihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan suara dilaksanakan secara demokratis, langsung, umum, bebas dan rahasia."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemberian suara dilakukan dengan cara memberi tanda contreng (√) pada nomor urut atau photo calon pada surat suara."
+            },
+            {
+              "nomor": 3,
+              "teks": "Seorang pemilih hanya dapat memberikan suaranya kepada 1 (satu) orang Calon."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pemberian suara dilaksanakan pada tempat atau lokasi dan bilik suara yang telah ditetapkan oleh panitia pemilihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Surat suara berisikan nomor urut dan photo calon dalam kotak segi empat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Surat suara sebagaimana dimaksud pada ayat (1) ditandatangani oleh ketua panitia pemilihan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Model surat suara pemilihan mukim sebagaimana terdapat dalam lampiran qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Tempat pemungutan suara berada dalam wilayah mukim."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tempat pemungutan sebagaimana dimaksud pada ayat (1) ditetapkan oleh panitia pemilihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Sebelum pelaksanaan pungutan suara, panitia pemilihan membuka kotak suara dalam keadaan kosong dan memperlihatkan kepada pemilih dan para calon serta menutupnya kembali, mengunci dan menyegel dengan menggunakan kertas yang dibubuhi cap atau stempel panitia pemilihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemilih yang hadir di tempat pemungutan suara adalah pemilih yang sudah terdaftar dalam daftar pemilih."
+            },
+            {
+              "nomor": 2,
+              "teks": "Panitia pemilihan memanggil pemilih satu demi satu berdasarkan urutan daftar pemilih."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemilih memeriksa atau meneliti surat suara yang diserahkan oleh panitia pemilihan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam hal terdapat surat suara dalam keadaan cacat atau rusak atau sudah diberi tanda contreng (√), pemilih berhak meminta kertas suara yang baru."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemberian suara dilaksanakan dalam bilik tertutup dengan menggunakan alat tulis yang telah disediakan oleh panitia pemilihan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Setelah surat suara diberi tanda contreng (√), pemilih memasukkan surat suara ke dalam kotak suara yang telah disediakan oleh panitia pemilihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat pemungutan suara dilaksanakan, para calon yang berhak dipilih dapat menghadiri pemilihan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PENGHITUNGAN SUARA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Panitia pemilihan membuka kotak suara dan menghitung surat suara Setelah pemungutan suara dinyatakan berakhir."
+            },
+            {
+              "nomor": 2,
+              "teks": "Panitia pemilihan meminta 2 (dua) orang anggota musyawarah mukim dan 1 (satu) orang dari unsur pemerintahan kecamatan untuk menjadi saksi dalam perhitungan suara."
+            },
+            {
+              "nomor": 3,
+              "teks": "Setiap suara dibacakan, dihitung dan dicatat di papan tulis/kertas yang telah disiapkan oleh panitia pemilihan yang bersifat terbuka."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memakai surat suara yang diberikan panitia pemilihan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "ditanda tangani oleh ketua panitia pemilihan."
+                }
+              ],
+              "teks": "Surat suara sah apabila:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "tanda contreng (√) diberikan hanya satu kali pada satu nomor urut atau photo calon; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "tanda contreng (√) dalam kotak segi empat nomor urut atau photo calon."
+                }
+              ],
+              "teks": "Suara sah apabila:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Panitia pemilihan merekapitulasi peroleh suara masing-masing calon."
+            },
+            {
+              "nomor": 2,
+              "teks": "Calon terpilih adalah calon yang memperoleh suara terbanyak dari seluruh suara yang sah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam hal hasil perhitungan suara memperoleh suara terbanyak yang sama, panitia pemilihan mengadakan pemilihan putaran kedua."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemilihan putaran kedua sebagaimana dimaksud pada ayat (1) dilakukan pada hari yang sama."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam hal pemilihan putaran kedua memperoleh suara yang sama dilakukan pemilihan putara ketiga."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam hal pemilihan putaran ketiga memperoleh suara yang sama maka penentuan calon terpilih ditetapkan oleh bupati/walikota setelah mendapat usul dan saran unsur pimpinan kecamatan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Panitia pemilihan mengumumkan jumlah perolehan suara masing-masing calon."
+            },
+            {
+              "nomor": 2,
+              "teks": "Perolehan suara sebagaimana dimaksud pada ayat (1) ditetapkan dalam keputusan panitia pemilihan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Panitia pemilihan menyampaikan hasil rekapitulasi suara kepada penanggung jawab pemilihan dengan melampirkan berita acara pemilihan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Berita acara pemilihan sebagaimana dimaksud pada ayat (3) ditanda tangani oleh ketua dan angota panitia pemilihan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Model berita acara sebagaimana dimaksud pada ayat (4) tercantum dalam lampiran Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PELANTIKAN DAN PENGUCAPAN SUMPAH/JANJI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Keputusan panitia pemilihan sebagaimana dimaksud dalam pasal 32 ayat (2) disampaikan kepada bupati/walikota melalui camat untuk ditetapkan sebagai imum mukim dengan surat keputusan bupati/walikota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "34",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Paling singkat 30 (tiga puluh) hari sejak diterbitkan surat keputusan sebagaimana dimaksud dalam pasal 33, imum mukim yang bersangkutan wajib dilantik oleh bupati/walikota atau pejabat lain yang ditunjuk."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pada saat pelantikan sebagaimana dimaksud pada ayat (1) imum mukim di ambil sumpahnya oleh bupati/walikota atau pejabat lain yang ditunjuk dan dikukuh oleh kepala kantor urusan agama kecamatan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pelantikan imum mukim dilaksanakan dalam rapat musyawarah mukim yang bersifat terbuka untuk umum,"
+            },
+            {
+              "nomor": 4,
+              "teks": "Lafadz sumpah sebagaimana dimaksud pada ayat (2) adalah sebagai berikut: “Demi Allah saya bersumpah bahwa saya akan memenuhi kewajiban saya selaku imum mukim dengan sebaik-baiknya, sejujur-jujurnya, dan seadil-adilnya; bahwa saya akan selalu taat dalam mengamalkan dan mempertahankan Pancasila sebagai dasar Negara, bahwa saya akan menegakkan kedaulatan demokrasi dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, melaksanakan dan mengamalkan syari’at Islam dan adat istiadat, serta melaksanakan segala peraturan perundang-undangan dengan selurus-lurusnya yang berlaku bagi masyarakat, mukim, daerah, dan Negara Kesatuan Republik Indonesia”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "PEMBERHENTIAN DAN PENGANGKATAN PENJABAT IMUM MUKIM",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "kesatu",
+          "judul": "Pemberhentian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meninggal dunia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "permintaan sendiri; atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "diberhentikan."
+                    }
+                  ],
+                  "teks": "Imum mukim berhenti karena :"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "berakhir masa jabatan dan telah dilantik pejabat yang baru;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tidak dapat melaksanakan tugas secara berkelanjutan atau berhalangan tetap secara berturut-turut selama 6 (enam) bulan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "tidak lagi memenuhi syarat sebagai imum mukim;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "dinyatakan melanggar sumpah jabatan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak melaksanakan kewajiban; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melanggar syari’at Islam."
+                    }
+                  ],
+                  "teks": "Imum mukim diberhentikan sebagaimana dimaksud pada ayat (1) huruf c karena :"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Usul pemberhentian imum mukim sebagaimana dimaksud ayat (1) huruf a, huruf b, dan ayat (2) huruf a, diusulkan oleh camat kepada bupati/walikota berdasarkan hasil musyawarah mukim."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Usul pemberhentian imum mukim sebagaimana dimaksud pada ayat (2) huruf c, huruf d, huruf e dan huruf f, disampaikan oleh camat kepada bupati/walikota berdasarkan keputusan musyawarah mukim yang dihadiri 2/3 (dua per tiga) dari jumlah anggota musyawarah mukim."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemberhentian imum mukim sebagaimana dimaksud pada ayat (3) dan ayat (4) ditetapkan dengan keputusan bupati/walikota paling lama 30 (tiga puluh) hari sejak usulan diterima."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Setelah dilakukan pemberhentian imum mukim sebagaimana dimaksud pada ayat (5), bupati/walikota menetapkan penjabat imum mukim."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Imum mukim diberhentikan sementara oleh bupati/walikota, karena berstatus sebagai tersangka melakukan tidak pidana dan pelanggaran syari’at Islam."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberhentian sementara sebagaimana dimaksud pada ayat (1) diusulkan oleh camat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal imum mukim telah diberhentikan sementara, maka bupati/walikota menunjuk sekretaris mukim sebagai pelaksana tugas imum mukim."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Imum mukim yang diberhentikan sementara dalam penetapan pengadilan ternyata tidak bersalah, bupati/walikota mengangkat kembali yang bersangkutan sebagai imum mukim."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal imum mukim sebagaimana dimaksud pada ayat (1) terbukti melakukan tindak pidana dan melanggar syari’at Islam berdasarkan putusan pengadilan tingkat pertama, bupati/walikota memberhentikan yang bersangkutan dan mengangkat penjabat imum mukim."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pengangkatan Penjabat Imum Mukim",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengangkatan penjabat imum mukim sebagaimana dimaksud dalam pasal 35 ayat (6) dan pasal 36 ayat (5) diusulkan oleh camat kepada bupati/walikota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penjabat imum mukim sebagaimana dimaksud pada ayat (1) ditetapkan dengan keputusan bupati/walikota dalam masa jabatan paling lama 1 (satu) tahun."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyelenggarakan pemerintahan mukim; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memfasilitasi pemilihan imum mukim."
+                    }
+                  ],
+                  "teks": "Penjabat imum mukim mempunyai tugas:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penjabat imum mukim dalam melaksanakan tugasnya bertanggung-jawab kepada camat."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PENGAMANAN PEMILIHAN IMUM MUKIM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "39",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penanggung jawab pemilihan, penitia pemilihan, pemilih dan calon imum mukim wajib menjaga ketentraman dan ketertiban dalam setiap tahapan pemilihan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengamanan pemilihan pada tahapan kampanye, pemungutan suara dan perhitungan suara serta pelantikan dilakukan oleh anggota linmas dan satuan polisi pamong praja."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam hal linmas dan satuan polisi pamong praja sebagaiman dimaksud pada ayat (2) tidak dapat menanggulangi keamanan, penanggungjawab pemilihan dapat meminta bantuan pengamanan dari polri."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "BIAYA PENYELENGGARAAN PEMILIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "40",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Biaya pemilihan imum mukim dibebankan pada Anggaran Pendapatan Belanja Kabupaten/Kota (APBK) dan sumber-sumber lain yang sah dan tidak mengikat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "KETENTUAN LAIN-LAIN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "41",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penanggung jawab pemilihan dan panitia pemilihan dan atau siapapun juga yang terbukti melakukan pelanggaran terhadap ketentuan yang berlaku dalam pemilihan imum mukim untuk kepentingan pribadi atau golongan, dikenakan tindakan dan sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "42",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Apabila penyelenggaraan pemilihan tidak dapat dilaksanakan tepat waktu, bupati/walikota atas usul camat dapat memperpanjang waktunya paling lama 3 (tiga) bulan, dengan ketentuan bahwa imum mukim yang bersangkutan tetap melaksanakan tugas sampai dilantik imum mukim hasil pemilihan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Apabila perpanjangan waktu sebagaimana dimaksud pada ayat (1) ternyata belum cukup, bupati/walikota mengangkat penjabat imum mukim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "43",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dengan berlakunya Qanun ini, maka Qanun Provinsi Nanggroe Aceh Darussalam Nomor 4 Tahun 2003 tentang Pemerintahan Mukim dalam Provinsi Nanggroe Aceh Darussalam dicabut dan dinyatakan tidak berlaku, sepanjang telah diatur dalam qanun kabupaten/kota tentang pemerintahan mukim."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam Qanun ini sepanjang mengenai peraturan pelaksaannya diatur lebih lajut dengan peraturan bupati/walikota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku sejak tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Daerah Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "26 Mei 2009 M / 1 Jumadil Akhir 1430 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "28 Mei 2009 M / 3 Jumadil Akhir 1430 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "HUSNI BAHRI TOB"
+    }
+  }
+}

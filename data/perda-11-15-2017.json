@@ -1,0 +1,2447 @@
+{
+  "id": "perda-11-15-2017",
+  "slug": "perda-11-15-2017",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "15",
+  "tahun": 2017,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 15 Tahun 2017",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+  "singkatan": "Qanun Aceh 15/2017 Perubahan Pertambangan Minerba",
+  "lembaran_negara": "Lembaran Aceh Tahun 2018 Nomor 4, Tambahan Lembaran Aceh Nomor 99",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 15 Tahun 2017",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/f32506e5-fc32-47fe-91f9-41f65ba12bef"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+      "oleh": "Pasal I",
+      "peraturan": "perda-11-15-2013"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 10 Januari 2018. Mengubah Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of understanding between The Goverment of Republic of Indonesia and The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa pengelolaan komoditas tambangsebagai bagian dari pengelolaan sumber daya alam sebagai anugrah Allah SWT, harus dilaksanakan dengan memperhatikan kepentingan negara dan daerah dimana kegiatan itu dilaksanakan;",
+      "bahwa kegiatan usaha pertambangan mineral dan batubara yang merupakan kegiatan usaha pertambangan di luar panas bumi, minyak dan gas bumi serta air tanah mempunyai peranan penting dalam memberikan nilai tambah secara nyata kepada pertumbuhan ekonomi nasional dan pembangunan Aceh secara berkelanjutan;",
+      "bahwa berdasarkan ketentuan dalam Pasal 7, Pasal 11, Pasal 43, Pasal 156 sampai dengan Pasal 159 serta Pasal 165 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan Pasal 4 serta Pasal 7 Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara, Pemerintah Aceh memiliki kewenangan untuk mengatur pengelolaan pertambangan mineral dan batubara;",
+      "bahwa berdasarkan ketentuan dalam Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah serta ketentuan peraturan perundang-undangan lainya terjadi perubahan dalam kewenangan dan kebijakan penyelenggaraan pengelolaan pertambangan mineral dan batubara;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf e, perlu menetapkan Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Kesatuan Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonomi Propinsi Atjeh dan perubahan peraturan pembentukan Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64,Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167,Tambahan Lembaran Negara Repuplik Indonesia nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor 19 tahun 2004 tentang Kehutanan Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 tahun 2004 tentang Perubahan Atas Undang-Undang Nomor 41 tahun 1999 tentang Kehutanan Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 86,Tambahan Lembaran Negara Repuplik Indonesia nomor 4374);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172,Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia tahun 2006 Nomor 62, Tambahan Lembaran Negara Nomor 4633);",
+      "Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman Modal (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 4724);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 4 Tahun 2009 Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 4,Tambahan Lembaran Negara Nomor 4959);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140,Tambahan Lembaran Negara Republik Indonesia Nomor 5059);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 2 Tahun 2014 tentang Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 26 tahun 2008 tentang Rencana Tata Ruang Wilayah Nasional (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 48, Tambahan Lembaran Negara Republik Indonesia Nomor 4833);",
+      "Peraturan Pemerintah Nomor 22 Tahun 2010 tentang Wilayah Pertambangan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 28, Tambahan Lembaran Negara Republik Indonesia Nomor 5110);",
+      "Peraturan Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 29, Tambahan Lembaran Negara Republik Indonesia Nomor 5111) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 1 Tahun 2017 tentang Perubahan Keempat atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 6012);",
+      "Peraturan Pemerintah Nomor 24 Tahun 2010 tentang Penggunaan Kawasan Hutan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 5112) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 61 Tahun 2012 tentang Perubahan atas Peraturan Pemerintah Nomor 24 tahun 2010 tentang Penggunaan Kawasan Hutan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5325);",
+      "Peraturan Pemerintah Nomor 55 Tahun 2010 tentang Pembinaan dan Pengawasan Penyelenggaraan Pengelolaan Usaha Pertambangan Mineral Dan Batubara (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 85);",
+      "Peraturan Pemerintah Nomor 78 Tahun 2010 tentang Reklamasi dan Pasca Tambang (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 138);",
+      "Peraturan Pemerintah Nomor 3 Tahun 2015 tentang Kewenangan Pemerintah Yang Bersifat Nasional Di Aceh (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 28;"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 15 TAHUN 2013 TENTANG PENGELOLAAN PERTAMBANGAN MINERAL DAN BATUBARA."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara (Lembaran Aceh Tahun 2013 Nomor 15, Tambahan Lembaran Aceh Nomor 58) diubah sebagai berikut :",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "sisip",
+          "instruksi": "Diantara ketentuan Pasal 1 angka 47 dan angka 48 disisip 1 (satu) angka, yakni angka 47A sehingga Pasal 1 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "1",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "1",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan Pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Kabupaten/Kota adalah bagian dari daerah Provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan Perundang-Undangan dalam sistem dan prinsip negara kesatuan Republik Indonesia berdasarkan UUD 1945 yang dipimpin oleh seorang Bupati/ Walikota."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                    },
+                    {
+                      "label": "5",
+                      "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                    },
+                    {
+                      "label": "6",
+                      "teks": "Pemerintahan Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh Pemerintah Kabupaten/Kota dan Dewan Perwakilan Rakyat Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                    },
+                    {
+                      "label": "7",
+                      "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "8",
+                      "teks": "Bupati/ Walikota adalah Kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "9",
+                      "teks": "Pendapatan Aceh adalah hak Pemerintah Aceh yang diakui sebagai penambah nilai kekayaan bersih."
+                    },
+                    {
+                      "label": "10",
+                      "teks": "Pendapatan Kabupaten/Kota adalah hak Pemerintah Kabupaten/Kota yang diakui sebagai penambah nilai kekayaan bersih."
+                    },
+                    {
+                      "label": "11",
+                      "teks": "Inspektur Tambang adalah aparatur pengawas teknis yang melakukan pelaksanaan kegiatan pengawasan, inspeksi, pengujian, penelahaan proses dan gejala berbagai aspek tambang sesuai dengan peraturan perundangan di lingkungan pertambangan umum."
+                    },
+                    {
+                      "label": "12",
+                      "teks": "Pengelolaan pertambangan mineral dan batubara adalah kegiatan yang mencakup perencanaan, pemberian izin, pembinaan, pengawasan dan pelaporan."
+                    },
+                    {
+                      "label": "13",
+                      "teks": "Usaha Pertambangan adalah kegiatan dalam rangka mengetahui potensi, keterdapatan, kualitas bahan galian, kegiatan penambangan, pengolahan /pemurnian, pengangkutan dan penjualan."
+                    },
+                    {
+                      "label": "14",
+                      "teks": "Pertambangan adalah sebagian atau seluruh tahapan kegiatan dalam rangka penelitian, pengelolaan dan pengusahaan mineral atau batubara yang meliputi penyelidikan umum, eksplorasi, studi kelayakan, konstruksi, penambangan, pengolahan dan pemurnian, pengangkutan dan penjualan, serta kegiatan pascatambang."
+                    },
+                    {
+                      "label": "15",
+                      "teks": "Mineral adalah senyawa anorganik yang terbentuk di alam, yang memiliki sifat fisik dan kimia tertentu serta susunan kristal teratur atau gabungannya yang membentuk batuan, baik dalam bentuk lepas atau padu."
+                    },
+                    {
+                      "label": "16",
+                      "teks": "Batubara adalah endapan senyawa organik karbonan yang terbentuk secara alamiah dari sisa tumbuh-tumbuhan."
+                    },
+                    {
+                      "label": "17",
+                      "teks": "Pertambangan Mineral adalah pertambangan kumpulan mineral yang berupa bijih atau batuan, di luar panas bumi, minyak dan gas bumi, serta air tanah."
+                    },
+                    {
+                      "label": "18",
+                      "teks": "Pertambangan Batubara adalah pertambangan endapan karbon yang terdapat di dalam bumi, termasuk bitumen padat, gambut, dan batuan aspal."
+                    },
+                    {
+                      "label": "19",
+                      "teks": "Izin Usaha Pertambangan yang selanjutnya disebut IUP adalah izin untuk melaksanakan usaha pertambangan."
+                    },
+                    {
+                      "label": "20",
+                      "teks": "IUP Eksplorasi adalah izin usaha yang diberikan untuk melakukan tahapan kegiatan penyelidikan umum, eksplorasi, dan studi kelayakan."
+                    },
+                    {
+                      "label": "21",
+                      "teks": "IUP Operasi Produksi adalah izin usaha yang diberikan setelah selesai pelaksanaan IUP Eksplorasi untuk melakukan tahapan kegiatan operasi produksi."
+                    },
+                    {
+                      "label": "22",
+                      "teks": "Izin Usaha Pertambangan Khusus yang selanjutnya disingkat IUPK adalah izin untuk melaksanakan usaha pertambangan di wilayah izin usaha pertambangan khusus."
+                    },
+                    {
+                      "label": "23",
+                      "teks": "Izin Pertambangan Rakyat yang selanjutnya disingkat IPR adalah izin untuk melaksanakan usaha pertambangan rakyat dalam wilayah pertambangan rakyat dengan luas wilayah dan investasi terbatas."
+                    },
+                    {
+                      "label": "24",
+                      "teks": "IUPK Eksplorasi adalah izin usaha yang diberikan untuk melakukan tahapan kegiatan penyelidikan umum, eksplorasi, dan studi kelayakan di wilayah izin usaha pertambangan khusus."
+                    },
+                    {
+                      "label": "25",
+                      "teks": "IUPK Operasi Produksi adalah izin usaha yang diberikan setelah selesai pelaksanaan IUPK Eksplorasi untuk melakukan tahapan kegiatan operasi produksi di wilayah izin usaha pertambangan khusus."
+                    },
+                    {
+                      "label": "26",
+                      "teks": "Eksplorasi adalah tahapan kegiatan usaha pertambangan untuk memperoleh informasi secara terperinci dan teliti tentang lokasi, bentuk, dimensi, sebaran, kualitas dan sumber daya terukur dari bahan galian, serta informasi mengenai lingkungan sosial dan lingkungan hidup."
+                    },
+                    {
+                      "label": "27",
+                      "teks": "Studi Kelayakan adalah tahapan kegiatan usaha pertambangan untuk memperoleh informasi secara rinci seluruh aspek yang berkaitan untuk menentukan kelayakan ekonomis dan teknis usaha pertambangan, termasuk analisis mengenai dampak lingkungan serta perencanaan pascatambang."
+                    },
+                    {
+                      "label": "28",
+                      "teks": "Operasi Produksi adalah tahapan kegiatan usaha pertambangan yang meliputi konstruksi, penambangan, pengolahan, pemurnian, termasuk pengangkutan dan penjualan, serta sarana pengendalian dampak lingkungan sesuai dengan hasil studi kelayakan."
+                    },
+                    {
+                      "label": "29",
+                      "teks": "Penambangan adalah bagian kegiatan usaha pertambangan untuk memproduksi mineral dan/atau batubara dan mineral ikutannya."
+                    },
+                    {
+                      "label": "30",
+                      "teks": "Pengolahan dan Pemurnian adalah kegiatan usaha pertambangan untuk meningkatkan mutu mineral dan/atau batubara serta untuk memanfaatkan dan memperoleh mineral ikutan."
+                    },
+                    {
+                      "label": "31",
+                      "teks": "Pengangkutan adalah kegiatan usaha pertambangan untuk memindahkan mineral dan/atau batubara dari daerah tambang dan atau tempat pengolahan dan pemurnian sampai tempat penyerahan."
+                    },
+                    {
+                      "label": "32",
+                      "teks": "Penjualan adalah kegiatan usaha pertambangan untuk menjual hasil pertambangan mineral atau batubara."
+                    },
+                    {
+                      "label": "33",
+                      "teks": "Badan Usaha adalah setiap badan hukum yang bergerak di bidang pertambangan yang didirikan berdasarkan hukum Indonesia dan berkedudukan dalam wilayah Negara Kesatuan Republik Indonesia."
+                    },
+                    {
+                      "label": "34",
+                      "teks": "Jasa Pertambangan adalah jasa penunjang yang berkaitan dengan kegiatan usaha pertambangan."
+                    },
+                    {
+                      "label": "35",
+                      "teks": "Analisis Mengenai Dampak Lingkungan yang selanjutnya disebut Amdal adalah kajian mengenai dampak besar dan penting suatu usaha dan/atau kegiatan yang direncanakan pada lingkungan hidup yang diperlukan bagi proses pengambilan keputusan tentang penyelenggaraan usaha dan/atau kegiatan."
+                    },
+                    {
+                      "label": "36",
+                      "teks": "Reklamasi adalah kegiatan yang dilakukan sepanjang tahapan usaha pertambangan untuk menata, memulihkan, dan memperbaiki kualitas lingkungan dan ekosistem agar dapat berfungsi kembali sesuai peruntukannya."
+                    },
+                    {
+                      "label": "37",
+                      "teks": "Kegiatan pasca tambang, yang selanjutnya disebut pascatambang, adalah kegiatan terencana, sistematis, dan berlanjut setelah akhir sebagian atau seluruh kegiatan usaha pertambangan untuk memulihkan fungsi lingkungan alam dan fungsi sosial menurut kondisi lokal di seluruh wilayah penambangan."
+                    },
+                    {
+                      "label": "38",
+                      "teks": "Pemberdayaan Masyarakat adalah usaha untuk meningkatkan kemampuan masyarakat, baik secara individual maupun kolektif, agar menjadi lebih baik tingkat kehidupannya."
+                    },
+                    {
+                      "label": "39",
+                      "teks": "Wilayah Pertambangan, yang selanjutnya disebut WP, adalah wilayah yang memiliki potensi mineral dan/atau batubara dan tidak terikat dengan batasan administrasi pemerintahan yang merupakan bagian dari tata ruang nasional."
+                    },
+                    {
+                      "label": "40",
+                      "teks": "Wilayah Usaha Pertambangan yang selanjutnya disingkat WUP adalah bagian dari WP yang telah memiliki ketersediaan data, potensi, dan/atau informasi geologi."
+                    },
+                    {
+                      "label": "41",
+                      "teks": "Wilayah Izin Usaha Pertambangan yang selanjutnya disingkat WIUP adalah wilayah yang diberikan kepada pemegang IUP."
+                    },
+                    {
+                      "label": "42",
+                      "teks": "Wilayah Pertambangan Rakyat yang selanjutnya disingkat WPR adalah bagian dari WP tempat dilakukan kegiatan usaha pertambangan rakyat."
+                    },
+                    {
+                      "label": "43",
+                      "teks": "Wilayah Pencadangan Negara, yang selanjutnya disingkat WPN adalah bagian dari WP yang dicadangkan untuk kepentingan strategis nasional."
+                    },
+                    {
+                      "label": "44",
+                      "teks": "Wilayah Usaha Pertambangan Khusus yang selanjutnya disingkat WUPK adalah bagian dari WPN yang dapat diusahakan."
+                    },
+                    {
+                      "label": "45",
+                      "teks": "Wilayah Izin Usaha Pertambangan Khusus dalam WUPK yang selanjutnya disingkat WIUPK adalah wilayah yang diberikan kepada pemegang IUPK."
+                    },
+                    {
+                      "label": "46",
+                      "teks": "Afiliasi adalah badan usaha yang mempunyai kepemilikan saham langsung dengan pemegang IUP atau IUPK."
+                    },
+                    {
+                      "label": "47",
+                      "teks": "Badan Usaha Swasta Nasional adalah badan usaha, baik yang berbadan hukum maupun yang bukan berbadan hukum, yang kepemilikan sahamnya 100% (seratus persen) dalam negeri. 47A. Badan Usaha Swasta Lokal adalah badan usaha, baik yang berbadan hukum maupun yang bukan berbadan hukum, yang terdaftar dan berkedudukan di Aceh."
+                    },
+                    {
+                      "label": "48",
+                      "teks": "Badan Usaha Milik Negara yang selanjutnya disingkat BUMN adalah BUMN yang bergerak di bidang pertambangan sesuai dengan ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "label": "49",
+                      "teks": "Badan Usaha Milik Daerah yang selanjutnya disingkat BUMD adalah BUMD yang bergerak di bidang pertambangan sesuai dengan ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "label": "50",
+                      "teks": "Koperasi adalah badan usaha yang beranggotakan orang seorang atau badan hukum Koperasi dengan melandaskan kegiatannya berdasarkan prinsip Koperasi sekaligus sebagai gerakan ekonomi rakyat yang berdasar atas asas kekeluargaan."
+                    },
+                    {
+                      "label": "51",
+                      "teks": "Masyarakat adalah Masyarakat setempat yang terkena dampak langsung maupun tidak langsung akibat dari kegiatan pertambangan."
+                    },
+                    {
+                      "label": "52",
+                      "teks": "Komoditas Tambang adalah bahan mentah yang dapat digolongkan menurut mutunya sesuai dengan standar perdagangan internasional."
+                    }
+                  ],
+                  "teks": "Dalam Qanun ini yang dimaksud dengan :"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Pasal I Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 6 ayat (3) diubah, ayat (5) dan ayat (8) dihapus sehingga Pasal 6 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "6",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "6",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha pertambangan dilakukan berdasarkan IUP, IPR, atau IUPK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "IUP, IPR, atau IUPK sebagaimana dimaksud pada ayat (1) diberikan dalam WIUP untuk IUP, WPR untuk IPR, atau WIUPK untuk IUPK."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "WIUP, WPR dan WIUPK sebagaimana dimaksud pada ayat (2) ditetapkan oleh Gubernur dengan memperhatikan Penetapan Wilayah Pertambangan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "WIUP dan WIUPK sebagaimana dimaksud pada ayat (3), diberikan dalam WUP untuk WIUP, atau WPN untuk WIUPK."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "WIUP, WPR dan WIUPK sebagaimana dimaksud dalam ayat (2) yang berada dalam kawasan hutan lindung, ditetapkan oleh Gubernur setelah mendapatkan persetujuan DPRA."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Penetapan WIUP dan WIUPK dalam hutan lindung sebagaimana dimaksud pada ayat (6) hanya untuk mineral radioaktif dan mineral logam."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara penggunaan kawasan hutan lindung sebagaimana dimaksud pada ayat (6) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 8 ayat (1), ayat (2) dan ayat (3) diubah sehingga Pasal 8 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "8",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "8",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "badan usaha;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "koperasi; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "perseorangan."
+                    }
+                  ],
+                  "teks": "IUP diberikan Gubernur berdasarkan permohonan yang diajukan oleh:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Badan usaha sebagaimana dimaksud pada ayat (1) huruf a dapat berupa Badan Usaha Swasta, BUMN, atau BUMD."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "BUMN, Badan Usaha Swasta Nasional maupun Asing harus bermitra dengan BUMD, Koperasi dan/atau Badan Usaha Swasta Lokal."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Perseorangan sebagaimana dimaksud pada ayat (1) huruf c dapat berupa orang perseorangan, perusahaan firma, atau perusahaan komanditer."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "IUP sebagaimana dimaksud pada ayat (1) diberikan setelah mendapatkan WIUP."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dalam 1 (satu) WIUP dapat diberikan 1 (satu) atau beberapa IUP."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Badan Usaha Swasta” adalah Badan Usaha Swasta Lokal, Nasional maupun Asing."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (6)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 10 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "10",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "10",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemberian WIUP dan IUP sebagaimana dimaksud dalam Pasal 9 diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 12 ayat (3) diubah sehingga Pasal 12 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "12",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "12",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam 1 (satu) WUP dapat terdiri atas 1 (satu) atau beberapa WIUP."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap pemohon sebagaimana dimaksud dalam Pasal 8 ayat (1) hanya dapat diberikan 1 (satu) WIUP."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Badan usaha yang mengajukan permohonan merupakan badan usaha yang terbuka (go public); atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "untuk WIUP mineral bukan logam dan/atau WIUP batuan"
+                    }
+                  ],
+                  "teks": "Setiap pemohon sebagaimana dimaksud dalam Pasal 8 ayat (1) dapat diberikan lebih dari 1 (satu) WIUP dalam hal:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 18 ayat (1) diubah sehingga Pasal 18 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "18",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "18",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP sewaktu-waktu dapat mengajukan permohonan kepada Gubernur untuk menciutkan sebagian atau mengembalikan seluruh WIUP."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemegang IUPK sewaktu-waktu dapat mengajukan permohonan kepada Gubernur untuk menciutkan sebagian atau mengembalikan seluruh WIUPK."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "laporan, data dan informasi penciutan atau pengembalian yang berisikan semua penemuan teknis dan geologis yang diperoleh pada wilayah yang akan diciutkan dan alasan penciutan atau pengembalian serta data lapangan hasil kegiatan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "peta wilayah penciutan atau pengembalian beserta koordinatnya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "bukti pembayaran kewajiban keuangan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "laporan kegiatan sesuai status tahapan terakhir; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "laporan pelaksanaan reklamasi pada wilayah yang diciutkan atau dilepaskan."
+                    }
+                  ],
+                  "teks": "Pemegang IUP atau IUPK dalam melaksanakan penciutan atau pengembalian WIUP atau WIUPK sebagaimana dimaksud pada ayat (1) dan ayat (2) harus menyerahkan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 27 ayat (3) diubah sehingga Pasal 27 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "27",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "27",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap pemegang IUP dan IUPK wajib menyerahkan rencana reklamasi dan rencana pascatambang pada saat mengajukan permohonan IUP Operasi Produksi atau IUPK Operasi Produksi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelaksanaan reklamasi dan kegiatan pascatambang dilakukan sesuai dengan peruntukan lahan pascatambang."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Peruntukan lahan pascatambang sebagaimana dimaksud pada ayat (2) dicantumkan dalam perjanjian penggunaan tanah antara pemegang IUP atau IUPK dan Pemerintah Aceh dengan melibatkan Pemerintah Kabupaten/Kota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 28 ayat (3) diubah sehingga Pasal 28 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "28",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "28",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK wajib menyediakan dana jaminan reklamasi dan dana jaminan pascatambang."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dana jaminan reklamasi dan jaminan pascatambang sebagaimana dimaksud pada ayat (1) ditempatkan pada rekening bersama dan/atau sistem deposito berjangka sesuai dengan ketentuan dan mekanisme perbankan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Gubernur dapat menetapkan pihak ketiga untuk melakukan reklamasi dan pascatambang dengan dana jaminan sebagaimana dimaksud pada ayat (1)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (3) diberlakukan apabila pemegang IUP atau IUPK tidak melaksanakan reklamasi dan pascatambang sesuai dengan rencana yang telah disetujui."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “rekening bersama” adalah rekening atas nama pemegang IUP atau IUPK dengan Gubernur dan/atau pejabat yang ditunjuk."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 31 ayat (2) diubah sehingga Pasal 31 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "31",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "31",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK Operasi Produksi wajib melakukan pengolahan dan/atau pemurnian hasil penambangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengolahan dan/atau pemurnian hasil penambangan sebagaimana dimaksud pada ayat (1) harus dilakukan di Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengolahan dan/atau pemurnian hasil penambangan sebagaimana dimaksud pada ayat (1) dapat dilakukan di luar Aceh atas persetujuan Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemegang IUP dan IUPK sebagaimana dimaksud pada ayat (1) dapat mengolah dan/atau memurnikan hasil penambangan dari pemegang IUP dan IUPK lainnya."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Dalam hal ini pengolahan dan/atau pemurnian hasil pertambangan di Aceh harus (mutlak) dilakukan di Aceh apabila tempat/ pabriknya tersedia di Aceh, akan tetapi apabila pabriknya belum ada di Aceh, maka dapat dilakukan ditempat lain."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 32 ayat (3) diubah sehingga Pasal 32 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "32",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "32",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk pengolahan dan/atau pemurnian, pemegang IUP Operasi Produksi dan IUPK Operasi Produksi sebagaimana dimaksud dalam Pasal 31 dapat melakukan kerja sama dengan badan usaha, koperasi, atau perseorangan yang telah mendapatkan IUP atau IUPK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemegang IUP Operasi Produksi dapat melakukan pengolahan dan/atau pemurnian dari hasil penambangan yang memiliki IPR."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "IUP operasi produksi sebagaimana dimaksud pada ayat (1) merupakan IUP Operasi Produksi Khusus untuk pengolahan dan/atau pemurnian yang dikeluarkan oleh Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemegang IUP dan IUPK sebagaimana dimaksud pada ayat (1) dilarang melakukan pengolahan dan/atau pemurnian dari hasil penambangan yang tidak memiliki IPR, IUP, atau IUPK."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 33 ayat (2) dan ayat (4) diubah sehingga Pasal 33 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "33",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "33",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Badan usaha yang tidak bergerak pada usaha pertambangan yang bermaksud menjual mineral dan/atau batubara yang tergali wajib terlebih dahulu memiliki IUP Operasi Produksi untuk penjualan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "IUP sebagaimana dimaksud pada ayat (1) hanya dapat diberikan untuk 1 (satu) kali penjualan oleh Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Mineral atau batubara yang tergali dan akan dijual sebagaimana dimaksud pada ayat (1) dikenai iuran produksi dan pendapatan daerah yang sah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Badan Usaha sebagaimana dimaksud pada ayat (1) dan ayat (2) wajib menyampaikan laporan hasil penjualan mineral dan/atau batubara yang tergali kepada Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan badan usaha yang tidak bergerak pada usaha pertambangan adalah badan usaha yang antara lain melaksanakan kegiatan usaha: a. pembangunan konstruksi sarana dan prasarana lalu lintas jalan, b. pembangunan konstruksi pelabuhan, c. pembangunan terowongan, d. pembangunan konstruksi bangunan sipil, dan e. pengerukan alur lalu lintas sungai, danau dan/atau laut. Ayat (2)d Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 38 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "38",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "38",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemegang IUP dan IUPK wajib menyerahkan seluruh data yang diperoleh dari hasil eksplorasi dan operasi produksi kepada Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 13,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 39 ayat (1) diubah sehingga Pasal 39 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "39",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "39",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK wajib memberikan laporan tertulis secara berkala atas rencana kerja dan pelaksanaan kegiatan usaha pertambangan mineral dan batubara kepada Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai bentuk, jenis, waktu, dan tata cara penyampaian laporan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 40 ayat (3) dan ayat (4) huruf b diubah sehingga Pasal 40 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "40",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "40",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "keadaan kahar;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "keadaan yang menghalangi; dan/atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kondisi daya dukung lingkungan."
+                    }
+                  ],
+                  "teks": "Kegiatan usaha pertambangan dapat dilakukan penghentian sementara apabila terjadi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penghentian sementara kegiatan usaha pertambangan sebagaimana dimaksud pada ayat (1) tidak mengurangi masa berlaku IUP dan IUPK."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal terjadi keadaan sebagaimana dimaksud pada ayat (1) huruf a dan huruf b, penghentian sementara dilakukan oleh Gubernur berdasarkan permohonan dari pemegang IUP atau IUPK."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Inspektur tambang; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Gubernur berdasarkan permohonan dari masyarakat setelah dilakukannya evaluasi dan verifikasi dari instansi teknis terkait."
+                    }
+                  ],
+                  "teks": "Dalam hal terjadi keadaan sebagaimana dimaksud pada ayat (1) huruf c, penghentian sementara dilakukan oleh:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1) huruf a",
+              "isi": [
+                {
+                  "teks": "Keadaan kahar dalam ketentuan ini antara lain meliputi perang, kerusuhan sipil, pemberontakan, epidemi, gempa bumi, banjir, kebakaran dan lain-lain bencana alam di luar kemampuan manusia."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf b",
+              "isi": [
+                {
+                  "teks": "Keadaan yang menghalangi dalam ketentuan ini antara lain meliputi blokade, pemogokan, perselisihan perburuhan diluar kesalahan pemegang IUP atau IUPK dan ketentuan peraturan perundang-undangan yang diterbitkan oleh menteri yang menghambat kegiatan usaha pertambangan mineral atau batubara yang sedang berjalan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf c",
+              "isi": [
+                {
+                  "teks": "Kondisi daya dukung lingkungan dalam ketentuan ini adalah apabila kondisi daya dukung lingkungan wilayah tersebut tidak dapat menanggung beban kegiatan operasi produksi mineral dan/atau batubara yang dilakukan diwilayahnya."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 15,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 41 ayat (1) dan ayat (3) diubah sehingga Pasal 41 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "41",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "41",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penghentian sementara karena keadaan kahar sebagaimana dimaksud dalam Pasal 40 ayat (1) huruf a harus diajukan oleh pemegang IUP atau IUPK dalam jangka waktu paling lambat 14 (empat belas) hari kalender sejak terjadinya keadaan kahar kepada Gubernur untuk memperoleh persetujuan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penghentian sementara sebagaimana dimaksud pada ayat (1) diberikan untuk jangka waktu paling lama 1 (satu) tahun dan dapat diperpanjang 1 (satu) kali."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penghentian sementara karena keadaan yang menghalangi sebagaimana dimaksud dalam Pasal 40 ayat (1) huruf b diberikan 1 (satu) kali dengan jangka waktu 1 (satu) tahun dan dapat diperpanjang 1 (satu) kali dengan jangka waktu 1 (satu) tahun pada setiap tahapan kegiatan dengan persetujuan Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Apabila jangka waktu penghentian sementara sebagaimana dimaksud pada ayat (3) telah berakhir, dapat diberikan perpanjangan jangka waktu penghentian sementara dalam hal terkait perizinan dari instansi lain."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 16,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 43 ayat (2) huruf a diubah sehingga Pasal 43 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "43",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "43",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK yang telah diberikan persetujuan penghentian sementara dikarenakan keadaan kahar sebagaimana dimaksud dalam Pasal 40 ayat (1) huruf a, tidak mempunyai kewajiban untuk memenuhi kewajiban keuangan sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyampaikan laporan kepada Gubernur;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memenuhi kewajiban keuangan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "tetap melaksanakan — pengelolaan lingkungan, keselamatan dan kesehatan kerja, serta pemantauan lingkungan."
+                    }
+                  ],
+                  "teks": "Pemegang IUP dan IUPK yang telah diberikan persetujuan penghentian sementara dikarenakan keadaan yang menghalangi dan/atau kondisi daya dukung lingkungan sebagaimana dimaksud dalam Pasal 40 ayat (1) huruf b, dan huruf c wajib:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 17,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 46 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "46",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "46",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Apabila kurun waktu penghentian sementara belum berakhir dan pemegang IUP atau IUPK sudah siap untuk melakukan kegiatan operasinya kembali, dapat mengajukan permohonan pencabutan penghentian sementara kepada Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Berdasarkan permohonan sebagaimana dimaksud pada ayat (1) Gubernur menyatakan pengakhiran penghentian sementara."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 18,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 49 ayat (2) diubah sehingga Pasal 49 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "49",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "49",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal pemegang IUP atau IUPK menggunakan jasa pertambangan, tanggung jawab kegiatan usaha pertambangan tctap dibebankan kepada pemegang IUP atau IUPK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelaksana usaha jasa pertambangan dapat berupa badan usaha, koperasi, atau perseorangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelaku usaha jasa pertambangan wajib mengutamakan kontraktor dan tcnaga kerja lokal."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 19,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 51 dan Pasal 52 disisip 1 (satu) judul bagian yakni bagian kesatu sehingga berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "52",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "52",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP Operasi Produksi dan IUPK Operasi Produksi harus mengutamakan kebutuhan mineral dan/atau batubara untuk kepentingan Aceh dan Nasional."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemegang IUP Operasi Produksi dan IUPK Operasi Produksi dapat melakukan ekspor mineral atau batubara yang diproduksi setelah mendapat izin Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Gubernur dapat memberikan izin sebagaimana dimaksud pada ayat (2) setelah terlebih dahulu melakukan konsultasi dan persetujuan DPRA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pengutamaan kebutuhan mineral dan batubara untuk kepentingan Aceh, Nasional dan ekspor mineral dan batubara diatur lebih lanjut dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dilarang ekspor mineral dalam bentuk rawmaterial atau ore (bahan mentah) dan harus terlebih dahulu dilakukan pengolahan dan/atau pemurnian dengan batasan minimum pengolahan diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 20,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 56 ayat (2) huruf b diubah sehingga Pasal 56 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "56",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "56",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP Operasi Produksi mineral dan batubara yang mengekspor mineral dan/atau batubara yang diproduksi wajib berpedoman pada harga patokan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Menteri dan/atau Gubernur untuk mineral logam dan batubara; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Gubernur untuk mineral bukan logam dan batuan."
+                    }
+                  ],
+                  "teks": "Harga patokan sebagaimana dimaksud pada ayat (1) ditetapkan oleh:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Harga patokan sebagaimana dimaksud pada ayat (1) ditentukan berdasarkan mekanisme pasar dan/atau sesuai dengan harga yang berlaku umum di pasar internasional."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 21,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 58 ayat (2) diubah sehingga Pasal 58 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "58",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "58",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP Operasi Produksi dan IUPK Operasi Produksi mineral wajib melakukan pengolahan dan/atau pemurnian untuk meningkatkan nilai tambah mineral yang diproduksi, baik secara langsung maupun melalui kerja sama dengan perusahaan, pemegang IUP dan IUPK lainnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan pengolahan dan/atau pemurnian sebagaimana dimaksud pada ayat (1) harus dilakukan di Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Apabila kegiatan pemurnian sebagaimana dimaksud pada ayat (2) tidak mungkin dilakukan di Aceh, karena faktor ekonomis atau faktor teknis lainnya, dengan izin Pemerintah Aceh dapat dilakukan diluar Aceh."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Perusahaan sebagaimana dimaksud pada ayat (1) telah mendapatkan IUP Operasi Produksi khusus untuk pengolahan dan/atau pemurnian."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "IUP Operasi Produksi khusus untuk pengolahan dan/atau pemurnian sebagaimana dimaksudkan pada ayat (4) diberikan oleh Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Dalam hal ini pengolahan dan/atau pemurnian harus (mutlak) dilakukan di Aceh apabila tempat/pabriknya tersedia di Aceh, akan tetapi apabila belum ada pabriknya di Aceh, maka dapat dilakukan ditempat lain."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 22,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 59 ayat (2) diubah sehingga Pasal 59 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "59",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "59",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP Operasi Produksi dan IUPK Operasi Produksi batubara wajib melakukan pengolahan untuk meningkatkan nilai tambah batubara yang diproduksi baik secara langsung maupun melalui kerja sama dengan perusahaan, pemegang IUP dan IUPK lainnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan pengolahan sebagaimana dimaksud pada ayat (1) harus dilakukan di Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Perusahaan sebagaimana dimaksud pada ayat (1) telah mendapatkan IUP Operasi Produksi khusus untuk pengolahan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "IUP Operasi Produksi khusus untuk pengolahan batubara sebagaimana dimaksud pada ayat (1) dan ayat (2) diberikan oleh Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud“pengolahan” antara lain meliputi: a. Penggerusan batubara (coalcrushing), b. Pencucian batubara (coalwashing), c. Pencampuran batubara (coalblending), d. Peningkatan mutu batubara (coalupgrading), e. Pembuatan briket batubara (coalbriguetting), f. Pencairan batubara (coalliguefaction), g. Gasifikasi batubara (coalgasification), dan h. coalwatermixer."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Dalam hal ini kegiatan pengolahan harus (mutlak) dilakukan di Aceh apabila tempat/pabriknya tersedia di Aceh, akan tetapi apabila belum ada pabriknya di Aceh, maka dapat dilakukan ditempat lain."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 23,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 63 diubah, sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "63",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "63",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP Operasi Produksi atau IUPK Operasi Produksi yang akan melakukan kegiatan operasi produksi wajib menyelesaikan sebagian atau seluruh hak atas tanah dan masyarakat yang mendiami di sekitar lokasi pertambangan dalam WIUP atau WIUPK dengan pemegang hak atas tanah dan masyarakat yang mendiami di sekitar lokasi pertambangan sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemegang IUP Operasi Produksi atau IUPK Operasi Produksi wajib menyelesaikan hak atas tanah berdasarkan kesepakatan bersama dengan pemegang hak atas tanah dan masyarakat yang mendiami di sekitar lokasi pertambangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Selain penyelesaian hak atas tanah sebagaimana dimaksud pada ayat (2), pemegang hak atas tanah dan masyarakat yang mendiami di sekitar lokasi pertambangan diberikan kompensasi yang akan diatur lebih lanjut dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 24,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 64 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "64",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "64",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK wajib menyerahkan seluruh data yang diperoleh dari hasil eksplorasi dan operasi produksi kepada Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemegang IUP dan IUPK wajib menyampaikan laporan tertulis secara berkala atas rencana kerja dan anggaran biaya pelaksanaan kegiatan usaha pertambangan mineral dan batubara kepada Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 25,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 65 ayat (2) dan ayat (3) diubah serta ayat (4) dihapus sehingga Pasal 65 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "65",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "65",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Laporan sebagaimana dimaksud dalam Pasal 64 memuat laporan kemajuan kerja dalam suatu kurun waktu dan dalam suatu tahapan kegiatan tertentu yang disampaikan oleh pemegang IUP Eksplorasi dan IUPK Eksplorasi serta pemegang IUP Operasi Produksi dan IUPK Operasi Produksi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Laporan sebagaimana dimaksud dalam Pasal 64 berupa laporan triwulan dan tahunan disampaikan dalam jangka waktu paling lama 30 (tiga puluh) hari kalender setelah berakhirnya tiap triwulan atau tahun takwim."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Rencana kerja dan anggaran biaya tahunan sebagaimana dimaksud dalam Pasal 64 disampaikan kepada Gubernur dalam jangka waktu paling lambat 45 (empat puluh lima) hari kalender sebelum berakhirnya tiap tahun takwin."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 26,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 68 ayat (1), ayat (2) dan ayat (3) diubah serta ayat (4) dihapus sehingga Pasal 68 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "68",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "68",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur melakukan pembinaan atas pelaksanaan kegiatan usaha pertambangan yang dilaksanakan oleh pemegang IUP, IPR, atau IUPK."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengadministrasian pertambangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "teknis operasional pertambangan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penerapan standar kompetensi tenaga kerja pertambangan."
+                    }
+                  ],
+                  "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan paling sedikit terhadap:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai pembinaan atas pelaksanaan kegiatan usaha pertambangan sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 27,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 69 ayat (1), ayat (3) dan ayat (4) diubah sehingga Pasal 69 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "69",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "69",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur melakukan pengawasan atas pelaksanaan kegiatan usaha pertambangan yang dilakukan oleh pemegang IUP, IPR, atau IUPK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Gubernur melakukan verifikasi dan evaluasi atas pelaksanaan kegiatan usaha pertambangan yang dilakukan oleh pemegang IUP, IPR dan IUPK."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal sebagaimana dimaksud pada ayat (2) menyatakan pelaksanaan kegiatan usaha pertambangan yang dilakukan oleh pemegang IUP, IPR dan IUPK tidak sesuai dengan Peraturan Perundang-undangan, Gubernur dapat mencabut IUP, IPR dan IUPK."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan paling sedikit 1 (satu) kali dalam setahun."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Kegiatan usaha pertambangan sesuai dengan Keputusan Menteri Energi dan Sumber Daya Mineral dan kewajiban yang ditetapkan dalam Keputusan tentang Perizinan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 28,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 70 ayat (1) dan ayat (2) diubah serta ayat (3) dihapus sehingga Pasal 70 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "70",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "70",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal Gubernur mencabut IUP, IPR dan IUPK yang belum berakhir masa berlakunya, terlebih dahulu memberitahukan secara tertulis kepada Bupati/ Walikota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberitahuan tertulis sebagaimana dimaksud pada ayat (1) adalah pemberitahuan secara administratif dan teknis yang dilakukan oleh Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 29,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 71 ayat (2) dan ayat (3) diubah sehingga Pasal 71 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "71",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "71",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "teknis pertambangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pemasaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "keuangan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengolahan data mineral dan batubara;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "konservasi sumber daya mineral dan batubara;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "keselamatan dan kesehatan kerja pertambangan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "keselamatan operasi pertambangan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pengelolaan lingkungan hidup, reklamasi, dan pascatambang;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pemanfaatan barang, jasa, teknologi, dan kemampuan rekayasa dan rancang bangun dalam negeri;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pengembangan tenaga kerja teknis pertambangan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pengembangan dan pemberdayaan masyarakat setempat;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "penguasaan, pengembangan, dan penerapan teknologi pertambangan;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "kegiatan-kegiatan lain di bidang kegiatan usaha pertambangan yang menyangkut kepentingan umum;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pengelolaan IUP atau IUPK; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "jumlah, jenis, dan mutu hasil usaha pertambangan."
+                    }
+                  ],
+                  "teks": "Pengawasan sebagaimana dimaksud dalam Pasal 69 ayat (1), terdiri dari Pengawasan Eksplorasi dan Operasi Produksi yang meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) huruf a, huruf e, huruf f, huruf g, huruf h, dan huruf i dilakukan oleh Inspektur tambang sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengawasan sebagaimana dimaksud dalam Ayat (1) huruf b, huruf c, huruf d, huruf l, huruf j, huruf k, huruf m, huruf n, dan huruf o dilakukan oleh Pemerintah Aceh sesuai dengan ketentuan peraturan perundang-udangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 30,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 73 ayat (6) diubah sehingga Pasal 73 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "73",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "73",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK wajib melaksanakan perlindungan terhadap masyarakat yang terkena dampak negatif langsung dari kegiatan usaha pertambangan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "segera memperoleh ganti rugi yang layak akibat kesalahan dalam pengusahaan kegiatan pertambangan sesuai dengan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengajukan gugatan kepada pengadilan terhadap kerugian akibat pengusahaan pertambangan yang menyalahi ketentuan."
+                    }
+                  ],
+                  "teks": "Masyarakat yang terkena dampak negatif langsung dari kegiatan usaha pertambangan berhak :"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kesalahan dalam pengusahaan kegiatan pertambangan sebagaimana dimaksud pada ayat (2) huruf a harus didasarkan atas hasil pemeriksaan Inspektur Tambang dan/atau tenaga ahli."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Aceh menetapkan Pembagian Dana Pengembangan Masyarakat sekitar Wilayah Pertambangan sebagai tanggung jawab Sosial dan lingkungan yang menjadi kewajiban bagi perusahaan sekitar wilayah kerja pertambangan untuk meningkatkan sumber daya manusia, agama, kesehatan dan pertumbuhan ekonomi masyarakat."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemegang IUP Operasi Produksi atau IUPK Operasi Produksi wajib menyiapkan Dana dan melaksanakan Pengembangan Masyarakat."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dana Pengembangan Masyarakat sebagaimana dimaksud pada ayat (5) ditetapkan berdasarkan kesepakatan antara Pemerintah Aceh dan Pemerintah Kabupaten/Kota, dan pemegang IUP Operasi Produksi dan IUPK Operasi Produksi yang besarnya paling sedikit 1% (satu persen) dari harga total produksi yang dijual setiap tahun."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 31,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 75 ayat (3) diubah sehingga Pasal 75 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "75",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "75",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP dan IUPK wajib menyusun program pengembangan dan pemberdayaan masyarakat di sekitar WIUP dan WIUPK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Program sebagaimana dimaksud pada ayat (1) harus dikonsultasikan dengan Pemerintah Aceh, Pemerintah Kabupaten/Kota dan masyarakat setempat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masyarakat sebagaimana dimaksud pada ayat (2) dapat mengajukan usulan program kegiatan pengembangan dan pemberdayaan masyarakat kepada Bupati/Walikota setempat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengembangan dan pemberdayaan masyarakat sebagaimana dimaksud pada ayat (1) diprioritaskan untuk masyarakat di sekitar WIUP dan WIUPK yang terkena dampak langsung akibat aktifitas pertambangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Prioritas masyarakat sebagaimana dimaksud pada ayat (4) merupakan masyarakat yang berada dekat kegiatan operasional pertambangan dengan tidak melihat batas administrasi wilayah Kecamatan dan Kabupaten/Kota."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Program pengembangan dan pemberdayaan masyarakat sebagaimana dimaksud pada ayat (1) dibiayai dari alokasi biaya program pengembangan dan pemberdayaan masyarakat pada anggaran dan biaya pemegang IUP atau IUPK setiap tahun."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Alokasi biaya program pengembangan dan pemberdayaan masyarakat sebagaimana dimaksud pada ayat (6) dikelola oleh pemegang IUP atau IUPK setelah mendapat persetujuan dari Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Persetujuan dari Pemerintah Aceh dan Pemerintah Kabupaten/Kota sebagaimana dimaksud pada ayat (7) dapat dilimpahkan kepada Pemerintah Bawahan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “masyarakat di sekitar WIUP dan WIUPK adalah masyarakat yang terkena dampak secara langsung yang ditimbulkan akibat aktivitas pertambangan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan masyarakat yang berada dekat kegiatan operasional pertambangan adalah Masyarakat setempat yang terkena dampak langsung sebagaimana tercantum dalam dokumen AMDAL/UKL-UPL tidak termasuk karyawan dan keluarga pengelola pertambangan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (6)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (7)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (8)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Pemerintah bawahan” adalah Camat, Imum Mukim, dan Keuchik atau nama lain."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 32,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 79 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "79",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "79",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh wajib mendorong, melaksanakan, dan/atau memfasilitasi pelaksanaan penelitian dan pengembangan mineral dan batubara."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 33,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 80 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "80",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "80",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Penyelenggaraan penelitian dan pengembangan sebagaimana dimaksud dalam Pasal 79 dapat dilakukan oleh Pemerintah Aceh, Perguruan Tinggi, pemegang IUP/ IUPK, swasta, dan masyarakat."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 34,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 81 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "81",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "81",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh wajib mendorong, melaksanakan, dan/atau memfasilitasi pelaksanaan pendidikan dan pelatihan di bidang pengusahaan mineral dan batubara."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 35,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 82 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "82",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "82",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Penyelenggaraan pendidikan dan pelatihan dapat dilakukan oleh Pemerintah Aceh, Perguruan Tinggi, swasta, dan masyarakat."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 36,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 83 ayat (2) dan ayat (3) diubah dan ditambah 1 (satu) ayat yakni ayat (4) sehingga Pasal 83 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "83",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "83",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemegang IUP atau IUPK yang melakukan pelanggaran terhadap kewajiban, larangan dan/atau keharusan sebagaimana dimaksud dalam Qanun ini dikenai sanksi administratif."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "peringatan tertulis;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penghentian sementara IUP Operasi Produksi atau IUPK Operasi Produksi mineral atau batubara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pencabutan IUP atau IUPK; dan/atau"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "dimasukkan kedalam daftar perusahaan yang tidak boleh diberi izin kembali."
+                    }
+                  ],
+                  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa :"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) diberikan oleh Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Selain sanksi administratif sebagaimana dimaksud pada ayat (1) dan ayat (2), Pemerintah Aceh dapat menjatuhkan sanksi adat."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 37,
+          "aksi": "sisip",
+          "instruksi": "Di antara BAB XVIII dan BAB XIX disisipkan 1 (satu ) bab, yakni BAB XVIIIA serta di antara Pasal 84 dan Pasal 85 disisipkan 1 (satu) pasal, yakni Pasal 84A sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "84A",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "84A",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap orang atau pemegang IUP atau IUPK yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Qanun ini di ancam pidana dan denda sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 38,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 85 Ayat (2) dan Ayat (3) diubah sehingga Pasal 85 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "85",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "85",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pada saat berlakunya Qanun ini, maka segala ketentuan yang ada dinyatakan masih berlaku sepanjang tidak bertentangan dengan Qanun ini."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "IUP, IPR, dan IUPK yang sudah diberikan sebelum Qanun ini ditetapkan, dinyatakan tetap berlaku sampai berakhirnya izin tersebut."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemegang IUP, IPR, dan IUPK sebagaimana dimaksud pada ayat (2) dalam menjalankan usahanya wajib menyesuaikan dengan ketentuan yang diatur dalam Qanun ini."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyesuaian sebagaimana dimaksud pada ayat (3) dilakukan paling lambat 6 (enam) bulan setelah Qanun ini ditetapkan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 39,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 86 Ayat (2) diubah sehingga Pasal 86 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "86",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "86",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kebijakan administratif yang berkaitan langsung dengan Kegiatan Usaha Pertambangan Mineral dan Batubara di Aceh yang akan dibuat oleh Pemerintah dilakukan dengan konsultasi dan pertimbangan dari Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kebijakan administratif yang berkaitan langsung dengan Kegiatan Pertambangan Mineral dan Batubara di Aceh yang akan dibuat oleh Pemerintah Aceh, harus mendapatkan Rekomendasi Bupati/ Walikota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai kebijakan administratif sebagaimana dimaksud pada ayat (1) dan (2) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 40,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 87 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "87",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "87",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 41,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 89 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara",
+            "pasal": "89",
+            "peraturan": "perda-11-15-2013"
+          },
+          "pasal": [
+            {
+              "nomor": "89",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pada saat Qanun ini mulai berlaku, semua ketentuan peraturan yang merupakan peraturan pelaksanaan dari Qanun Aceh Nomor 15 Tahun 2013 tentang Pengelolaan Pertambangan Mineral dan Batubara (Lembaran Aceh Tahun 2013 Nomor 15, Tambahan Lembaran Aceh Nomor 58) dinyatakan tetap berlaku sepanjang tidak bertentangan dan diatur dengan peraturan pelaksanaan yang baru berdasarkan Qanun ini."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Pasal II Cukup jelas."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "penjelasan": [],
+      "riwayat": []
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [
+        "Cukup jelas."
+      ],
+      "riwayat": []
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Sejalan dengan diundangkannya Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah dan Peraturan Pemerintah Nomor 3 Tahun 2015 tentang Kewenangan Pemerintah Yang Bersifat Nasional Di Aceh sebagai pelaksanaan ketentuan Pasal 270 ayat (1) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, perlu dilakukan perubahan tentang kewenangan Pemerintah Aceh dalam menyelenggarakan pengelolaan pertambangan mineral dan batubara antara lain meliputi:",
+    "1. Kewenangan pengelolaan pertambangan mineral dan Batubara yang semula di bagi antara Pemerintah Aceh dan Pemerintahan Daerah Kabupaten/Kota, kini hanya diselenggarakan oleh PemerintahAceh.",
+    "2. Kewenangan pengelolaan pertambangan mineral dan batubara di Aceh yang menjadi kewenangan Pemerintah hanya yang tersebut pada Lampiran CC Peraturan Pemerintah Nomor 3 Tahun 2015 tentang Kewenangan Pemerintah Yang Bersifat Nasional Di Aceh, selain daripada itu menjadi kewenangan Pemerintah Aceh."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "29 Desember 2017 M / 10 Rabiul Akhir 1439 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "10 Januari 2018 M / 22 Rabiul Akhir 1439 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

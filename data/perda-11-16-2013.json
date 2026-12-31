@@ -1,0 +1,896 @@
+{
+  "id": "perda-11-16-2013",
+  "slug": "perda-11-16-2013",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "16",
+  "tahun": 2013,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 16 Tahun 2013",
+  "judul": "Penyertaan Modal Pemerintah Aceh Pada Badan Usaha Milik Aceh",
+  "singkatan": "Qanun Aceh 16/2013 Penyertaan Modal BUMA",
+  "lembaran_negara": "Lembaran Aceh Tahun 2013 Nomor 16, Tambahan Lembaran Aceh Nomor 59",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 16 Tahun 2013",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/0d0e9e79-42c0-4cf4-b8e0-300d0fe0011e"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 31 Desember 2013.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia and The Free Aceh Movement), Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa berdasarkan ketentuan dalam Pasal 41 ayat (5) Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara dan Pasal 189 ayat (1) dan ayat (3) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh dapat melakukan penyertaan modal/kerja sama pada/dengan Badan Usaha Milik Negara/Daerah dan/atau badan usaha milik swasta atas dasar prinsip saling menguntungkan, serta dilaksanakan sesuai dengan Peraturan Perundang-undangan dan ditetapkan dengan Qanun;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Qanun Aceh tentang Penyertaan Modal Pemerintah Aceh Pada Badan Usaha Milik Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1962 tentang Perusahaan Daerah (Lembaran Negara Republik Indonesia Tahun 1962 Nomor 10, Tambahan Lembaran Negara Republik Indonesia Nomor 2387);",
+      "Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Nomor 4437) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaga Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Republik Indonesia Nomor 40 Tahun 2007 tentang Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 106, Tambahan Lembaran Negara Republik Indonesia Nomor 4756);",
+      "Undang-Undang Nomor 7 Tahun 1992 tentang Perbankan ((Lembaran Negara Republik Indonesia Tahun 1992 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 3472) sebagaimana telah diubah dengan Undang-Undang Nomor 10 Tahun 1998 tentang Perubahan atas Undang-Undang Nomor 7 Tahun 1992 tentang Perbankan ((Lembaran Negara Republik Indonesia Tahun 1998 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 3790);",
+      "Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syariah ((Lembaran Negara Republik Indonesia Tahun 2008 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4867);",
+      "Peraturan Pemerintah Nomor 6 Tahun 2006 tentang Pengelolaan Barang Milik Negara/Daerah (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 20,Tambahan Lembaran Negara Republik Indonesia Nomor 4609) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 38 Tahun 2008 tentang Perubahan Atas Peraturan Pemerintah Nomor 6 Tahun 2006 (Lembaran Negara Republik Indionesia Tahun 2008 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4855);",
+      "Peraturan Pemerintah Nomor 71 Tahun 1992 tentang Bank Perkreditan Rakyat (Lembaran Negara Tahun1992 Nomor 118, Tambahan Lembaran Negara Nomor 3504);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENYERTAAN MODAL PEMERINTAH ACEH PADA BADAN USAHA MILIK ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah Daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Daerah Aceh yang selanjutnya disebut Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Daerah Aceh."
+                },
+                {
+                  "label": "4",
+                  "teks": "Dewan Perwakilan Rakyat Daerah Aceh yang selanjutnya disebut Dewan Perwakilan Rakyat Aceh yang disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan azas langsung, umum, bebas, rahasia, jujur dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Anggaran Pendapatan dan Belanja Daerah yang selanjutnya disebut Anggaran Pendapatan dan Belanja Aceh yang disingkat APBA merupakan rencana keuangan tahunan Pemerintah Aceh yang dibahas dan disetujui bersama oleh Gubernur dan DPRA serta ditetapkan dengan Qanun."
+                },
+                {
+                  "label": "7",
+                  "teks": "Modal Pemerintah Aceh adalah kekayaan Pemerintah Aceh yang belum dipisahkan baik berwujud uang maupun barang yang dapat dinilai dengan uang, seperti tanah, bangunan, mesin-mesin, inventaris, surat-surat berharga, dan hak-hak lainnya."
+                },
+                {
+                  "label": "8",
+                  "teks": "Penyertaan Modal Pemerintah Aceh adalah pengalihan kepemilikan kekayaan Aceh yang semula merupakan kekayaan yang tidak dipisahkan menjadi kekayaan yang dipisahkan untuk diperhitungkan sebagai modal Aceh pada BUMA yang berkedudukan di Aceh dengan prinsip saling menguntungkan."
+                },
+                {
+                  "label": "9",
+                  "teks": "Badan Usaha Milik Aceh yang selanjutnya disebut BUMA adalah semua perusahaan yang didirikan berdasarkan Peraturan Perundang-undanngan yang modalnya untuk seluruhnya atau untuk sebagian merupakan kekayaan Aceh yang dipisahkan, kecuali jika ditentukan lain dengan atau berdasarkan Undang-undang."
+                },
+                {
+                  "label": "10",
+                  "teks": "Perseroan Terbatas Bank Aceh, yang selanjutnya disebut PT. Bank Aceh adalah Bank milik Pemerintah Aceh bersama dengan Pemerintah Kabupaten/Kota di Aceh yang dibentuk terakhir dengan Peraturan Daerah Provinsi Daerah Istimewa Aceh Nomor 2 Tahun 1999 tentang Perubahan Bentuk Badan Hukum Bank Pembangunan Daerah Istimewa Aceh menjadi Perseroan Terbatas Bank Pembangunan Daerah Istimewa Aceh tanggal 2 Maret 1999, yang dikuatkan dengan Akte Notaris Husni Usman, S.H. Nomor 55 tanggal 21 April 1999 dan terakhir telah disesuaikan dengan Akte Notaris Nomor 10 tanggal 15 Desember 2008 yang telah ditetapkan dengan Surat Keputusan Menteri Hukum dan Hak Asasi Manusia Republik Indonesia Nomor AHU-44411.AH.01.02.Tahun 2009 tanggal 09 September 2009 dan telah diumumkan dalam Berita Negara Republik Indonesia tanggal 16 Oktober 2009 Nomor 83 Tambahan Berita Negara Republik Indonesia Nomor 25681."
+                },
+                {
+                  "label": "11",
+                  "teks": "Bank Aceh Syariah adalah Bank Umum Syariah yang menjalankan kegiatan usahanya berdasarkan prinsip syariah."
+                },
+                {
+                  "label": "12",
+                  "teks": "Perusahaan Daerah Bank Perkreditan Rakyat Mustaqim Sukamakmur yang selanjutnya disebut PD BPR Mustaqim Sukamakmur adalah Bank Perkreditan Rakyat yang menggunakan sistem konvensional maupun syariah yang berkantor pusat di dalam wilayah Aceh."
+                },
+                {
+                  "label": "13",
+                  "teks": "Perusahaan Daerah Pembangunan Aceh yang selanjutnya disingkat PDPA adalah BUMA yang sebagian/seluruh modal dimiliki oleh Pemerintah Aceh sesuai dengan Peraturan Daerah Propinsi Daerah Istimewa Aceh Nomor 4 Tahun 1994 tentang Pendirian Perusahaan Daerah Pembangunan Aceh."
+                },
+                {
+                  "label": "14",
+                  "teks": "Perusahaan Daerah Genap Meupakat yang selanjutnya disingkat PDGM adalah Perusahaan yang didirikan berdasarkan Peraturan Daerah Tingkat I Propinsi Daerah Istimewa Aceh Nomor 12 Tahun 1986 tentang Pendirian Perusahaan Daerah Genap Meupakat yang kegiatan usahanya dalam bidang isdustri pengolahan dan perdagangan."
+                },
+                {
+                  "label": "15",
+                  "teks": "Perusahaan Penjaminan Kredit Aceh yang selanjutnya disebut PPKA adalah perusahaan finansial yang bertujuan untuk memberikan layanan perbankan bagi pengusaha golongan usaha mikro, kecil dan menengah serta memitigasi risiko kredit dan peningkatan fungsi intermediasi perbankan yang ada di Aceh."
+                },
+                {
+                  "label": "16",
+                  "teks": "Perseroan Terbatas Investasi Aceh yang selanjutnya disebut PT Investasi Aceh adalah perusahaan induk (holding company) dan anak perusahaan milik Pemerintah Aceh yang dibentuk berdasarkan Qanun Aceh Nomor 6 Tahun 2011 tentang Pembentukan Perseroan Terbatas Investasi Aceh;"
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "MAKSUD DAN TUJUAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "untuk memperkuat struktur permodalan BUMA guna meningkatkan kinerjanya dalam pembiayaan kegiatan usaha masyarakat; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "sebagai upaya meningkatkan efisiensi, produktifitas dan efektifitas pemanfaatan sumber daya yang ada/dimiliki dalam rangka peningkatan perekonomian Aceh."
+                }
+              ],
+              "teks": "Penyertaan Modal Pemerintah Aceh bermaksud:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mendorong pertumbuhan perekonomian Aceh terutama Usaha Mikro, Kecil dan Menengah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meningkatkan Pendapatan Asli Aceh melalui pendapatan/perolehan deviden;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mendorong perluasan kesempatan kerja; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan kinerja BUMA sehingga mampu memberikan pelayanan yang optimal kepada masyarakat serta perluasan pembiayaan perkreditan perbankan."
+                }
+              ],
+              "teks": "Penyertaan Modal Pemerintah Aceh bertujuan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENERIMA PENYERTAAN MODAL PEMERINTAH ACEH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Besaran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "3",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Bank Aceh, sebesar Rp. 1.000.000.000.000,00 (satu triliun rupiah);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Bank Aceh Syariah, sebesar Rp500.000.000.000,00 (lima ratus milyar rupiah);"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "BPR Mustaqim Sukamakmur sebesar Rp200.000.000.000,00 (dua ratus milyar rupiah);"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "PDPA, sebesar Rp105.000.000.000,00 (seratus lima milyar rupiah);"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "PDGM, sebesar Rp25.000.000.000,00 (dua puluh lima milyar rupiah);"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "PPKA, sebesar Rp100.000.000.000,00 (seratus milyar rupiah); dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "PT Investa Aceh, sebesar Rp400.000.000.000,00 (empat ratus milyar rupiah)."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh melakukan Penyertaan Modal pada Badan Usaha Milik Aceh, dengan perincian sebagai berikut:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Jangka Waktu dan Penganggaran",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Bank Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "4",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tahun anggaran 2014 sebesar, Rp.250.000.000.000,00 (dua ratus lima puluh milyar rupiah);"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "tahun anggaran 2015 sebesar Rp.250.000.000.000,00 (dua ratus lima puluh milyar rupiah);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "tahun anggaran 2016 sebesar Rp.250.000.000.000,00 (dua ratus lima puluh milyar rupiah);"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "tahun anggaran 2017 sebesar Rp.250.000.000.000,00 (dua ratus lima puluh milyar rupiah);"
+                        }
+                      ],
+                      "teks": "Penyertaan modal kepada Bank Aceh sebesar Rp. 1.000.000.000.000,00 (satu triliun rupiah) sebagaimana dimaksud dalam Pasal 3 huruf a dilakukan dalam jangka waktu 4 (empat) tahun, dengan perincian sebagai berikut:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Bank Aceh Syariah",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "5",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Penyertaan modal kepada Bank Aceh Syariah sebesar 500.000.000.000,00 (lima ratus milyar rupiah) sebagaimana dimaksud dalam Pasal 3 huruf b dilakukan sebagai penyertaan modal Pemerintah Aceh berupa kekayaan Pemerintah Aceh dalam bentuk uang tunai dan asset lainnya."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "BPR Mustaqim Sukamakmur",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "6",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tahun anggaran 2014 sebesar, Rp.50.000.000.000,00 (lima puluh milyar rupiah);"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "tahun anggaran 2015 sebesar Rp.50.000.000.000,00 (lima puluh milyar rupiah);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "tahun anggaran 2016 sebesar Rp.50.000.000.000,00 (lima puluh milyar rupiah); dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "tahun anggaran 2017 sebesar Rp.50.000.000.000,00 (lima puluh milyar rupiah);"
+                        }
+                      ],
+                      "teks": "Penyertaan modal kepada BPR Mustaqim Sukamakmur sebesar Rp200.000.000.000,00 (dua ratus milyar rupiah) sebagaimana dimaksud dalam Pasal 3 huruf c dilakukan dalam jangka waktu 4 (empat) tahun, dengan perincian sebagai berikut:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "PDPA",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "7",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tahun anggaran 2014 sebesar, Rp.30.000.000.000,00 (tiga puluh milyar rupiah);"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "tahun anggaran 2015 sebesar Rp.25.000.000.000,00 (dua puluh lima milyar rupiah);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "tahun anggaran 2016 sebesar Rp.25.000.000.000,00 (dua puluh lima milyar rupiah); dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "tahun anggaran 2017 sebesar Rp.25.000.000.000,00 (dua puluh lima milyar rupiah)."
+                        }
+                      ],
+                      "teks": "Penyertaan modal kepada PDPA sebesar Rp105.000.000.000,00 (seratus lima milyar rupiah) sebagaimana dimaksud dalam Pasal 3 huruf d dilakukan dalam jangka waktu 4 (empat) tahun, dengan perincian sebagai berikut:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "PDGM",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "8",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tahun anggaran pertama sebesar Rp7.500.000.000.000,00 (tujuh milyar lima ratus juta rupiah);"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "tahun anggaran kedua sebesar Rp7.500.000.000.000,00 (tujuh milyar lima ratus juta rupiah);"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "tahun anggaran ketiga sebesar Rp5.000.000.000.000,00 (lima milyar rupiah);dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "tahun anggaran keempat sebesar Rp5.000.000.000.000,00 (lima milyar rupiah);"
+                        }
+                      ],
+                      "teks": "Penyertaan modal kepada PDGM sebesar Rp25.000.000.000,00 (dua puluh lima milyar rupiah) sebagaimana dimaksud dalam Pasal 3 huruf e dilakukan dalam jangka waktu 4 (empat) tahun, dengan perincian sebagai berikut:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "6",
+              "judul": "PPKKA",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "9",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "tahun anggaran pertama sebesar Rp.25.000.000.000,00 (dua puluh lima milyar);"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "tahun anggaran kedua sebesar Rp.25.000.000.000,00 (dua puluh lima milyar)"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "tahun anggaran ketiga sebesar Rp. Rp.25.000.000.000,00 (dua puluh lima milyar);dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "tahun anggaran keempat sebesar Rp.25.000.000.000,00 (dua puluh lima milyar)."
+                        }
+                      ],
+                      "teks": "Penyertaan modal kepada PPKKA sebesarRp100.000.000.000,00 (seratus milyar rupiah) sebagaimana dimaksud dalam Pasal 3 huruf f dilakukan dalam jangka waktu 4 (empat) tahun, dengan perincian sebagai berikut:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "10",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Besarnya penyertaan modal sebagaimana dimaksud dalam Pasal 5 sampai dengan Pasal 9 ditetapkan dalam APBA dengan mempertimbangkan kondisi BUMA yang bersangkutan dan prospek usahanya pada masa yang akan datang."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PERSYARATAN PENYERTAAN MODAL",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dalam melakukan penyertaan modal pada BUMA, sebagaimana dimaksud dalam Pasal 5 sampai dengan Pasal 9 terlebih dahulu dilakukan evaluasi kinerja dari BUMA yang bersangkutan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Evaluasi sebagaimana dimaksud pada ayat (1) dilakukan secara berkoordinasi dengan Bank Indonesia dan/atau lembaga lainnya dengan berpedoman pada Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyertaan Modal Pemerintah Aceh pada BUMA hanya dapat dilakukan apabila hasil evaluasi BUMA yang bersangkutan memiliki prospek usaha yang menguntungkan pada masa yang akan datang dan BUMA dimaksud tidak sedang bermasalah dari segi yuridis, serta menunjang pembangunan ekonomi di Aceh."
+            },
+            {
+              "nomor": 4,
+              "teks": "Tata cara dan variabel yang dievaluasi serta instrumen hasil evaluasi yang dapat dilakukan penyertaan modal oleh Pemerintah Aceh pada BUMA sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PERTANGGUNGJAWABAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "BUMA yang dilakukan penyertaan modal oleh Pemerintah Aceh, wajib menyampaikan laporan pertanggungjawaban kepada Gubernur setiap tahun berupa ikhtisar realisasi kinerja dan laporan keuangan perusahaan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kewajiban sebagaimana dimaksud pada ayat (1) harus dicantumkan dalam Nota Kesepahaman pada saat penyertaan modal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "HASIL USAHA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hasil usaha penyertaan modal Pemerintah Aceh yang dibayarkan oleh BUMA ke Pemerintah Aceh merupakan komponen Pendapatan Aceh yang disetor langsung ke Kas Umum Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "KERJASAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Linkage Program” adalah kerjasama antara PD BPR Mustaqim Sukamakmur dengan BPR lainnya, koperasi dan BUM Desa yang dilandasi semangat kemitraan yang bersifat kerjasama saling menguntungkan (symbiosis mutualistic) dengan tetap berorientasi pada aspek bisnis."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "PD BPR Mustaqim Sukamakmur yang menerima Penyertaan modal dari Pemerintah Aceh dapat melakukan kerjasama dengan BPR lainnya, Koperasi dan Badan Usaha Milik Gampong atau nama lain yang berkedudukan di wilayah Aceh dalam bentuk “Linkage Program”."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kerjasama dengan BPR lainnya sebagaimana dimaksud pada ayat (1) dilakukan setelah mendapat persetujuan Gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tata Cara Kerjasama sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "DIVESTASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dapat menarik kembali baik seluruh maupun sebagian dari modal yang telah disertakan pada BUMA."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penarikan modal sebagaimana dimaksud pada ayat (1) dilakukan oleh Gubernur apabila penyertaan modal dimaksud tidak lagi memberikan keuntungan bagi Pemerintah Aceh dan/atau Pemerintah Aceh membutuhkannya modal dimaksud."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penarikan modal sebagaimana dimaksud pada ayat (1) harus dilakukan dengan mempertimbangkan nilai kewajaran."
+            },
+            {
+              "nomor": 4,
+              "teks": "Penarikan modal Pemerintah Aceh sebagaimana dimaksud pada ayat (2) harus mengikuti ketentuan Peraturan Perundang-undangan dan Anggaran Dasar dari BUMA yang bersangkutan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pemerintah Aceh wajib memasukkan klausul penarikan modal sebagaimana dimaksud pada ayat (1) dalam Nota Kesepahaman Penyertaan Modal dengan BUMA."
+            },
+            {
+              "nomor": 6,
+              "teks": "Modal Pemerintah Aceh yang telah ditarik sebagaimana dimaksud pada ayat (1) harus disetor ke Kas Umum Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur menunjuk pejabat yang mewakili Pemerintah Aceh untuk melakukan pengawasan atas penyertaan modal."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pejabat yang ditunjuk sebagaimana dimaksud pada ayat (1) memiliki pemahaman dan wawasan usaha terutama di bidang investasi dan penanaman modal secara profesional dan bertanggung jawab kepada Gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penunjukan pejabat sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyertaan modal Pemerintah Aceh kepada Bank Aceh Syariah dan PKKA akan dilakukan setelah Bank Aceh Syariah dan PKKA dibentuk dengan Qanun Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penyertaan modal Pemerintah Aceh kepada PDGM akan dilakukan setelah proses revitalisasinya selesai dan manajemen PDGM baru terbentuk."
+            },
+            {
+              "nomor": 3,
+              "teks": "Rincian penyertaan modal Pemerintah Aceh kepada PT Investa akan dilakukan setelah Pemerintah Aceh melakukan analisa rasional kinerja."
+            },
+            {
+              "nomor": 4,
+              "teks": "Rincian sebagaimana dimaksud pada ayat (4) ditetapkan dalam Keputusan Gubernur."
+            },
+            {
+              "nomor": 5,
+              "teks": "Penyertaan modal kepada BUMA yang telah dilakukan sebelum Qanun Aceh ini berlaku, proses penyertaannya berpedoman pada Peraturan Perundang-undangan yang melandasi penyertaan modal dimaksud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Dalam rangka peningkatan Pendapatan Asli Aceh dipandang perlu melakukan usaha penyertaan modal pada Badan Usaha Milik Aceh (BUMA). Disamping itu juga untuk peningkatan sumber daya manusia serta sarana dan prasarana, sehingga dapat beroperasi secara efisien, kompetitif dan menghasilkan keuntungan.",
+    "Dengan demikian, BUMA diharapkan dapat memberikan kontribusi yang signifikan terhadap Pendapatan Asli Aceh dan benar-benar dapat berfungsi sebagai salah satu sumber pendanaan bagi pembangunan Aceh.",
+    "Berdasarkan pada ketentuan dalam Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan Peraturan Pemerintah Nomor 58 Tahun 2005 tentang Pengelolaan Keuangan Daerah, penyertaan modal pemerintah daerah dapat dilaksanakan apabila jumlah yang akan disertakan dalam tahun anggaran berkenaan telah ditetapkan dalam Qanun Aceh tentang penyertaan modal Pemerintah Aceh, maka penyertaan modal Pemerintah Aceh kepada BUMA harus ditetapkan dalam Qanun Aceh."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2013 / 24 Shafar 1435",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2013 / 24 Shafar 1435",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

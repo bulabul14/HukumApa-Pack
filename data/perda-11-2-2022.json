@@ -1,0 +1,3623 @@
+{
+  "id": "perda-11-2-2022",
+  "slug": "perda-11-2-2022",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "2",
+  "tahun": 2022,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 2 Tahun 2022",
+  "judul": "Perlindungan Lahan Pertanian Pangan Berkelanjutan",
+  "singkatan": "Qanun Aceh 2/2022 LP2B",
+  "lembaran_negara": "Lembaran Aceh Tahun 2022 Nomor 2, Tambahan Lembaran Aceh Nomor 130",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 2 Tahun 2022",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/0158fe6f-5da8-4810-a8fa-2f37d1ad90fd"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 18 Januari 2022.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa lahan pertanian pangan merupakan bagian dari bumi sebagai karunia Allah SWT yang dikuasai oleh negara dan dipergunakan untuk sebesar-besarnya bagi kemakmuran dan kesejahteraan rakyat;",
+      "bahwa dengan semakin meningkatnya pertambahan penduduk dan terjadinya alih fungsi lahan pertanian pangan secara masif serta dalam rangka menjaga ketahanan, kemandirian dan kedaulatan pangan di Aceh, maka perlu dilakukan upaya perlindungan lahan pertanian pangan berkelanjutan;",
+      "bahwa untuk melaksanakan ketentuan Undang-Undang Nomor 41 Tahun 2009 tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan dan Pasal 156 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, maka diperlukan pengaturan mengenai Perlindungan Lahan Pertanian Pangan Berkelanjutan;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Qanun Aceh tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 2034);",
+      "Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 46 Tambahan Lembaran Negara Republik Indonesia Nomor 3478);",
+      "Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 4421);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 17 Tahun 2007 tentang Rencana Pembangunan Jangka Panjang Nasional 2005-2025 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 33, Tambahan Lembaran Negara Republik Indonesia Nomor 4700);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 41 Tahun 2009 tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 149, Tambahan Lembaran Negara Republik Indonesia Nomor 5068);",
+      "Undang-Undang Nomor 2 Tahun 2012 tentang Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 22 Tambahan Lembaran Negara Republik Indonesia Nomor 5280);",
+      "Undang-Undang Nomor 18 Tahun 2012 tentang Pangan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 227, Tambahan Lembaran Negara Republik Indonesia Nomor 5360);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573);",
+      "Peraturan Pemerintah Nomor 20 Tahun 2006 tentang Irigasi (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 46, Tambahan Lembaran Negara Republik Indonesia Nomor 4624);",
+      "Peraturan Pemerintah Nomor 21 Tahun 2021 tentang Penyelenggaraan Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 6633);",
+      "Peraturan Pemerintah Nomor 1 Tahun 2011 tentang Penetapan dan Alih Fungsi Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 5185);",
+      "Peraturan Pemerintah Nomor 12 Tahun 2012 tentang Insentif Perlindungan Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 19, Tambahan Lembaran Negara Republik Indonesia Nomor 5279), “",
+      "Peraturan Pemerintah Nomor 25 Tahun 2012 tentang Sistem Informasi Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 46, Tambahan Lembaran Negara Republik Indonesia Nomor 5283);",
+      "Peraturan Pemerintah Nomor 30 Tahun 2012 tentang Pembiayaan Perlindungan Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 5288);",
+      "Peraturan Pemerintah Nomor 13 Tahun 2017 tentang Rencana Tata Ruang Wilayah Nasional (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 77, Tambahan Lembaran Negara Republik Indonesia Nomor 6042);",
+      "Peraturan Pemerintah Nomor 19 Tahun 2021 tentang Penyelenggaraan Pengadaan Tanah Bagi Pembangunan Untuk Kepentingan Umum (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 29, Tambahan Lembaran Negara Republik Indonesia Nomor 6631);",
+      "Peraturan Pemerintah Nomor 20 Tahun 2021 tentang Penertiban Kawasan dan Tanah Terlantar (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 6632), 2D. Peraturan Pemerintah Nomor 26 Tahun 2021 tentang Penyelengaraan Bidang Pertanian (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 36, Tambahan Lembaran Negara Republik Indonesia Nomor 6638);",
+      "Peraturan Pemerintah Nomor 43 Tahun 2021 tentang Penyelesaian Ketidaksesuaian Tata Ruang Kawasan Hutan Izin dan/atau Hak Atas Tanah (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor 6655);",
+      "Qanun Aceh Nomor 9 Tahun 2008 tentang Pembinaan Kehidupan Adat dan Adat Istiadat (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2008 Nomor 09, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 19);",
+      "Qanun Nomor 19 Tahun 2013 tentang Rencana Tata Ruang Wilayah Aceh 2013-2033 (Lembaran Aceh Tahun 2014 Nomor 1, Tambahan Lembaran Aceh Nomor 62);",
+      "Qanun Aceh Nomor 12 Tahun 2017 tentang Irigasi (Lembaran Aceh Tahun 2018 Nomor 1, Tambahan Lembaran Aceh Tahun 2018 Nomor 96);",
+      "Qanun Aceh Nomor 1 Tahun 2019 tentang Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022 (Lembaran Aceh Tahun 2019 Nomor 9);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERLINDUNGAN LAHAN PERTANIAN PANGAN BERKELANJUTAN."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah Daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistim dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/ Walikota."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintahan Aceh adalah pemerintahan daerah provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh pemerintah Kabupaten/Kota dan Dewan Perwakilan Rakyat Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Bupati/Walikota adalah kepala Pemerintahan Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur dan y/ adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Daerah Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "8",
+                  "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "9",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat SKPA adalah organisasi perangkat Daerah pada Pemerintah Aceh."
+                },
+                {
+                  "label": "10",
+                  "teks": "Satuan Kerja Perangkat Kabupaten/Kota yang selanjutnya disingkat SKPK adalah organisasi perangkat Daerah pada Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "label": "11",
+                  "teks": "Lahan adalah bagian daratan dari permukaan bumi sebagai lingkungan fisik yang meliputi tanah beserta segenap faktor yang mempengaruhi penggunaannya seperti iklim, relief, aspek geologi, dan hidrologi yang terbentuk secara alami maupun akibat pengaruh manusia."
+                },
+                {
+                  "label": "12",
+                  "teks": "Lahan Pertanian adalah bidang lahan yang digunakan untuk usaha pertanian."
+                },
+                {
+                  "label": "13",
+                  "teks": "Lahan Pertanian Pangan Berkelanjutan yang selanjutnya disingkat LP2B adalah bidang lahan pertanian yang ditetapkan untuk dilindungi dan dikembangkan secara konsisten guna menghasilkan pangan pokok bagi kemandirian, ketahanan, dan kedaulatan pangan nasional."
+                },
+                {
+                  "label": "14",
+                  "teks": "Lahan Cadangan Pertanian Pangan Berkelanjutan selanjutnya disingkat LCP2B adalah lahan potensial yang dilindungi pemanfaatannya agar kesesuaian dan ketersediaannya tetap terkendali untuk dimanfaatkan sebagai LP2B pada masa yang akan datang."
+                },
+                {
+                  "label": "15",
+                  "teks": "Perlindungan Lahan Pertanian Pangan Berkelanjutan yang selanjutnya disingkat PLP2B adalah sistem dan proses dalam merencanakan dan menetapkan, mengembangkan, memanfaatkan dan membina, mengendalikan dan mengawasi Lahan Pertanian pangan dan kawasannya secara berkelanjutan."
+                },
+                {
+                  "label": "16",
+                  "teks": "Gampong atau nama lain yang selanjutnya disebut Gampong adalah kesatuan masyarakat hukum yang berada dibawah mukim dan dipimpin oleh Keuchik atau nama lain yang berhak menyelenggarakan urusan rumah tangga sendiri."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kawasan Pertanian Pangan Berkelanjutan yang selanjutnya disingkat KP2B adalah wilayah budi daya pertanian terutama pada wilayah Gampong yang memiliki hamparan LP2B dan/atau hamparan LCP2B serta unsur penunjangnya dengan fungsi utama untuk mendukung kemandirian, ketahanan, dan kedaulatan pangan nasional."
+                },
+                {
+                  "label": "18",
+                  "teks": "Penetapan LP2B adalah proses menetapkan Lahan menjadi Lahan Pertanian Pangan Berkelanjutan melalui tata cara yang diatur sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "label": "19",
+                  "teks": "Alih Fungsi Lahan Pertanian Pangan adalah perubahan fungsi Lahan Pertanian Pangan menjadi bukan Lahan Pertanian v Pangan baik secara tetap maupun sementara. -"
+                },
+                {
+                  "label": "20",
+                  "teks": "Pertanian Pangan adalah usaha manusia untuk mengelola Lahan dan agroekosistem dengan bantuan teknologi, modal, tenaga kerja, dan manajemen untuk mencapai kedaulatan dan ketahanan pangan serta kesejahteraan rakyat."
+                },
+                {
+                  "label": "21",
+                  "teks": "Petani Pangan yang selanjutnya disebut Petani adalah setiap warga negara Indonesia beserta keluarganya yang mengusahakan Lahan untuk komoditas pangan pokok di LP2B."
+                },
+                {
+                  "label": "22",
+                  "teks": "Pangan Pokok adalah pangan yang diperuntukan sebagai makanan utama sehari-hari sesuai dengan potensi sumber daya dan kearifan lokal."
+                },
+                {
+                  "label": "23",
+                  "teks": "Intensifikasi Lahan Pertanian adalah kegiatan pengembangan produksi pertanian dengan menerapkan teknologi tepat guna, menggunakan sarana produksi bermutu dalam jumlah dan waktu yang tepat."
+                },
+                {
+                  "label": "24",
+                  "teks": "Rehabilitasi Lahan Pertanian adalah suatu usaha memperbaiki, memulihkan kembali dan meningkatkan kondisi Lahan yang rusak agar dapat berfungsi secara optimal baik sebagai unsur produksi, media pengatur tata air, maupun sebagai unsur perlindungan alam dan lingkungannya."
+                },
+                {
+                  "label": "25",
+                  "teks": "Ekstensifikasi Lahan Pertanian adalah peningkatan produksi dengan perluasan areal usaha dan memanfaatkan lahan-lahan yang belum diusahakan."
+                },
+                {
+                  "label": "26",
+                  "teks": "Diversifikasi Pertanian adalah usaha penganekaragaman usaha tani (diversifikasi horizontal) dan penganekaragaman usaha dalam penanganan satu komoditi pertanian seperti usaha produksi penanganan pasca panen, pengolahan dan pemasaran (diversifikasi vertikal)."
+                },
+                {
+                  "label": "27",
+                  "teks": "Lahan Beririgasi adalah Lahan yang mendapatkan air dari jaringan irigasi teknis, semi teknis dan irigasi sederhana"
+                },
+                {
+                  "label": "28",
+                  "teks": "Pengendalian Alih Fungsi Lahan Beririgasi adalah kegiatan untuk mencegah terjadinya alih fungsi Lahan Beririgasi yang dapat mempengaruhi kelestarian fungsi lahan."
+                },
+                {
+                  "label": "29",
+                  "teks": "Pengendalian Alih Fungsi Lahan adalah kegiatan untuk mencegah terjadinya alih fungsi Lahan yang dapat mempengaruhi kelestarian fungsi lahan."
+                },
+                {
+                  "label": "30",
+                  "teks": "Pemberdayaan adalah segala usaha dan kegiatan yang dilakukan untuk menjamin keamanan, ketertiban, ketaatan, pemeliharaan, kesinambungan dan keberuntungan."
+                },
+                {
+                  "label": "31",
+                  "teks": "Insentif adalah pemberian penghargaan kepada setiap orang yang mempertahankan dan tidak mengalihfungsikan LP2B."
+                },
+                {
+                  "label": "32",
+                  "teks": "Disinsentif adalah pencabutan Insentif kepada setiap orang yang tidak mempertahankan dan mengalihfungsikan LP2B."
+                },
+                {
+                  "label": "33",
+                  "teks": "Sistem Informasi LP2B adalah kesatuan komponen yang terdiri atas kegiatan yang meliputi penyediaan data, penyeragaman, penyimpanan dan pengamanan, pengolahan, pembuatan produk Informasi, penyampaian produk Informasi dan penggunaan Informasi yang terkait satu sama lain, serta penyelenggaraan mekanismenya pada PLP2B."
+                },
+                {
+                  "label": "34",
+                  "teks": "Data Dasar adalah keterangan atau bahan nyata yang dapat dijadikan dasar kajian, analisis, atau kesimpulan dalam v penyelenggaraan Sistem Informasi LP2B."
+                },
+                {
+                  "label": "35",
+                  "teks": "Informasi adalah data yang sudah diolah sehingga dapat digunakan sebagai alat bantu dalam perumusan kebijakan, pengambilan keputusan, dan/atau pelaksanaan kegiatan yang berhubungan dengan LP2B."
+                },
+                {
+                  "label": "36",
+                  "teks": "Masyarakat adalah setiap orang, kelompok, orang dan/atau korporasi yang berbentuk badan hukum atau bukan badan hukum."
+                },
+                {
+                  "label": "37",
+                  "teks": "Setiap Orang adalah orang perseorangan, kelompok orang, atau korporasi, baik yang berbentuk badan hukum maupun bukan badan hukum yang lahannya termasuk di dalam LP2B."
+                },
+                {
+                  "label": "38",
+                  "teks": "Tanah adalah bagian kerak bumi yang tersusun dari mineral dan bahan organik."
+                },
+                {
+                  "label": "39",
+                  "teks": "Tanah Telantar adalah tanah yang sudah diberikan hak oleh negara berupa hak milik, hak guna usaha, hak guna bangunan, hak pakai, hak pengelolaan, atau dasar penguasaan atas tanah yang tidak diusahakan, tidak dipergunakan, atau tidak dimanfaatkan sesuai dengan keadaannya atau sifat dan tujuan pemberian hak atau dasar penguasaannya."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksudkan dengan “keislaman” adalah pelaksanaan PLP2B sesuai dengan syariat Islam."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keberlanjutan dan konsisten” adalah PLP2B yang fungsi, pemanfaatan, dan produktivitas lahannya dipertahankan secara konsisten dan lestari untuk menjamin terwujudnya kemandirian, ketahanan, dan kedaulatan pangan nasional dengan memperhatikan generasi masa kini dan masa mendatang."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kemanfaatan” adalah PLP2B yang diselenggarakan untuk memberikan manfaat yang sebesar-besarnya bagi kesejahteraan dan mutu hidup rakyat, baik generasi kini maupun generasi masa depan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keterpaduan” adalah PLP2B yang diselenggarakan dengan mengintegrasikan berbagai kepentingan yang bersifat lintas sektor, lintas wilayah, dan lintas pemangku kepentingan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keadilan” adalah PLP2B yang harus mencerminkan keadilan secara proporsional bagi setiap warga negara tanpa terkecuali."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keterbukaan dan akuntabilitas” adalah PLP2B yang diselenggarakan dengan memberikan akses yang seluas-luasnya kepada masyarakat untuk mendapatkan Informasi yang berkaitan dengan PLP2B. Huruf g. 4"
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kebersamaan dan gotong-royong” adalah PLP2B yang diselenggarakan secara bersama-sama baik antara Pemerintah, Pemerintah Daerah, pemilik lahan, Petani, kelompok tani, dan dunia usaha untuk meningkatkan kesejahteraan Petani."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “partisipatif” adalah PLP2B yang melibatkan masyarakat dalam perencanaan, pembiayaan, dan pengawasan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keserasian, keselarasan, dan keseimbangan” adalah PLP2B yang harus mencerminkan keserasian, keselarasan, dan keseimbangan antara kepentingan individu dan masyarakat, lingkungan, dan kepentingan bangsa dan negara serta kemampuan maksimum daerah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kelestarian lingkungan dan kearifan lokal” adalah PLP2B yang harus memperhatikan kelestarian lingkungan dan ekosistemnya dalam rangka mewujudkan pembangunan yang berkelanjutan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kepastian hukum” adalah PLP2B harus berdasarkan kepada hukum yang berlaku untuk memberi kepastian hukum bagi semua pihak. Huruf 1 Yang dimaksud dengan “kehati-hatian” adalah PLP2B harus dilaksanakan dengan penuh kehati-hatian."
+                }
+              ]
+            },
+            {
+              "label": "Huruf m",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kearifan lokal” adalah PLP2B yang harus memperhatikan karakteristik budaya dan daerahnya dalam rangka mewujudkan pembangunan yang berkelanjutan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "keberlanjutan dan konsisten;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "keterbukaan dan akuntabilitas;"
+                },
+                {
+                  "label": "g",
+                  "teks": "kebersamaan dan gotong royong;"
+                },
+                {
+                  "label": "h",
+                  "teks": "partisipatif;"
+                },
+                {
+                  "label": "i",
+                  "teks": "keserasian, keselarasan, keseimbangan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "kelestarian lingkungan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "kepastian hukum;"
+                },
+                {
+                  "label": "l",
+                  "teks": "kehati-hatian; dan"
+                },
+                {
+                  "label": "m",
+                  "teks": "kearifan lokal."
+                }
+              ],
+              "teks": "PLP2B dilaksanakan berdasarkan asas:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Kemandirian Pangan” adalah kemampuan Aceh dalam memproduksi Pangan yang beraneka ragam dari dalam wilayah Aceh yang dapat menjamin pemenuhan kebutuhan Pangan yang cukup sampai di tingkat perseorangan dengan memanfaatkan potensi sumber daya alam, manusia, sosial, ekonomi, dan kearifan lokal secara bermartabat. Yang dimaksud dengan “Ketahanan Pangan” adalah kondisi terpenuhinya Pangan bagi Aceh sampai dengan perseorangan, yang tercermin dari tersedianya Pangan yang cukup, baik jumlah maupun mutunya, aman, beragam, bergizi, merata, dan terjangkau serta tidak bertentangan dengan agama, keyakinan, dan budaya masyarakat, untuk dapat hidup sehat, aktif, dan produktif secara berkelanjutan. Yang dimaksud dengan “Kedaulatan Pangan” adalah hak negara dan bangsa yang secara mandiri menentukan kebijakan Pangan yang menjamin hak atas Pangan bagi rakyat dan yang memberikan hak bagi masyarakat untuk menentukan sistem Pangan yang sesuai dengan potensi sumber daya lokal."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Hurufj Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melindungi LP2B;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menjamin tersedianya LP2B:;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mewujudkan kemandirian, ketahanan, dan kedaulatan pangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "melindungi kepemilikan LP2B;"
+                },
+                {
+                  "label": "e",
+                  "teks": "meningkatkan kemakmuran serta kesejahteraan Petani dan 4 Masyarakat;"
+                },
+                {
+                  "label": "f",
+                  "teks": "meningkatkan perlindungan dan Pemberdayaan Petani;"
+                },
+                {
+                  "label": "g",
+                  "teks": "meningkatkan penyediaan lapangan kerja bagi kehidupan yang layak;"
+                },
+                {
+                  "label": "h",
+                  "teks": "menjamin ketercukupan komoditi pangan pokok;"
+                },
+                {
+                  "label": "i",
+                  "teks": "mempertahankan keseimbangan ekologis; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "mewujudkan revitalisasi pertanian."
+                }
+              ],
+              "teks": "PLP2B diselenggarakan dengan tujuan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PERENCANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib menyesuaikan atau memasukkan kebijakan PLP2B dalam Rencana Pembangunan Jangka Panjang Aceh (RPJPA) dan Rencana Pembangunan Jangka Menengah Aceh (RPJMA)."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kawasan pertanian lahan basah” adalah suatu kawasan pertanian yang tanahnya tergenang air karena keadaan tanah yang jenuh terhadap air baik permanen maupun tidak. Yang dimaksud dengan “kawasan pertanian lahan kering” adalah suatu kawasan pertanian yang tanahnya tidak pernah tergenang atau digenangi air pada sebahagian besar waktu atau sepanjang tahun."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4) huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melaksanakan perencanaan PLP2B dalam Rencana Pembangunan Jangka Panjang Daerah dan Rencana Pembangunan Jangka Menengah Daerah."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "KP2B:;"
+                },
+                {
+                  "label": "b",
+                  "teks": "LP2B; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "LCP2B."
+                }
+              ],
+              "teks": "Perencanaan PLP2B sebagaimana dimaksud pada ayat (1) dilakukan terhadap:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Perencanaan PLP2B sebagaimana dimaksud pada ayat (2) juga dilakukan terhadap kawasan pertanian Lahan basah dan kawasan pertanian Lahan kering."
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Tanah Terlantar; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "kawasan hutan yang sudah dilepas fungsinya untuk menjadi Lahan Pertanian Pangan."
+                }
+              ],
+              "teks": "Perencanaan PLP2B sebagaimana dimaksud pada ayat (2) huruf c dilakukan terhadap:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Perencanaan PLP2B mengacu pada perencanaan PLP2B nasional."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "rencana jangka panjang PLP2B disusun untuk waktu 20 (dua puluh) tahun dan dapat ditinjau kembali setiap 5 (lima) tahun;"
+                },
+                {
+                  "label": "b",
+                  "teks": "rencana jangka menengah PLP2B disusun untuk waktu 5 (lima) tahun; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "rencana jangka pendek disusun untuk waktu 1 (satu) tahun."
+                }
+              ],
+              "teks": "Perencanaan sebagaimana dimaksud pada ayat (1) terdiri dari:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "analisis dan prediksi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "sasaran;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penyiapan luas Lahan cadangan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "luas Lahan baku."
+                }
+              ],
+              "teks": "Rencana jangka panjang sebagaimana dimaksud pada ayat (2) huruf a memuat:"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "analisis dan prediksi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "sasaran;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penyiapan luas Lahan cadangan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "luas Lahan baku."
+                }
+              ],
+              "teks": "Rencana jangka menengah sebagaimana dimaksud pada ayat (2) huruf b memuat:"
+            },
+            {
+              "nomor": 5,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "sasaran produksi dan produktivitas;"
+                },
+                {
+                  "label": "b",
+                  "teks": "luas tanam dan sebaran; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "kebijakan dan pembiayaan."
+                }
+              ],
+              "teks": "Rencana jangka pendek sebagaimana dimaksud pada ayat (2) huruf c memuat:"
+            },
+            {
+              "nomor": 6,
+              "teks": "Rencana jangka panjang, rencana jangka menengah dan rencana jangka pendek sebagaimana dimaksud pada ayat (2) disusun oleh SKPA yang menyelenggarakan urusan pemerintahan bidang pertanian, berkoordinasi dengan SKPA terkait."
+            },
+            {
+              "nomor": 7,
+              "teks": "Perencanaan PLP2B jangka Panjang dan PLP2B jangka menengah sebagaimana dimaksud pada ayat (2) huruf a dan huruf b ditetapkan dengan Keputusan Gubernur."
+            },
+            {
+              "nomor": 8,
+              "teks": "Perencanaan PLP2B jangka pendek sebagaimana dimaksud pada ayat (2) huruf c ditetapkan oleh Kepala SKPA yang menyelenggarakan urusan pemerintahan bidang pertanian."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "inventarisasi data;"
+                },
+                {
+                  "label": "b",
+                  "teks": "identifikasi, verifikasi dan penelitian;"
+                },
+                {
+                  "label": "c",
+                  "teks": "koordinasi dengan instansi terkait; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "menampung aspirasi Masyarakat."
+                }
+              ],
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota menyusun program dan kegiatan PLP2B, berdasarkan:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kondisi sosial, budaya dan/atau ekonomi Petani;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kajian teknis terhadap Lahan PLP2B"
+                },
+                {
+                  "label": "c",
+                  "teks": "pertumbuhan penduduk dan kebutuhan konsumsi pangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "tanggapan dan saran perbaikan dari Masyarakat dalam perencanaan PLP2B; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "rencana tata ruang wilayah Aceh."
+                }
+              ],
+              "teks": "Penyusunan program dan kegiatan sebagaimana dimaksud pada ayat (1) memperhatikan:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyusunan program dan kegiatan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh SKPA/SKPK yang menyelenggarakan urusan pemerintahan bidang pertanian. ,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENETAPAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penetapan Rencana PLP2B dimuat dalam Rencana Pembangunan Jangka Panjang Aceh, Rencana Tata Ruang Wilayah Aceh, Rencana Pembangunan Jangka Menengah Aceh, dan Rencana Kerja Pemerintah Aceh."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "KP2B;"
+                },
+                {
+                  "label": "b",
+                  "teks": "LP2B; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "LCP2B."
+                }
+              ],
+              "teks": "PLP2B sebagaimana dimaksud pada ayat (1) dilakukan dengan penetapan:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memiliki potensi menghasilkan Pangan Pokok dan tingkat produksi kawasan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memenuhi kebutuhan pangan daerah; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "memiliki hamparan untuk ditetapkan sebagai LP2B dan/atau LCP2B."
+                }
+              ],
+              "teks": "Penetapan KP2B sebagaimana dimaksud pada ayat (2) huruf a dilaksanakan dengan kriteria:"
+            },
+            {
+              "nomor": 4,
+              "teks": "LP2B sebagaimana dimaksud pada ayat (2) huruf b terdiri atas Lahan sawah dan Lahan cadangan pertanian pangan produktif."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pemerintah Kabupaten/Kota berdasarkan rencana PLP2B sebagaimana dimaksud pada ayat (1) mengatur mengenai luasan LP2B dalam Qanun Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Penetapan Luas Kawasan LP2B dalam Qanun ini, diatur berdasarkan Keputusan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Republik Indonesia, Qanun Kabupaten/Kota tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan dan Peraturan Bupati/Walikota tentang Lahan Pertanian Pangan Berkelanjutan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penetapan kawasan LP2B sebagaimana dimaksud dalam Pasal 7 ayat (2) huruf a paling sedikit seluas 202.172,08 ha."
+            },
+            {
+              "nomor": 2,
+              "teks": "Luas kawasan LP2B sebagaimana dimaksud pada ayat (1) berupa Lahan sawah yang tersebar di Kabupaten/Kota dengan luas sebagai berikut, a. Kabupaten Simeulue dengan luas 7.171,50 ha, b. Kabupaten Aceh Singkil dengan luas 1.086,80 ha, c. Kabupaten Aceh Selatan dengan luas 6.310,87 ha, d. Kabupaten Aceh Tenggara dengan luas 8.778,40 ha, e. Kabupaten Aceh Timur dengan luas 19.453,00 ha, f. Kabupaten Aceh Tengah dengan luas 4.106,10 ha, g. Kabupaten Aceh Barat dengan luas 10.152,70 ha, h. Kabupaten Aceh Besar dengan luas 17.000 ha, i. Kabupaten Pidie dengan luas 24.784,30 ha, j. Kabupaten Bireuen dengan luas 14.943,60 ha, k. Kabupaten Aceh Utara dengan luas 38.417,50 ha, l. Kabupaten Aceh Barat Daya dengan luas 6.913,93 ha; m. Kabupaten Gayo Lues dengan luas 4.438,50 ha, n. Kabupaten Aceh Tamiang dengan luas 9.300,10 ha, o. Kabupaten Nagan Raya dengan luas 6.697,80 ha, p. Kabupaten Aceh Jaya dengan luas 8.943,60 ha, q. Kabupaten Bener Meriah dengan luas 940,8 ha, r. Kabupaten Pidie Jaya dengan luas 8.818,00 ha, s. Kota Banda Aceh dengan luas 0 ha; t. Kota Sabang dengan luas 0 ha; u. Kota Langsa dengan luas 990,58 ha, v. Kota Lhokseumawe dengan luas 1.068,50 ha, dan w. Kota Subulussalam dengan luas 1.855,50 ha."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan infrakstuktur dasar adalah segala sesuatu yang diperlukan untuk budidaya tanaman pangan yang meliputi paling sedikit sistem irigasi, jalan usaha tani, dan/atau jembatan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4) huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (6)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penetapan LCP2B sebagaimana dimaksud dalam Pasal 7 ayat (2) huruf c dilakukan terhadap Tanah Terlantar dan/atau Tanah bekas kawasan hutan yang sudah dilepas fungsinya untuk menjadi Lahan Pertanian Pangan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "di dalam KP2B; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "di luar KP2B."
+                }
+              ],
+              "teks": "LCP2B sebagaimana dimaksud pada ayat (1) berada:"
+            },
+            {
+              "nomor": 3,
+              "teks": "LCP2B sebagaimana yang dimaksud pada ayat (2) berada pada kawasan perdesaan dan/atau pada kawasan perkotaan diwilayah Kabupaten/Kota."
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memiliki kesesuaian dan potensi teknis Lahan dengan peruntukan Pertanian Pangan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "dukungan infrastruktur dasar; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "memiliki luasan kesatuan hamparan dalam 1 (satu) bidang LP2B."
+                }
+              ],
+              "teks": "Penetapan LCP2B dilaksanakan dengan kriteria:"
+            },
+            {
+              "nomor": 5,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berupaya melakukan penambahan luas LP2B dengan memanfaatkan LCP2B sesuai dengan ketentuan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4)."
+            },
+            {
+              "nomor": 6,
+              "teks": "Pemanfaatan LCP2B sebagaimana dimaksud pada ayat (5) dilakukan dalam bentuk penambahan luas baku sawah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PENGEMBANGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Koorporasi dapat berbentuk koperasi dan/atau perusahaan inti plasma dengan mayoritas sahamnya dimiliki warga negara Indonesia."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Intensifikasi, Ekstensifikasi, dan Rehabilitasi kawasan LP2B, serta"
+                },
+                {
+                  "label": "b",
+                  "teks": "pembangunan infrastruktur irigasi yang permanen; terencana, dan berkesinambungan."
+                }
+              ],
+              "teks": "Pengembangan KP2B dan LP2B meliputi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengembangan sebagaimana dimaksud pada ayat (1) huruf a dilaksanakan pada Lahan Beririgasi, tadah hujan dan Lahan Pertanian rawa pasang surut dan non pasang surut untuk modernisasi pembangunan pertanian."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengembangan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat, dan/atau koorporasi yang kegiatan pokoknya di bidang agribisnis tanaman pangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukupjelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "peningkatan kesuburan tanah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "peningkatan kualitas benih;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pendiversifikasian tanaman pangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pencegahan, pengendalian dan penanggulangan hama dan penyakit tanaman;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pengembangan dan pengelolaan sistem irigasi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pemanfaatan teknologi pertanian;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pengembangan inovasi pertanian;"
+                },
+                {
+                  "label": "h",
+                  "teks": "penyuluhan pertanian;"
+                },
+                {
+                  "label": "i",
+                  "teks": "jaminan akses permodalan, dan/atau j- perluasan akses pasar dan pemasaran hasil."
+                }
+              ],
+              "teks": "Intensifikasi di KP2B dan LP2B sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf a dilakukan dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pencetakan Lahan Pertanian;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penetapan Lahan Pertanian Pangan menjadi LP2B; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengalihan fungsi Lahan non Pertanian Pangan menjadi LP2B."
+                }
+              ],
+              "teks": "Ekstensifikasi di KP2B dan LP2B sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf a dilakukan dengan:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Ekstensifikasi di KP2B dan LP2B sebagaimana dimaksud pada ayat (1) dilakukan melalui pengembangan usaha agribisnis tanaman pangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengalihan fungsi Lahan non Pertanian Pangan menjadi LP2B sebagaimana dimaksud pada ayat (1) huruf c terutama dilakukan terhadap Lahan terlantar dan Lahan bekas kawasan hutan yang belum diberikan hak atas tanah sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perbaikan kualitas lahan, ai"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengembalian fungsi lahan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "perbaikan infrastruktur pendukung lahan."
+                }
+              ],
+              "teks": "Rehabilitasi KP2B dan LP2B sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf a dilakukan dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Tanah tersebut telah diberikan hak atas tanahnya, tetapi sebagian atau seluruhnya tidak diusahakan, tidak dipergunakan, dan tidak dimanfaatkan sesuai dengan sifat dan tujuan pemberian hak; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "Tanah tersebut selama 3 (tiga) tahun atau lebih tidak dimanfaatkan sejak tanggal pemberian hak diterbitkan."
+                }
+              ],
+              "teks": "Tanah Terlantar dapat dialihfungsikan menjadi LP2B sebagaimana dimaksud dalam Pasal 12 ayat (3) apabila:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Tanah tersebut telah diberikan dasar penguasaan atas tanah, tetapi sebagian atau seluruhnya tidak dimanfaatkan sesuai dengan izin/keputusan/surat dari pihak yang berwenang dan tidak ditindaklanjuti dengan permohonan hak atas tanah; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "Tanah tersebut selama 1 (satu) tahun atau lebih tidak dimanfaatkan sesuai dengan izin/keputusan/surat dari pihak yang berwenang."
+                }
+              ],
+              "teks": "Tanah bekas kawasan hutan dapat dialihfungsikan menjadi LP2B sebagaimana dimaksud dalam Pasal 12 ayat (3) apabila:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Tanah Terlantar dan Tanah bekas kawasan hutan sebagaimana dimaksud pada ayat (1) dan ayat (2) diadministrasikan oleh instansi berwenang."
+            },
+            {
+              "nomor": 4,
+              "teks": "Kriteria penetapan, tata cara, dan mekanisme alih fungsi serta pendistribusian Tanah Terlantar untuk pengembangan LP2B diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PENELITIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “agroklimatologi” dalam hal ini keberadaan tanah berkaitan dengan pengaruh iklim terhadap bentuk fisik dan kehidupan. Sedangkan hidrologi terkait dengan kondisi air tanah baik mengenai keterdapatannya, peredaran dan sebarannya, persifatan kimia dan fisikanya, reaksi dengan lingkungan, termasuk hubungannya dengan makhluk hidup."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Pihak ketiga di sini harus lembaga yang berkaitan dengan kegiatan akademis."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "PLP2B dilakukan dengan dukungan penelitian."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penelitian terhadap PLP2B dilakukan secara berkesinambungan oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota secara mandiri atau dalam bentuk kerja sama dengan lembaga penelitian, perguruan tinggi, pelaku usaha, Masyarakat dan/atau pihak lainnya."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengembangan penganekaragaman pangan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "identifikasi dan pemetaan kesesuaian Lahan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemetaan zonasi LP2B;"
+                },
+                {
+                  "label": "d",
+                  "teks": "inovasi pertanian;"
+                },
+                {
+                  "label": "e",
+                  "teks": "fungsi agroklimatologi dan hidrologi, /"
+                },
+                {
+                  "label": "f",
+                  "teks": "fungsi ekosistem; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "sosial, ekonomi, budaya, dan kearifan lokal."
+                }
+              ],
+              "teks": "Penelitian Lahan dalam PLP2B sebagaimana dimaksud pada ayat (2) meliputi:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam pelaksanaan penelitian sebagaimana dimaksud pada ayat (2), Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat melibatkan lembaga penelitian, perguruan tinggi, dan/atau pihak ketiga lainnya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penelitian PLP2B dilakukan terhadap Lahan yang sudah ada maupun terhadap Lahan cadangan untuk ditetapkan sebagai LP2B dan LCP2B."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hasil penelitian LP2B sebagaimana dimaksud pada ayat (1) dipublikasikan kepada publik melalui media, yang mudah diakses oleh publik, Petani dan pihak berkepentingan lainnya."
+            },
+            {
+              "nomor": 3,
+              "teks": "Publikasi sebagaimana dimaksud pada ayat (2) disampaikan melalui pusat Informasi Lahan pangan berkelanjutan sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PEMANFAATAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemanfaatan LP2B dilakukan dengan menjamin konservasi Tanah dan air."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota bertanggung jawab terhadap pelaksanaan konservasi Tanah dan air."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perlindungan sumberdaya Lahan dan air;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelestarian sumberdaya Lahan dan air;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengelolaan kualitas Lahan dan air; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengendalian pencemaran."
+                }
+              ],
+              "teks": "Pelaksanaan konservasi Tanah dan air sebagaimana dimaksud pada ayat (2) meliputi:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Pelaksanaan konservasi Tanah dan air sebagaimana dimaksud pada ayat (3) dilakukan sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memanfaatkan Lahan sesuai peruntukan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mencegah kerusakan irigasi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menjaga dan meningkatan kesuburan Tanah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "mencegah kerusakan Lahan dan sumber air; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "memelihara kelestarian lingkungan. v"
+                }
+              ],
+              "teks": "Setiap Orang yang memiliki hak atas tanah yang ditetapkan sebagai LP2B berkewajiban:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PEMBINAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pembinaan terhadap orang yang terikat dengan pemanfaatan LP2B; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "perlindungan terhadap LP2B."
+                }
+              ],
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib melakukan:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinasi perlindungan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "sosialisasi peraturan perundang-undangan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemberian bimbingan, supervisi, dan konsultasi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pemberian pendidikan, pelatihan, dan penyuluhan kepada Masyarakat;"
+                },
+                {
+                  "label": "e",
+                  "teks": "penyebarluasan Informasi KP2B dan LP2B; dan/atau"
+                },
+                {
+                  "label": "f",
+                  "teks": "peningkatan kesadaran dan tanggung jawab Masyarakat."
+                }
+              ],
+              "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) huruf a meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai pembinaan sebagaimana dimaksud pada ayat (2) yang menjadi kewenangan Gubernur diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENGENDALIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengendalian LP2B dilakukan oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh menugaskan/menetapkan SKPA untuk melakukan koordinasi sebagaimana dimaksud pada ayat (1)."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Insentif;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Disinsentif;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mekanisme perizinan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "proteksi; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "penyuluhan."
+                }
+              ],
+              "teks": "Pengendalian LP2B dilakukan oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota melalui pemberian:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "LARANGAN ALIH FUNGSI LAHAN PERTANIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kepentingan umum” adalah kepentingan sebagian besar masyarakat yang meliputi kepentingan untuk pembuatan jalan umum, waduk, bendungan, irigasi, saluran air minum atau air bersih, drainase dan sanitasi, bangunan pengairan, pelabuhan, bandar udara, stasiun dan jalan kereta api, terminal, fasilitas keagamaan, fasilitas keselamatan umum, cagar alam, serta pembangkit dan jaringan listrik."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap Orang dilarang mengalihfungsikan Lahan yang sudah ditetapkan sebagai LP2B."
+            },
+            {
+              "nomor": 2,
+              "teks": "Larangan alih fungsi sebagaimana dimaksud pada ayat (1) dikecualikan dalam rangka pengadaan Tanah untuk kepentingan umum dan/atau terjadi bencana."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "dilakukan kajian kelayakan strategis;"
+                },
+                {
+                  "label": "b",
+                  "teks": "disusun rencana alih fungsi lahan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "dibebaskan kepemilikan haknya dari pemilik; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "disediakan Lahan pengganti terhadap LP2B yang dialihfungsikan."
+                }
+              ],
+              "teks": "Alih fungsi Lahan untuk kepentingan umum sebagaimana dimaksud pada ayat (2) hanya dapat dilakukan dengan syarat:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam hal terjadi bencana sehingga pengalihan fungsi Lahan untuk infrastruktur tidak dapat ditunda, persyaratan sebagaimana dimaksud pada ayat (3) huruf a dan huruf b ditiadakan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Penyediaan Lahan pengganti terhadap LP2B yang dialihfungsikan untuk infrastruktur akibat bencana sebagaimana dimaksud pada ayat (4) dilakukan paling lama 24 (dua puluh empat) bulan setelah alih fungsi dilakukan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Lahan yang dialihfungsikan untuk kepentingan umum harus digantikan dengan Lahan pengganti LP2B oleh pihak yang mengalihfungsikan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Lahan yang dialihfungsikan karena terjadinya bencana harus digantikan dengan Lahan pengganti LP2B oleh pihak yang mengalihfungsikan sesuai skala bencana."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penggantian Lahan sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan sebagai berikut a. paling sedikit 3 (tiga) kali luas Lahan dalam hal yang difungsikan Lahan Beririgasi, b. paling sedikit 2 (dua) kali luas Lahan dalam hal dialihfungsikan Lahan reklamasi rawa pasang surut dan non pasang surut (lebak), dan c. paling sedikit 1 (satu) kali luas Lahan dalam hal yang dialih fungsikan Lahan tidak beririgasi."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Lahan pengganti sebagaimana dimaksud dalam Pasal 22 harus memenuhi kriteria kesesuaian Lahan dan dalam kondisi siap tanam."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "tingkat produktivitas Lahan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "kondisi infrastruktur dasar."
+                }
+              ],
+              "teks": "Lahan pengganti harus mempertimbangkan:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pembukaan Lahan baru pada LCP2B;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengalihfungsian Lahan dari bukan pertanian ke Lahan produktif terutama dari Tanah Terlantar dan/atau Tanah bekas kawasan hutan; atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "penetapan Lahan Pertanian lainnya sebagai LP2B."
+                }
+              ],
+              "teks": "Lahan pengganti dapat diperoleh dari:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pembebasan kepemilikan hak atas tanah dalam alihfungsi LP2B dalam rangka pengadaan Tanah untuk kepentingan umum dilakukan dengan pemberian ganti rugi sesuai ketentuan peraturan perundang-undangan bidang pertanahan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Selain ganti rugi kepada pemilik, pihak yang mengalihfungsi wajib mengganti nilai investasi infrastruktur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengantian nilai infrastruktur sebagaimana dimaksud pada ayat (2) diperuntukkan bagi pembiayaan pembangunan infrastruktur dilokasi Lahan pengganti."
+            },
+            {
+              "nomor": 4,
+              "teks": "Tafsiran nilai investasi infrastruktur sebagaimana dimaksud pada ayat (3) dilakukan secara terpadu oleh tim yang terdiri dari instansi yang membidangi infrastruktur dan yang membidangi urusan pertanian."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Mekanisme dan tata cara alih fungsi LP2B dalam rangka pengadaan Lahan untuk kepentingan umum dan dalam hal terjadinya bencana, dilakukan sesuai ketentuan perundang-undangan bidang pertanahan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai kewenangannya melakukan pengawasan dalam rangka menjamin tercapainya PLP2B."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penetapan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengembangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pemanfaatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembinaan; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "pengendalian."
+                }
+              ],
+              "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan dalam tahapan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pelaporan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemantauan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "evaluasi."
+                }
+              ],
+              "teks": "Tahapan pengawasan sebagaimana dimaksud dalam Pasal 26 meliputi :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pelaporan sebagaimana dimaksud dalam Pasal 27 huruf a dilaksanakan secara berjenjang oleh Pemerintah Gampong, Mukim atau nama lain, Pemerintah Kecamatan, Pemerintah Kabupaten/Kota disampaikan kepada Pemerintah Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelaporan sebagaimana dimaksud pada ayat (1) meliputi kinerja perencanaan dan penetapan, pengembangan, pembinaan dan pemanfaatan, serta pengendalian."
+            },
+            {
+              "nomor": 3,
+              "teks": "Informasi yang dilaporkan Pelaporan sebagaimana dimaksud pada ayat (2) merupakan Informasi publik yang terbuka untuk umum sesuai ketentuan peraturan perundang-undangan bidang informasi publik."
+            },
+            {
+              "nomor": 4,
+              "teks": "Gubernur dan/atau Bupati/Walikota menyampaikan laporan tahunan kepada DPRA dan/atau DPRK sesuai kewenangannya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemantauan dan evaluasi sebagaimana dimaksud dalam Pasal 27 huruf b dan huruf c dilakukan dengan mengamati dan memeriksa kesesuaian laporan sebagaimana dimaksud dalam Pasal 28 ayat (2) dengan pelaksanaan di lapangan,"
+            },
+            {
+              "nomor": 2,
+              "teks": "Apabila hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) terbukti terjadi penyimpangan, Gubernur dan/atau Bupati/Walikota wajib mengambil langkah-langkah penyelesaian sesuai ketentuan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "INSENTIF DAN DISINSENTIF",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemberian pembebasan atau keringanan pajak bumi dan bangunan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kemudahan mengakses Informasi dan teknologi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "fasilitasi akses pembiayaan modal usaha tani; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "fasilitasi penerbitan sertifikat hak atas tanah pada Lahan produktif"
+                }
+              ],
+              "teks": "Insentif yang diberikan sebagaimana dimaksud dalam Pasal 20 ayat (3) huruf a berupa:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengembangan infrastruktur pertanian;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pembiayaan penelitian, pengembangan benih dan varietas unggul;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penyediaan sarana dan prasarana produksi pertanian;"
+                },
+                {
+                  "label": "d",
+                  "teks": "bantuan Premi asuransi pertanian syariah; dan/atau"
+                },
+                {
+                  "label": "e",
+                  "teks": "penghargaan bagi Setiap Orang yang berprestasi tinggi dibidang pertanian."
+                }
+              ],
+              "teks": "Selain pemberian Insentif sebagaimana dimaksud pada ayat (1) Pemerintah Aceh/Pemerintah Kabupaten/Kota dapat memberikan Insentif lainnya berupa:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "tipologi Lahan produktif;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kesuburan Tanah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "irigasi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "tingkat fragmentasi lahan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "produktivitas usaha tani;"
+                },
+                {
+                  "label": "f",
+                  "teks": "lokasi;"
+                },
+                {
+                  "label": "g",
+                  "teks": "kolektivitas usaha pertanian; dan/atau"
+                },
+                {
+                  "label": "h",
+                  "teks": "praktik usaha tani ramah lingkungan."
+                }
+              ],
+              "teks": "Pemberian Insentif kepada Setiap Orang dilakukan berdasarkan pertimbangan:"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Lahan Beririgasi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Lahan rawa pasang surut dan/atau lebak; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "Lahan tidak beririgasi."
+                }
+              ],
+              "teks": "Tipologi Lahan produksi sebagaimana dimaksud pada ayat (2) huruf a, meliputi:"
+            },
+            {
+              "nomor": 5,
+              "teks": "Lahan rawa pasang surut dan/atau lebak sebagaimana dimaksud pada ayat (4) huruf b dapat memperoleh tambahan Insentif lainnya sesuai kewenangan Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pengusulan untuk memperoleh Insentif dari Pemerintah Aceh atau Pemerintah Kabupaten/Kota dilakukan melalui SKPA/SKPK yang menyelenggarakan urusan pemerintahan bidang Pertanian."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “rekomendasi teknologi spesifik lokal” yaitu rekomendasi yang dikeluarkan oleh instansi terkait atau lembaga penelitian secara berkala dibidang pertanian. Yang dimaksud dengan “rekomendasi kearifan lokal” yaitu rekomendasi yang dikeluarkan oleh lembaga adat secara berkala untuk menjaga kelestarian lingkungan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memanfaatkan Lahan sesuai peruntukannya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menjaga dan meningkatkan kesuburan Tanah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mencegah kerusakan Lahan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "memelihara kelestarian lingkungan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "memelihara jaringan irigasi bagi wilayah yang memiliki jaringan irigasi,"
+                }
+              ],
+              "teks": "Setiap Orang yang menerima Insentif wajib:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengusahakan lahannya setiap tahun dengan komoditas yang sesuai dengan pola tanam;"
+                },
+                {
+                  "label": "b",
+                  "teks": "melaksanakan optimalisasi Lahan Pertanian secara lestari dan berkelanjutan atas dasar rekomendasi teknologi spesifik lokal dan/atau kearifan lokal."
+                }
+              ],
+              "teks": "Kewajiban Setiap Orang sebagaimana dimaksud pada ayat (1) dilakukan dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Setiap Orang tidak memenuhi kewajiban perlindungan Lahan pangan berkelanjutan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Setiap Orang tidak mentaati norma, standar, prosedur, dan kriteria pemberian Insentif."
+                }
+              ],
+              "teks": "Disinsentif diberikan kepada:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemberian peringatan pendahuluan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengurangan pemberian Insentif; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemberhentian dan/atau pencabutan Insentif."
+                }
+              ],
+              "teks": "Disinsentif sebagaimana dimaksud pada ayat (1) dilakukan melalui tahap:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Tahapan Disinsentif sebagaimana dimaksud pada ayat (2) dilaksanakan berdasarkan hasil pengawasan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "34",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh atau Pemerintah Kabupaten/Kota wajib memberikan pembinaan kepada Setiap Orang yang dikenakan pemberhentian dan/atau pencabutan Insentif."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan guna meningkatkan kinerja dan memberikan motivasi bagi Setiap Orang."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "35",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan lebih lanjut mengenai mekanisme dan tata cara penilaian pemberian Insentif dan Disinsentif diatur dalam Peraturan Gubernur dan Peraturan Bupati/Walikota sesuai kewenangannya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PERAN SERTA MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "36",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat mempunyai kesempatan yang sama dan seluas-luasnya untuk berperan serta dalam PLP2B."
+            },
+            {
+              "nomor": 2,
+              "teks": "Peran serta Masyarakat dapat dilakukan secara perorangan dan/atau berkelompok."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengembangan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penelitian;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengawasan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pengendalian; dan/atau"
+                },
+                {
+                  "label": "f",
+                  "teks": "pembiayaan."
+                }
+              ],
+              "teks": "Peran serta Masyarakat dilakukan dalam tahapan:"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemberian usulan perencanaan, tanggapan, dan saran perbaikan atas usulkan Pemerintah Aceh atau Pemerintah Kabupaten/Kota dalam perencanaan PLP2B;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelaksanaan kegiatan Intensifikasi, Rehabilitasi, Ekstensifikasi dan Diversifikasi Lahan dalam pengembangan LP2B;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penelitian;"
+                },
+                {
+                  "label": "d",
+                  "teks": "penyampaian laporan dan pemantauan kinerja;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Pemberdayaan Petani;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pembiayaan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pengajuan keberatan kepada pejabat berwenang terhadap pembangunan yang tidak sesuai dengan rencana LP2B di wilayahnya; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "pengajuan tuntutan pembatalan izin dan penghentian pembangunan yang tidak sesuai dengan rencana LP2B."
+                }
+              ],
+              "teks": "Bentuk peran serta Masyarakat, meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "37",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengajukan keberatan kepada pejabat berwenang terhadap pembangunan yang tidak sesuai dengan rencana LP2B; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengajukan tuntutan pembatalan ijin dan penghentikan pembangunan yang tidak sesuai dengan rencana LP2B."
+                }
+              ],
+              "teks": "Masyarakat berhak:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "38",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota mengalokasikan pembiayaan penyelenggaraan LP2B."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan dan penetapan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengembangan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penelitian;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pemanfaatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembinaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pengendalian;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pengawasan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "sistem Informasi; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "perlindungan dan Pemberdayaan Petani."
+                }
+              ],
+              "teks": "Pembiayaan kegiatan PLP2B sebagaimana dimaksud pada ayat (1) meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Pembiayaan sebagaimana dimaksud pada ayat (1) dan ayat (2) bersumber dari APBA, APBK dan/atau pembiayaan lainnya yang sah dan tidak mengikat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "SISTEM INFORMASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "39",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Sistem Informasi PLP2B dilaksanakan secara terpadu dan terkoordinasi oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Sistem Informasi sebagaimana dimaksud pada ayat (1) dapat diakses oleh Masyarakat sesuai ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melakukan pemantauan, pengendalian dan evaluasi dalam pelaksanaan sistem Informasi sebagaimana dimaksud pada ayat (1) dan ayat (2)."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "40",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "inventarisasi Data Dasar Pertanian Pangan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengolahan Data Dasar."
+                }
+              ],
+              "teks": "Penyediaan data Pertanian Pangan dalam sistem Informasi dilakukan melalui kegiatan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "41",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "KP2B yang telah dimuat dalam Rencana Tata Ruang Wilayah Aceh dan Rencana Tata Ruang Wilayah Kabupaten/Kota;"
+                },
+                {
+                  "label": "b",
+                  "teks": "LP2B yang telah ditetapkan dalam rencana detail;"
+                },
+                {
+                  "label": "c",
+                  "teks": "LCP2B yang telah ditetapkan oleh Pemerintah Aceh dan Kabupaten/Kota; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "Tanah Terlantar dan subjek haknya."
+                }
+              ],
+              "teks": "Penyediaan Data Dasar sebagaimana dimaksud dalam Pasal 40 huruf a bersumber dari:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "fisik alamiah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "fisik buatan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kondisi sumber daya manusia dan sosial ekonomi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "status kepemilikan dan/atau penguasaan Tanah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "luas dan lokasi Lahan; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "jenis komoditas tertentu yang bersifat Pangan Pokok."
+                }
+              ],
+              "teks": "Data Dasar sebagaimana dimaksud pada ayat (1) paling sedikit memuat Informasi tentang:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Informasi Lahan disampaikan setiap tahun oleh Gubernur dan Bupati/Walikota kepada DPRA dan DPRK sesuai kewenangannya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "42",
+          "penjelasan": [
+            {
+              "label": "Ayat (1) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “sistem lahan” yaitu didasarkan pada prinsip ekologi dengan menggangap yang erat antara tipe batuan, hidroklimat, landform, tanah, dan organisme. Sistem lahan yang sama akan mempunyai kombinasi faktor-faktor ekologi atau lingkungan yang sama."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (1) huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "tutupan Lahan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "iklim;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kelerengan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "bentang alam;"
+                },
+                {
+                  "label": "e",
+                  "teks": "sistem Lahan; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "hidrologi daerah aliran sungai, hidrogeologis, dan hidrometeorologis."
+                }
+              ],
+              "teks": "Data Dasar fisik alamiah sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf a, bersumber dari kawasan LP2B, paling sedikit meliputi data mengenai:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "peta dasar;"
+                },
+                {
+                  "label": "b",
+                  "teks": "peta tematik; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "keterangan yang diturunkan dari data penginderaan jauh dan survei lapangan."
+                }
+              ],
+              "teks": "Data Dasar sebagaimana dimaksud pada ayat (1) diwujudkan dalam bentuk:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Perwujudan data sebagaimana dimaksud pada ayat (1) dan ayat (2) diperoleh dari lembaga yang menyelenggarakan urusan pemerintahan di bidang pemetaan dan instansi terkait."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "43",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "prasarana jaringan irigasi yang terdiri atas data pengembangan dan pengelolaan jaringan irigasi yang diprioritaskan untuk Lahan Pertanian Pangan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "pembangunan jalan usaha tani dan/atau penyediaan sarana pertanian."
+                }
+              ],
+              "teks": "Data Dasar fisik buatan sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf b, bersumber dari kawasan LP2B, paling sedikit meliputi data mengenai:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Data pengembangan dan pengelolaan jaringan irigasi sebagaimana dimaksud pada ayat (1) huruf a terintegrasi ke dalam atau mengacu pada sistem Informasi irigasi sesuai ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyediaan Data Dasar fisik buatan sebagaimana dimaksud pada ayat (1) dan ayat (2) merupakan tanggung jawab Pemerintahan Kabupaten/Kota dalam bidang irigasi dan prasarana pertanian sesuai dengan kewenangannya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "jumlah penduduk;"
+                },
+                {
+                  "label": "b",
+                  "teks": "keluarga Petani dan pelaku lainnya;"
+                },
+                {
+                  "label": "c",
+                  "teks": "tingkat pendidikan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "organisasi Petani; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "organisasi Masyarakat Gampong yang terkait."
+                }
+              ],
+              "teks": "Data Dasar kondisi sumberdaya manusia dan sosial ekonomi sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf c, bersumber dari kawasan LP2B, paling sedikit meliputi data mengenai:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Data Dasar sebagaimana dimaksud pada ayat (1) merupakan tanggung jawab lembaga yang menyelenggarakan urusan pemerintahan di bidang statistik."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Data Dasar status kepemilikan dan/atau penguasaan Tanah sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf d, merupakan administrasi pertanahan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "luas Tanah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "batas Tanah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "status kepemilikan dan/atau penguasaan Tanah; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "penggunaan dan pemanfaatan Tanah."
+                }
+              ],
+              "teks": "Data Dasar status kepemilikan dan/atau penguasaan tanah yang merupakan administrasi pertanahan sebagaimana dimaksud pada ayat (1) bersumber dari kawasan LP2B, paling sedikit memuat data:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Data Dasar status kepemilikan dan/atau penguasaan Tanah sebagaimana dimaksud pada ayat (1) dan ayat (2) merupakan tanggung jawab lembaga urusan pemerintahan di bidang pertanahan sesuai dengan kewenangannya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "letak Lahan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "luas Lahan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "lokasi Lahan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "tematik Lahan dalam wilayah Kabupaten/Kota."
+                }
+              ],
+              "teks": "Data Dasar luas dan lokasi Lahan sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf e yang bersumber dari kawasan LP2B paling sedikit memuat data:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Data Dasar luas dan lokasi sebagaimana dimaksud pada ayat (1) merupakan tanggung jawab lembaga yang menyelenggarakan urusan pemerintahan di bidang pertanahan sesuai dengan kewenangannya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Data Dasar yang bersumber dari LP2B dan LCP2B dimutakhirkan secara berkala sesuai dengan sifat dan jenis Data Dasar Lahan yang dibutuhkan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Ketentuan mengenai Data Dasar yang bersumber dari kawasan LP2B sebagaimana dimaksud dalam Pasal 41 sampai dengan Pasal 46 berlaku mutatis mutandis terhadap Data Dasar yang bersumber dari LP2B dan LCP2B sebagaimana dimaksud pada ayat (1)."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "data fisik alamiah yang dimutakhirkan paling sedikit 1 (satu) kali dalam 10 (sepuluh) tahun;"
+                },
+                {
+                  "label": "b",
+                  "teks": "data fisik buatan yang dimutakhirkan paling sedikit 1 (satu) kali dalam 5 (lima) tahun;"
+                },
+                {
+                  "label": "c",
+                  "teks": "data kondisi sumber daya manusia dan sosial ekonomi yang dimutakhirkan paling sedikit 1 (satu) kali dalam 1 (satu) tahun;"
+                },
+                {
+                  "label": "d",
+                  "teks": "data status pemilikan dan/atau penguasaan Tanah yang dimutakhirkan paling sedikit 1 (satu) kali dalam 5 (lima) tahun; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "data luas dan lokasi Lahan yang dimutakhirkan paling sedikit 1 (satu) kali dalam 1 (satu) tahun."
+                }
+              ],
+              "teks": "Data Dasar yang bersumber dari LP2B dan LCP2B sebagaimana dimaksud dalam Pasal 47 berupa:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "49",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Keuchik atau nama lain” adalah kepala persekutuan — masyarakat adat gampong yang bertugas menyelenggarakan pemerintaan gampong, melestarikan adat istiadat dan hukum adat, serta menjaga keamanan, kerukunan, ketentraman dan ketertiban masyarakat."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Produk Informasi LP2B dapat berupa digital dan/atau cetak."
+            },
+            {
+              "nomor": 2,
+              "teks": "Produk Informasi LP2B sebagaimana dimaksud pada ayat (1) wajib disampaikan setiap tahun oleh Gubernur dan Bupati/ Walikota kepada DPRA/ DPRK."
+            },
+            {
+              "nomor": 3,
+              "teks": "Gubernur dan Bupati/Walikota menyebarkan produk Informasi LP2B kepada Camat dan Keuchik atau nama lain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "LARANGAN DAN SANKSI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Larangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "50",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memanfaatkan Lahan tidak sesuai dengan peruntukan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melakukan perusakan terhadap kelestarian lingkungan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan perusakan terhadap irigasi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan perusakan terhadap kesuburan Lahan; dan/atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengalihfungsikan Lahan yang sudah ditetapkan sebagai LP2B."
+                    }
+                  ],
+                  "teks": "Setiap Orang dilarang:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "51",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sanksi adat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "sanksi administrasi; dan/atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "sanksi pidana. Pasal"
+                    }
+                  ],
+                  "teks": "Setiap Orang yang melanggar larangan sebagaimana dimaksud dalam Pasal 50, dikenakan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "52",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Sanksi adat sebagaimana dimaksud dalam Pasal 51 huruf a dilaksanakan secara adat Gampong dan/atau adat mukim atau nama lain."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "53",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "peringatan tertulis;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penghentian sementara kegiatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penghentian sementara pelayanan umum;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penutupan lokasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pencabutan izin;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pembatalan izin;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pembongkaran bangunan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pemulihan fungsi Lahan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pencabutan Insentif, dan/atau J. denda administratif."
+                    }
+                  ],
+                  "teks": "Sanksi administrasi sebagaimana dimaksud dalam Pasal S1 huruf b diterapkan oleh Gubernur dan/atau Bupati/ Walikota, berupa:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "54",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Orang perseorangan yang melakukan alih fungsi LP2B sebagaimana dimaksud dalam Pasal 21 ayat (1) dan Pasal 50 dikenakan ketentuan Peraturan Pidana."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "55",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap Pejabat Pemerintah yang menerbitkan persetujuan pengalihfungsian LP2B, sesuai dengan ketentuan sebagaomana dimaksud dalam Pasal 21 ayat (1) dikenakan ketentuan Peraturan Pidana."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "56",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam hal tindak pidana dilakukan oleh suatu korporasi dikenakan ketentuan Peraturan Pidana."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "PENGAKUAN TERHADAP HAK-HAK MASYARAKAT ADAT DAN HUKUM ADAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "57",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam melakukan PLP2B, Pemerintah Aceh dan Pemerintah Kabupaten/Kota memperhatikan, menghormati, dan melindungi hak-hak Masyarakat adat Gampong dan mukim atau nama lain, kearifan lokal, dan kebiasaan Masyarakat setempat. BAB XVI:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "PENEGAKAN HUKUM DAN PENYELESAIAN SENGKETA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "58",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penegakan hukum melalui peradilan adat dilaksanakan sesuai dengan Qanun Aceh Nomor 9 Tahun 2008 tentang Pembinaan Kehidupan Adat dan Adat Istiadat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penegakan hukum melalui jalur administrasi dilaksanakan oleh Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penegakan hukum melalui jalur pidana dilakukan oleh aparat penegakan hukum sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "PENYELIDIKAN DAN PENYIDIKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "59",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain penyidik umum, penyelidikan dan penyidikan atas pelanggaran Qanun ini dilakukan oleh PPNS dilingkungan Pemerintah Aceh dan PPNS dilingkungan Pemerintah Kabupaten/Kota sesuai ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Wewenang penyelidikan dan penyidikan PPNS sebagaimana dimaksud pada ayat (1) sesuai dengan ketentuan sebagaimana diatur dalam Qanun Aceh Nomor 12 Tahun 2012 tentang Penyidik Pegawai Negeri Sipil dan ketentuan peraturan perundang-undangan lainnya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "60",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Setiap Orang yang telah memanfaatan Lahan baik yang telah memiliki izin pemanfaatan Lahan atau tidak memiliki izin pemanfaatan Lahan sebelum diberlakukannya Qanun ini, wajib melakukan penyesuaian berdasarkan Qanun ini dan dapat diberi ganti kerugian yang layak."
+                },
+                {
+                  "label": "b",
+                  "teks": "Untuk yang sudah dilaksanakan pemanfaatannya di luar LP2B dan pemanfaatan sah menurut rencana tata ruang sebelumnya, dilakukan penyesuaian paling lambat 3 (tiga) tahun sesuai fungsi kawasan LP2B berdasarkan Qanun ini dan prosesnya sesuai ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Dengan berlakunya Qanun ini:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memperhatikan harga pasaran setempat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "sesuai dengan Nilai Jual Objek Pajak (NJOP); dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "sesuai dengan kemampuan Aceh dan Kabupaten/Kota."
+                }
+              ],
+              "teks": "Ganti kerugian yang layak sebagaimana dimaksud pada ayat (1) huruf a dilakukan dengan memperhatikan indikator sebagai berikut:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Penggantian terhadap kerugian yang timbul sebagaimana dimaksud pada ayat (2) dibebankan pada Anggaran Pendapatan dan Belanja Aceh dan Anggaran Pendapatan dan Belanja Kabupaten/Kota."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XX",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "61",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menyebutkan bahwa tujuan bernegara adalah “melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial\". Oleh karena itu, perlindungan segenap bangsa dan peningkatan kesejahteraan umum adalah tanggung jawab negara, baik untuk pemerintah, pemerintah Provinsi maupun Pemerintah Kabupaten/Kota.",
+    "Salah satu bentuk perlindungan tersebut adalah terjaminnya hak atas pangan bagi segenap rakyat yang juga merupakan dasar fundamental hak asasi manusia. Hal ini sejalan dengan ketentuan dalam Pasal 28A dan Pasal 28C Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan Undang-Undang Nomor 41 Tahun 2009 tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan.",
+    "Tujuan diterbitkannya Undang-Undang Nomor 41 Tahun 2009 tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan adalah melindungi kawasan dan lahan pertanian pangan secara berkelanjutan, menjamin tersedianya lahan pertanian pangan secara berkelanjutan, mewujudkan kemandirian, ketahanan dan kedaulatan pangan, melindungi kepemilikan lahan pertanian pangan milik petani, meningkatkan kemakmuran serta kesejahteraan petani dan masyarakat, meningkatkan perlindungan dan pemberdayaan petani, meningkatkan penyediaan lapangan kerja bagi kehidupan yang layak, mempertahankan keseimbangan ekologis, serta mewujudkan revitalisasi pertanian.",
+    "Alih fungsi lahan pertanian merupakan ancaman terhadap pencapaian ketahanan dan keamanan pangan. Ketahanan pangan adalah kondisi terpenuhinya pangan bagi rumah tangga yang tercermin dari tersedianya pangan yang cukup, baik jumlah maupun mutunya, aman, merata dan terjangkau. Sedangkan keamanan pangan adalah kondisi dan upaya yang diperlukan untuk mencegah pangan dari kemungkinan cemaran biologis, kimia dan benda lain yang dapat mengganggu, merugikan dan membahayakan kesehatan manusia.",
+    "Kedaulatan Pangan adalah hak negara dan bangsa yang secara mandiri dapat menentukan kebijakan pangannya, yang menjamin hak atas pangan bagi rakyatnya, serta memberikan hak bagi masyarakatnya untuk menentukan sistem pertanian pangan yang sesuai dengan potensi sumber daya lokal.",
+    "Alih fungsi lahan mempunyai implikasi yang serius terhadap produksi pangan, lingkungan fisik, serta kesejahteraan masyarakat pertanian dan perdesaan yang kehidupannya bergantung pada lahannya. Alih fungsi lahan-lahan pertanian subur selama ini di satu sisi tidak diimbangi dengan panambahan lahan. Di sisi lain, alih fungsi lahan pertanian pangan menyebabkan berkurangnya penguasaan lahan, dimana kondisi ini berdampak pada menurunnya pendapatan masyarakat petani. Atas. 7",
+    "Atas dasar tersebut, dibutuhkan langkah pengendalian laju alih fungsi lahan pertanian pangan, yang salah satunya bisa dilakukan melalui PLP2B yang bertujuan untuk mewujudkan ketahanan, kamandirian dan kedaulatan pangan, sehingga terwujudnya peningkatan kesejahteraan khususnya bagi petani dan masyarakat pada umumnya.",
+    "Laju peningkatan jumlah rumah tangga petani di Aceh tidak sebanding dengan luas penguasaan lahan. Rata-rata luas kepemilikan lahan bagi petani adalah 0,50 Ha. Sementara idealnya kepemilikan lahan adalah 2 Ha. Hal ini berdampak pada sulitnya upaya meningkatkan kesejahteraan petani dan pengentasan kemiskinan di kawasan perdesaan. Hal lainnya adalah proses pembangunan yang tidak terkendali berdampak kawasan pertanian.",
+    "Qanun Aceh tentang PLP2B ini diharapkan dapat mempertahankan ketahanan dan kedaulatan pangan khususnya di Aceh serta mencegah terjadinya alih fungsi lahan pertanian ke non pertanian."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "11 Januari 2022 M / 8 Jumadil Akhir 1443 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "18 Januari 2022 M / 15 Jumadil Akhir 1443 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "TAQWALLAH"
+    }
+  }
+}

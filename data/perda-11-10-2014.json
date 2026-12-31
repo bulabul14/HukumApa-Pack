@@ -1,0 +1,1613 @@
+{
+  "id": "perda-11-10-2014",
+  "slug": "perda-11-10-2014",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "10",
+  "tahun": 2014,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 10 Tahun 2014",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+  "singkatan": "Qanun Aceh 10/2014 Perubahan Pengelolaan Keuangan Aceh",
+  "lembaran_negara": "Lembaran Aceh Tahun 2014 Nomor 11, Tambahan Lembaran Aceh Nomor 70",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 10 Tahun 2014",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/007eaf3f-e137-454e-baf3-df18e95e877f"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+      "slug": "perda-11-1-2008",
+      "oleh": "Pasal I"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut dan dinyatakan tidak berlaku bersama Qanun induk (Qanun Aceh Nomor 1 Tahun 2008) oleh Qanun Aceh Nomor 3 Tahun 2024 tentang Pengelolaan Keuangan Aceh.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 3 Tahun 2024",
+        "slug": "perda-11-3-2024",
+        "tanggal": "2024-06-27",
+        "catatan": "Mencabut dan menyatakan tidak berlaku Qanun Aceh Nomor 1 Tahun 2008 beserta perubahannya (Qanun Aceh Nomor 10 Tahun 2014)."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding between The Government of Republic of Indonesia and the Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa untuk memenuhi penyelenggaraan Pemerintah Aceh yang transparan, akuntabel, dan bertanggungjawab yang mempertimbangkan rasa keadilan dan kepatutan serta mengatasi permasalahan teknis dalam pengelolaan keuangan Aceh, perlu dilakukan penyempurnaan terhadap Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia 4437), sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844).",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia 1103);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "Dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 1 TAHUN 2008 TENTANG PENGELOLAAN KEUANGAN ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2008 Nomor 01, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 11), diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 40 ayat (2) dan ayat (3) diubah, serta diantara ayat (2) dan ayat (3) disisipkan 4 ayat, yakni ayat (2a), ayat (2b) ayat (2c) dan ayat (2d), sehingga Pasal 40 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "40"
+          },
+          "pasal": [
+            {
+              "nomor": "40",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Belanja pegawai sebagaimana dimaksud dalam Pasal 39 huruf a merupakan belanja kompensasi, dalam bentuk gaji dan tunjangan, serta penghasilan lainnya yang diberikan kepada Pegawai Negeri Sipil (PNS) yang ditetapkan sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Gaji Pokok /Uang Representasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Tunjangan Keluarga;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Tunjangan Jabatan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Tunjangan Beras;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Tunjangan PPh/Tunjangan Khusus;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Pembulatan Gaji;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "Iuran Asuransi Kesehatan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Uang Duka Wafat/Tewas; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "Tunjangan Penunjang Operasional."
+                    }
+                  ],
+                  "teks": "Penghasilan Gubernur dan Wakil Gubernur, terdiri dari:"
+                },
+                {
+                  "nomor": "2a",
+                  "teks": "Selain penghasilan sebagaimana dimaksud pada ayat (2), Gubernur dan Wakil Gubernur, dapat memperoleh penghasilan dan penerimaan lainnya yang ditetapkan sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": "2b",
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Uang representasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Uang paket;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Tunjangan Jabatan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Tunjangan Badan Musyawarah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Tunjangan Badan Anggaran;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Iuran Asuransi Kesehatan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "Tunjangan Komisi;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Uang duka wafat/tewas;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "Tunjangan Badan Kehormatan;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "Tunjangan Badan Legislasi;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "Tunjangan Alat Kelengkapan lainnya;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "Tunjangan Urusan Wajib Keistimewaan Aceh;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "Tunjangan keluarga dan tunjangan beras;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "Tunjangan khusus; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "Tunjangan Transportasi."
+                    }
+                  ],
+                  "teks": "Penghasilan Ketua, Wakil Ketua dan Anggota DPRA terdiri dari:"
+                },
+                {
+                  "nomor": "2c",
+                  "teks": "Selain penghasilan sebagaimana dimaksud pada ayat (2b), Ketua, Wakil Ketua dan Anggota DPRA, dapat memperoleh penghasilan dan penerimaan lainnya."
+                },
+                {
+                  "nomor": "2d",
+                  "teks": "Gaji dan tunjangan Gubernur dan Wakil Gubernur, Penghasilan Ketua, Wakil Ketua dan Anggota DPRA serta penghasilan dan penerimaan lainnya sebagaimana dimaksud pada ayat (2), ayat 2(a) dan ayat 2(b) dianggarkan dalam belanja pegawai."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Hak keuangan Lembaga Keistimewaan dan Kekhususan Aceh yang ditetapkan dengan Qanun Aceh dianggarkan dalam belanja pegawai."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2A)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2B)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2C)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan penghasilan dan penerimaan lainnya adalah Uang jasa dalam melaksanakan tugas diluar jam dinas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2D)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan Lembaga Keistimewaan dan Kekhususan Aceh adalah lembaga yang diatur dalam Qanun Aceh."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 44 ayat (1) diubah, sehingga Pasal 44 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "44"
+          },
+          "pasal": [
+            {
+              "nomor": "44",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Belanja hibah sebagaimana dimaksud dalam Pasal 39 huruf d digunakan untuk menganggarkan pemberian hibah dalam bentuk uang, barang dan/atau jasa kepada pemerintah atau pemerintah daerah lainnya, perusahaan daerah, masyarakat dan organisasi kemasyarakatan, yang secara spesifik telah ditetapkan peruntukannya, bersifat tidak wajib dan tidak mengikat, serta tidak secara terus menerus, kecuali ditentukan oleh peraturan perundang-undangan yang bertujuan untuk menunjang penyelenggaraan urusan pemerintah daerah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hibah dalam bentuk uang atau dalam bentuk barang atau jasa dapat diberikan kepada pemerintah Provinsi/Kabupaten/Kota sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Belanja hibah diberikan secara selektif dengan mempertimbangkan kemampuan keuangan Aceh, rasionalitas dan ditetapkan dengan Keputusan Gubernur."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 47 ayat (1) dan ayat (2) diubah dan ayat (3) dihapus, sehingga Pasal 47 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "47"
+          },
+          "pasal": [
+            {
+              "nomor": "47",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Belanja bantuan sosial sebagaimana dimaksud dalam Pasal 39 huruf e, digunakan untuk menganggarkan pemberian bantuan yang bersifat sosial kemasyarakatan dalam bentuk uang dan/atau barang kepada kelompok/anggota masyarakat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bantuan sosial sebagaimana dimaksud pada ayat (1) diberikan kepada individu, keluarga, kelompok dan/atau masyarakat yang sifatnya tidak secara terus menerus, kecuali ditentukan lain bisa berkelanjutan dan selektif yang bertujuan untuk melindungi dari kemungkinan terjadinya risiko sosial, dengan mempertimbangkan kemampuan keuangan Aceh dan ditetapkan dengan Keputusan Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 49 ayat (1), ayat (2) dan ayat (4) diubah, sehingga Pasal 49 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "49"
+          },
+          "pasal": [
+            {
+              "nomor": "49",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bantuan keuangan sebagaimana dimaksud dalam Pasal 39 huruf g digunakan untuk menganggarkan bantuan keuangan yang bersifat umum atau khusus dari Pemerintah Aceh kepada Pemerintah Kabupaten/Kota, Pemerintah Mukim, Pemerintah Gampong, dan/atau kepada Pemerintah Daerah lainnya serta kepada Partai Politik dalam rangka pemerataan dan/atau peningkatan kemampuan keuangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bantuan keuangan yang bersifat umum sebagaimana dimaksud pada ayat (1), peruntukan dan penggunaannya diserahkan sepenuhnya kepada Pemerintah Kabupaten/Kota, Pemerintah Mukim, Pemerintah Gampong, dan pemerintah daerah lainnya serta Partai Politik sebagai penerima bantuan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bantuan keuangan yang bersifat khusus sebagaimana dimaksud pada ayat (1), merupakan bantuan keuangan yang peruntukan dan tata cara pengelolaannya ditetapkan dengan Peraturan Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemberian bantuan yang bersifat khusus sebagaimana dimaksud pada ayat (3) dapat mensyaratkan penyediaan dana pendamping dalam APBK atau Anggaran Pendapatan dan Belanja Mukim (APBM) atau Anggaran Pendapatan dan Belanja Gampong (APBG) atau penerima bantuan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 53 ayat (2) diubah dan ayat (3), ayat (4) dan ayat (5) dihapus, sehingga Pasal 53 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "53"
+          },
+          "pasal": [
+            {
+              "nomor": "53",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Belanja pegawai sebagaimana dimaksud dalam Pasal 52 huruf a digunakan untuk pengeluaran honorarium/upah dalam rangka melaksanakan program dan kegiatan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Honorarium/upah sebagaimana dimaksud pada ayat (1) dianggarkan untuk honorarium Pegawai Negeri Sipil (PNS) dan Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) sebagai tim, panitia kegiatan, upah lembur, upah harian, dan honorarium pihak ketiga yang terlibat dalam kegiatan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dihapus."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 54 ayat (1) dan ayat (2) diubah sehingga Pasal 54 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "54"
+          },
+          "pasal": [
+            {
+              "nomor": "54",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Belanja barang/jasa sebagaimana dimaksud dalam Pasal 52 huruf b digunakan untuk menganggarkan pengadaan barang dan jasa yang nilai manfaatnya kurang dari 12 (dua belas) bulan dalam melaksanakan program dan kegiatan, termasuk barang yang akan diserahkan atau dijual kepada masyarakat atau pihak ketiga."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Belanja barang/jasa sebagaimana dimaksud pada ayat (1) berupa belanja barang pakai habis, bahan/material, jasa kantor, premi asuransi, perawatan kendaraan bermotor, cetak/penggandaan, sewa rumah/gedung/ gudang/ parkir, sewa sarana mobilitas, sewa alat berat, sewa perlengkapan dan peralatan kantor, makanan dan minuman, pakaian dinas dan atributnya, pakaian kerja, pakaian khusus dan hari-hari tertentu, perjalanan dinas, perjalanan dinas pindah tugas dan pemulangan pegawai, pemeliharaan, jasa konsultasi, dan lain-lain pengadaan barang/jasa, dan belanja lainnya yang sejenis serta pengadaan barang yang dimaksudkan untuk diserahkan atau dijual kepada masyarakat atau pihak ketiga."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penggunaan belanja barang/jasa, khususnya belanja alat tulis kantor dan belanja perjalanan dinas dalam dan luar daerah dalam satu kegiatan harus dilakukan secara selektif, terpadu dan dikelola secara terpusat pada Sekretariat masing-masing SKPA."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "uang harian yang meliputi uang makan, uang saku dan transportasi lokal;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "biaya transportasi; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "biaya penginapan."
+                    }
+                  ],
+                  "teks": "Belanja perjalanan dalam dan luar daerah terdiri atas:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Standar Perjalanan Dinas dan pembiayaannya sebagaimana dimaksud pada ayat (4) ditetapkan dengan Peraturan Gubernur dengan memperhatikan tingkat kelayakan, kepatutan dan kesetaraan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 56 dan Pasal 57 disisipkan 1 (satu) pasal yaitu Pasal 56A, sehingga Pasal 56A berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "56A"
+          },
+          "pasal": [
+            {
+              "nomor": "56A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "untuk 1 (satu) tahun anggaran; atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "lebih dari 1 (satu) tahun anggaran dalam bentuk kegiatan tahun jamak sesuai peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Kegiatan sebagaimana dimaksud dalam Pasal 54 dapat mengikat dana anggaran:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pekerjaan konstruksi atas pelaksanaan kegiatan yang secara teknis merupakan satu kesatuan untuk menghasilkan satu keluaran (output) yang memerlukan waktu penyelesaian lebih dari 12 (dua belas) bulan; atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pekerjaan atas pelaksanaan kegiatan yang menurut sifatnya harus tetap berlangsung pada pergantian tahun anggaran seperti penanaman benih/bibit, penghijauan, pelayanan perintis laut/udara, makanan dan obat di rumah sakit, layanan pembuangan sampah dan pengadaan jasa cleaning service."
+                    }
+                  ],
+                  "teks": "Kegiatan tahun jamak sebagaimana dimaksud pada ayat (1) huruf b, harus memenuhi kriteria paling rendah:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penganggaran kegiatan tahun jamak sebagaimana dimaksud pada ayat (2) berdasarkan atas persetujuan DPRA yang dituangkan dalam Nota Kesepakatan bersama antara Gubernur dan DPRA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Nota Kesepakatan Bersama sebagaimana dimaksud pada ayat (3) ditandatangani bersamaan dengan penandatanganan Nota Kesepakatan KUA dan PPAS pada tahun pertama rencana pelaksanaan kegiatan tahun jamak."
+                },
+                {
+                  "nomor": 5,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "nama kegiatan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jangka waktu pelaksanaan kegiatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jumlah anggaran; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "alokasi anggaran per tahun."
+                    }
+                  ],
+                  "teks": "Nota Kesepakatan Bersama sebagaimana dimaksud pada ayat (3), paling rendah memuat:"
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Jangka waktu penganggaran kegiatan tahun jamak sebagaimana dimaksud pada ayat (3) tidak melampaui akhir tahun masa jabatan Gubernur berakhir."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 69 diubah, sehingga Pasal 69 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "69"
+          },
+          "pasal": [
+            {
+              "nomor": "69",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Hasil penjualan kekayaan Aceh yang dipisahkan sebagaimana dimaksud dalam Pasal 60 ayat (2) huruf c dimasukkan dalam Kas Aceh."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 75 ditambah 2 (dua) ayat, yakni ayat (8) dan ayat (9), sehingga Pasal 75 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "75"
+          },
+          "pasal": [
+            {
+              "nomor": "75",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Investasi jangka pendek merupakan investasi yang dapat segera diperjualbelikan/dicairkan dan ditujukan dalam rangka manajemen kas dan berisiko rendah serta dimiliki selama kurang dari 12 (dua belas) bulan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Investasi jangka pendek sebagaimana dimaksud pada ayat (1) mencakup deposito berjangka waktu 3 (tiga) bulan sampai dengan 12 (dua belas) bulan yang dapat diperpanjang secara otomatis, pembelian Surat Utang Negara (SUN), Sertifikat Bank Indonesia (SBI) dan Surat Perbendaharaan Negara (SPN)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Investasi jangka panjang merupakan investasi yang digunakan untuk mengoptimalkan kekayaan Pemerintah Aceh dan untuk dimiliki lebih dari 12 (dua belas) bulan yang terdiri dari investasi permanen dan non permanen."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Investasi jangka panjang sebagaimana dimaksud pada ayat (3) antara lain surat berharga yang dibeli Pemerintah Aceh dalam rangka mengendalikan suatu badan usaha, misalnya pembelian surat berharga untuk menambah kepemilikan modal saham pada suatu badan usaha, surat berharga yang dibeli Pemerintah Aceh untuk tujuan menjaga hubungan baik dalam dan luar negeri, surat berharga yang tidak dimaksudkan untuk dicairkan dalam memenuhi kebutuhan kas jangka pendek."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Investasi permanen sebagaimana dimaksud pada ayat (3) bertujuan untuk dimiliki secara berkelanjutan tanpa ada niat untuk diperjualbelikan atau tidak ditarik kembali, seperti kerjasama Pemerintah Aceh dengan pihak ketiga dalam bentuk penggunausahaan/pemanfaatan aset daerah, penyertaan modal Pemerintah Aceh pada Badan Usaha Milik Aceh (BUMA) dan/atau badan usaha lainnya dan investasi permanen lainnya yang dimiliki Pemerintah Aceh untuk menghasilkan pendapatan atau meningkatkan pelayanan kepada masyarakat."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Investasi non permanen sebagaimana dimaksud pada ayat (3) bertujuan untuk dimiliki secara tidak berkelanjutan atau ada niat untuk diperjualbelikan atau ditarik kembali, seperti pembelian obligasi atau surat utang jangka panjang yang dimaksudkan untuk dimiliki sampai dengan tanggal jatuh tempo, dana yang disisihkan Pemerintah Aceh dalam rangka pelayanan/pemberdayaan masyarakat seperti bantuan modal kerja, pembentukan dana secara bergulir kepada kelompok masyarakat, pemberian fasilitas pendanaan kepada usaha mikro dan menengah."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Investasi jangka panjang Pemerintah Aceh dapat di anggarkan apabila jumlah yang disertakan dalam tahun anggaran berkenaan telah ditetapkan dalam Qanun Aceh tentang Penyertaan Modal dengan berpedoman pada ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Penyertaan modal dalam rangka pemenuhan kewajiban yang telah tercantum dalam Qanun Aceh tentang Penyertaan Modal pada tahun-tahun sebelumnya, ditetapkan dengan Qanun Aceh tersendiri."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Dalam hal Pemerintah Aceh akan menambah jumlah penyertaan modal melebihi jumlah penyertaan modal yang telah ditetapkan dalam Qanun Aceh tentang Penyertaan Modal, dilakukan perubahan Qanun Aceh tentang Penyertaan Modal yang berkenaan atau ditetapkannya Qanun Aceh yang baru tentang Penambahan Penyertaan Modal."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 80 ayat (1) diubah, dan di antara ayat (1) dan ayat (2) disisipkan 1 (satu) ayat, yakni ayat (1a), sehingga Pasal 80 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "80"
+          },
+          "pasal": [
+            {
+              "nomor": "80",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur berdasarkan RKPA dan pedoman penyusunan APBA sebagaimana dimaksud dalam Pasal 79 ayat (1), menyusun rancangan KUA dan rancangan PPAS."
+                },
+                {
+                  "nomor": "1a",
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pokok-pokok kebijakan yang memuat sinkronisasi kebijakan Pemerintah dengan Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "prinsip dan kebijakan penyusunan APBA tahun anggaran berkenaan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "teknis penyusunan APBA; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "hal-hal khusus lainnya."
+                    }
+                  ],
+                  "teks": "Pedoman penyusunan APBA sebagaimana dimaksud pada ayat (1) memuat antara lain:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam menyusun Rancangan KUA dan Rancangan PPAS sebagaimana dimaksud pada ayat (1), Gubernur dibantu oleh TAPA yang dipimpin oleh Sekretaris Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Rancangan KUA dan Rancangan PPAS yang telah disusun sebagaimana dimaksud pada ayat (1), disampaikan oleh Sekretaris Aceh selaku Ketua TAPA kepada Gubernur paling lambat pada minggu pertama bulan Juni."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 81 ayat (3) huruf b diubah, sehingga Pasal 81 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "81"
+          },
+          "pasal": [
+            {
+              "nomor": "81",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rancangan KUA memuat kondisi ekonomi makro Aceh, asumsi penyusunan APBA, kebijakan pendapatan Aceh, kebijakan belanja Aceh, kebijakan pembiayaan Aceh, dan strategi pencapaiannya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Strategi pencapaian sebagaimana dimaksud pada ayat (1) memuat langkah-langkah kongkrit dan terukur dalam mencapai target pendapatan, belanja dan pembiayaan."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menentukan skala prioritas pembangunan Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menentukan prioritas program untuk masing-masing urusan yang disinkronisasikan dengan prioritas dan program nasional yang tercantum dalam Rencana Kerja Pemerintah setiap tahun; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyusun plafon anggaran sementara untuk masing-masing program/kegiatan."
+                    }
+                  ],
+                  "teks": "Rancangan PPAS sebagaimana dimaksud dalam Pasal 80 ayat (1) disusun dengan tahapan sebagai berikut:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 82 ayat (2) dan ayat (4) diubah, serta ditambah 2 (dua) ayat, yakni ayat (5) dan ayat (6), sehingga Pasal 82 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "82"
+          },
+          "pasal": [
+            {
+              "nomor": "82",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rancangan KUA dan Rancangan PPAS sebagaimana dimaksud dalam Pasal 80 ayat (3) disampaikan Gubernur kepada DPRA paling lambat pertengahan bulan Juni tahun anggaran berjalan untuk dibahas dalam pembicaraan pendahuluan RAPBA tahun anggaran berikutnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembahasan sebagaimana dimaksud pada ayat (1) dilakukan oleh TAPA bersama DPRA."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Rancangan KUA dan Rancangan PPAS yang telah dibahas sebagaimana dimaksud pada ayat (2) selanjutnya disepakati menjadi KUA dan PPAS paling lambat akhir bulan Juli tahun anggaran berjalan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal Gubernur berhalangan, Wakil Gubernur diberi kewenangan untuk menandatangani nota kesepakatan KUA dan PPAS."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal Gubernur dan Wakil Gubernur berhalangan, Gubernur dapat menunjuk pejabat yang diberi wewenang untuk menandatangani nota kesepakatan KUA dan PPAS."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dalam hal Gubernur berhalangan tetap, penandatangan nota kesepakatan KUA dan PPAS dilakukan oleh Wakil Gubernur atau pejabat yang ditunjuk oleh pejabat berwenang."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 13,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 93 ayat (2) diubah, sehingga Pasal 93 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "93"
+          },
+          "pasal": [
+            {
+              "nomor": "93",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pada SKPKA disusun RKA-SKPA dan RKA-PPKA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "RKA-SKPA sebagaimana dimaksud pada ayat (1) memuat program/ kegiatan."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penerimaan pajak Aceh dan pendapatan yang berasal dari dana perimbangan, dana otonomi khusus, pendapatan hibah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "belanja bunga, belanja subsidi, belanja hibah, belanja bantuan sosial, belanja bagi hasil, belanja bantuan keuangan, dan belanja tidak terduga; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penerimaan pembiayaan dan pengeluaran pembiayaan."
+                    }
+                  ],
+                  "teks": "RKA-PPKA digunakan untuk menampung:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 96 ayat (2) huruf b diubah, sehingga Pasal 96 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "96"
+          },
+          "pasal": [
+            {
+              "nomor": "96",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ringkasan penjabaran APBA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penjabaran APBA menurut urusan Pemerintah Aceh, organisasi, program, kegiatan, kelompok, jenis, obyek, rincian obyek pendapatan, belanja dan pembiayaan."
+                    }
+                  ],
+                  "teks": "Rancangan Peraturan Gubernur tentang Penjabaran APBA sebagaimana dimaksud dalam Pasal 95 ayat (1) dilengkapi dengan lampiran yang terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "untuk pendapatan mencakup dasar hukum;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "untuk belanja mencakup lokasi kegiatan dan belanja yang bersifat khusus dan/atau sudah diarahkan penggunaannya, sumber pendanaannya dicantumkan dalam kolom penjelasan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "untuk pembiayaan mencakup dasar hukum dan sumber penerimaan pembiayaan untuk kelompok penerimaan pembiayaan dan tujuan pengeluaran pembiayaan untuk kelompok pengeluaran pembiayaan."
+                    }
+                  ],
+                  "teks": "Rancangan Peraturan Gubernur tentang Penjabaran APBA wajib memuat penjelasan sebagai berikut:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 15,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 98 ditambahkan 1 (satu) ayat, yakni ayat 3 (tiga), sehingga Pasal 98 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "98"
+          },
+          "pasal": [
+            {
+              "nomor": "98",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur menyampaikan rancangan Qanun tentang APBA beserta lampirannya kepada DPRA paling lambat pada minggu pertama bulan Oktober tahun anggaran sebelumnya dari tahun yang direncanakan untuk mendapatkan persetujuan bersama."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyampaian rancangan Qanun sebagaimana dimaksud pada ayat (1) disertai dengan Nota Keuangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal Gubernur dan/atau pimpinan DPRA berhalangan tetap, maka Wakil Gubernur atau pejabat yang ditunjuk dan ditetapkan oleh pejabat yang berwenang selaku penjabat/pelaksana tugas Gubernur dan/atau selaku pimpinan sementara DPRA yang menandatangani persetujuan bersama."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 16,
+          "aksi": "ubah",
+          "instruksi": "Diantara ayat (1) dan ayat (2) Pasal 100 disisipkan 1 (satu) ayat, yakni ayat (1a), sehingga Pasal 100 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "100"
+          },
+          "pasal": [
+            {
+              "nomor": "100",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengambilan keputusan dan persetujuan bersama DPRA dan Gubernur terhadap rancangan Qanun tentang APBA dilakukan paling lambat 1 (satu) bulan sebelum tahun anggaran yang bersangkutan dilaksanakan."
+                },
+                {
+                  "nomor": "1a",
+                  "teks": "Dalam hal Gubernur dan/atau pimpinan DPRA berhalangan tetap, maka Wakil Gubernur atau pejabat yang ditunjuk oleh pejabat yang berwenang selaku penjabat/pelaksana tugas Gubernur dan/atau selaku pimpinan sementara DPRA yang menandatangani persetujuan bersama."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Atas dasar persetujuan bersama sebagaimana dimaksud pada ayat (1), Gubernur menyiapkan rancangan Peraturan Gubernur tentang Penjabaran APBA."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 17,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 102 ayat (1), ayat (2) dan ayat (3) diubah, sehingga Pasal 102 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "102"
+          },
+          "pasal": [
+            {
+              "nomor": "102",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Apabila DPRA sampai batas waktu sebagaimana dimaksud dalam Pasal 100 ayat (1) tidak menetapkan persetujuan bersama dengan Gubernur terhadap rancangan Qanun tentang APBA, Gubernur melaksanakan pengeluaran paling tinggi sebesar angka APBA tahun anggaran sebelumnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengeluaran sebagaimana dimaksud pada ayat (1) diprioritaskan untuk belanja yang bersifat mengikat dan belanja yang bersifat wajib."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Belanja yang bersifat mengikat sebagaimana dimaksud pada ayat (2) merupakan belanja yang dibutuhkan secara terus menerus dan harus dialokasikan oleh Pemerintah Aceh dengan jumlah yang cukup untuk keperluan dalam tahun anggaran yang bersangkutan, seperti belanja pegawai, belanja barang dan jasa."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Belanja yang bersifat wajib adalah belanja untuk terjaminnya kelangsungan pemenuhan pendanaan pelayanan dasar masyarakat antara lain pendidikan dan kesehatan dan/atau melaksanakan kewajiban kepada pihak ketiga."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 18,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 111 ayat (2) diubah, dan ditambah 2 (dua) ayat, yakni ayat (5) dan ayat (6), sehingga Pasal 111 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "111"
+          },
+          "pasal": [
+            {
+              "nomor": "111",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rancangan Qanun Aceh tentang APBA yang telah dievaluasi dan telah disempurnakan bersama antara Gubernur dan DPRA ditetapkan menjadi Qanun tentang APBA dalam rapat paripurna DPRA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penetapan Rancangan Qanun Aceh tentang APBA sebagaimana dimaksud pada ayat (1) dilakukan paling lambat tanggal 31 Desember tahun anggaran sebelumnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Untuk memenuhi asas transparansi, Gubernur wajib menginformasikan substansi Qanun Aceh tentang APBA yang telah diundangkan dalam lembaran daerah kepada masyarakat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Berdasarkan Qanun Aceh tentang APBA sebagaimana dimaksud pada ayat (1), Gubernur menetapkan Peraturan Gubernur tentang Penjabaran APBA."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal Gubernur berhalangan tetap, maka Wakil Gubernur atau pejabat yang ditunjuk dan ditetapkan oleh pejabat yang berwenang selaku penjabat/pelaksana tugas Gubernur yang menetapkan Qanun Aceh tentang APBA dan Peraturan Gubernur Aceh tentang Penjabaran APBA."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Gubernur menyampaikan Qanun Aceh tentang APBA dan Peraturan Gubernur Aceh tentang Penjabaran APBA kepada Menteri Dalam Negeri paling lama 7 (tujuh) hari kerja setelah ditetapkan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 19,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 114 ayat (2) diubah, sehingga Pasal 114 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "114"
+          },
+          "pasal": [
+            {
+              "nomor": "114",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pada SKPKA disusun DPA-SKPA dan DPA-PPKA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "DPA-SKPA sebagaimana dimaksud pada ayat (1) memuat program/kegiatan."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pendapatan Aceh dari pajak Aceh, dana perimbangan, dana otonomi khusus, dan pendapatan hibah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "belanja bunga, belanja subsidi, belanja hibah, belanja bantuan sosial, belanja bagi hasil, belanja bantuan keuangan, dan belanja tidak terduga; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penerimaan pembiayaan dan pengeluaran pembiayaan."
+                    }
+                  ],
+                  "teks": "DPA-PPKA digunakan untuk menampung:"
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 20,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 161 ayat (2) huruf d diubah, sehingga Pasal 161 berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "161"
+          },
+          "pasal": [
+            {
+              "nomor": "161",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Saldo anggaran lebih tahun sebelumnya merupakan sisa lebih perhitungan tahun anggaran sebelumnya."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "membayar bunga dan pokok utang dan/atau obligasi Aceh yang melampaui anggaran yang tersedia mendahului perubahan APBA sebagaimana dimaksud dalam Pasal 139 ayat (2);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melunasi seluruh kewajiban bunga dan pokok utang;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mendanai kenaikan gaji dan tunjangan PNS akibat adanya kebijakan pemerintah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mendanai kegiatan lanjutan DPAL yang telah ditetapkan dalam DPA-SKPA tahun sebelumnya, untuk selanjutnya ditampung dalam Qanun Aceh tentang perubahan APBA tahun anggaran berikutnya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mendanai program dan kegiatan baru dengan kriteria harus diselesaikan sampai dengan batas akhir penyelesaian pembayaran dalam tahun anggaran berjalan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mendanai kegiatan-kegiatan yang capaian target kinerjanya ditingkatkan dari yang telah ditetapkan semula dalam DPA-SKPA tahun anggaran berjalan yang dapat diselesaikan sampai dengan batas akhir penyelesaian pembayaran dalam tahun anggaran berjalan."
+                    }
+                  ],
+                  "teks": "Keadaan yang menyebabkan saldo anggaran lebih tahun sebelumnya harus digunakan dalam tahun anggaran berjalan sebagaimana dimaksud dalam Pasal 154 ayat (1) huruf c dapat berupa:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penggunaan saldo anggaran tahun sebelumnya untuk pendanaan pengeluaran sebagaimana dimaksud pada ayat (2) huruf a, huruf b, huruf c, dan huruf f diformulasikan terlebih dahulu dalam DPPA-SKPA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penggunaan saldo anggaran lebih tahun sebelumnya untuk mendanai pengeluaran sebagaimana dimaksud pada ayat (2) huruf d diformulasikan terlebih dahulu dalam DPAL-SKPA."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penggunaan saldo anggaran lebih tahun sebelumnya untuk mendanai pengeluaran sebagaimana dimaksud pada ayat (2) huruf e diformulasikan terlebih dahulu dalam RKA-SKPA."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 21,
+          "aksi": "ubah",
+          "instruksi": "Diantara ayat (4) dan ayat (5) Pasal 162 disisipkan 1 (satu) ayat, yakni ayat (4a) dan ayat (8) diubah, serta diantara ayat (8) dan ayat (9) disisipkan 3 (tiga) ayat, yakni ayat (8a), ayat (8b), dan ayat (8c), sehingga Pasal 162 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "162"
+          },
+          "pasal": [
+            {
+              "nomor": "162",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bukan merupakan kegiatan normal dari aktivitas Pemerintah Aceh dan tidak dapat diprediksikan sebelumnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tidak diharapkan terjadi secara berulang;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "berada diluar kendali dan pengaruh Pemerintah Aceh; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki dampak yang signifikan terhadap anggaran dalam rangka pemulihan yang disebabkan oleh keadaan darurat."
+                    }
+                  ],
+                  "teks": "Keadaan darurat sebagaimana dimaksud dalam Pasal 154 ayat (1) huruf d paling rendah memenuhi kriteria sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam keadaan darurat, Pemerintah Aceh dapat melakukan pengeluaran yang belum tersedia anggarannya, yang selanjutnya diusulkan dalam Rancangan Qanun Aceh tentang Perubahan APBA, dan/atau disampaikan dalam Laporan Realisasi Anggaran."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pendanaan keadaan darurat yang belum tersedia anggarannya sebagaimana dimaksud pada ayat (2) dapat menggunakan belanja tidak terduga."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menggunakan dana dari hasil penjadwalan ulang capaian target kinerja program dan kegiatan lainnya dalam tahun anggaran berjalan; dan/atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memanfaatkan uang kas yang tersedia."
+                    }
+                  ],
+                  "teks": "Dalam hal belanja tidak terduga tidak mencukupi dapat dilakukan dengan cara:"
+                },
+                {
+                  "nomor": "4a",
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (4) dilakukan setelah mendapat persetujuan Pimpinan DPRA."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pengeluaran sebagaimana dimaksud pada ayat (2) termasuk belanja untuk keperluan mendesak yang kriterianya ditetapkan dalam Qanun Aceh tentang APBA."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "program dan kegiatan pelayanan dasar masyarakat yang anggarannya belum tersedia dalam tahun anggaran berjalan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "keperluan mendesak lainnya yang apabila ditunda akan menimbulkan kerugian yang lebih besar bagi Pemerintah Aceh dan masyarakat."
+                    }
+                  ],
+                  "teks": "Kriteria belanja untuk keperluan mendesak sebagaimana dimaksud pada ayat (5) mencakup:"
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Penjadwalan ulang capaian target kinerja program dan kegiatan lainnya dalam tahun anggaran berjalan sebagaimana dimaksud pada ayat (4) huruf a diformulasikan terlebih dahulu dalam DPPA-SKPA."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Pendanaan keadaan darurat untuk kegiatan sebagaimana dimaksud pada ayat (2) diformulasikan terlebih dahulu dalam RKA-SKPA."
+                },
+                {
+                  "nomor": "8a",
+                  "teks": "Belanja kebutuhan tanggap darurat bencana sebagaimana dimaksud pada ayat (8) dilakukan dengan pembebanan langsung pada belanja tidak terduga."
+                },
+                {
+                  "nomor": "8b",
+                  "teks": "Belanja kebutuhan tanggap darurat bencana sebagaimana dimaksud pada ayat (8) digunakan hanya untuk pencarian dan penyelamatan korban bencana, pertolongan darurat, evakuasi korban bencana, kebutuhan air bersih dan sanitasi, pangan, sandang, pelayanan kesehatan dan penampungan serta tempat hunian sementara."
+                },
+                {
+                  "nomor": "8c",
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "setelah pernyataan tanggap darurat bencana oleh gubernur, kepala SKPA yang melaksanakan fungsi penanggulangan bencana mengajukan Rencana Kebutuhan Belanja (RKB) tanggap darurat bencana kepada PPKA selaku BUA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "PPKA selaku BUA mencairkan dana tanggap darurat bencana kepada Kepala SKPA yang melaksanakan fungsi penanggulangan bencana paling lambat 1 (satu) hari kerja terhitung sejak diterimanya RKB;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pencairan dana tanggap darurat bencana dilakukan dengan mekanisme TU dan diserahkan kepada bendahara pengeluaran SKPA yang melaksanakan fungsi penanggulangan bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penggunaan dana tanggap darurat bencana dicatat pada Buku Kas Umum tersendiri oleh Bendahara Pengeluaran pada SKPA yang melaksanakan fungsi penanggulangan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kepala SKPA yang melaksanakan fungsi penanggulangan bencana bertanggungjawab secara fisik dan keuangan terhadap penggunaan dana tanggap darurat bencana yang dikelolanya; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pertanggungjawaban atas penggunaan dana tanggap darurat bencana disampaikan oleh kepala SKPA yang melaksanakan fungsi penanggulangan bencana kepada PPKA dengan melampirkan bukti-bukti pengeluaran yang sah dan lengkap atau surat pernyataan tanggung jawab belanja."
+                    }
+                  ],
+                  "teks": "Tata cara pelaksanaan, penatausahaan, dan pertanggungjawaban belanja kebutuhan tanggap darurat bencana sebagaimana dimaksud pada ayat (8b) dilakukan dengan tahapan sebagai berikut:"
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Dalam hal keadaan darurat terjadi setelah ditetapkannya perubahan APBA, Pemerintah Aceh dapat melakukan pengeluaran yang belum tersedia anggarannya, dan pengeluaran tersebut disampaikan dalam laporan."
+                },
+                {
+                  "nomor": 10,
+                  "teks": "Dasar pengeluaran untuk kegiatan-kegiatan sebagaimana dimaksud pada ayat (9) diformulasikan terlebih dahulu dalam RKA-SKPA untuk dijadikan dasar pengesahan DPA-SKPA oleh PPKA setelah memperoleh persetujuan Sekretaris Aceh."
+                },
+                {
+                  "nomor": 11,
+                  "teks": "Pelaksanaan pengeluaran untuk mendanai kegiatan dalam keadaan darurat sebagaimana dimaksud pada ayat (2) dan ayat (5) terlebih dahulu ditetapkan dengan Peraturan Gubernur."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 22,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 269 di ubah, sehingga Pasal 269 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "269"
+          },
+          "pasal": [
+            {
+              "nomor": "269",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Laporan realisasi semester pertama APBA dan prognosis untuk 6 (enam) bulan berikutnya sebagaimana dimaksud dalam Pasal 268 disampaikan kepada DPRA dan Menteri Dalam Negeri paling lambat akhir bulan Juli tahun anggaran berkenaan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 23,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 272 dan Pasal 273 disisipkan 1 (satu) Pasal yakni Pasal 272A, sehingga Pasal 272A berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "272A"
+          },
+          "pasal": [
+            {
+              "nomor": "272A",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Laporan realisasi anggaran sebagaimana dimaksud dalam Pasal 272 ayat (3) huruf a, disampaikan oleh Gubernur kepada Menteri Dalam Negeri paling lambat 3 (tiga) bulan setelah tahun anggaran berakhir."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 24,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 288 diubah, sehingga Pasal 288 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "288"
+          },
+          "pasal": [
+            {
+              "nomor": "288",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur dapat menetapkan SKPA atau Unit Kerja pada SKPA yang tugas dan fungsinya bersifat operasional dalam menyelenggarakan pelayanan umum dengan menerapkan Pola Pengelolaan Keuangan Badan Layanan Umum Aceh sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "BLU Aceh dapat menerima anggaran tambahan dari APBA dan pendapatan BLU Aceh hanya dicatat dalam komponen APBA setiap tahunnya sesuai ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 25,
+          "aksi": "hapus",
+          "instruksi": "Pasal 289 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "289"
+          },
+          "pasal": []
+        },
+        {
+          "no": 26,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 289 dan Pasal 290 disisipkan 1 (satu) Pasal, yakni Pasal 289A, sehingga Pasal 289A berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "289A"
+          },
+          "pasal": [
+            {
+              "nomor": "289A",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam menyelenggarakan dan meningkatkan layanan kepada masyarakat sebagaimana dimaksud dalam Pasal 288, SKPA atau Unit Kerja pada SKPA yang menerapkan PPK-BLU Aceh diberikan fleksibilitas dalam pengelolaan keuangan."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 27,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 293 dan Pasal 294 disisipkan 1 (satu) Pasal, yakni, Pasal 293A, sehingga Pasal 293A berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh",
+            "pasal": "293A"
+          },
+          "pasal": [
+            {
+              "nomor": "293A",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Teknis pola pengelolaan keuangan Badan Layanan Umum Aceh, berpedoman kepada peraturan perundang-undangan yang berlaku secara nasional."
+                }
+              ],
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "penjelasan": [
+        {
+          "label": null,
+          "isi": [
+            {
+              "teks": "Cukup Jelas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [
+        {
+          "label": null,
+          "isi": [
+            {
+              "teks": "Cukup Jelas."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Dalam pelaksanaan kewenangan Pemerintah Aceh sebagimana ditetapkan dalam Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintah Daerah yang diikuti dengan perimbangan keuangan antara pemerintah pusat dan pemerintah daerah sebagaimana diatur dalam Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Pemerintah Daerah, timbul hak dan kewajiban Aceh yang dapat dinilai dengan uang sehingga perlu dikelola dalam satu sistem pengelolaan keuangan Aceh sebagaimana dimaksud yang merupakan subsistem dari sistem pengelolaan keuangan negara dan merupakan elemen pokok dalam penyelenggaraan pemerintahan Aceh.",
+    "Selain ketiga undang-undang tersebut di atas, terdapat beberapa peraturan perundang-undangan yang menjadi acuan pengelolaan keuangan daerah yang menjadi acuan dalam pengelolaan keuangan yang telah terbit dahulu. Peraturan dimaksud adalah Pasal 14 ayat (1) Peraturan Pemerintah Nomor 58 Tahun 2005 tentang Pengelolaan Keuangan Daerah.",
+    "Disamping itu, khusus untuk Pemerintah Aceh dalam hal pengelolaan keuangan telah diatur tersendiri dalam Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "22 Oktober 2014 / 27 Dzulhijjah 1435",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "23 Oktober 2014 / 28 Dzulhijjah 1435",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

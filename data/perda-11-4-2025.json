@@ -1,0 +1,3166 @@
+{
+ "id": "perda-11-4-2025",
+ "slug": "perda-11-4-2025",
+ "format": 1,
+ "jenis": "Peraturan Daerah",
+ "nomor": "4",
+ "tahun": 2025,
+ "wilayah": "11",
+ "daerah": "Aceh",
+ "sebutan": "Qanun Aceh Nomor 4 Tahun 2025",
+ "judul": "Pelindungan Hak Perempuan",
+ "singkatan": "Qanun Aceh 4/2025 Pelindungan Hak Perempuan",
+ "lembaran_negara": "Lembaran Aceh Tahun 2025 Nomor 4, Tambahan Lembaran Aceh Nomor 147",
+ "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+ "pdf_resmi": [
+  {
+   "judul": "Qanun Aceh Nomor 4 Tahun 2025",
+   "peran": "naskah",
+   "url": "https://jdih.acehprov.go.id/dih/detail/c17ff379-8084-47f9-8eba-43db3b738544"
+  }
+ ],
+ "status": {
+  "berlaku": true,
+  "catatan": "Berlaku sejak 30 Juni 2025. Mencabut Qanun Aceh Nomor 6 Tahun 2009 tentang Pemberdayaan dan Perlindungan Perempuan.",
+  "perubahan": []
+ },
+ "konsideran": {
+  "pembuka": [
+   "BISMILLAHIRRAHMANIRRAHIM",
+   "DENGAN NAMA ALLAH YANG MAHA PENGASIH DAN PENYAYANG",
+   "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+   "GUBERNUR ACEH,"
+  ],
+  "menimbang": [
+   "bahwa setiap perempuan berhak untuk mendapatkan rasa aman dan pelindungan dari segala bentuk kekerasan, penyiksaan diskriminasi dan perlakukan salah lainnya yang dapat merendahkan derajat manusia dan melanggar hak asasi manusia sehingga dibutuhkan pengaturan terkait pemenuhan, pelindungan, pemajuan, penghormatan dan penegakan hak perempuan yang berkeadilan, persamaan, toleransi, dan keberagaman sesuai dengan nilai-nilai Islam yang rahmatan li al-'alamin;",
+   "bahwa sejarah dan kebudayaan Aceh telah melahirkan banyak pemimpin dan pejuang perempuan, sehingga pemberdayaan, perlindungan dan pemenuhan hak perempuan secara optimal di Aceh harus terus dilakukan;",
+   "bahwa ketentuan Pasal 231 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, mengamanatkan pelaksanaan kewenangan Pemerintah Aceh dalam kewajiban memajukan dan melindungi hak perempuan serta melakukan upaya pemberdayaan yang bermartabat diatur dengan Qanun Aceh;",
+   "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c perlu membentuk Qanun tentang Pelindungan Hak Perempuan;"
+  ],
+  "mengingat": [
+   "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+   "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonomi Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+   "Undang-Undang Nomor 39 Tahun 1999 tentang Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 165, Tambahan Lembaran Negara Republik Indonesia Nomor 3886);",
+   "Undang-Undang Nomor 23 Tahun 2004 tentang Penghapusan Kekerasan Dalam Rumah Tangga (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 95, Tambahan Lembaran Negara Republik Indonesia Nomor 4419);",
+   "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Nomor 4633);",
+   "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);",
+   "Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 120, Tambahan Lembaran Negara Republik Indonesia Nomor 6792);",
+   "Peraturan Pemerintah Nomor 61 Tahun 2014 tentang Kesehatan Reproduksi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 5559);",
+   "Peraturan Menteri Pemberdayaan Perempuan Dan Perlindungan Anak Nomor 2 Tahun 2022 tentang Standar Layanan Perlindungan Perempuan Dan Anak (Berita Negara Republik Indonesia Tahun 2022 Nomor 85);"
+  ],
+  "persetujuan": [
+   "Dengan Persetujuan Bersama",
+   "DEWAN PERWAKILAN RAKYAT ACEH",
+   "dan",
+   "GUBERNUR ACEH"
+  ],
+  "memutuskan": "QANUN TENTANG PELINDUNGAN HAK PEREMPUAN."
+ },
+ "isi": [
+  {
+   "jenis": "bab",
+   "nomor": "I",
+   "judul": "KETENTUAN UMUM",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "1",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "1",
+         "teks": "Pelindungan Hak Perempuan adalah segala upaya terarah, terpadu dan berkelanjutan yang ditujukan untuk pemenuhan, perlindungan, pemajuan, penghormatan dan penegakan hak perempuan secara konsisten dan sistematis untuk mencapai keadilan gender."
+        },
+        {
+         "label": "2",
+         "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang gubernur."
+        },
+        {
+         "label": "3",
+         "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan Pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundangundangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+        },
+        {
+         "label": "4",
+         "teks": "Pemerintah Aceh adalah pemerintahan daerah provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-undang Dasar Negara Republik Indonesia tahun 1945 yeng menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintahan Daerah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+        },
+        {
+         "label": "5",
+         "teks": "Pemerintah Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh pemerintah kabupaten/kota dan Dewan Perwakilan Rakyat Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+        },
+        {
+         "label": "6",
+         "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+        },
+        {
+         "label": "7",
+         "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+        },
+        {
+         "label": "8",
+         "teks": "Bupati/Walikota adalah kepala pemerintah daerah kabupaten/kota."
+        },
+        {
+         "label": "9",
+         "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat SKPA adalah Perangkat Pemerintah Aceh."
+        },
+        {
+         "label": "10",
+         "teks": "Dinas adalah adalah SKPA yang menyelenggarakan urusan pemerintahan bidang pemberdayaan perempuan dan perlindungan anak."
+        },
+        {
+         "label": "11",
+         "teks": "Hak Perempuan adalah semua hak yang dimiliki oleh setiap perempuan yang merupakan hak asasi manusia."
+        },
+        {
+         "label": "12",
+         "teks": "Pemberdayaan Perempuan adalah upaya peningkatan kemampuan perempuan untuk memperoleh akses dan kontrol terhadap semua sumber daya dalam seluruh aspek kehidupan."
+        },
+        {
+         "label": "13",
+         "teks": "Perlindungan Perempuan adalah upaya penanganan untuk melindungi dan memenuhi hak perempuan dari segala bentuk tindak kekerasan, diskriminasi dan masalah lainnya."
+        },
+        {
+         "label": "14",
+         "teks": "Lembaga Penyedia Layanan Perlindungan Perempuan adalah lembaga berbadan hukum milik pemerintah atau masyarakat yang melakukan upaya perlindungan perempuan dari kekerasan, baik dalam bentuk kegiatan, pelayanan, kebijakan, maupun administrasi."
+        },
+        {
+         "label": "15",
+         "teks": "Gender adalah nilai, peran, dan tanggung jawab perempuan dan laki-laki yang dikonstruksikan secara sosial dan budaya masyarakat sesuai dengan prinsip syariat Islam."
+        },
+        {
+         "label": "16",
+         "teks": "Keadilan Gender adalah suatu kondisi yang adil dalam hubungan antara perempuan dan laki-laki."
+        },
+        {
+         "label": "17",
+         "teks": "Korban adalah perempuan yang mengalami penderitaan fisik, mental, seksual, dan/atau kerugian ekonomi yang diakibatkan oleh kekerasan dan/atau diskriminasi."
+        },
+        {
+         "label": "18",
+         "teks": "Kekerasan terhadap perempuan adalah setiap tindakan yang berakibat atau mungkin berakibat kesengsaraan atau penderitaan perempuan secara fisik, psikis, seksual, ekonomi, sosial, termasuk ancaman tindakan tertentu, pemaksaan atau perampasan kemerdekaan secara sewenang-wenang, baik yang terjadi di depan umum dan/atau dalam lingkungan kehidupan pribadi."
+        },
+        {
+         "label": "19",
+         "teks": "Diskriminasi adalah setiap pembedaan, pengucilan atau pembatasan yang dibuat atas dasar jenis kelamin, yang mempunyai pengaruh atau tujuan untuk mengurangi atau menghapuskan pengakuan, penikmatan atau penggunaan hak-hak azasi manusia dan kebebasan-kebebasan pokok di bidang politik, ekonomi, sosial, budaya, sipil atau bentuk lainnya oleh kaum perempuan, terlepas dari status perkawinan mereka, atas dasar persamaan antara laki-laki dan perempuan."
+        },
+        {
+         "label": "20",
+         "teks": "Penyandang Disabilitas adalah setiap orang yang mengalami keterbatasan fisik, intelektual, mental, dan/atau sensorik dalam jangka waktu lama yang dalam berinteraksi dengan lingkungan dapat mengalami hambatan dan kesulitan untuk berpartisipasi secara penuh dan efektif dengan warga negara lainnya berdasarkan kesamaan hak."
+        },
+        {
+         "label": "21",
+         "teks": "Hak Perempuan adalah semua hak yang dimiliki oleh setiap perempuan yang merupakan hak asasi manusia."
+        }
+       ],
+       "teks": "Dalam Qanun Aceh ini yang dimaksud dengan:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "II",
+   "judul": "ASAS, MAKSUD DAN TUJUAN SERTA RUANG LINGKUP",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "2",
+     "penjelasan": [
+      {
+       "label": "Huruf a",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas nilai-nilai syariat islam” adalah dalam penyelenggaraan pemberdayaan dan pelindungan perempuan harus menjunjung tinggi atau menghormati nilai-nilai keislaman yang rahmatanlilalamin."
+        }
+       ]
+      },
+      {
+       "label": "Huruf b",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas kepastian hukum” adalah penyelenggaraan pemberdayaan dan pelindungan perempuan memberikan jaminan bahwa hukum yang berlaku didasarkan pada kebijakan yang dirumuskan dalam peraturan perundang-undangan dan tidak saling bertentangan."
+        }
+       ]
+      },
+      {
+       "label": "Huruf c",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan \"asas kepentingan umum\" adalah asas yang mendahulukan kesejahteraan umum dengan cara yang aspiratif, akomodatif, dan selektif."
+        }
+       ]
+      },
+      {
+       "label": "Huruf d",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas keadilan gender” adalah perlakuan adil yang diberikan kepada perempuan maupun laki-laki sesuai dengan kebutuhannya."
+        }
+       ]
+      },
+      {
+       "label": "Huruf e",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas pemberdayaan” adalah peningkatan pengetahuan, keterampilan, dan kemampuan untuk mengambil keputusan menentukan pilihan."
+        }
+       ]
+      },
+      {
+       "label": "Huruf f",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas penghormatan atas hak asasi manusia” adalah menjunjung tinggi hak asasi yang melekat pada warga negara, serta melindungi harkat dan martabat sebagai manusia."
+        }
+       ]
+      },
+      {
+       "label": "Huruf g",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas keadilan yang inklusif dan kemuliaan perempuan” adalah penempatan perempuan dalam posisi yang terhormat, pengakuan dan penghargaan terhadap kontribusi yang setara dengan laki-laki."
+        }
+       ]
+      },
+      {
+       "label": "Huruf h",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas profesionalitas, akuntabilitas dan transparansi” adalah adalah penyelenggaraan pemberdayaan dan pelindungan perempuan mengacu pada komitmen menjalankan tugas dengan kompetensi keahlian dan etika yang tinggi, bertanggungjawab penuh serta memastikan akses yang mudah dan jelas."
+        }
+       ]
+      },
+      {
+       "label": "Huruf i",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas non diskriminasi” adalah penyelenggaraan pemberdayaan dan pelindungan terhadap perempuan yang memastikan setiap warga negara mendapatkan pelindungan dan pelayanan yang sama tanpa memandang suku, agama, ras, golongan, jenis kelamin, etnis, budaya dan bahasa, pilihan politik, status hukum, kondisi fisik dan mental, serta kondisi sosial ekonomi. Perlakuan atau tindakan khusus kepada kelompok-kelompok perempuan rentan dengan tujuan agar memperoleh kesetaraan hak tidak termasuk tindakan diskriminasi."
+        }
+       ]
+      },
+      {
+       "label": "Huruf j",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan “asas pelindungan dan pemenuhan hak korban” adalah kepastian dan jaminan pelindungan dari ancaman lebih lanjut atau keberulangan kekerasan yang dialami serta jaminan pemenuhan hak yang diatur dalam qanun ini."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "nilai-nilai syariat Islam;"
+        },
+        {
+         "label": "b",
+         "teks": "kepastian hukum;"
+        },
+        {
+         "label": "c",
+         "teks": "kepentingan umum;"
+        },
+        {
+         "label": "d",
+         "teks": "keadilan gender;"
+        },
+        {
+         "label": "e",
+         "teks": "pemberdayaan;"
+        },
+        {
+         "label": "f",
+         "teks": "penghormatan atas hak asasi manusia;"
+        },
+        {
+         "label": "g",
+         "teks": "keadilan yang inklusif dan kemuliaan perempuan;"
+        },
+        {
+         "label": "h",
+         "teks": "profesionalitas, akuntabilitas dan transparansi;"
+        },
+        {
+         "label": "i",
+         "teks": "non diskriminasi; dan"
+        },
+        {
+         "label": "j",
+         "teks": "pelindungan dan pemenuhan hak korban."
+        }
+       ],
+       "teks": "Pelindungan Hak Perempuan berasaskan:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "3",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Qanun ini bermaksud sebagai pedoman bagi Pemerintah Aceh, organisasi, dan masyarakat dalam memperkuat strategi dan dukungan kebijakan serta anggaran dalam rangka optimalisasi penyelenggaraan Pelindungan Hak Perempuan."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "4",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "meningkatkan partisipasi perempuan dalam proses pembangunan;"
+        },
+        {
+         "label": "b",
+         "teks": "meningkatkan kualitas hidup perempuan agar mampu mengembangkan diri dan berpartisipasi secara optimal sesuai dengan fungsi sosial dalam perkembangan kehidupan masyarakat;"
+        },
+        {
+         "label": "c",
+         "teks": "memberikan jaminan kepada perempuan untuk dapat memenuhi haknya sebagai manusia dalam segala aspek kehidupan;"
+        },
+        {
+         "label": "d",
+         "teks": "memberikan rasa aman kepada perempuan dalam segala aspek kehidupan; dan"
+        },
+        {
+         "label": "e",
+         "teks": "memperkuat strategi pelaksanaan dalam Pelindungan Hak Perempuan."
+        }
+       ],
+       "teks": "Qanun ini bertujuan:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "5",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "asas, maksud dan tujuan serta ruang lingkup;"
+        },
+        {
+         "label": "b",
+         "teks": "hak dan kewajiban perempuan;"
+        },
+        {
+         "label": "c",
+         "teks": "kewajiban dan tanggung jawab Pemerintah Aceh;"
+        },
+        {
+         "label": "d",
+         "teks": "strategi pemberdayaan dan pelindungan Perempuan;"
+        },
+        {
+         "label": "e",
+         "teks": "partisipasi masyarakat;"
+        },
+        {
+         "label": "f",
+         "teks": "pengawasan dan evaluasi;"
+        },
+        {
+         "label": "g",
+         "teks": "penghargaan; dan"
+        },
+        {
+         "label": "h",
+         "teks": "pendanaan."
+        }
+       ],
+       "teks": "Ruang lingkup pengaturan dalam qanun ini meliputi:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "III",
+   "judul": "HAK DAN KEWAJIBAN PEREMPUAN",
+   "isi": [
+    {
+     "jenis": "bagian",
+     "nomor": "Kesatu",
+     "judul": "Hak Perempuan",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "6",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "hak bebas dari kekerasan dan tindakan diskriminasi;"
+          },
+          {
+           "label": "b",
+           "teks": "hak keamanan dan perdamaian;"
+          },
+          {
+           "label": "c",
+           "teks": "hak beribadah;"
+          },
+          {
+           "label": "d",
+           "teks": "hak pengakuan dan penghargaan;"
+          },
+          {
+           "label": "e",
+           "teks": "hak pendidikan, teknologi dan pengetahuan;"
+          },
+          {
+           "label": "f",
+           "teks": "hak kesehatan dan kesehatan reproduksi;"
+          },
+          {
+           "label": "g",
+           "teks": "hak sosial dan politik;"
+          },
+          {
+           "label": "h",
+           "teks": "hak berkeluarga dan melanjutkan keturunan;"
+          },
+          {
+           "label": "i",
+           "teks": "hak pekerjaan dan ekonomi;"
+          },
+          {
+           "label": "j",
+           "teks": "hak mengelola lingkungan dan sumber daya alam yang berkelanjutan;"
+          },
+          {
+           "label": "k",
+           "teks": "hak budaya, seni, dan olahraga;"
+          },
+          {
+           "label": "l",
+           "teks": "hak informasi;"
+          },
+          {
+           "label": "m",
+           "teks": "hak berpartisipasi dalam pembangunan; dan"
+          },
+          {
+           "label": "n",
+           "teks": "hak lain sesuai ketentuan peraturan perundang-undangan."
+          }
+         ],
+         "teks": "Hak Perempuan meliputi:"
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "1",
+       "judul": "Hak Bebas dari Kekerasan dan Tindakan Diskriminasi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "7",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “kekerasan di ruang publik” adalah kekerasan yang terjadi di luar lingkungan rumah tangga."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “rehabilitasi medis” adalah proses pengobatan secara terpadu untuk pemulihan fisik dan psikis perempuan korban tindak kekerasan."
+            },
+            {
+             "teks": "Yang dimaksud dengan “rehabilitasi sosial” adalah bantuan dalam bentuk motivasi dan diagnosis psikososial, perawatan, pelatihan dan pembinaan kewirausahaan, bimbingan mental spiritual, bimbingan fisik, bimbingan sosial, dan konseling psikososial, dan pelayanan aksesibilitas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “akomodasi yang layak” adalah modifikasi dan penyesuaian yang tepat dan diperlukan untuk menjamin penikmatan atau pelaksanaan semua hak asasi manusia dan kebebasan fundamental untuk penyandang disabilitas berdasarkan kesetaraan."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “Restitusi” adalah ganti kerugian yang diberikan kepada korban atau keluarganya oleh pelaku tindak pidana atau pihak ketiga."
+            },
+            {
+             "teks": "Yang dimaksud dengan “Kompensasi” adalah ganti kerugian yang diberikan oleh negara kepada korban atau keluarga korban"
+            }
+           ]
+          },
+          {
+           "label": "Ayat (5)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak bebas dari segala bentuk kekerasan dan Diskriminasi baik dalam rumah tangga maupun di ruang publik."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan Korban kekerasan berhak atas layanan rehabilitasi medis dan rehabilitasi sosial."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan Korban kekerasan yang berhadapan dengan hukum berhak atas proses hukum yang adil, pendampingan dan fasilitas serta akomodasi yang layak sesuai kebutuhannya."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan korban kekerasan berhak atas restitusi dan kompensasi."
+          },
+          {
+           "nomor": 5,
+           "teks": "Ketentuan lebih lanjut mengenai restitusi dan kompensasi sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Gubernur."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "2",
+       "judul": "Hak Keamanan dan Perdamaian",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "8",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “Perempuan eks kombatan” adalah perempuan yang mengambil bagian langsung atas nama salah satu pihak dalam konflik bersenjata."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (4)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak untuk hidup dalam kondisi aman dan menikmati perdamaian."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak untuk turut serta dalam upaya penyelesaian perselisihan atau konflik sosial."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak untuk ikut serta dalam merawat perdamaian di semua sektor dan tingkatan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan eks kombatan berhak atas pengakuan eksistensinya sebagai bagian dari perdamaian dan terlibat dalam proses reintegrasi sosial."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "9",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (3)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “Reparasi” adalah pemulihan terhadap korban yang harus segera didapatkan."
+            },
+            {
+             "teks": "Yang dimaksud dengan Rehabilitasi adalah Rehabilitasi adalah pemulihan harkat dan martabat seseorang yang menyangkut kehormatan, nama baik, jabatan, termasuk pemulihan kondisi fisik, psikis, maupun status sosial, melalui pemberian layanan medis, psikologis, hukum, dan sosial pada korban sesuai kebutuhannya."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan Korban konflik berhak atas pengungkapan kebenaran, keadilan, dan rekonsiliasi sesuai ketentuan peraturan perundang-undangan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan Korban konflik berhak atas pengakuan terhadap penderitaan yang dialami."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan Korban konflik berhak mendapatkan reparasi, restitusi, rehabilitasi dan kompensasi."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan Korban konflik yang mengalami disabilitas berhak atas akses terhadap program kemandirian ekonomi sesuai dengan potensi dan ragam disabilitas."
+          },
+          {
+           "nomor": 5,
+           "teks": "Perempuan Korban konflik yang berusia lanjut berhak atas asistensi sosial dan layanan kesehatan serta alat bantu yang dibutuhkan untuk meningkatkan kualitas hidupnya."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "3",
+       "judul": "Hak Beribadah",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "10",
+         "penjelasan": [
+          {
+           "label": "Ayat (1)",
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “ruang publik” adalah suatu tempat atau ruang bekerja di perkantoran, pabrik, pasar, kebun, dan fasilitas lain yang biasa diketahui atau dapat diakses oleh umum."
+            }
+           ]
+          },
+          {
+           "label": "Ayat (2)",
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak untuk menjalankan ibadah di lingkungan kerja dan ruang publik serta mendapatkan fasilitas sesuai dengan kebutuhannya."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak mendapatkan jaminan untuk menjalankan ibadah dalam rumah tangga."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "4",
+       "judul": "Hak Pengakuan dan Penghargaan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "11",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Perempuan berhak atas pengakuan dan penghargaan terhadap intelektualitas, karya, dan kontribusinya bagi perubahan dalam kehidupan sosial masyarakat."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "12",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak menduduki setiap posisi pada semua tingkatan sosial dan struktural."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak atas kesempatan, peningkatan kapasitas, dan promosi jabatan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Kesempatan peningkatan kapasitas, dan promosi jabatan sebagaimana dimaksud pada ayat (2) dilaksanakan dengan upaya khusus."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "5",
+       "judul": "Hak Pendidikan, Teknologi dan Pengetahuan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "13",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak memperoleh pendidikan dan pengajaran pada semua jenis dan jenjang pendidikan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Hak sebagaimana pada ayat (1) dilaksanakan tanpa hambatan dan tekanan apapun dalam rangka meningkatkan keterampilan dan kualitas hidup."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak atas kesempatan untuk memperoleh beasiswa pendidikan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan berhak mendapat jaminan penerapan teknologi yang ramah lingkungan dan tidak merugikan perempuan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "14",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan yang hamil karena pernikahan di bawah usia 19 (sembilan belas) tahun dan berada dalam pendidikan formal dan/atau non formal berhak untuk melanjutkan pendidikan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan korban kekerasan seksual atau yang hamil karena tindak kekerasan seksual dan berada dalam pendidikan formal dan/atau non formal berhak mendapatkan upaya khusus untuk melanjutkan pendidikan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Pelaksanaan hak melanjutkan pendidikan sebagaimana dimaksud pada ayat (1) dan ayat (2) menjadi tanggung jawab Pemerintah Aceh melalui SKPA yang menyelenggarakan urusan pemerintahan bidang pendidikan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Dalam pelaksanaan hak melanjutkan pendidikan sebagaimana dimaksud pada ayat (1) dan ayat (2) SKPA terkait dapat memberikan pendampingan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "6",
+       "judul": "Hak Kesehatan dan Kesehatan Reproduksi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "15",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak dan dijamin untuk mendapatkan pelayanan kesehatan khusus oleh tenaga medis dan paramedis perempuan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak memilih menggunakan atau tidak menggunakan alat kontrasepsi, serta menentukan waktu dan cara kehamilannya dengan persetujuan bersama suami."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "16",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan dijamin untuk mendapat dan mengakses pelayanan, sarana dan prasarana kesehatan serta kesehatan reproduksi yang berkualitas untuk meningkatkan kualitas hidup perempuan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak atas informasi dan edukasi tentang asi ekslusif serta ruangan khusus untuk menyusui pada semua tempat pelayanan publik."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak untuk mendapatkan informasi yang benar dan lengkap terkait kesehatan pada masa pra kehamilan, kehamilan, dan setelah melahirkan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "17",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan yang mengalami kehamilan akibat perkosaan dan/atau mengganggu kesehatan mentalnya berhak untuk menggugurkan kandungannya."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pengguguran kandungan sebagaimana pada ayat (1) dilakukan sebelum 120 (seratus dua puluh) hari dan berdasarkan rekomendasi dari dokter pada rumah sakit pemerintah."
+          },
+          {
+           "nomor": 3,
+           "teks": "Prosedur dan tatacara Pengguguran kandungan sebagaimana pada ayat (1) dan ayat (2) dilaksanakan sesuai peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "18",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Yang dimaksud dengan “Penyelidikan epidemiologis” adalah penyelidikan terhadap seluruh penduduk dan makhluk hidup lainnya, benda dan lingkungan yang diduga ada kaitannya dengan terjadinya wabah yang bertujuan untuk:"
+            },
+            {
+             "butir": "a",
+             "teks": "mengetahui sebab-sebab penyakit wabah;"
+            },
+            {
+             "butir": "b",
+             "teks": "Menentukan faktor penyebab timbulnya wabah;"
+            },
+            {
+             "butir": "c",
+             "teks": "mengetahui kelompok masyarakat yang terancam terkena wabah; dan"
+            },
+            {
+             "butir": "d",
+             "teks": "menentukan cara penanggulangan."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Perempuan berhak untuk mendapatkan upaya penanggulangan wabah penyakit terkait dengan kesehatan reproduksinya meliputi penyelidikan epidemiologis, pemeriksaan, pengobatan, perawatan dan isolasi penderita termasuk tindakan karantina, pencegahan dan pengebalan, pemusnahan penyebab penyakit, dan penanganan jenazah akibat wabah."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "19",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Perempuan dengan HIV/AIDS yang mengalami masalah dengan kehamilan, keguguran dan/atau melahirkan berhak mendapatkan pelindungan, informasi dan penanganan kesehatan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "7",
+       "judul": "Hak Sosial dan Politik",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "20",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak atas kebebasan berpikir, berbicara mengeluarkan pendapat sesuai pengetahuannya."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak berekspresi, berkreasi, dan berserikat, serta memperoleh jaminan untuk pemenuhan hak tersebut."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak memperoleh jaminan untuk berpartisipasi dalam bidang legislatif, eksekutif, dan yudikatif sebagai wujud pemenuhan hak politiknya tanpa ada hambatan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "21",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak dan dijamin untuk memperoleh pendidikan politik dalam upaya peningkatan kualitas dan partisipasinya dalam bidang politik."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak untuk memilih dan dipilih dalam pemilihan eksekutif dan legislatif pada semua tingkatan."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan eks kombatan dan kelompok rentan berhak untuk berkumpul, berserikat dan membentuk organisasi."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan berhak dan dijamin untuk terlibat dalam pengambilan kebijakan di pemerintahan dan non pemerintahan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "8",
+       "judul": "Hak Berkeluarga dan Melanjutkan Keturunan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "22",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan dan calon pasangannya berhak untuk mendapatkan pendidikan pranikah."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak untuk melakukan pernikahan secara sah dan tercatat sesuai ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "23",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": null,
+           "teks": "Perempuan berhak untuk melanjutkan keturunan atau tidak melanjutkan keturunan berdasarkan kesepakatan bersama suami."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "24",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak untuk melakukan cerai gugat sesuai ketentuan peraturan perundang-undangan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak atas nafkah sebagaimana yang diatur dalam peraturan perundang-undangan dan/atau putusan Pengadilan yang telah berkekuatan hukum tetap apabila terjadi perceraian."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak atas harta bersama yang diperoleh selama dalam pernikahan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan berhak menjadi wali asuh dan pengelolaan harta anak berdasarkan putusan pengadilan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "9",
+       "judul": "Hak Pekerjaan dan Ekonomi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "25",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak atas pekerjaan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Hak Pekerjaan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara mandiri, formal atau informal."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak memperoleh upah yang sama serta hak-hak lain yang mengikuti sesuai ketentuan peraturan perundang-undangan."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan eks kombatan dan Perempuan Rawan Sosial Ekonomi berhak atas akses terhadap program pemulihan ekonomi."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "26",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "keselamatan dan kesehatan kerja;"
+            },
+            {
+             "label": "b",
+             "teks": "jaminan sosial;"
+            },
+            {
+             "label": "c",
+             "teks": "moral dan kesusilaan; dan"
+            },
+            {
+             "label": "d",
+             "teks": "perlakuan yang sesuai dengan harkat dan martabat manusia sesuai syariat Islam."
+            }
+           ],
+           "teks": "Setiap Perempuan yang bekerja untuk memenuhi kebutuhan diri dan keluarganya mempunyai hak untuk perlindungan meliputi:"
+          },
+          {
+           "nomor": 2,
+           "teks": "Setiap Perempuan yang bekerja berhak mendapatkan upah penuh pada saat menjalankan cuti keguguran, hamil, melahirkan, dan setelah melahirkan sesuai dengan ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "27",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Setiap pekerja perempuan yang bekerja secara mandiri berhak atas jaminan sosial ketenagakerjaan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Pekerja perempuan yang bekerja secara mandiri sebagaimana dimaksud pada ayat (1) merupakan perempuan yang tidak bekerja pada perusahaan atau orang lain."
+          },
+          {
+           "nomor": 3,
+           "teks": "Jaminan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai ketentuan peraturan perundang-undangan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "28",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak untuk mengelola sumber daya di sekitar komunitasnya dan memperoleh manfaat atas sumber daya tersebut."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak memiliki tempat tinggal dan aset lainnya dengan sertifikat atas nama dirinya dan/atau nama bersama."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan berhak mendapat keadilan atas kepemilikan rumah dan harta benda lainnya yang diwariskan oleh orang tua, suami, atau keluarga lainnya."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "10",
+       "judul": "Hak Mengelola Lingkungan dan Sumber Daya Alam yang Berkelanjutan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "29",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak atas lingkungan yang bersih dan lestari dan pengelolaan sumber daya alam yang berkelanjutan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak atas akses langsung pada lingkungan yang bersih dan sehat di tempat tinggal, tempat kerja, institusi pendidikan, serta tempat-tempat pelayanan dan fasilitas umum."
+          },
+          {
+           "nomor": 3,
+           "teks": "Perempuan dijamin untuk tidak mendapatkan dampak dan risiko dari pengelolaan sumber daya alam dan penggunaan teknologi dengan konsekuensi yang tidak dapat diperbaiki."
+          },
+          {
+           "nomor": 4,
+           "teks": "Perempuan yang menerima dampak dan risiko kerusakan sumber daya alam berhak mendapat kompensasi dan rehabilitasi"
+          },
+          {
+           "nomor": 5,
+           "teks": "Perempuan berhak untuk penguatan dan berpartisipasi dalam berbagai program perencanaan, pengelolaan serta pengawasan lingkungan hidup dan sumber daya alam yang berkelanjutan."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "11",
+       "judul": "Hak Budaya, Seni, dan Olahraga",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "30",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak untuk mengembangkan budaya, seni, dan olahraga sesuai dengan bakat minat perempuan."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak untuk mengekspresikan serta menikmati budaya, seni, dan olahraga sesuai dengan nilai-nilai syariat Islam."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "12",
+       "judul": "Hak Informasi",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "31",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak mendapatkan akses informasi publik secara transparan dan akuntabel."
+          },
+          {
+           "nomor": 2,
+           "teks": "Perempuan berhak mendapatkan akses informasi dan pelayanan kesehatan yang optimal dan berkualitas."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "jenis": "paragraf",
+       "nomor": "13",
+       "judul": "Hak Berpartisipasi dalam Pembangunan",
+       "isi": [
+        {
+         "jenis": "pasal",
+         "nomor": "32",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak untuk berpartisipasi dalam proses perencanaan, pelaksanaan, dan evaluasi pembangunan Aceh."
+          },
+          {
+           "nomor": 2,
+           "teks": "Partisipasi sebagaimana ayat (1) dilaksanakan melalui keikutsertaan dalam musyawarah perencanaan pembangunan dan kontribusi nyata dalam pelaksanaan dan evaluasi pembangunan."
+          }
+         ]
+        },
+        {
+         "jenis": "pasal",
+         "nomor": "33",
+         "penjelasan": [
+          {
+           "label": null,
+           "isi": [
+            {
+             "teks": "Cukup jelas."
+            }
+           ]
+          }
+         ],
+         "riwayat": [],
+         "ayat": [
+          {
+           "nomor": 1,
+           "teks": "Perempuan berhak berpartisipasi dalam manajemen kebencanaan."
+          },
+          {
+           "nomor": 2,
+           "huruf": [
+            {
+             "label": "a",
+             "teks": "menentukan proses pemecahan terhadap suatu permasalahan yang menyangkut kepentingan perempuan; dan"
+            },
+            {
+             "label": "b",
+             "teks": "pengambilan keputusan menyangkut kepentingan perempuan baik terkait kuantitas maupun kualitas tanpa adanya diskriminasi."
+            }
+           ],
+           "teks": "Partisipasi dalam manajemen kebencanaan sebagaimana pada ayat (1) dilakukan dalam hal:"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Kedua",
+     "judul": "Kewajiban Perempuan",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "34",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Perempuan berkewajiban menjalankan peran dan fungsinya dalam keluarga dan masyarakat untuk keberlangsungan generasi Aceh yang sehat, berkualitas dan bermartabat."
+        },
+        {
+         "nomor": 2,
+         "teks": "Perempuan berkewajiban berkontribusi bermakna dalam pembangunan sesuai potensinya."
+        },
+        {
+         "nomor": 3,
+         "teks": "Perempuan mempunyai kewajiban lain sesuai ketentuan peraturan perundang-undangan."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "IV",
+   "judul": "KEWAJIBAN DAN TANGGUNGJAWAB PEMERINTAH ACEH",
+   "isi": [
+    {
+     "jenis": "bagian",
+     "nomor": "Kesatu",
+     "judul": "Umum",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "35",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban dan bertanggung jawab dalam Pelindungan Hak Perempuan."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "Pemberdayaan Perempuan; dan"
+          },
+          {
+           "label": "b",
+           "teks": "Perlindungan Perempuan."
+          }
+         ],
+         "teks": "Pelindungan Hak Perempuan sebagaimana dimaksud pada ayat (1) meliputi:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "36",
+       "penjelasan": [
+        {
+         "label": "Ayat (1)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2)",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “upaya khusus sementara” adalah kebijakan yang diambil bertujuan agar perempuan memperoleh peluang yang setara dengan kelompok/golongan lain."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban dan bertanggung jawab melaksanakan kebijakan afirmasi dalam pelindungan hak perempuan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Kebijakan afirmasi sebagaimana dimaksud pada ayat (1) dilakukan sebagai upaya khusus sementara dalam kebijakan perencanaan, pelaksanaan dan pengawasan program yang ditujukan khusus untuk perempuan yang bertujuan agar perempuan memperoleh peluang yang setara dengan kelompok/ golongan lain dalam bidang yang sama."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Kedua",
+     "judul": "Kewajiban Pemerintah Aceh dalam Pemberdayaan Perempuan",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "37",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh berkewajiban untuk menjamin terlaksananya hak Perempuan sebagaimana dimaksud dalam Pasal 6."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "38",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menciptakan program dan kegiatan untuk peningkatan kapasitas perempuan dalam berbagai bidang kehidupan yang responsif dan inklusif."
+        },
+        {
+         "nomor": 2,
+         "teks": "Program dan kegiatan sebagaimana dimaksud pada ayat (1) dilakukan secara periodik dan berkelanjutan."
+        },
+        {
+         "nomor": 3,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "peningkatan pengetahuan;"
+          },
+          {
+           "label": "b",
+           "teks": "peningkatan kapasitas untuk mitigasi kebencanaan;"
+          },
+          {
+           "label": "c",
+           "teks": "penguatan keahlian dan keterampilan;"
+          },
+          {
+           "label": "d",
+           "teks": "pengembangan usaha ekonomi poduktif; dan"
+          },
+          {
+           "label": "e",
+           "teks": "usaha lain untuk peningkatan kapasitas pemberdayaan Perempuan."
+          }
+         ],
+         "teks": "Peningkatan kapasitas sebagaimana dimaksud pada ayat (1) meliputi:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "39",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh mengintegrasikan kebijakan, program dan kegiatan pemberdayaan dan pelindungan perempuan ke dalam perencanaan pembangunan Aceh."
+        },
+        {
+         "nomor": 2,
+         "teks": "Pengintegrasian program dan kegiatan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh SKPA terkait dan dituangkan dalam dokumen perencanaan dan anggaran yang meliputi rencana pembangunan jangka panjang, menengah, dan tahunan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "40",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh melakukan penguatan kapasitas kelembagaan pengarustamaan gender."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "41",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh berkewajiban menyediakan akses informasi yang terintegrasi dan mudah dipahami terkait layanan dasar, peningkatan pengetahuan dan keterampilan, perencanaan dan pelaksanaan serta evaluasi pembangunan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "42",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh berkewajiban memfasilitasi dan mengawasi pendidikan politik bagi perempuan yang dilakukan oleh partai politik."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Ketiga",
+     "judul": "Kewajiban Pemerintah Aceh Dalam Pelindungan Perempuan",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "43",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh berkewajiban melaksanakan kebijakan, program dan kegiatan pelindungan perempuan untuk menghapus segala bentuk diskriminasi dan tindak kekerasan terhadap perempuan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "44",
+       "penjelasan": [
+        {
+         "label": "Ayat (1)",
+         "isi": [
+          {
+           "teks": "Yang dimaksud dengan “konflik bersenjata” adalah sebuah aksi fisik dan non-fisik dengan menggunakan kekerasan antara dua atau lebih kelompok untuk melakukan dominasi di wilayah yang dipertentangkan."
+          },
+          {
+           "teks": "Yang dimaksud dengan “konflik sosial” adalah pertentangan antara kelompok atau individu maupun kelompok yang diikuti Tindakan saling mengancam dan elakukan kekerasan antara satu dengan yang lainnya."
+          }
+         ]
+        },
+        {
+         "label": "Ayat (2)",
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menyediakan program reparasi dan kompensasi untuk perempuan korban konflik bersenjata dan konflik sosial."
+        },
+        {
+         "nomor": 2,
+         "teks": "Pemerintah Aceh berkewajiban menyediakan pendampingan hukum bagi perempuan miskin yang berhadapan dengan hukum."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "45",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh menjamin alokasi anggaran untuk pelayanan perempuan korban kekerasan secara komprehensif."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "penyediaan visum et repertum;"
+          },
+          {
+           "label": "b",
+           "teks": "layanan kesehatan fisik dan psikologis;"
+          },
+          {
+           "label": "c",
+           "teks": "penyediaan rumah aman;"
+          },
+          {
+           "label": "d",
+           "teks": "pelayanan pendampingan;"
+          },
+          {
+           "label": "e",
+           "teks": "reintegrasi sosial; dan"
+          },
+          {
+           "label": "f",
+           "teks": "perlindungan perempuan korban kekerasan di lingkungan tempat tinggal."
+          }
+         ],
+         "teks": "Pelayanan sebagaimana dimaksud:"
+        },
+        {
+         "nomor": 3,
+         "teks": "Pelayanan sebagaimana dimaksud pada ayat (2) dilaksanakan oleh Rumah Sakit Pemerintah Aceh, Dinas yang menyelenggarakan urusan pemerintahan bidang sosial dan Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak (UPTD-PPA) di bawah koordinasi Dinas."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "46",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menyediakan fasilitas yang layak bagi perempuan penyandang disabilitas yang berhadapan dengan hukum."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "juru bahasa isyarat;"
+          },
+          {
+           "label": "b",
+           "teks": "tenaga ahli yang perspektif disabilitas;"
+          },
+          {
+           "label": "c",
+           "teks": "pendamping yang perspektif disabilitas;"
+          },
+          {
+           "label": "d",
+           "teks": "pendamping yang dapat dipercaya; dan"
+          },
+          {
+           "label": "e",
+           "teks": "rumah aman."
+          }
+         ],
+         "teks": "Fasilitas yang layak sebagaimana yang dimaksud pada ayat (1) meliputi:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "47",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh berkewajiban melaksanakan upaya khusus sementara atas beasiswa pendidikan obstetri dan ginekologi bagi tenaga medis perempuan penduduk Aceh."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "48",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menjamin hak perempuan dalam kondisi khusus, untuk mewakili kepala keluarga dalam administrasi pemerintahan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Kondisi khusus sebagaimana dimaksud pada ayat (1) adalah kepala keluarga yang berada dibawah pengampuan."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "V",
+   "judul": "STRATEGI PELINDUNGAN HAK PEREMPUAN",
+   "isi": [
+    {
+     "jenis": "bagian",
+     "nomor": "Kesatu",
+     "judul": "Umum",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "49",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "Pemberdayaan Perempuan; dan"
+          },
+          {
+           "label": "b",
+           "teks": "Perlindungan Perempuan."
+          }
+         ],
+         "teks": "Pemerintah Aceh mengembangkan strategi Pelindungan Hak Perempuan melalui:"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Kedua",
+     "judul": "Strategi Pemberdayaan Perempuan",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "50",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "membangun edukasi dan kesadaran publik terhadap Pemberdayaan Perempuan;"
+          },
+          {
+           "label": "b",
+           "teks": "memperkuat kapasitas sumberdaya manusia dan kelembagaan perempuan;"
+          },
+          {
+           "label": "c",
+           "teks": "memperkuat kapasitas kelembagaan dan sumberdaya manusia pada Dinas;"
+          },
+          {
+           "label": "d",
+           "teks": "mengintegrasikan percepatan perencanaan program berbasis gender dalam perumusan program pembangunan;"
+          },
+          {
+           "label": "e",
+           "teks": "memperkuat koordinasi dan sinergisitas kebijakan/program lintas SKPA;"
+          },
+          {
+           "label": "f",
+           "teks": "mengembangkan inovasi dan kebijakan afirmasi untuk optimalisasi Pemberdayaan Perempuan;"
+          },
+          {
+           "label": "g",
+           "teks": "memperkuat dukungan dan sinergisitas pelaksanaan Syariat Islam yang selaras dengan Pemberdayaan Perempuan;"
+          },
+          {
+           "label": "h",
+           "teks": "memperkuat kemitraan dengan organisasi masyarakat sipil dan organisasi strategis lainnya; dan"
+          },
+          {
+           "label": "i",
+           "teks": "mengembangkan sistem pendataan untuk mendukung Pemberdayaan Perempuan."
+          }
+         ],
+         "teks": "Pemerintah Aceh mengembangkan strategi Pemberdayaan Perempuan dengan cara:"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "jenis": "bagian",
+     "nomor": "Ketiga",
+     "judul": "Strategi Perlindungan Perempuan",
+     "isi": [
+      {
+       "jenis": "pasal",
+       "nomor": "51",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "memperkuat kebijakan Perlindungan Perempuan melalui perencanaan, penganggaran, pelaksanaan dan pengawasan serta evaluasi;"
+          },
+          {
+           "label": "b",
+           "teks": "membangun edukasi dan kesadaran publik terkait dengan Perlindungan Perempuan korban kekerasan;"
+          },
+          {
+           "label": "c",
+           "teks": "memperkuat dukungan dan sinergisitas dalam memberikan perlindungan terhadap perempuan;"
+          },
+          {
+           "label": "d",
+           "teks": "memperkuat kemitraan dengan lintas sektor dalam memberikan perlindungan terhadap perempuan;"
+          },
+          {
+           "label": "e",
+           "teks": "memfasilitasi upaya Perlindungan Perempuan dari kekerasan;"
+          },
+          {
+           "label": "f",
+           "teks": "mendorong pembentukan Unit Pelaksana Teknis Daerah Perlindungan Perempuan dan Anak (UPTD-PPA) di Kabupaten/Kota;"
+          },
+          {
+           "label": "g",
+           "teks": "memperkuat upaya pencegahan kekerasan terhadap perempuan melalui pelatihan/bimbingan teknis/sosialisasi/pengembangan komunikasi, informasi dan edukasi; dan"
+          },
+          {
+           "label": "h",
+           "teks": "membentuk dan memperkuat kebijakan yang melindungi perempuan dari tindakan kekerasan dan Diskriminasi."
+          }
+         ],
+         "teks": "Pemerintah Aceh mengembangkan strategi Perlindungan Perempuan dengan cara:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "52",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menyediakan data terpilah yang dipergunakan sebagai dasar untuk melakukan intervensi kebijakan atas program dan kegiatan pembangunan bidang pemberdayaan."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "tingkat pendidikan;"
+          },
+          {
+           "label": "b",
+           "teks": "pekerjaan dan jabatan;"
+          },
+          {
+           "label": "c",
+           "teks": "kesejahteraan dan jumlah tanggungan;"
+          },
+          {
+           "label": "d",
+           "teks": "kelompok usia;"
+          },
+          {
+           "label": "e",
+           "teks": "kondisi kesehatan; dan"
+          },
+          {
+           "label": "f",
+           "teks": "ragam disabilitas."
+          }
+         ],
+         "teks": "Data terpilah sebagaimana dimaksud pada ayat (1) meliputi:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "53",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban mengembangkan sistem informasi pelindungan perempuan."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "data perempuan rawan sosial ekonomi;"
+          },
+          {
+           "label": "b",
+           "teks": "data perempuan korban konflik;"
+          },
+          {
+           "label": "c",
+           "teks": "data perkawinan perempuan di bawah usia 19 (sembilan belas) tahun;"
+          },
+          {
+           "label": "d",
+           "teks": "data perempuan korban kekerasan, eksploitasi, dan diskriminasi;"
+          },
+          {
+           "label": "e",
+           "teks": "data perempuan yang berhadapan dengan hukum;"
+          },
+          {
+           "label": "f",
+           "teks": "data perempuan terdampak terorisme;"
+          },
+          {
+           "label": "g",
+           "teks": "data sarana dan prasana pelindungan perempuan;"
+          },
+          {
+           "label": "h",
+           "teks": "data perempuan eks kombatan; dan"
+          },
+          {
+           "label": "i",
+           "teks": "data perempuan korban bencana."
+          }
+         ],
+         "teks": "Pengembangan sistem informasi pelindungan perempuan sebagaimana dimaksud pada ayat (1), meliputi:"
+        },
+        {
+         "nomor": 3,
+         "teks": "Pengembangan sistem informasi pelindungan perempuan sebagaimana dimaksud pada ayat (2), menggunakan sistem pendataan terintegrasi yang sudah tersedia pada Pemerintah Aceh."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "54",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban untuk memperkuat penyelenggaraan pengarusutamaan Gender dalam proses pembangunan, meliputi perencanaan, penganggaran, pelaksanaan, pemantauan, evaluasi, dan pelaporan."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "penyusunan rencana aksi daerah pembangunan kesetaraan Gender;"
+          },
+          {
+           "label": "b",
+           "teks": "pengintegrasian perspektif Gender dalam rancangan kebijakan strategis dan sektoral;"
+          },
+          {
+           "label": "c",
+           "teks": "pengembangan instrumen pengarusutamaan Gender dalam proses pembangunan;"
+          },
+          {
+           "label": "d",
+           "teks": "peningkatan kualitas sumber daya manusia; dan"
+          },
+          {
+           "label": "e",
+           "teks": "penguatan lingkungan strategis."
+          }
+         ],
+         "teks": "Penguatan penyelenggaraan pengarusutamaan Gender sebagaimana dimaksud pada ayat (1) dilakukan melalui:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "55",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban mengalokasikan anggaran untuk pemberdayaan dan perlindungan perempuan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Pemerintah Aceh berkewajiban sebagaimana dimaksud pada ayat (1) termasuk menyusun perencanaan dan penganggaran responsif gender."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "56",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menjamin keterwakilan perempuan minimal 30% (tiga puluh persen) dalam posisi strategis di pemerintahan sesuai ketentuan peraturan perundang-undangan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Pemerintah Aceh berkewajiban menyelenggarakan program dan kegiatan peningkatan kapasitas perempuan dan perempuan disabilitas secara berkelanjutan."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "57",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menyediakan fasilitas yang layak bagi perempuan penyandang disabilitas yang berhadapan dengan hukum sesuai dengan ragam disabilitasnya."
+        },
+        {
+         "nomor": 2,
+         "huruf": [
+          {
+           "label": "a",
+           "teks": "juru bahasa isyarat sesuai kondisi dan kebutuhan perempuan disabilitas;"
+          },
+          {
+           "label": "b",
+           "teks": "tenaga ahli yang berperspektif disabilitas;"
+          },
+          {
+           "label": "c",
+           "teks": "pendamping yang berperspektif disabilitas;"
+          },
+          {
+           "label": "d",
+           "teks": "pendamping yang dapat dipercaya; dan"
+          },
+          {
+           "label": "e",
+           "teks": "rumah aman."
+          }
+         ],
+         "teks": "Fasilitas yang layak sebagaimana yang dimaksud pada ayat (1) meliputi:"
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "58",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": null,
+         "teks": "Pemerintah Aceh berkewajiban melaksanakan upaya khusus sementara atas beasiswa pendidikan obstetri dan ginekologi bagi tenaga medis perempuan penduduk Aceh."
+        }
+       ]
+      },
+      {
+       "jenis": "pasal",
+       "nomor": "59",
+       "penjelasan": [
+        {
+         "label": null,
+         "isi": [
+          {
+           "teks": "Cukup jelas."
+          }
+         ]
+        }
+       ],
+       "riwayat": [],
+       "ayat": [
+        {
+         "nomor": 1,
+         "teks": "Pemerintah Aceh berkewajiban menjamin hak perempuan dalam kondisi khusus, untuk mewakili kepala keluarga dalam administrasi pemerintahan."
+        },
+        {
+         "nomor": 2,
+         "teks": "Kondisi khusus sebagaimana dimaksud pada ayat (1) adalah kepala keluarga yang berada dibawah pengampuan."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "VI",
+   "judul": "PARTISIPASI MASYARAKAT",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "60",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Masyarakat dapat berpartisipasi dalam Pelindungan Hak Perempuan."
+      },
+      {
+       "nomor": 2,
+       "teks": "Partisipasi masyarakat sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh perorangan, organisasi kemasyarakatan, lembaga pendidikan, media massa, dunia usaha, akademisi, organisasi profesi, dan lembaga penyedia layanan berbasis masyarakat."
+      },
+      {
+       "nomor": 3,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "menciptakan lingkungan yang mendukung upaya Perlindungan Hak Perempuan;"
+        },
+        {
+         "label": "b",
+         "teks": "menyampaikan saran dan/atau pendapat dalam upaya Pelindungan Hak Perempuan;"
+        },
+        {
+         "label": "c",
+         "teks": "memfasilitasi edukasi dalam pengembangan wawasan, pengetahuan, dan pelatihan keterampilan;"
+        },
+        {
+         "label": "d",
+         "teks": "mencegah kekerasan terhadap perempuan;"
+        },
+        {
+         "label": "e",
+         "teks": "melakukan pendampingan dan advokasi;"
+        },
+        {
+         "label": "f",
+         "teks": "melakukan pengawasan dan kontrol sosial;"
+        },
+        {
+         "label": "g",
+         "teks": "menyampaikan informasi dan/atau laporan; dan/atau"
+        },
+        {
+         "label": "h",
+         "teks": "memberikan bantuan dan santunan."
+        }
+       ],
+       "teks": "Partisipasi masyarakat sebagaimana dimaksud pada ayat (2) dilakukan dengan cara:"
+      },
+      {
+       "nomor": 4,
+       "teks": "Partisipasi organisasi kemasyarakatan, lembaga pendidikan, media massa, dunia usaha, akademisi, organisasi profesi, dan lembaga penyedia layanan berbasis masyarakat sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai ketentuan peraturan perundang-undangan."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "61",
+     "penjelasan": [
+      {
+       "label": "Ayat (1)",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (2)",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (3) huruf a",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (3) huruf b",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (3) huruf c",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (3) huruf d",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan kebijakan tanpa toleransi (zero tolerance) adalah kebijakan internal dunia usaha yang disusun dalam Peraturan Perusahaan atau Perjanjian Kerja Bersama yang melarang kekerasan, eksploitasi, dan diskriminasi terhadap perempuan dengan pengaturan sanksi yang tegas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (4) huruf a",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (4) huruf b",
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      },
+      {
+       "label": "Ayat (4) huruf c",
+       "isi": [
+        {
+         "teks": "Yang dimaksud dengan pelindungan perempuan meliputi perempuan disabilitas, perempuan rawan sosial ekonomi dan perempuan lansia."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Partisipasi dunia usaha sebagaimana dimaksud pada Pasal 60 ayat (2) dilakukan melalui kebijakan dan program perusahaan yang mendukung Perlindungan Hak Perempuan."
+      },
+      {
+       "nomor": 2,
+       "teks": "Kebijakan dan program perusahaan sebagaimana dimaksud pada ayat (1) dilakukan secara internal dan eksternal."
+      },
+      {
+       "nomor": 3,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "fasilitasi edukasi dan pelatihan;"
+        },
+        {
+         "label": "b",
+         "teks": "pemberian penghargaan;"
+        },
+        {
+         "label": "c",
+         "teks": "penyediaan sarana dan prasarana untuk Pelindungan Hak Perempuan; dan"
+        },
+        {
+         "label": "d",
+         "teks": "kebijakan tanpa toleransi (zero tolerance) terhadap kekerasan, eksploitasi, dan diskriminasi terhadap perempuan."
+        }
+       ],
+       "teks": "Kebijakan dan program internal perusahaan sebagaimana dimaksud pada ayat (2) antara lain meliputi:"
+      },
+      {
+       "nomor": 4,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "fasilitasi pembentukan, penguatan, dan pengembangan kelompok usaha ekonomi kreatif dan produktif;"
+        },
+        {
+         "label": "b",
+         "teks": "pembinaan dan penguatan kepada organisasi perempuan/lembaga perempuan; dan/atau"
+        },
+        {
+         "label": "c",
+         "teks": "penyediaan sarana dan prasarana untuk Pelindungan Hak Perempuan."
+        }
+       ],
+       "teks": "Kebijakan dan program eksternal perusahaan sebagaimana dimaksud pada ayat (2) antara lain meliputi:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "62",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Partisipasi media sebagaimana dimaksud pada Pasal 60 ayat (2) dilakukan melalui media cetak, media elektronik, dan media online."
+      },
+      {
+       "nomor": 2,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "menyebarluaskan informasi dan materi edukasi yang bermanfaat dan membangun literasi tentang Perlindungan Hak Perempuan;"
+        },
+        {
+         "label": "b",
+         "teks": "memastikan pemberitaan yang tidak eksploitatif, diskriminatif, dan/atau memuat unsur-unsur kekerasan seksual terhadap perempuan."
+        }
+       ],
+       "teks": "Peran serta media sebagaimana dimaksud pada ayat (2) dilakukan dengan:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "VII",
+   "judul": "PENGAWASAN DAN EVALUASI",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "63",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Pemerintah Aceh melakukan pengawasan dan evaluasi pelindungan hak perempuan."
+      },
+      {
+       "nomor": 2,
+       "teks": "Pengawasan dan evaluasi sebagaimana dimaksud pada ayat (1) dilaksanakan melalui Tim Pengawasan dan Evaluasi."
+      },
+      {
+       "nomor": 3,
+       "teks": "Tim Pengawasan dan Evaluasi sebagaimana dimaksud pada ayat (2) ditetapkan dengan Keputusan Gubernur"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "64",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "perencanaan;"
+        },
+        {
+         "label": "b",
+         "teks": "pelaksanaan; dan"
+        },
+        {
+         "label": "c",
+         "teks": "evaluasi."
+        }
+       ],
+       "teks": "Pengawasan sebagaimana dimaksud dalam Pasal 63 ayat (1) dilakukan dalam tahapan:"
+      },
+      {
+       "nomor": 2,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "pemantauan;"
+        },
+        {
+         "label": "b",
+         "teks": "evaluasi; dan"
+        },
+        {
+         "label": "c",
+         "teks": "pelaporan."
+        }
+       ],
+       "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) meliputi:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "65",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "SKPA;"
+        },
+        {
+         "label": "b",
+         "teks": "Pemerintah Kabupaten/Kota;"
+        },
+        {
+         "label": "c",
+         "teks": "dunia usaha dan lembaga filantropi; dan"
+        },
+        {
+         "label": "d",
+         "teks": "lembaga pemerintah dan non pemerintah."
+        }
+       ],
+       "teks": "Pengawasan dan evaluasi sebagaimana dimaksud dalam Pasal 63 dilakukan kepada:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "66",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Tim Pengawasan dan Evaluasi berkewajiban menyampaikan laporan kemajuan pencapaian pelindungan hak perempuan kepada Gubernur."
+      },
+      {
+       "nomor": 2,
+       "teks": "Laporan kemajuan sebagaimana dimaksud pada ayat (1) disampaikan pada hari peringatan yang berkenaan dengan perempuan setiap tahunnya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "VIII",
+   "judul": "PENGHARGAAN",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "67",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "dukungan dan partisipasi aktif dalam upaya pelindungan hak perempuan; dan"
+        },
+        {
+         "label": "b",
+         "teks": "pemberian fasilitasi pelindungan hak perempuan."
+        }
+       ],
+       "teks": "Gubernur dapat memberikan penghargaan kepada SKPA, Pemerintah Kabupaten/Kota, dunia usaha dan lembaga filantropi, lembaga pemerintah dan non pemerintah, dan perseorangan yang melakukan:"
+      },
+      {
+       "nomor": 2,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "piagam;"
+        },
+        {
+         "label": "b",
+         "teks": "piala;"
+        },
+        {
+         "label": "c",
+         "teks": "fasilitasi pembangunan sarana dan prasarana pelindungan hak perempuan; dan/atau"
+        },
+        {
+         "label": "d",
+         "teks": "bentuk penghargaan lainnya sesuai ketentuan peraturan perundang-undangan."
+        }
+       ],
+       "teks": "Pemberian penghargaan sebagaimana dimaksud pada ayat (1) berupa:"
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "68",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": 1,
+       "teks": "Dalam rangka meningkatkan pelindungan hak perempuan, Pemerintah Aceh dapat mengadakan kerjasama yang didasarkan pada pertimbangan efisiensi dan efektifitas pelayanan publik."
+      },
+      {
+       "nomor": 2,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "intansi vertikal;"
+        },
+        {
+         "label": "b",
+         "teks": "pemerintah provinsi lain;"
+        },
+        {
+         "label": "c",
+         "teks": "Pemerintah Kabupaten/Kota;"
+        },
+        {
+         "label": "d",
+         "teks": "mitra pembangunan;"
+        },
+        {
+         "label": "e",
+         "teks": "dunia usaha dan dunia industri;"
+        },
+        {
+         "label": "f",
+         "teks": "lembaga filantropi;"
+        },
+        {
+         "label": "g",
+         "teks": "lembaga pemerintah dan non pemerintah; dan"
+        },
+        {
+         "label": "h",
+         "teks": "perseorangan."
+        }
+       ],
+       "teks": "Kerjasama sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Pemerintah Aceh dengan:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "IX",
+   "judul": "PENDANAAN",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "69",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "huruf": [
+        {
+         "label": "a",
+         "teks": "Anggaran Pendapatan dan Belanja Aceh; dan"
+        },
+        {
+         "label": "b",
+         "teks": "sumber pendanaan lain yang sah dan tidak mengikat sesuai ketentuan peraturan perundang-undangan."
+        }
+       ],
+       "teks": "Pendanaan untuk pelindungan hak perempuan bersumber dari:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "X",
+   "judul": "KETENTUAN LAIN LAIN",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "70",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Ketentuan mengenai pelindungan hak perempuan di Aceh yang diatur dalam qanun ini berlaku secara mutatis mutandis untuk Kabupaten/Kota sesuai dengan kewenangannya."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "71",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Peraturan Gubernur pelaksana Qanun ini ditetapkan paling lama 2 (dua) tahun sejak qanun ini diundangkan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jenis": "bab",
+   "nomor": "XII",
+   "judul": "KETENTUAN PENUTUP",
+   "isi": [
+    {
+     "jenis": "pasal",
+     "nomor": "72",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Pada saat Qanun ini mulai berlaku, Qanun Aceh Nomor 6 Tahun 2009 tentang Pemberdayaan dan Perlindungan Perempuan (Lembaran Daerah Aceh Tahun 2009 Nomor 06, Tambahan Lembaran Daerah Aceh Nomor 28) dicabut dan dinyatakan tidak berlaku."
+      }
+     ]
+    },
+    {
+     "jenis": "pasal",
+     "nomor": "73",
+     "penjelasan": [
+      {
+       "label": null,
+       "isi": [
+        {
+         "teks": "Cukup jelas."
+        }
+       ]
+      }
+     ],
+     "riwayat": [],
+     "ayat": [
+      {
+       "nomor": null,
+       "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "penjelasan_umum": [
+  "Pasal 28I ayat (2) Undang-Undang Dasar 1945, menyatakan bahwa, “Setiap orang berhak bebas dari perlakuan yang bersifat diskriminatif atas dasar apapun dan berhak mendapatkan perlindungan terhadap perlakuan yang bersifat diskriminatif itu. Hal ini berarti bahwa secara filosofis, Indonesia menjamin dan melindungi tiap warga negaranya dari sikap atau tindakan diskriminatif tanpa membeda-bedakan status sosial, ras, suku, budaya, agama, maupun jenis kelamin. Pasal 231 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh disebutkan, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota serta penduduk Aceh berkewajiban memajukan dan melindungi hak-hak perempuan dan anak serta melakukan upaya pemberdayaan yang bermartabat.",
+  "Kelompok perempuan, termasuk perempuan disabilitas di Aceh masih rentan dengan ketidakadilan dan ketidaksetaraan dalam pemenuhan hak-haknya di bidang ekonomi, pekerjaan, sosial, politik dan budaya sebagai bagian dari masyarakat Aceh. Perempuan di Aceh masih mengalami diskriminasi dan ketidakadilan dalam pemenuhan hak-hak hidupnya sebagai bangsa dan Warga Negara Indonesia dan penduduk Aceh. Walaupun pemerintah Aceh telah berupaya membuat qanun pemberdayaan dan perlindungan perempuan, tetapi dalam kurun waktu 2009 sampai 2023 diskriminasi dan ketidakadilan perempuan dalam pemenuhan hak-hak hidupnya masih belum teratasi atau tertangani secara baik.",
+  "Perubahan status Badan Pemberdayaan dan Perlindungan Perempuan dan Anak menjadi Dinas Pemberdayaan dan Perlindungan Perempuan dan Anak berpengaruh dengan kewenangan pemerintah daerah berdasarkan asas desentralisasi menjadi kewenangan otonomi khusus yang nantinya diatur dalam qanun. Substansi qanun sebelumnya, masih terdapat klausula yang kurang efektif yang menimbulkan multitafsir sehingga tidak dapat dilaksanakan. Aturan qanun juga masih memiliki keterkaitan dengan peraturan perundang-undangan lainnya yang mengalami perubahan dan perkembangan sesuai dengan kondisi saat ini. Munculnya Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual yang masih perlu dilakukan penyesuaian.",
+  "Peran masyarakat sangat penting dalam membantu terwujudnya perlindungan dan pemberdayaan perempuan di Aceh. Partisipasi aktif masyarakat akan memperkuat upaya untuk menciptakan lingkungan yang aman, setara, dan inklusif bagi perempuan. Masyarakat dapat memberikan ruang bagi perempuan untuk berpartisipasi dalam proses pengambilan keputusan di berbagai tingkat, baik dalam keluarga, masyarakat, maupun lembaga-lembaga publik serta dukungan kepada perempuan untuk mengembangkan keterampilan dan usaha mandiri. Masyarakat juga dapat membentuk jaringan dukungan bagi perempuan. Selain itu dukungan lembaga pemerintah dan nonpemerintah dalam melaksanakan program-program pemberdayaan dan perlindungan perempuan, serta memantau implementasinya sangat berperan dalam mendukung akses perempuan terhadap pendidikan yang setara dan berkualitas. Masyarakat dapat menciptakan lingkungan yang mendukung perempuan dalam mengutarakan pendapat, berpartisipasi, dan merasa aman dari segala bentuk pelecehan atau kekerasan.",
+  "Jangkauan dari Qanun Pemberdayaan dan Perlindungan perempuan adalah untuk pengakuan terhadap sejumlah hak bagi perempuan Aceh. Pemberdayaan bagi perempuan dan upaya untuk melindungi perempuan khususnya korban kekerasan. Selain itu, qanun ini juga mengatur kewajiban Pemerintah Aceh dan Pemerintah Kabupaten/Kota, serta peran serta dunia usaha, media dan masyarakat. Usaha memajukan dan melindungi hak-hak perempuan serta melakukan upaya pemberdayaan itu tidak sekadar memberdayakan, namun harus bermartabat."
+ ],
+ "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+ "pengesahan": {
+  "disahkan": {
+   "tempat": "Banda Aceh",
+   "tanggal": "30 Juni 2025 M / 04 Muharram 1447 H",
+   "jabatan": "GUBERNUR ACEH",
+   "nama": "MUZAKIR MANAF"
+  },
+  "diundangkan": {
+   "tempat": "Banda Aceh",
+   "tanggal": "30 Juni 2025 M / 04 Muharram 1447 H",
+   "jabatan": "Plt. SEKRETARIS DAERAH ACEH",
+   "nama": "M. NASIR"
+  }
+ }
+}

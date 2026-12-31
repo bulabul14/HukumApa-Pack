@@ -1,0 +1,2136 @@
+{
+  "id": "perda-11-6-2012",
+  "slug": "perda-11-6-2012",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "6",
+  "tahun": 2012,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 6 Tahun 2012",
+  "judul": "Perkebunan",
+  "singkatan": "Qanun Aceh 6/2012 Perkebunan",
+  "lembaran_negara": "Lembaran Aceh Tahun 2012 Nomor 6",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 6 Tahun 2012",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/54a37cfe-6750-4daf-809f-c7800a317112"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 19 November 2012. Sebagian diubah oleh Qanun Aceh Nomor 9 Tahun 2017 tentang Perubahan Atas Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 9 Tahun 2017",
+        "slug": "perda-11-9-2017",
+        "tanggal": "4 Desember 2017",
+        "catatan": "Perubahan atas Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa perkebunan merupakan bagian dari kekayaan alam yang dikaruniakan oleh Allah SWT, sehingga perkebunan harus diselenggarakan berdasarkan atas asas manfaat dan berkelanjutan, keterpaduan, kebersamaan, keterbukaan, keadilan dan bertanggung jawab, karena perkebunan mempunyai peranan penting dan strategis dalam pertumbuhan pembangunan, terutama dalam meningkatkan kemakmuran dan kesejahteraan rakyat;",
+      "bahwa perkebunan dilaksanakan berdasarkan kultur teknis perkebunan dalam kerangka pengelolaan yang mempunyai manfaat ekonomi terhadap sumber daya alam yang berkesinambungan dengan memberi manfaat peningkatan kemakmuran dan kesejahteraan rakyat secara optimal, melalui kesempatan yang sama untuk mendapatkan akses terhadap sumberdaya alam, modal, informasi, teknologi, dan manajemen;",
+      "bahwa untuk adanya kepastian hukum bagi subjek hukum dalam penyelenggaraan perkebunan di Aceh, perlu adanya suatu pengaturan;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b huruf c dan huruf d, perlu membentuk Qanun Aceh tentang Perkebunan;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Kesatuan Repblik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Aceh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1960 tentang Pokok-Pokok Agraria (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 2013);",
+      "Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3419);",
+      "Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 46, Tambahan Lembaran Negara Republik Indonesia Nomor 3478);",
+      "Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2004 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun Tahun 2004 tentang Perubahan atas Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 4401);",
+      "Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Republik Indonesia Nomor 4043);",
+      "Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 243, Tambahan Lembaran Negara Republik Indonesia Nomor 4045);",
+      "Undang-Undang Nomor 18 Tahun 2004 tentang Perkebunan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 85, Tambahan Lembaran Negara Republik Indonesia Nomor 4411);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633 );",
+      "Undang-Undang Nomor 26 tahun 2007 tentang Penataan Ruang (Lembaran Negara RI Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059);",
+      "Undang-Undang Nomor 41 Tahun 2009 tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 149, Tambahan Lembaran Negara Republik Indonesia Nomor 5068);",
+      "Peraturan Pemerintah Nomor 17 Tahun 1986 tentang Wewenang Pengaturan, Pembinaan dan Pengembangan Industri (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 23, Tambahan Lembaran Negara Republik Indonesia Nomor 3330);",
+      "Peraturan Pemerintah Nomor 40 Tahun 1996 tentang Hak Guna Usaha, dan Hak Guna Pakai Atas Tanah (Lembaran Negara Republik Indonesia Tahun 1996 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 3643);",
+      "Peraturan Pemerintah Nomor 44 Tahun 1997 tentang Kemitraan (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 91, Tambahan Lembaran Negara Republik Indonesia Nomor 3718);",
+      "Peraturan Pemerintah Nomor 4 Tahun 2001 tentang Pengendalian Kerusakan dan atau Pencemaran Lingkungan Hidup yang Berkaitan dengan Kebakaran hutan dan atau Lahan (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 10, Tambahan Lembaran Negara Republik Indonesia Nomor 4076);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERKEBUNAN."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur;"
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah Provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan Perundang-Undangan dalam sistem dan prinsip negara kesatuan Republik Indonesia berdasarkan UUD 1945 yang dipimpin oleh seorang Bupati/ Walikota."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Bupati/Walikota adalah Kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Kepala Dinas adalah Kepala Dinas yang membidangi Perkebunan di lingkungan Pemerintah Aceh atau Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "label": "8",
+                  "teks": "Perkebunan adalah segala kegiatan yang mengusahakan tanaman perkebunan tertentu pada tanah atau media tumbuh lainnya dalam ekosistem yang sesuai, mengolah dan memasarkan barang dan jasa hasil tanaman tersebut dengan bantuan ilmu pengetahuan dan teknologi, permodalan serta manajemen untuk mewujudkan kesejahteraan bagi pelaku usaha perkebunan dan masyarakat."
+                },
+                {
+                  "label": "9",
+                  "teks": "Penyelenggaraan perkebunan adalah upaya terpadu yang meliputi kebijakan penataan, pemanfaatan, pengembangan, pemeliharaan, pemulihan, pengawasan dan pengendalian perkebunan."
+                },
+                {
+                  "label": "10",
+                  "teks": "Usaha Perkebunan adalah usaha yang menghasilkan barang dan/atau jasa perkebunan."
+                },
+                {
+                  "label": "11",
+                  "teks": "Hasil Perkebunan adalah semua barang dan jasa yang berasal dari perkebunan yang terdiri dari produk utama, produk turunan, produk sampingan, produk ikutan, dan produk lainnya."
+                },
+                {
+                  "label": "12",
+                  "teks": "Pelaku Usaha perkebunan adalah pekebun dan perusahaan perkebunan yang mengelola usaha perkebunan."
+                },
+                {
+                  "label": "13",
+                  "teks": "Pekebun adalah perorangan warga Negara Indonesia yang melakukan usaha perkebunan di wilayah Aceh dengan skala usaha tidak mencapai skala tertentu"
+                },
+                {
+                  "label": "14",
+                  "teks": "Izin Usaha Perkebunan yang selanjutnya disingkat IUP adalah Izin tertulis dari Pejabat yang berwenang dan wajib dimiliki perusahaan yang melakukan Usaha budidaya Perkebunan dan terintegrasi dengan usaha industri pengolahan hasil perkebunan."
+                },
+                {
+                  "label": "15",
+                  "teks": "Perusahaan Perkebunan adalah badan usaha yang memperoleh izin untuk mengelola usaha perkebunan."
+                },
+                {
+                  "label": "16",
+                  "teks": "Sengketa Perkebunan adalah perselisihan antara dua pihak atau lebih yang ditimbulkan oleh adanya usaha perkebunan."
+                },
+                {
+                  "label": "17",
+                  "teks": "Lahan adalah sebidang tanah yang dimanfaatkan untuk usaha perkebunan."
+                },
+                {
+                  "label": "18",
+                  "teks": "Masyarakat adalah sekelompok orang yang bertempat tinggal di suatu wilayah tertentu."
+                },
+                {
+                  "label": "19",
+                  "teks": "Masyarakat Hukum Adat adalah kelompok masyarakat yang memiliki asal usul leluhur secara turun-temurun di wilayah geografis tertentu serta memiliki pemimpin, sumber daya alam, sistem nilai, dan pranata-pranata adat."
+                },
+                {
+                  "label": "20",
+                  "teks": "Hak Adat adalah hak yang dipunyai oleh masyarakat hukum adat atas wilayah tertentu yang merupakan lingkungan hidup para warganya untuk mengambil manfaat dari sumber daya alam untuk kelangsungan hidup dan kehidupan masyarakat di wilayah tersebut."
+                },
+                {
+                  "label": "21",
+                  "teks": "Benih Tanaman yang selanjutnya disebut benih adalah tanaman atau bagiannya yang digunakan untuk memperbanyak dan/atau mengembangkan tanaman."
+                },
+                {
+                  "label": "22",
+                  "teks": "Benih Bina adalah dari verietas unggul yang diproduksi dan peredarannya diawasi dan telah dilepas oleh Menteri Pertanian."
+                },
+                {
+                  "label": "23",
+                  "teks": "Sertifikasi Benih adalah rangkaian kegiatan penerbitan sertifikat terhadap benih yang dilakukan oleh lembaga sertifikasi melalui pemeriksaan, pengujian Laboratorium dan pengawasan serta memenuhi semua persyaratan untuk diedarkan."
+                },
+                {
+                  "label": "24",
+                  "teks": "Label adalah keterangan tertulis, tercetak atau bergambar tentang benih yang ditempatkan atau disertakan secara jelas pada sejumlah benih dalam suatu wadah/kemasan."
+                },
+                {
+                  "label": "25",
+                  "teks": "Izin Produksi Benih Bina adalah pemberian kewenangan oleh pejabat yang berwenang kepada perorangan, badan hukum atau instansi pemerintah untuk melakukan kegiatan produksi benih bina."
+                },
+                {
+                  "label": "26",
+                  "teks": "Tanda Daftar adalah keterangan tertulis yang diberikan oleh pejabat yang berwenang dan berlaku sebagaimana layaknya izin."
+                },
+                {
+                  "label": "27",
+                  "teks": "Pengawasan adalah segala kegiatan pemeriksaan yang berkala dan sewaktu-waktu diperlukan terhadap dokumen dan/atau benih yang akan diedarkan atau beredar, untuk mengetahui kesesuaian mutu dan data lainnya dengan label dan standar mutu benih yang ditetapkan."
+                },
+                {
+                  "label": "28",
+                  "teks": "Industri Pengolahan Hasil Perkebunan adalah industri yang melakukan usaha pengolahan hasil perkebunan untuk meningkatkan nilai tambah dengan menerapkan prinsip-prinsip agribisnis dan teknologi pengolahan hasil yang aman buat kepentingan manusia, hemat energi, dan ramah lingkungan."
+                },
+                {
+                  "label": "29",
+                  "teks": "Benih Perkebunan yang selanjutnya disebut benih adalah tanaman perkebunan ataupun bagian darinya yang digunakan untuk tujuan memperbanyak dan atau mengembangbiakkan tanaman perkebunan."
+                },
+                {
+                  "label": "30",
+                  "teks": "Perlindungan Tanaman adalah segala upaya untuk mencegah kerugian pada budidaya tanaman yang diakibatkan oleh organisme pengganggu tumbuhan."
+                },
+                {
+                  "label": "31",
+                  "teks": "Organisme Pengganggu Tumbuhan yang selanjutnya disingkat OPT adalah semua organisme yang dapat merusak, mengganggu kehidupan, atau menyebkan kematian tumbuhan"
+                },
+                {
+                  "label": "32",
+                  "teks": "Eradikasi adalah tindakan pemusnahan terhadap tanaman, OPT, dan benda lain yang menyebabkan tersebarnya OPT di lokasi tertentu."
+                },
+                {
+                  "label": "33",
+                  "teks": "Lingkungan Hidup adalah kesatuan ruang dengan semua benda, daya, keadaan, dan makhluk hidup, termasuk manusia dan perilakunya, yang mempengaruhi alam itu sendiri, kelangsungan perikehidupan, dan kesejahteraan manusia serta makhluk hidup lain."
+                },
+                {
+                  "label": "34",
+                  "teks": "Pestisida adalah zat atau senyawa kimia, zat pengatur tumbuh dan perangsang tumbuh, bahan lain serta organisme renik atau virus yang digunakan untuk melakukan perlindungan tanaman."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "Asas, Tujuan dan Fungsi",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "keberlanjutan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kerakyatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keterbukaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kemitraan; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "keadilan."
+                }
+              ],
+              "teks": "Penyelenggaraan perkebunan berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengoptimalkan pengelolaan sumber daya alam secara berkelanjutan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meningkatkan produktifitas nilai tambah dan daya saing usaha/produk perkebunan."
+                },
+                {
+                  "label": "c",
+                  "teks": "meningkatkan pendapatan pelaku usaha perkebunan dan masyarakat;"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan Pendapatan Asli Daerah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "menyediakan lapangan kerja; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "memelihara keharmonisan kehidupan margasatwa yang berada di dalam maupun di luar wilayah perkebunan."
+                }
+              ],
+              "teks": "Penyeleggaraan Perkebunan bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelenggaraan perkebunan mempunyai fungsi ekonomi, ekologi, sosial budaya dan lingkungan hidup."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "Ruang Lingkup",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penggunaan tanah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemberdayaan dan pengelolaan usaha;"
+                },
+                {
+                  "label": "d",
+                  "teks": "perbenihan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "perlindungan tanaman;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pengolahan dan pemasaran hasil;"
+                },
+                {
+                  "label": "g",
+                  "teks": "penelitian dan pengembangan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pengembangan sumber daya manusia;"
+                },
+                {
+                  "label": "i",
+                  "teks": "pembiayaan usaha perkebunan, serta"
+                },
+                {
+                  "label": "j",
+                  "teks": "pembinaan dan pengawasan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "perlindungan usaha perkebunan;"
+                },
+                {
+                  "label": "l",
+                  "teks": "kelembagaan dan jaringan usaha perkebunan; dan"
+                },
+                {
+                  "label": "m",
+                  "teks": "sengketa usaha perkebunan."
+                }
+              ],
+              "teks": "Ruang lingkup pengaturan perkebunan meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PERENCANAAN PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Perencanaan perkebunan dimaksudkan untuk memberikan pedoman dan arah yang menjamin tercapainya tujuan penyelenggaraan perkebunan bagi kemakmuran masyarakat yang berkeadilan dan berkelanjutan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan perkebunan jangka pendek;"
+                },
+                {
+                  "label": "b",
+                  "teks": "perencanaan perkebunan jangka menengah; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "perencanaan perkebunan jangka panjang."
+                }
+              ],
+              "teks": "Perencanaan perkebunan sebagaimana dimaksud pada ayat (1) meliputi:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "rencana pembangunan nasional;"
+                },
+                {
+                  "label": "b",
+                  "teks": "rencana tata ruang wilayah Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kesesuaian tanah dan iklim serta ketersediaan tanah untuk usaha perkebunan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kinerja pembangunan perkebunan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "perkembangan ilmu pengetahuan dan teknologi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "sosial budaya;"
+                },
+                {
+                  "label": "g",
+                  "teks": "lingkungan hidup;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kepentingan masyarakat;"
+                },
+                {
+                  "label": "i",
+                  "teks": "pasar; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "aspirasi daerah dengan tetap menjunjung tinggi keutuhan bangsa dan negara."
+                }
+              ],
+              "teks": "Perencanaan perkebunan sebagaimana dimaksud pada ayat (2) dilakukan berdasarkan:"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "wilayah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "tanaman perkebunan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "sumber daya manusia;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kelembagaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keterkaitan dan keterpaduan hulu-hilir;"
+                },
+                {
+                  "label": "f",
+                  "teks": "sarana dan prasarana; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "pembiayaan."
+                }
+              ],
+              "teks": "Perencanaan perkebunan mencakup:"
+            },
+            {
+              "nomor": 5,
+              "teks": "Penyelenggaraan perencanaan perkebunan sebagaimana dimaksud pada ayat (2) ditetapkan sesuai dengan Peraturan Perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PENGGUNAAN TANAH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "hak milik;"
+                },
+                {
+                  "label": "b",
+                  "teks": "hak guna usaha;"
+                },
+                {
+                  "label": "c",
+                  "teks": "hak guna bangunan, dan/atau hak pakai sesuai dengan Peraturan Perundang-undangan."
+                }
+              ],
+              "teks": "Pelaku usaha perkebunan dapat diberikan hak atas tanah yang diperlukan berupa:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Apabila tanah yang diperlukan merupakan tanah adat masyarakat hukum adat, maka mendahului hak sebagaimana dimaksud pada ayat (1), pemohon hak dapat melakukan peralihan atas tanah tersebut melalui musyawarah dengan masyarakat hukum adat sebagai pemegang hak adat dan/atau warga pemegang hak atas tanah yang bersangkutan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Hak atas tanah sebagaimana dimaksud pada ayat (1) tidak dapat dialihkan kepada pihak lain, tanpa persetujuan dari instansi yang memberikan hak dan harus mendapatkan rekomendasi dari instansi teknis."
+            },
+            {
+              "nomor": 4,
+              "teks": "Gubernur dapat mencabut Hak Guna Usaha sebagaimana dimaksud pada ayat (1) huruf b, apabila tidak dimanfaatkan sesuai dengan rencana yang dipersyaratkan selama 3 (tiga) tahun berturut-turut sejak diterbitkan Hak Guna Usaha yang bersangkutan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pencabutan Hak Guna Usaha sebagaimana dimaksud pada ayat (4) dilakukan setelah dilakukan penilaian usaha perkebunan oleh Pemerintah Aceh."
+            },
+            {
+              "nomor": 6,
+              "teks": "Tata cara pencabutan hak guna usaha sebagaimana dimaksud pada ayat (4) dan ayat (5) diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PEMBERDAYAAN DAN PENGELOLAAN USAHA PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Jenis Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "usaha budidaya tanaman perkebunan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "usaha industri pengolahan hasil perkebunan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "usaha pemasaran hasil perkebunan."
+                    }
+                  ],
+                  "teks": "Jenis Usaha perkebunan terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Usaha budidaya tanaman sebagaimana dimaksud pada ayat (1) huruf a, merupakan serangkaian kegiatan pratanam, penanaman, pemeliharaan tanaman, pemanenan dan/atau sortasi hasil panen."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Usaha industri pengolahan hasil perkebunan sebagaimana dimaksud pada ayat (1) huruf b merupakan serangkaian kegiatan pengolahan hasil perkebunan untuk memperoleh nilai tambah baik dilakukan dalam skala industri kecil, menengah, dan besar."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Usaha pemasaran hasil perkebunan sebagaimana dimaksud pada ayat (1) huruf c merupakan serangkaian kegiatan pemasaran hasil perkebunan untuk dipasarkan di tingkat lokal, regional, nasional, dan internasional."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pelaku Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha perkebunan dapat dilakukan di seluruh Aceh oleh pelaku usaha perkebunan baik pekebun maupun perusahaan perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Badan hukum asing atau perorangan warga negara asing yang melakukan usaha perkebunan di wilayah Aceh, wajib bekerjasama dengan Pelaku Usaha Perkebunan Lokal atau Nasional dengan membentuk badan hukum Indonesia sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Badan hukum asing atau perorangan warga negara asing yang melanggar ketentuan sebagaimana dimaksud pada ayat (2) dikenakan sanksi berupa larangan membuka usaha perkebunan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Perizinan Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap pelaku usaha budidaya tanaman perkebunan dengan luasan tanah tertentu dan/atau usaha industri hasil perkebunan dengan kapasitas pabrik tertentu wajib memiliki izin usaha perkebunan, kecuali bagi pekebun."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "izin usaha budidaya tanaman perkebunan; dan/atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "izin usaha industri pengolahan hasil perkebunan."
+                    }
+                  ],
+                  "teks": "Izin usaha perkebunan sebagaimana dimaksud pada ayat (1) terdiri dari:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berwenang menerbitkan izin usaha perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk usaha perkebunan dengan luas lahan di bawah 25 (dua puluh lima) hektar harus didaftarkan pada Pemerintah Kabupaten/Kota setempat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Untuk usaha perkebunan dengan luas lahan 25 (dua puluh lima) hektar sampai dengan 200 (dua ratus) hektar, izin usaha perkebunan dikeluarkan oleh Bupati/ Walikota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk usaha perkebunan dengan luas lahan 25 (dua puluh lima) hektar sampai dengan 200 (dua ratus) hektar yang terletak pada lintas kabupaten/kota, izin usaha perkebunan dikeluarkan oleh Gubernur setelah mendapat rekomendasi dari Bupati/Walikota setempat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk usaha perkebunan dengan luas lahan di atas 200 (dua ratus) hektar, izin usaha perkebunan dikeluarkan oleh Gubernur setelah mendapat rekomendasi dari Bupati/ Walikota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaku usaha perkebunan yang telah mendapat izin usaha perkebunan wajib menyampaikan laporan perkembangan usahanya secara berkala paling kurang 6 (enam) bulan sekali kepada pemberi izin."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan dan tata cara tentang izin usaha budidaya tanaman pekebunan dan izin usaha industri pengolahan hasil perkebunan diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Peranserta Masyarakat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota wajib memberikan kesempatan kepada masyarakat untuk berperanserta dalam usaha perkebunan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Kemitraan Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap perusahaan perkebunan harus melaksanakan kemitraan yang saling menguntungkan, saling memperkuat, saling bertanggungjawab, saling menghargai, saling ketergantungan dengan pekebun, karyawan, dan masyarakat di sekitar perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penyertaan aset sebagai kepemilikan saham dan kerjasama penyediaan sarana produksi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembangunan kebun;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "produksi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengelolaan dan pemasaran;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "transportasi;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "operasional;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "bagi hasil, serta"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "jasa pendukung lainnya."
+                    }
+                  ],
+                  "teks": "Bentuk kemitraan sebagaimana dimaksud pada ayat (1) berupa:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bentuk kemitraan sebagaimana dimaksud pada ayat (2) harus disahkan oleh pejabat yang berwenang."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kepemilikan saham kemitraan dapat dilakukan dengan mengkonversi nilai hak atas lahan milik perorangan, karyawan perusahaan perkebunan, dan/atau hak adat masyarakat hukum adat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perusahaan perkebunan yang mengembangkan budidaya perkebunan wajib menfasilitasi pembangunan kebun masyarakat sekitar yang layak sesuai dengan standar prosedur paling kurang 30 (tiga puluh) persen dari luas areal yang diusahakan atau memberikan porsi 30 (tiga puluh) persen dari saham kepada pihak mitra sebagaimana dimaksud dalam Pasal 15 ayat (1)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Perusahaan perkebunan yang mengembangkan budidaya perkebunan untuk tanaman semusim wajib memfasilitasi pembangunan kebun masyarakat sekitar yang layak sesuai dengan standar prosedur paling kurang 20 (dua puluh) persen dari luas areal yang diusahakan atau memberikan porsi 20 (dua puluh) persen dari saham kepada pihak mitra sebagaimana dimaksud dalam Pasal 15 ayat (1)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pembangunan kebun plasma untuk masyarakat sekitar sebagaimana dimaksud pada ayat (2) dan ayat (3) dilaksanakan bersamaan dengan pembangunan kebun inti."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Tata cara pembangunan dan penyerahan kebun plasma kepada masyarakat dan memberikan porsi saham dilaksanakan sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Kawasan Pengembangan Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha Perkebunan dilakukan secara terpadu dan terkait dalam agribisnis perkebunan dengan pendekatan kawasan pengembangan perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai kawasan pengembangan perkebunan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Pelestarian Fungsi Lingkungan Hidup",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memelihara dan menjaga fungsi lingkungan hidup secara baik dan lestari;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mencegah kerusakan lingkungan hidup; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menanggulangi kerusakan lingkungan hidup."
+                    }
+                  ],
+                  "teks": "Setiap Pelaku usaha perkebunan berkewajiban untuk:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "membuat analisis mengenai dampak lingkungan hidup atau upaya pengelolaan lingkungan hidup dan upaya pemantauan lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki analisis dan manajemen risiko bagi yang menggunakan hasil rekayasa genetik;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membuat pernyataan kesanggupan untuk menyediakan sarana, prasarana dan sistem tanggap darurat yang memadai untuk menanggulangi terjadinya kebakaran dalam pembukaan dan/atau pengelolaan lahan."
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mencegah dan membatasi kerusakan hutan yang disebabkan oleh kebakaran dilakukan kegiatan pengendalian, yang meliputi: pencegahan, pemadaman dan penanganan pasca kebakaran."
+                    }
+                  ],
+                  "teks": "Untuk mencegah kerusakan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) huruf b, perusahaan perkebunan wajib:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap usaha perkebunan yang wajib memiliki AMDAL atau UKL-UPL wajib memiliki izin lingkungan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Setelah memperoleh izin usaha perkebunan, perusahaan perkebunan wajib menerapkan usaha pencegahan kerusakan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1)"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Setiap Pelaku usaha perkebunan yang membuka lahan perkebunan harus sesuai elevasi yang ditentukan dengan memperhatikan tekstur dan potensi kerusakan tanah yang dapat menyebabkan erosi tanah"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Setiap perusahaan yang telah memperoleh izin usaha perkebunan, tetapi tidak menerapkan usaha pencegahan kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) dicabut izin usahanya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menerapkan analisis mengenai dampak lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menerapkan upaya pengelolaan lingkungan hidup;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menerapkan pemantauan lingkungan hidup."
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menerapkan analisis dan manajemen resiko lingkungan hidup, serta"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melaksanakan pemantau penerapan kewajiban sebagaimana dimaksud pada huruf a sampai dengan huruf d."
+                    }
+                  ],
+                  "teks": "Untuk menanggulangi kerusakan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) huruf c, Setiap Pelaku usaha perkebunan wajib:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PERBENIHAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Produksi Benih",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Produksi benih bina dapat dilakukan oleh perorangan, badan hukum atau instansi pemerintah yang memiliki sarana pengolahan benih, sarana penunjang dan tenaga yang mempunyai pengetahuan di bidang benih."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Produksi benih bina sebagaimana dimaksud pada ayat (1) dapat dihasilkan melalui perbanyakan vegetatif dan/atau generatif."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal Aceh memiliki produksi benih bina, maka penggunaan benih bina mengutamakan produksi setempat."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Produsen benih bina yang mempekerjakan paling sedikit 10 (sepuluh) orang tenaga tetap, memiliki aset di luar tanah dan bangunan paling sedikit Rp500.000.000,00 (lima ratus juta rupiah) dan hasil penjualan benih bina selama setahun paling sedikit Rp5.000.000.000,00 (lima miliar rupiah) harus memiliki izin produksi benih bina."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Produsen benih bina yang tidak memenuhi persyaratan sebagaimana tersebut sebagaimana dimaksud pada ayat (1) cukup dilakukan pendaftaran melalui Tanda Registrasi Usaha Perbenihan (TRUP)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Izin sebagaimana dimaksud pada ayat (1) diterbitkan oleh Gubernur dan Tanda Registrasi Usaha Perbenihan (TRUP) sebagaimana dimaksud pada ayat (2) diterbitkan oleh instansi teknis."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tata cara penerbitan izin produksi benih bina, pembinaan dan pengawasan serta pencabutan izin diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Sertifikasi Benih",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Benih bina yang akan diedarkan wajib melalui proses sertifikasi dan pelabelan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Lembaga yang melaksanakan proses sertifikasi dan pelabelan ditetapkan oleh Gubernur setelah adanya rekomendasi dinas terkait."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pengawasan Peredaran Benih",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengawasan peredaran benih dilakukan oleh pengawas benih."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawas benih sebagaimana dimaksud pada ayat (1) ditunjuk dan ditetapkan oleh Gubernur dan/atau Bupati/Walikota berdasarkan usulan instansi teknis."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tatacara pengawasan peredaran benih sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PERLINDUNGAN TANAMAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Mekanisme Pelaksanaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pra tanam;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pertumbuhan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pasca panen."
+                    }
+                  ],
+                  "teks": "Perlindungan tanaman dilaksanakan pada masa:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pencegahan masuknya OPT ke dalam dan tersebarnya dari suatu area ke area lain di dalam wilayah Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengendalian pengganggu tumbuhan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "eradikasi OPT."
+                    }
+                  ],
+                  "teks": "Perlindungan tanaman dilaksanakan melalui sistem pengendalian terpadu dengan tindakan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Perlindungan tanaman dilaksanakan dengan menggunakan sarana dan cara yang tidak mengganggu kesehatan dan/atau mengancam keselamatan manusia, menimbulkan gangguan dan kerusakan sumberdaya alam dan atau lingkungan hidup."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tata cara pencegahan masuknya, pengendalian dan eradikasi OPT, pembinaan dan pengawasan diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Sarana Pengendalian Organisme Pengganggu Tumbuhan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "alat dan mesin;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "musuh alami,dan/atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pestisida."
+                    }
+                  ],
+                  "teks": "Sarana pengendalian OPT dalam rangka perlindungan tanaman perkebunan meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Alat dan mesin sebagaimana dimaksud pada ayat (1) huruf a dapat dimanfaatkan secara langsung untuk mematikan, melemahkan, mengusir atau mengumpulkan organisme pengganggu tanaman atau secara tidak langsung untuk mendukung penggunaan musuh alami dan pestisida."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Musuh alami sebagaimana dimaksud dalam pada ayat (1) huruf b dimanfaatkan untuk mengendalikan OPT secara biologi."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penggunaan pestisida sebagaimana dimaksud pada ayat (1) huruf c dilakukan secara tepat guna dengan memperhatikan persyaratan kesehatan dan keselamatan kerja."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penggunaan pestisida dalam rangka pengendalian OPT merupakan alternatif terakhir dengan menekan seminimal mungkin dampak negatifnya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan lebih lanjut mengenai persyaratan dan tata cara penggunaan alat dan mesin, musuh alami serta pestisida diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengendalian OPT berupa satwa liar yang dilindungi dilakukan dengan memperhatikan Peraturan Perundang - undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengendalian OPT dilakukan secara efektif, efisien dan aman kesehatan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Eradikasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Eradikasi dilakukan apabila serangan OPT dianggap sangat berbahaya dan mengancam keselamatan tanaman secara meluas."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "OPT dianggap sangat berbahaya dan mengancam keselamatan tanaman secara meluas, apabila OPT tersebut telah atau belum pernah ditemukan di wilayah yang bersangkutan dan penyebaran sangat cepat serta belum ada teknologi pengendaliannya yang efektif."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perorangan atau badan hukum yang memiliki dan atau menguasai tanaman atau benda lain yang di eradikasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kelompok masyarakat yang berkepentingan atas dasar musyawarah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Pemerintah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Pemerintah Aceh; dan/atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Pemerintah Kabupaten/Kota."
+                    }
+                  ],
+                  "teks": "Pelaksanaan eradikasi dilakukan oleh:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIX",
+      "judul": "PENGOLAHAN DAN PEMASARAN HASIL PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Industri Pengolahan Hasil Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib mendukung pengembangan industri pengolahan hasil perkebunan untuk mencapai nilai tambah yang maksimal."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha industri pengolahan hasil perkebunan dapat dilakukan di dalam atau di luar Kawasan Pengembangan Perkebunan dan dilakukan secara terpadu dengan usaha budidaya tanaman perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan penerapan, pembinaan, dan pengawasan usaha industri pengolahan hasil perkebunan diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pemasaran Hasil Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaku usaha perkebunan, asosiasi pemasaran, asosiasi komoditas, kelembagaan lainnya, dan/atau masyarakat bekerjasama menyelenggarakan informasi pasar, promosi dan menumbuhkembangkan pusat pemasaran baik di dalam maupun di luar negeri."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat memfasilitasi kerjasama antara pelaku usaha perkebunan, asosiasi pemasaran, asosiasi komoditas, kelembagaan lainnya dan/atau masyarakat sebagaimana dimaksud pada ayat (1)."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "33",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memalsukan mutu dan/atau kemasan hasil perkebunan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menggunakan bahan tambahan terlarang dalam pengolahan; dan/atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mencampur hasil perkebunan dengan benda atau bahan lain yang dapat membahayakan kesehatan dan keselamatan manusia, merusak mutu, merusak fungsi lingkungan hidup, dan/atau menimbulkan persaingan usaha tidak sehat."
+                    }
+                  ],
+                  "teks": "Setiap pelaku usaha perkebunan yang melakukan pengolahan, peredaran dan/atau pemasaran hasil perkebunan dilarang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap pelaku usaha perkebunan dilarang mengiklankan hasil usaha perkebunan yang menyesatkan konsumen."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Setiap pelaku usaha perkebunan dilarang menadah hasil usaha perkebunan yang diperoleh dari penjarahan, pencurian, dan/atau perbuatan pidana lainnya."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PENELITIAN DAN PENGEMBANGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "34",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penelitian dan pengembangan perkebunan dimaksudkan untuk meningkatkan kualitas dan kuantitas hasil perkebunan Aceh, agar menjadi produk perkebunan yang andal dan/atau unggul."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penelitian dan pengembangan perkebunan dapat dilaksanakan oleh perseorangan, kelompok orang, perguruan tinggi, lembaga penelitian dan pengembangan pemerintah dan/atau swasta, yang telah memiliki otoritas melakukan penelitian dan pengembangan sesuai dengan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib mengalokasikan dana dan/atau menyediakan fasilitas penelitian dan pengembangan untuk mendukung peningkatan kinerja pelaksanaan penelitian dan pengembangan perkebunan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pelaku usaha perkebunan sangat dianjurkan untuk memberikan kontribusi demi keberhasilan usaha-usaha pelaksanaan penelitian dan pengembangan perkebunan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "35",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Perseorangan warga negara asing dan/atau lembaga penelitian dan pengembangan asing yang akan melakukan penelitian dan pengembangan perkebunan serta alih teknologi wajib mendapatkan izin terlebih dahulu dari instansi pemerintah yang berwenang sesuai dengan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelaksana penelitian dan pengembangan sebagaimana dimaksud pada ayat (1) melaksanakan pemantauan dan evaluasi terhadap penerapan hasil penelitian perkebunan dan melaporkan hasilnya kepada instansi yang berwenang."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pelaksanaan penelitian dan pengembangan perkebunan serta penerapan hasil penelitian sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "PENGEMBANGAN SUMBER DAYA MANUSIA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "36",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "aparatur; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelaku usaha perkebunan baik perorangan maupun kelompok."
+                }
+              ],
+              "teks": "Sumber daya manusia dibidang perkebunan meliputi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengembangan sumber daya manusia dibidang perkebunan bertujuan untuk meningkatkan dan mengembangkan kualitas, profesionalisme, kemandirian dan dedikasi sumber daya manusia melalui pendidikan, pelatihan, penyuluhan, dan/atau metode pengembangan lainnya, secara terencana, terpadu, efesien, efektif dan berkelanjutan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyelenggaraan peningkatan sumber daya manusia bidang perkebunan dilaksanakan oleh Pemerintah, Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota, pelaku usaha perkebunan dan/atau pihak lainnya."
+            },
+            {
+              "nomor": 4,
+              "teks": "Peningkatan sumber daya manusia di bidang perkebunan dilaksanakan berpedoman dan memakai standar berdasarkan ketentuan Peraturan Perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PEMBIAYAAN USAHA PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "37",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pelaku usaha perkebunan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "masyarakat;"
+                },
+                {
+                  "label": "c",
+                  "teks": "lembaga pendanaan dalam dan luar negeri;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Pemerintah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Pemerintah Aceh; dan/atau"
+                },
+                {
+                  "label": "f",
+                  "teks": "Pemerintah Kabupaten/Kota."
+                }
+              ],
+              "teks": "Pembiayaan usaha perkebunan dapat bersumber dari:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembiayaan yang bersumber dari Pemerintah, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota diperuntukan untuk kepentingan para Pekebun."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pendidikan dan pelatihan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penilaian usaha perkebunan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penelitian dan pengembangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "promosi; dan/atau"
+                },
+                {
+                  "label": "e",
+                  "teks": "pengendalian gangguan usaha."
+                }
+              ],
+              "teks": "Pembiayaan usaha perkebunan sebagaimana dimaksud pada ayat (2) juga dapat diperuntukan untuk mendukung kegiatan usaha perkebunan, meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "38",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Perbankan konvensional dan syariah serta lembaga keuangan lainnya yang beroperasi di Aceh wajib menyediakan fasilitas kredit perkebunan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penyedian fasilitas kredit perkebunan sebagaimana dimaksud pada ayat (1) dilakukan atas jaminan Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota melalui Lembaga Penjamin."
+            },
+            {
+              "nomor": 3,
+              "teks": "Lembaga Penjamin sebagaimana dimaksud pada ayat (2) dibentuk oleh Gubernur Aceh dan/atau Bupati/Walikota berdasarkan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Lembaga penjamin sebagaimana dimaksud pada ayat (2) dapat juga dilakukan oleh Perusahaan Perkebunan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Perbankan maupun lembaga keuangan sebagaimana dimaksud pada ayat (1) memberikan persyaratan yang mudah dan pinjaman lunak kepada para Pekebun berskala kecil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PEMBINAAN DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "39",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib melakukan upaya pembinaan dan pengawasan usaha perkebunan dengan tujuan untuk meningkatkan kinerja dan kualitas usaha perkebunan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembinaan dan pengawasan usaha perkebunan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "PERLINDUNGAN USAHA PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Perlindungan Bagi Pelaku Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "40",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan perlindungan kepada Pelaku Usaha Perkebunan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "membantu memfasilitasi tata niaga hasil produksi Pelaku Usaha Perkebunan."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jaminan keamanan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kepastian hukum; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kepastian berusaha."
+                    }
+                  ],
+                  "teks": "Perlindungan sebagaimana dimaksud pada ayat (1) meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "41",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perusahaan perkebunan wajib memberikan perlindungan dan jaminan kelayakan hidup kepada para karyawannya sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kewajiban sebagaimana dimaksud pada ayat (1) harus dicantumkan dalam perjanjian kerja dan/atau dalam peraturan perusahaan perkebunan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelanggaran terhadap kewajiban sebagaimana dimaksud pada ayat (1) dapat dikenakan sanksi sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "42",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap orang dilarang melakukan tindakan yang berakibat pada kerusakan kebun dan penggunaan tanah tanpa izin yang berakibat terganggunya usaha perkebunan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Perlindungan Hak Adat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "43",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaku usaha perkebunan harus melindungi Hak Adat masyarakat hukum adat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penetapan lahan untuk perusahaan perkebunan tidak mencakup lahan adat yang dikuasai oleh masyarakat hukum adat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Apabila lahan yang diperlukan merupakan lahan Hak adat, maka terlebih dahulu pemohon hak wajib melakukan musyawarah dengan masyarakat hukum adat pemegang Hak Adat dan warga pemegang hak atas lahan yang bersangkutan untuk memperoleh kesepakatan mengenai penyerahan lahan dan imbalannya."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "KELEMBAGAAN DAN JARINGAN USAHA PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kelembagaan Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "44",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kewenangan kelembagaan teknis di bidang perkebunan dilakukan oleh Gubernur melalui dinas teknis yang membidangi perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota berkewajiban memfasilitasi dan mendorong pertumbuhan lembaga-lembaga usaha perkebunan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Jaringan Usaha Perkebunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "45",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Para Pekebun dapat membentuk jaringan usaha perkebunan dalam rangka memperkuat posisi tawar dan daya saing usaha perkebunan guna meningkatkan kesejahteraan komunitas pekebun."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "saling tukar informasi mengenai penyediaan sarana produksi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengelolaan usaha dan pemasaran bersama, penghimpunan dana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengembangan sumber daya manusia;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penelitian dan pengembangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "promosi perkebunan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "kerjasama lainnya yang sejenis."
+                    }
+                  ],
+                  "teks": "Bentuk jaringan usaha perkebunan dapat berupa:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Jaringan usaha sebagaimana dimaksud pada ayat (2) dapat dilakukan dengan pihak-pihak terkait dengan prinsip saling menguntungkan, saling memperkuat, saling menghargai, dan saling ketergantungan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "SENGKETA USAHA PERKEBUNAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota wajib membentuk Tim Terpadu dalam penanganan konflik di Provinsi dan Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melalui musyawarah mufakat, konsultasi, negoisasi, mediasi, konsiliasi, dan pendapat ahli atau bentuk lain penyelesaian sengketa di luar pengadilan; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "melalui pengadilan."
+                }
+              ],
+              "teks": "Penyelesaian sengketa perkebunan dapat ditempuh:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyelesaian sengketa perkebunan sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan pilihan secara sukarela para pihak yang bersengketa."
+            },
+            {
+              "nomor": 4,
+              "teks": "Apabila telah dipilih upaya penyelesaian sengketa di luar pengadilan sebagaimana dimaksud pada ayat (1) huruf a, maka gugatan melalui pengadilan dapat dilakukan apabila tidak tercapai kesepakatan antara para pihak yang bersengketa."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam penyelesaian sengketa perkebunan di luar pengadilan dapat digunakan jasa pihak ketiga yang ditunjuk bersama oleh para pihak untuk membantu penyelesaian sengketa perkebunan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelesaian sengketa perkebunan di luar pengadilan tidak berlaku terhadap tindak pidana sebagaimana diatur dalam Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "PENYIDIKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pejabat Penyidik Pegawai Negeri Sipil (PPNS) yang lingkup tugas dan tanggung jawabnya di bidang perkebunan melakukan penyidikan tindak pidana di bidang perkebunan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memeriksa kebenaran laporan atau keterangan yang berkenan dengan tindak pidana di bidang perkebunan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memanggil seseorang untuk didengar dan diperiksa sebagai tersangka atau sebagai saksi dalam tindak pidana di bidang perkebunan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "memeriksa orang atau badan hukum yang diduga melakukan tindak pidana di bidang perkebunan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "memeriksa tanda pengenal seseorang yang berada dalam kawasan pengembangan perkebunan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "menggeledah dan menyita barang bukti tindak pidana dibidang perkebunan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "meminta keterangan dan bahan bukti dari orang atau badan hukum sehubungan dengan tindak pidana di bidang perkebunan."
+                },
+                {
+                  "label": "g",
+                  "teks": "membuat dan menandatangani berita acara; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "menghentikan penyidikan apabila tidak terdapat cukup bukti tentang adanya tindak pidana di bidang perkebunan."
+                }
+              ],
+              "teks": "PPNS sebagaimana dimaksud pada ayat (1) berwenang untuk:"
+            },
+            {
+              "nomor": 3,
+              "teks": "PPNS sebagaimana dimaksud pada ayat (1) memberitahukan dimulainya penyidikan dan melaporkan hasil penyidikannya kepada penuntut umum melalui Pejabat Kepolisian Negara Republik Indonesia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVIII",
+      "judul": "SANKSI ADMINISTRASI DAN KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Sanksi Administrasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "49",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur atau Bupati/ Walikota berwenang melakukan tindakan sanksi administrasi terhadap penanggungjawab usaha dan/atau kegiatan perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mencegah dan mengakhiri terjadinya pelanggaran;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menanggulangi akibat yang ditimbulkan oleh suatu pelanggaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan tindakan penyelamatan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memulihkan keadaan lingkungan hidup yang rusak atau tercemar atas beban biaya penanggung jawab usaha dan/atau kegiatan, kecuali ditentukan lain oleh Peraturan Perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tindakan sanksi administrasi sebagaimana dimaksud pada ayat (1) bertujuan untuk:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "50",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pihak ketiga yang berkepentingan berhak mengajukan permohonan kepada Gubernur atau Bupati/Walikota untuk melakukan tindakan sanksi administrasi terhadap penanggungjawab usaha dan/atau kegiatan perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tindakan sanksi administrasi sebagaimana dimaksud pada ayat (1) didahului dengan surat peringatan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Mekanisme pemberian surat peringatan diatur dalam Peraturan Gubernur atau Peraturan Bupati/ Walikota sesuai dengan kewenangannya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tindakan penyelamatan, penanggulangan, dan/atau pemulihan sebagaimana dimaksud pada ayat (1) dapat diganti dengan pembayaran sejumlah uang yang besarnya ditetapkan sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Ketentuan Pidana",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "51",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang yang dengan sengaja melakukan usaha budidaya tanaman perkebunan dengan luasan tanah tertentu dan/atau usaha industri pengolahan hasil perkebunan dengan kapasitas tertentu tidak memiliki izin usaha perkebunan sebagaimana dimaksud dalam Pasal 10 ayat (1) diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap orang yang karena kelalaiannya melakukan usaha budidaya tanaman perkebunan dengan luasan tanah tertentu dan/atau usaha industri pengolahan hasil perkebunan dengan kapasitas tertentu tidak memiliki izin usaha perkebunan sebagaimana dimaksud dalam Pasal 10 ayat (1) diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Setiap orang yang dengan sengaja melanggar larangan melakukan tindakan yang berakibat pada kerusakan kebun, penggunaan lahan perkebunan tanpa izin yang mengakibatkan terganggunya usaha perkebunan sebagaimana dimaksud dalam Pasal 42, diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Setiap orang yang karena kelalaiannya melakukan tindakan yang berakibat pada kerusakan kebun dan penggunaan lahan perkebunan tanpa izin yang mengakibatkan terganggunya usaha perkebunan sebagaimana dimaksud dalam Pasal 42, diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Setiap orang yang melakukan pengolahan, peredaran, dan/atau pemasaran hasil perkebunan dengan sengaja melanggar larangan sebagaimana dimaksud dalam Pasal 33 ayat (1), diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Setiap orang yang melakukan pengolahan, peredaran, dan/atau pemasaran hasil perkebunan karena kelalaiannya melanggar larangan sebagaimana dimaksud dalam Pasal 33 ayat (1) diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Setiap orang yang dengan sengaja melanggar larangan mengiklankan hasil usaha perkebunan yang menyesatkan konsumen sebagaimana dimaksud dalam Pasal 33 ayat (2), diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Setiap orang yang karena kelalaiannya melanggar larangan mengiklankan hasil usaha perkebunan yang menyesatkan konsumen sebagaimana dimaksud dalam Pasal 33 ayat (2) diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Setiap orang yang dengan sengaja melanggar larangan menadah hasil usaha perkebunan yang diperoleh dari penjarahan, pencurian, dan/atau tindakan pidana lainnya sebagaimana dimaksud dalam Pasal 33 ayat (3) diancam dengan pidana kurungan dan denda sesuai dengan ketentuan dalam Peraturan Perundang-undangan bidang Perkebunan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "52",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Semua benda hasil tindak pidana termasuk mesin dan/atau alat yang dipergunakan untuk melakukan tindak pidana sebagaimana dimaksud dalam Pasal 51, dapat dirampas dan/atau dimusnahkan oleh negara sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Denda sebagaimana dimaksud dalam Pasal 51, merupakan pendapatan Aceh dan/atau pendapatan Kabupaten/Kota, serta harus disetor langsung ke kas Pemerintah Aceh dan/atau kas Pemerintah Kabupaten/Kota."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "53",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada saat berlakunya Qanun ini, maka segala ketentuan yang ada dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Qanun ini."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengelolaan kawasan lindung dan lingkungan hidup dalam usaha perkebunan mengacu kepada Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Semua usaha dan/atau kegiatan perkebunan yang telah ada sejak ditetapkan Qanun ini, wajib mengikuti ketentuan-ketentuan sebagaimana dimaksud dalam Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XX",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "54",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada saat Qanun ini ditetapkan, semua Qanun yang bertentangan dengan Qanun ini dinyatakan tidak berlaku."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hal-hal yang belum cukup diatur dalam Qanun ini, sepanjang mengenai pelaksanaannya akan diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "55",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [],
+  "penutup": "Agar semua orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "19 Nopember 2012 M / 5 Muharram 1434 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "19 Nopember 2012 M / 5 Muharram 1434 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

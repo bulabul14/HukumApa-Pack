@@ -1,0 +1,3218 @@
+{
+  "id": "perda-11-11-2018",
+  "slug": "perda-11-11-2018",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "11",
+  "tahun": 2018,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 11 Tahun 2018",
+  "judul": "Lembaga Keuangan Syari'ah",
+  "singkatan": "Qanun Aceh 11/2018 Lembaga Keuangan Syariah",
+  "lembaran_negara": "Lembaran Aceh Tahun 2019 Nomor 8, Tambahan Lembaran Aceh Nomor 111",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 11 Tahun 2018",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/c00390d4-7fb0-4a48-84ff-83364161c7a0"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Januari 2019.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa Al-Qur'an dan As-Sunnah adalah dasar utama agama Islam yang membawa rahmat bagi seluruh alam dan telah menjadi keyakinan serta pegangan hidup masyarakat Aceh;",
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka di Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua pihak, dan bertekad untuk menciptakan kondisi yang kondusif sehingga Pemerintahan Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa dalam rangka mewujudkan ekonomi masyarakat Aceh yang adil dan sejahtera dalam naungan Syariat Islam memerlukan jasa lembaga keuangan syari'ah;",
+      "bahwa kebutuhan masyarakat Aceh terhadap lembaga keuangan syari'ah sebagai salah satu instrumen penting dalam pelaksanaan ekonomi syari'ah;",
+      "bahwa ketentuan dalam Pasal 2 Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh dan Pasal 125, Pasal 126, Pasal 127, dan Pasal 154 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Aceh diberi kewenangan untuk mengembangkan dan mengatur pelaksanaan syariat Islam;",
+      "bahwa berdasarkan Pasal 21 Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-Pokok Syari'at Islam, lembaga keuangan dan transaksi syari'ah dilaksanakan sesuai ketentuan peraturan perundang-undangan dan ditetapkan dengan Qanun;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf f, perlu membentuk Qanun Aceh tentang Lembaga Keuangan Syari'ah;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonomi Propinsi Atjeh dan Perubahan atas Peraturan Pembentukan Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 23 Tahun 1999 tentang Bank Indonesia (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 66, Tambahan Lembaran Negara Republik Indonesia Nomor 3843) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 6 Tahun 2009 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 1999 tentang Bank Indonesia Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 7, Tambahan Lembaran Negara Republik Indonesia Nomor 4962);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syari'ah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4867);",
+      "Undang-Undang Nomor 21 Tahun 2011 tentang Otoritas Jasa Keuangan (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 111, Tambahan Lembaran Negara Republik Indonesia Nomor 5253);",
+      "Undang-Undang Nomor 40 Tahun 2014 tentang Perasuransian (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 337, Tambahan Lembaran Negara Republik Indonesia Nomor 5618);",
+      "Undang-Undang Nomor 1 Tahun 2016 tentang Penjaminan (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 9, Tambahan Lembaran Negara Republik Indonesia Nomor 5835);",
+      "Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.05/31/2014 tentang Penyelenggaran Usaha Pembiayaan Syari'ah;",
+      "Peraturan Otoritas Jasa Keuangan Nomor 15/POJK.04/2015 tentang Penerapan Prinsip Syari'ah di Pasar Modal;",
+      "Peraturan Otoritas Jasa Keuangan Nomor 16/POJK.04/2015 tentang Ahli Syari'ah Pasar Modal;",
+      "Peraturan Otoritas Jasa Keuangan Nomor 18/POJK.04/2015 tentang Penerbitan dan Persyaratan Sukuk;",
+      "Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi;",
+      "Peraturan Bank Indonesia Nomor 11/10/PBI/2009 Tahun 2009 tentang Unit Usaha Syari'ah sebagaimana telah diubah dengan Peraturan Bank Indonesia Nomor 15/14/PBI/2013 tentang Perubahan Atas Peraturan Bank Indonesia Nomor 11/10/PBI/2009 tentang Unit Usaha Syari'ah;",
+      "Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-Pokok Syariat Islam (Lembaran Aceh Tahun 2014 Nomor 9, Tambahan Lembaran Aceh Nomor 68);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG LEMBAGA KEUANGAN SYARI'AH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan ketentuan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Daerah Aceh."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Daerah Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggaraan Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "5",
+                  "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "6",
+                  "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Lembaga adalah institusi atau pranata yang di dalamnya terdapat seperangkat norma-norma, nilai-nilai, dan keyakinan-keyakinan yang bersentuhan dengan berbagai kebutuhan sosial, ekonomi dan/atau keuangan dilakukan secara berulang dan teratur;"
+                },
+                {
+                  "label": "8",
+                  "teks": "Lembaga Keuangan Syari'ah yang selanjutnya disingkat LKS adalah Lembaga yang melaksanakan kegiatan di sektor perbankan, sektor keuangan syari'ah non perbankan dan sektor keuangan lainnya sesuai prinsip syari'ah."
+                },
+                {
+                  "label": "9",
+                  "teks": "Bank Syari'ah adalah bank yang menjalankan usahanya berdasarkan prinsip syari'ah dan menurut jenisnya terdiri atas Bank Umum Syari'ah dan Bank Pembiayaan Rakyat Syari'ah serta unit usaha syariah."
+                },
+                {
+                  "label": "10",
+                  "teks": "Lembaga Keuangan Non Bank Syariah adalah lembaga yang bergerak dalam bidang kegiatan pasar modal, asuransi, dana pensiun, modal ventura, pegadaian, koperasi, lembaga pembiayaan, anjak piutang, lembaga keuangan mikro dan lembaga keuangan jasa lainnya yang pelaksanaannya tidak bertentangan dengan prinsip-prinsip syari'ah."
+                },
+                {
+                  "label": "11",
+                  "teks": "Lembaga Keuangan Lainnya adalah lembaga yang belum mempunyai legalitas formal."
+                },
+                {
+                  "label": "12",
+                  "teks": "Prinsip Syari'ah adalah prinsip hukum dan etika keislaman dalam kegiatan keuangan berdasarkan fatwa yang dikeluarkan oleh lembaga yang memiliki kewenangan dalam penetapan fatwa di bidang syari'ah."
+                },
+                {
+                  "label": "13",
+                  "teks": "Akad adalah transaksi tertulis antara LKS dan pihak lain yang memuat adanya hak dan kewajiban bagi masing-masing pihak sesuai dengan Prinsip Syari'ah."
+                },
+                {
+                  "label": "14",
+                  "teks": "Simpanan adalah dana yang dipercayakan oleh masyarakat kepada LKS dalam bentuk titipan, tabungan dan/atau giro, deposito dan/atau yang dipersamakan dengan itu berdasarkan Akad penyimpanan dana."
+                },
+                {
+                  "label": "15",
+                  "teks": "Pinjaman adalah penyediaan dana oleh LKS kepada nasabah yang harus dikembalikan sesuai dengan Akad pinjaman."
+                },
+                {
+                  "label": "16",
+                  "teks": "Pembiayaan adalah penyediaan dana oleh LKS kepada nasabah yang pokok dan keuntungannya atau yang dipersamakan dengannya harus dikembalikan sesuai dengan Akad perjanjian pembiayaan berdasarkan Prinsip Syari'ah."
+                },
+                {
+                  "label": "17",
+                  "teks": "Investasi adalah modal dalam bentuk dana atau bentuk lainnya yang dipercayakan oleh nasabah kepada LKS berdasarkan Akad yang tidak bertentangan dengan Prinsip Syari'ah."
+                },
+                {
+                  "label": "18",
+                  "teks": "Otoritas Jasa Keuangan yang selanjutnya disingkat OJK adalah Otoritas Jasa Keuangan sebagaimana dimaksud dalam Undang-Undang tentang Otoritas Jasa Keuangan."
+                },
+                {
+                  "label": "19",
+                  "teks": "Dewan Pengawas Syari'ah yang selanjutnya disingkat DPS adalah dewan yang bertugas mengawasi, memberi nasehat serta saran kepada manajemen LKS agar sesuai dengan prinsip syari'ah."
+                },
+                {
+                  "label": "20",
+                  "teks": "Dewan Syari'ah Aceh yang selanjutnya disingkat DSA adalah dewan yang berwenang mengatur dan mengawasi penerapan Prinsip Syari'ah pada seluruh transaksi keuangan yang dilakukan LKS."
+                },
+                {
+                  "label": "21",
+                  "teks": "Dewan Syari'ah Kabupaten/kota yang selanjutnya disingkat DSK adalah dewan yang berwenang mengawasi penerapan Prinsip Syari'ah pada seluruh transaksi keuangan yang dilakukan LKS di kabupaten/kota."
+                },
+                {
+                  "label": "22",
+                  "teks": "Setiap orang adalah setiap individu atau lembaga yang melakukan aktivitas transaksi dengan LKS."
+                },
+                {
+                  "label": "23",
+                  "teks": "Badan usaha adalah Lembaga yang berbadan hukum dan tidak berbadan hukum yang melakukan aktivitas transaksi dengan LKS."
+                },
+                {
+                  "label": "24",
+                  "teks": "Mitra LKS adalah individu atau Lembaga yang melakukan aktivitas transaksi keuangan dengan LKS dan/atau menjalin kerjasama usaha dengan LKS di Aceh."
+                },
+                {
+                  "label": "25",
+                  "teks": "Baitul Mal Aceh yang selanjutnya disingkat BMA adalah Lembaga keistimewaan dan kekhususan pada Pemerintah Aceh yang dalam melaksanakan tugasnya bersifat independen yang diberi kewenangan untuk mengelola dan mengembangkan zakat, infaq, harta wakaf, dan harta keagamaan lainnya."
+                },
+                {
+                  "label": "26",
+                  "teks": "Baitul Mal Kabupaten/Kota yang selanjutnya disingkat BMK adalah Lembaga keistimewaan dan kekhususan pada Pemerintah Kabupaten/Kota yang dalam melaksanakan tugasnya bersifat independen yang diberi kewenangan untuk mengelola dan mengembangkan zakat, infaq, wakaf dan harta keagamaan lainnya."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Lembaga keuangan yang beroperasi di Aceh berdasarkan Prinsip Syari'ah."
+            },
+            {
+              "nomor": 2,
+              "teks": "Aqad keuangan di Aceh menggunakan prinsip syari'ah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keadilan” adalah keadilan dari segi berbagi keuntungan dan resiko, dan akses ke Lembaga keuangan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “amanah” adalah kepercayaan yang diberikan kepada LKS untuk memelihara serta mengelola titipan yang diberikan oleh pihak lain dan komitmen untuk menjaga hak dan kewajibannya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “persaudaraan” adalah sikap saling percaya, rasa tanggung jawab, dan solidaritas dengan mengutamakan kepentingan umat."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keuntungan” adalah hasil dari suatu usaha dan/atau modal baik bersifat materi dan non materi."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “transparansi” adalah keterbukaan informasi tentang kegiatan usaha LKS kepada publik yang mengacu kepada ketentuan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kemandirian” adalah suatu keadaan dimana LKS dikelola secara profesional tanpa benturan kepentingan dan pengaruh atau tekanan dari pihak manapun, terutama pemegang saham mayoritas, yang bertentangan dengan ketentuan peraturan perundang-undangan dan prinsip korporasi yang sehat."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kerja sama” adalah kerja sama usaha dalam kegiatan LKS yang dapat melibatkan semua pihak baik perorangan atau lembaga, baik muslim ataupun non muslim."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kemudahan” adalah pelaksanaan pelayanan LKS yang praktis dan memberikan kemudahan bagi masyarakat."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan keterbukaan” adalah ketersediaan peluang yang sama dalam mengakses fasilitas LKS."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keberlanjutan” adalah usaha LKS yang berkesinambungan dengan menghadirkan layanan jasa keuangan dengan cara yang bertanggung jawab untuk memenuhi kebutuhan masyarakat yang terus bertambah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “universal” adalah LKS menganut sistem prinsip penyelenggaraan kegiatan usaha di bidang keuangan yang berlaku secara umum dengan tetap mengacu pada Prinsip Syariah."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keadilan ('adalah);"
+                },
+                {
+                  "label": "b",
+                  "teks": "amanah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "persaudaraan (ukhuwah);"
+                },
+                {
+                  "label": "d",
+                  "teks": "keuntungan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "transparansi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kemandirian;"
+                },
+                {
+                  "label": "g",
+                  "teks": "kerjasama;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kemudahan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "keterbukaan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "keberlanjutan; dan"
+                },
+                {
+                  "label": "k",
+                  "teks": "universal."
+                }
+              ],
+              "teks": "LKS berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "LKS dimaksudkan untuk memperkuat implementasi pembangunan ekonomi syari'ah di Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mewujudkan perekonomian Aceh yang islami;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menjadi penggerak dan pendorong pertumbuhan perekonomian Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menghimpun dan/atau memberikan dukungan pendanaan serta menjalankan fungsi lembaga keuangan berdasarkan Prinsip Syari'ah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menjalankan fungsi sosial lainnya termasuk memanfaatkan harta agama untuk kemaslahatan umat berdasarkan Prinsip Syari'ah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "mendorong peningkatan Pendapatan Asli Aceh;"
+                },
+                {
+                  "label": "f",
+                  "teks": "meningkatkan akses pendanaan dan usaha bagi masyarakat;"
+                },
+                {
+                  "label": "g",
+                  "teks": "membantu peningkatan pemberdayaan ekonomi dan — produktivitas masyarakat; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "membantu peningkatan pendapatan dan kesejahteraan masyarakat."
+                }
+              ],
+              "teks": "LKS bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Setiap orang beragama Islam yang bertempat tinggal di Aceh atau badan hukum yang melakukan transaksi keuangan di Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Setiap orang yang beragama bukan Islam melakukan transaksi di Aceh dapat menundukan diri pada Qanun ini;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Setiap orang beragama bukan Islam, badan usaha dan/atau badan hukum yang melakukan transaksi keuangan dengan Pemerintah Aceh dan Pemerintah Kabupaten/Kota;"
+                },
+                {
+                  "label": "d",
+                  "teks": "LKS yang menjalankan usaha di Aceh; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "LKS di luar Aceh yang berkantor pusat di Aceh."
+                }
+              ],
+              "teks": "Qanun ini berlaku untuk:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "JENIS, PENDIRIAN, KEPEMILIKAN, DAN PERIZINAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Jenis",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Lembaga keuangan non formal” adalah transaksi keuangan yang berlaku dalam budaya masyarakat Aceh yang dilakukan melalui Lembaga keuangan yang tidak memerlukan izin."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Lembaga pegadaian non formal” adalah transaksi pegadaian yang berlaku dalam budaya masyarakat Aceh yang dilakukan melalui Lembaga keuangan yang tidak memerlukan izin."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Bank Syari'ah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Lembaga Keuangan Non-Bank Syari'ah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Lembaga Keuangan lainnya."
+                    }
+                  ],
+                  "teks": "LKS terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bank umum syari'ah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "unit usaha syari'ah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "bank pembiayaan rakyat syari'ah."
+                    }
+                  ],
+                  "teks": "Bank Syari'ah sebagaimana dimaksud pada ayat (1) huruf a meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "asuransi syariah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pasar modal syari'ah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "dana pensiun syari'ah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "modal ventura syari'ah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pegadaian syari'ah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "koperasi pembiayaan syari'ah dan sejenisnya;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "lembaga pembiayaan syari'ah;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "anjak piutang syari'ah;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "lembaga keuangan mikro syari'ah;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "teknologi finansial syari'ah; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "lembaga keuangan non-bank syari'ah lainnya."
+                    }
+                  ],
+                  "teks": "Lembaga Keuangan Non-Bank Syari'ah sebagaimana dimaksud pada ayat (1) huruf b antara lain meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Lembaga keuangan non formal; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Lembaga pegadaian non formal."
+                    }
+                  ],
+                  "teks": "Lembaga Keuangan Lainnya sebagaimana dimaksud pada ayat (1) huruf c antara lain:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Lembaga Keuangan Lainnya sebagaimana dimaksud pada ayat (4) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pendirian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bentuk badan hukum;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "struktur kepengurusan dan kepemilikan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "permodalan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kegiatan usaha sesuai dengan tata cara yang diatur dalam ketentuan peraturan perundang-undangan lainnya."
+                    }
+                  ],
+                  "teks": "Pendirian LKS paling sedikit harus memenuhi persyaratan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Perseroan Terbatas;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Koperasi; atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Badan hukum dan/atau Badan Usaha yang khusus dibentuk Pemerintah Aceh selain sebagaimana dimaksud pada huruf a dan huruf b."
+                    }
+                  ],
+                  "teks": "Bentuk badan hukum sebagaimana dimaksud dalam Pasal 8 huruf a adalah:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sumber permodalan LKS disesuaikan dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan mengenai besaran modal LKS sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Kepemilikan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perseorangan warga negara Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "badan hukum Indonesia; dan/atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kemitraan dengan warga negara dan/atau badan hukum asing."
+                    }
+                  ],
+                  "teks": "LKS dapat dimiliki oleh:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kepemilikan sebagaimana dimaksud pada ayat (1) sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Perizinan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sebelum menjalankan kegiatan usaha, LKS harus memiliki izin usaha sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk memperoleh izin usaha LKS sebagaimana dimaksud pada ayat (1), harus memenuhi persyaratan sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "BANK SYARI'AH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Tugas, Kegiatan Usaha, dan Fungsi Bank Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bank Syari'ah merupakan lembaga keuangan yang tugas utamanya melakukan penghimpunan dan penyaluran dana masyarakat dan pelayanan jasa keuangan lainnya serta menjalankan fungsi sosial."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bank Syari'ah mendukung penghimpunan zakat, infaq, sedekah dan wakaf dalam bentuk tunai atas nama BMA atau BMK."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Menghimpun dana dalam bentuk simpanan dan investasi dengan Akad yang tidak bertentangan dengan Prinsip Syari'ah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyalurkan pembiayaan berbasis bagi hasil, jual beli, sewa-beli, jasa, dan pinjaman kebaikan (Qardh Hasan); dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memasarkan produk keuangan dari LKS yang diatur sesuai dengan ketentuan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Kegiatan usaha Bank Syari'ah antara lain meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan usaha Bank Syari'ah lainnya mengacu pada ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bank Syari'ah wajib melaksanakan pengaturan tentang pencapaian rasio pembiayaan kepada usaha mikro, kecil dan menengah dalam rangka peningkatan pembangunan perekonomian masyarakat Aceh."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "minimal 30% (tiga puluh persen) paling lambat tahun 2020; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "minimal 40% (empat puluh persen) paling lambat tahun 2022."
+                    }
+                  ],
+                  "teks": "Rasio pembiayaan sebagaimana dimaksud pada ayat (3) ditetapkan secara bertahap sebagai berikut:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembiayaan yang disalurkan Bank Syari'ah mengutamakan Akad berbasis bagi hasil dan memperhatikan kemampuan dan kebutuhan nasabah."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengajuan Pembiayaan dari calon nasabah yang didasarkan pada kebutuhan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "prospek bisnis atau usaha dari calon nasabah yang memenuhi kriteria kelayakan pembiayaan perbankan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "besarnya total kewajiban angsuran nasabah paling banyak 1/3 (satu pertiga) dari pendapatan resmi."
+                    }
+                  ],
+                  "teks": "Kemampuan dan kebutuhan nasabah sebagaimana dimaksud pada ayat (5) harus memperhatikan antara lain:"
+                },
+                {
+                  "nomor": 7,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Tahun 2020 paling sedikit 10% (sepuluh persen);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Tahun 2022 paling sedikit 20% (dua puluh persen); dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Tahun 2024 paling sedikit 40% (empat puluh persen),"
+                    }
+                  ],
+                  "teks": "Akad berbasis bagi hasil sebagaimana dimaksud pada ayat (5) dilakukan secara bertahap sebagai berikut:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menghimpun dan menyalurkan dana dari nasabah dan kegiatan usaha lainnya sesuai dengan Prinsip Syari'ah; dan"
+                    },
+                    {
+                      "label": "b",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "zakat dan infak atas nama BMA atau BMK; dan"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "sedekah, hibah, wakaf uang atau dana sosial untuk kepentingan umat Islam."
+                        }
+                      ],
+                      "teks": "melaksanakan fungsi sosial dalam bentuk menerima dana yang berasal dari:"
+                    }
+                  ],
+                  "teks": "Bank Syari'ah berfungsi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelaksanaan fungsi sosial sebagaimana dimaksud pada ayat (1) huruf b sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam pengumpulan dana wakaf uang sebagaimana dimaksud pada ayat (1) huruf b, LKS wajib terdaftar sebagai LKS penerima wakaf uang pada BMA."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam hal Pembiayaan murah kepada usaha mikro dan pembangunan ekonomi Aceh, Bank Syari'ah wajib bekerjasama dengan BMA atau BMK melalui integrasi antara zakat, infak, sedekah dan wakaf dengan dana sosial lainnya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Edukasi, Penelitian, dan Pengembangan Produk",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bank Syari'ah wajib berpartisipasi aktif dalam berbagai kegiatan edukasi dan pelatihan kepada pegawai, dan masyarakat Aceh dalam rangka meningkatkan literasi keuangan Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bank Syari'ah melakukan penelitian, pengembangan inovasi Akad dan produk serta implementasinya, dengan tetap memperhatikan kepatuhan syari'ah, aspek kehati-hatian dan analisis kelayakan yang memadai."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelaksanaan ketentuan sebagaimana dimaksud pada ayat (1) “ dan ayat (2) dapat dilakukan bekerjasama dengan Pemerintah Aceh dan pihak terkait lainnya yang memiliki kompetensi di bidang keuangan syari'ah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Koordinasi Antar Bank Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “regulator” adalah pihak yang memiliki kewenangan dalam bidang pembinaan, pengaturan dan pengawasan sesuai dengan ketentuan peraturan perundang-undangan."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "membahas kontribusi Bank Syari'ah dalam rangka mendorong pertumbuhan ekonomi di Aceh."
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menjaga komitmen Bank Syari'ah dalam memenuhi fungsi LKS di Aceh sebagaimana diatur dalam Pasal 15."
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membahas isu strategis terkait perekonomian dan dinamika permasalahan perbankan syari'ah secara umum."
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengupayakan tersedianya infrastruktur dasar keuangan syariah secara merata di Aceh dalam rangka meningkatkan inklusivitas keuangan syari'ah masyarakat."
+                    }
+                  ],
+                  "teks": "Bank Syari'ah yang beroperasi di Aceh dan regulator terkait wajib berkoordinasi paling kurang 2 (dua) kali dalam 1 (satu) tahun dalam rangka:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Peran Pemerintah Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Ayat (1) - Yang dimaksud dengan “infrastruktur dasar” adalah sarana dan prasarana utama yang dibutuhkan untuk tersedianya akses layanan jasa keuangan perbankan syari'ah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh berkewajiban memfasilitasi ketersediaan infrastruktur dasar Bank Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Apabila di Kabupaten/Kota belum ada Bank Syari'ah, Pemerintah Aceh dapat memfasilitasi atau membentuk Bank Syari'ah."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam rangka memberikan insentif kepada Bank Syari'ah yang berkinerja baik, Pemerintah Aceh dapat memberikan insentif berupa penempatan dana atau bentuk insentif lainnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam menentukan jenis dan bentuk insentif, termasuk teknis pelaksanaan sebagaimana dimaksud pada ayat (1) Pemerintah Aceh berkoordinasi dengan regulator, DSA, dan pihak terkait lainnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh, OJK dan DSA dapat melakukan penilaian bersama-sama dengan kriteria yang disepakati pada tiap semester dalam rangka menilai kinerja dan peran perbankan syariah di Aceh dan diumumkan pada akhir tahun berjalan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "LEMBAGA KEUANGAN NON-BANK SYARI'AH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Asuransi Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Asuransi syari'ah merupakan usaha saling melindungi dan tolong menolong diantara sejumlah orang/pihak melalui investasi dalam bentuk aset dan/atau tabarru' (tolong menolong) untuk menghadapi risiko yang sesuai dengan syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dana tabarru' sepenuhnya adalah milik shahibul mal (pemilik modal);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "dana tabarru' sepenuhnya dikelola oleh mudharrib (pengelola) pemegang amanah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mudharrib tidak ikut dalam pengambilan keuntungan dan pertanggungan risiko terhadap dana tabarru';"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sistem pertanggungan risiko dengan cara saling bagi risiko; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak ada perpindahan risiko dari peserta kepada perusahaan Asuransi."
+                    }
+                  ],
+                  "teks": "Asuransi syari'ah sebagaimana dimaksud pada ayat (1) mempunyai prinsip sebagai berikut:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang yang beragama Islam bertempat tinggal di Aceh atau badan hukum yang melakukan transaksi perasuransian di Aceh mengikatkan diri dalam aktivitas asuransi syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Apabila di Aceh/kabupaten/kota belum ada usaha asuransi syari'ah, Pemerintah Aceh dapat memfasilitasi atau membentuk usaha asuransi syari'ah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pasar Modal Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pasar modal syari'ah merupakan kegiatan penyediaan sumber pembiayaan atau penyediaan alokasi dana jangka panjang bagi dunia usaha dalam melakukan investasi yang beragam bagi investor."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan kesempatan kepada masyarakat untuk berpartisipasi mendapat untung dan risiko;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "meningkatkan likuiditas pemilik saham;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memungkinkan perusahaan meningkatkan modal dari luar; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memungkinkan Investasi yang ditentukan berdasarkan kinerja bisnis."
+                    }
+                  ],
+                  "teks": "Pasar modal syari'ah bermanfaat untuk:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "saham syari'ah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "reksadana syari'ah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "obligasi syari'ah atau sukuk."
+                    }
+                  ],
+                  "teks": "Instrumen pasar modal syari'ah terdiri atas:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Saham syari'ah sebagaimana dimaksud pada ayat (3) huruf a merupakan saham yang diterbitkan oleh emiten (penerbit) yang sudah diklasifikasikan oleh OJK dalam daftar efek syari'ah sebagai saham syari'ah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Reksadana syari'ah sebagaimana dimaksud pada ayat (3) huruf b merupakan reksadana yang beroperasi menurut prinsip syari'ah dalam bentuk akad baik antara pemodal sebagai pemilik harta dengan manajer investasi sebagai wakil pemilik harta, maupun antara manajer investasi sebagai wakil pemilik harta dengan pengguna investasi."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Sukuk sebagaimana dimaksud pada ayat (3) huruf c merupakan suatu surat berharga jangka panjang berdasarkan prinsip syariah yang dikeluarkan emiten kepada pemegang obligasi syari'ah yang mewajibkan emiten untuk membayar pendapatan pada pemegang obligasi syari'ah berupa bagi hasil serta membayar kembali dana obligasi pada saat jatuh tempo."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Dalam hal mempercepat pembangunan atau memerlukan sumber dana, Pemerintah Aceh atau pemerintah kabupaten/kota dapat mengeluarkan obligasi syari'ah atau sukuk daerah sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Pengeluaran sukuk daerah sebagaimana dimaksud pada ayat (8) harus mendapat persetujuan DPRA/DPRK."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Dana Pensiun Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Seluruh iuran pensiun tenaga kerja dan peserta dana pensiun di Aceh harus dikelola dengan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengelola dana pensiun hanya dapat melakukan Investasi dengan memperhatikan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penge'ola dana pensiun hanya dapat melakukan kerjasama Investasi dengan perusahaan atau lembaga keuangan yang beroperasi dengan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Apabila di Aceh/kabupaten/kota belum ada pengelola dana pensiun syari'ah, Pemerintah Aceh dapat memfasilitasi atau membentuk pengelola dana pensiun syari'ah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai dana pensiun dapat disesuaikan berdasarkan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Modal Ventura Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Modal ventura syari'ah merupakan penyertaan modal dalam suatu perusahaan pasangan usaha yang ingin mengembangkan usahanya untuk jangka waktu tertentu berdasarkan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "penyertaan saham (eguity participation);"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "pembelian sukuk atau obligasi syari'ah konversi;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "pembelian sukuk atau obligasi syari'ah konversi yang diterbitkan pasangan usaha pada tahap rintisan awal (start-up) atau pengembangan usaha; dan"
+                        },
+                        {
+                          "label": "4",
+                          "teks": "Pembiayaan berdasarkan prinsip bagi hasil dilakukan dengan menggunakan akad mudharabah, musyarakah, atau nama lain sesuai dengan Prinsip Syari'ah."
+                        }
+                      ],
+                      "teks": "Kegiatan Pembiayaan Investasi, yang terdiri dari:"
+                    },
+                    {
+                      "label": "b",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "jasa pemasaran;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "jasa konsultasi; dan"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "jasa manajemen."
+                        }
+                      ],
+                      "teks": "Pelayanan jasa dalam rangka mendukung kegiatan pembiayaan investasi, yang merupakan kegiatan usaha yang menghasilkan tambahan pendapatan dalam bentuk imbal jasa (ujrah), terdiri dari:"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Selain kegiatan sebagaimana dimaksud pada huruf a dan huruf b diselenggarakan berdasarkan persetujuan OJK."
+                    }
+                  ],
+                  "teks": "Kegiatan usaha modal ventura syari'ah meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten /Kota wajib mengembangkan dan mengelola usaha modal ventura berdasarkan Prinsip Syari'ah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Pegadaian Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Prinsip Syari'ah pada pegadaian syari'ah” adalah nasabah akan dibebani hanya biaya administrasi dan biaya jasa Simpanan dan pemeliharaan barang jaminan (ijarah) sebesar biaya nyata yang dikeluarkan oleh pengelola pegadaian."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pegadaian syari'ah (rahn) merupakan produk jasa gadai yang berlandaskan pada Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Produk jasa gadai sebagaimana dimaksud pada ayat (1) diberikan kepada masyarakat dengan memperhatikan kemampuan membayar."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Prinsip pegadaian dijalankan dalam rangka membantu Pembiayaan kepada orang yang membutuhkan dengan memperhatikan kemaslahatan bagi nasabah."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam hal pegadaian syari'ah belum terbentuk, Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota dapat memfasilitasi pembentukan pegadaian syari'ah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Koperusi Pembiayaan Syari'ah dan Sejenisnya",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Koperasi sebagai bentuk usaha milik masyarakat dijalankan untuk memberikan kemaslahatan dan dilandaskan prinsip saling tolong menolong sesama anggota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Koperasi pembiayaan atau yang sejenis dengannya hanya dapat - menjalankan usahanya setelah memenuhi prinsip syari'ah mencakup standar operasi dan kelengkapan personil."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai koperasi Pembiayaan syari'ah diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Lembaga Pembiayaan Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perusahaan Pembiayaan syari'ah merupakan badan usaha yang khusus didirikan untuk melakukan sewa guna usaha, anjak piutang, Pembiayaan konsumen dan/atau syari'ah card yang sesuai dengan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap perusahaan Pembiayaan yang melakukan kegiatan usaha berdasarkan Prinsip Syari'ah wajib menyalurkan dana untuk kegiatan Pembiayaan berdasarkan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sewa guna usaha;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "anjak piutang;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Pembiayaan konsumen;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "usaha syari'ah card; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kegiatan Pembiayaan lainnya."
+                    }
+                  ],
+                  "teks": "Kegiatan Perusahaan Pembiayaan syari'ah meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Setiap perusahaan Pembiayaan yang melakukan penjualan produk dan jasa harus membebaskan konsumen untuk memilih cara pembayaran baik tunai maupun cicilan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedelapan",
+          "judul": "Anjak Piutang Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Anjak piutang syariah merupakan pengalihan penyelesaian piutang atau tagihan jangka pendek dari pihak yang berpiutang kepada pihak lain yang kemudian menagih piutang tersebut kepada pihak yang berutang atau pihak yang ditunjuk oleh orang yang berutang sesuai Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan yang masuk dalam aktivitas anjak piutang meliputi pembelian dan atau pengalihan serta pengurusan piutang atau tagihan jangka pendek dari transaksi perdagangan dalam atau luar negeri."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “muhil” adalah pihak yang berhutang yang mengalihkan hutangnya kepada pihak lain. Yang dimaksud dengan “muhal” adalah pihak yang berpiutang yang dialihkan penagihannya kepada pihak lain. Yang dimaksud dengan “muhal'alaih” adalah pihak ketiga yang menerima pengalihan hutang kepadanya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Akad wakalah bil ujrah” adalah Akad pelimpahan kuasa dari satu pihak kepada pihak lain dengan pemberian keuntungan yang diperoleh dari sebab tindakan pengalihan piutang."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “pihak terafiliasi” adalah: a. hubungan keluarga karena perkawinan dan keturunan sampai derajat kedua baik secara horizontal maupun vertikal. b. hubungan antara pihak dengan pegawai, direktur, atau komisaris dari pihak tersebut. c. hubungan antara 2 (dua) perusahaan dimana terdapat satu atau lebih anggota direksi atau dewan komisaris yang sama. d. hubungan antara perusahaan dan pihak, baik langsung maupun tidak langsung, mengendalikan atau dikendalikan oleh perusahaan tersebut. e. hubungan antara 2 (dua) perusahaan yang dikendalikan, baik langsung maupun tidak langsung oleh pihak yang sama, atau f. hubungan antara perusahaan dan pemegang saham utama."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Transaksi anjak piutang oleh muhil, muhal dan muhal 'alaih wajib menerapkan prinsip syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Transaksi sebagaimana dimaksud pada ayat (1) wajib menerapkan Aqad wakalah bil ujrah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Piutang tidak dapat diperjualbelikan kepada pihak lain dengan menggunakan diskon."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengalihan piutang tidak diperbolehkan dengan pihak terafiliasi."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Piutang yang dialihkan atau yang diwakilkan penagihan bukan hutang berasal dari transaksi yang diharamkan oleh syariat Islam."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perusahaan dan atau perorangan yang melakukan transaksi anjak piutang dapat memperoleh fee atau biaya administrasi atau nama lainnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Besaran fee yang dapat diambil perusahaan dan/atau perorangan anjak piutang sesuai dengan kadar konstribusi yang diberikan atau sesuai tarif pasaran setempat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam menentukan kadar konstribusi atau kadar tarif pasaran setempat perlu adanya kesepakatan antara pihak-pihak yang beraqad."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "33",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “bai' dain bi dain” adalah jual beli hutang dengan hutang."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perusahaan dan atau perorangan yang melakukan jual beli hutang wajib dilakukan secara tunai untuk menghindari bai' dain bi dain."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk menghindari risiko ketidaksesuaian dengan syari'ah perusahaan dan atau perorangan tidak dibenarkan melakukan penjualan warkat hutang dipasaran terbuka."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesembilan",
+          "judul": "Lembaga Keuangan Mikro Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Lembaga keuangan mikro syari'ah merupakan lembaga keuangan yang khusus didirikan untuk memberikan jasa pengembangan usaha dan pemberdayaan masyarakat baik melalui Pinjaman (qardh) atau Pembiayaan dalam usaha skala mikro kepada anggota dan masyarakat, pengelolaan Simpanan, maupun pemberian jasa konsultasi pengembangan usaha yang tidak semata-mata mencari keuntungan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Lembaga keuangan mikro syari'ah sebagaimana dimaksud pada ayat (1) dapat dimiliki oleh Pemerintah Kabupaten/Kota dan/atau masyarakat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Kabupaten/Kota bersama dengan masyarakat dapat membentuk lembaga keuangan mikro syari'ah berbentuk perseroan terbatas dan/atau koperasi."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Lembaga keuangan mikro syariah yang didirikan oleh Pemerintah Kabupaten/Kota dan masyarakat tunduk pada peraturan lembaga keuangan mikro."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melakukan pembinaan lembaga keuangan mikro syari'ah sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dalam melakukan pembinaan sebagaimana dimaksud pada ayat (5) Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkoordinasi dengan lembaga yang berwenang."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesepuluh",
+          "judul": "Teknologi Finansial Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Teknologi finansial syari'ah merupakan perpaduan inovasi terbaru antara teknologi dengan finansial berdasarkan Prinsip Syari'ah,"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "platform Peer to Peer (P2P);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "platform zakat, infaq, shadaqah, waqaf;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "platform transfer;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "platform investasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "platform patungan pembiayaan massal; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "platform lainnya yang sesuai dengan prinsip syari'ah."
+                    }
+                  ],
+                  "teks": "Skema teknologi finansial syari'ah yang diperbolehkan yaitu kegiatan yang mendorong pertumbuhan ekonomi dan kelancaran transaksi keuangan mencakup:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Teknologi finansial syariah dalam pelaksanaannya harus merujuk kepada prinsip muamalah dan dengan asas saling kerelaan dalam melakukan akad."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Akad pada teknologi finansial syari'ah harus akad yang selaras dengan karakteristik layanan pembiayaan yang dilakukan para pihak yang berakad."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Asas teknologi yang diaplikasikan teknologi finansial syari'ah lebih menekankan adanya kesempatan yang sama bagi para pihak untuk menyatakan proses ijab dan qabul."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Teknologi finansial syari'ah perlu mempertimbangkan bentuk aqad, syarat, rukun, hukum, administrasi pajak, akuntansi hingga audit."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Teknologi finansial syari'ah dapat meningkatkan etos kerja, efisiensi dan dapat menyingkatkan waktu dalam melakukan transaksi."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Peraturan lainnya mengenai penyelenggaraan teknologi finansial syariah mengacu pada ketentuan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pihak pengelola teknologi finansial syari'ah baik berbentuk Pembiayaan maupun pembayaran harus berbentuk badan hukum dan mendapat izin dari lembaga yang berwenang."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengelola harus memiliki tata kelola yang baik untuk menjamin keberlangsungan usahanya dan menjaga tingkat kepercayaan nasabah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengelola harus mampu menjaga kerahasiaan data pemangku kepentingan meliputi adil, amanah dan ihsan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesebelas",
+          "judul": "Lembaga Keuangan Non-Bank Syari'ah Lainnya",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Lembaga keuangan non-bank syari'ah lainnya yang berbentuk badan hukum yaitu lembaga keuangan selain yang dimaksud dalam Pasal 21 sampai dengan Pasal 36."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Lembaga keuangan non-bank syari'ah lainnya meliputi semua pihak baik badan usaha maupun perorangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Lembaga keuangan non-bank syari'ah lainnya sebagaimana dimaksud pada ayat (1) dan ayat (2) dalam menjalankan kegiatan usaha harus terlebih dahulu memahami, memperhatikan dan memenuhi Prinsip Syari'ah dalam operasionalnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Lembaga Keuangan non-bank syari'ah lainnya yang beroperasi di Aceh tidak melakukan rekayasa transaksi dengan maksud untuk menghindari praktik riba."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Jenis, kategori dan bentuk Lembaga Keuangan Syari'ah Lainnya yang belum tercantum dalam Qanun ini diatur lebih lanjut dalam Peraturan Gubernur Aceh."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KEGIATAN USAHA DAN CAKUPAN WILAYAH USAHA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kegiatan Usaha",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas,"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Usaha sektor riil yang dikembangkan oleh LKS harus disinergikan dengan program Pemerintah Aceh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (7)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (8)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kegiatan usaha LKS meliputi transaksi jasa keuangan, kerjasama dalam pengembangan usaha masyarakat, baik melalui penyaluran, Pembiayaan, pengelolaan Simpanan serta Investasi kepada mitra dan/atau LKS lainnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Selain kegiatan usaha sebagaimana dimaksud pada ayat (1) LKS wajib melakukan kegiatan keuangan sosial."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kegiatan keuangan sosial sebagaimana dimaksud pada ayat (2) bersumber dari kegiatan tanggung jawab sosial perusahaan dan pengumpulan dana kebajikan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Transaksi jasa keuangan sebagaimana dimaksud pada ayat (1) meliputi Simpanan atau titipan, Pinjaman dan pengiriman uang."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Transaksi keuangan sebagaimana dimaksud ayat (1) dapat terjadi antara LKS dengan mitra, LKS dengan LKS dan Mitra dengan mitra."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Kerjasama pengembangan usaha masyarakat dimaksudkan dalam rangka pengembangan usaha sektor riil."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "LKS wajib berperan aktif dalam pengumpulan harta agama - berupa waqaf, hibah, zakat, infaq, dan sadagah dalam bentuk tunai."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Dalam pengumpulan harta agama sebagaimana dimaksud pada ayat (7) LKS berkoordinasi dengan BMA atau BMK."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "39",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jual beli;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kerjasama Investasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pinjam meminjam (qardh);"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "jasa lalu lintas uang;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "sewa menyewa; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Usaha lainnya berdasarkan Prinsip Syari'ah sesuai ketentuan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "LKS dapat melakukan kegiatan usaha antara lain dalam bentuk:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "40",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap Produk yang ditransaksikan LKS dalam wilayah hukum Aceh, harus terlebih dahulu mendapat fatwa Dewan Syari'ah Nasional Majelis Ulama Indonesia."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "41",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyaluran,Pembiayaan, pengelolaan Simpanan oleh LKS sebagaimana dimaksud dalam Pasal 38 ayat (1) dilaksanakan berdasarkan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan usaha berdasarkan Prinsip Syari'ah sebagaimana dimaksud pada ayat (1) wajib dilaksanakan sesuai dengan fatwa syari'ah yang dikeluarkan oleh Dewan Syari'ah Nasional Majelis Ulama Indonesia."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "42",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk melakukan kegiatan usaha berdasarkan Prinsip Syari'ah sebagaimana dimaksud dalam Pasal 41 ayat (2), LKS wajib membentuk DPS."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "DPS sebagaimana dimaksud pada ayat (1) bertugas memberikan nasihat dan saran kepada direksi atau pengurus serta mengawasi kegiatan LKS agar sesuai dengan Prinsip Syari'ah."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "43",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pelaksanaan mengenai kegiatan usaha LKS sebagaimana dimaksud dalam Pasal 38 sampai dengan Pasal 42 berpedoman pada peraturan OJK dan ketentuan peraturan perundang-undangan lainnya."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "DEWAN PENGAWAS SYARI'AH, DEWAN SYARI'AH ACEH DAN DEWAN SYARI'AH KABUPATEN/KOTA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Dewan Pengawas Syari'ah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "44",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk melakukan kegiatan usaha berdasarkan Prinsip Syari'ah, LKS wajib membentuk DPS."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "DPS diangkat oleh rapat umum pemegang saham atas rekomendasi Majelis Ulama Indonesia."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "45",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPS bertugas mengawasi dan memberi teguran dan saran kepada direksi atau pengurus sesuai dengan Prinsip Syari'ah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai tugas dan fungsi DPS sebagaimana dimaksud pada ayat (1) dilakukan sesuai ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dewan Syari'ah Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "46",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk kepentingan pengaturan, koordinasi dan pengawasan syari'ah ditingkat Aceh dibentuk DSA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "DSA berfungsi sebagai perwakilan Dewan Syari'ah Nasional di tingkat Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "DSA sebagaimana dimaksud pada ayat (1) dibentuk dengan Peraturan Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Masa jabatan keanggotaan DSA selama 5 (lima) tahun."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Keanggotaan DSA terdiri dari anggota tetap dan anggota pleno."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Anggota DSA berjumlah 5 (lima) orang, terdiri dari 3 (tiga) orang anggota tetap dan 2 (dua) orang anggota pleno ex-officio mewakili OJK dan BI."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Anggota tetap DSA ditetapkan dan diangkat setelah melalui fit and proper test."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Pemerintah Aceh wajib membentuk DSA paling lambat 1 (satu) tahun sejak Qanun ini diundangkan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "47",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengkoordinasi dan konsolidasi antar DPS pada setiap LKS;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengkoordinasi dan konsolidasi antara DSA dengan DSK;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan pengawasan terhadap putusan DSN atas produk dan transaksi LKS di Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengatur dan mengawasi LKS lainnya yang belum memiliki DPS sesuai dengan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menjadi penghubung antara LKS dengan pemerintah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "meningkatkan koordinasi terkait edukasi keuangan syari'ah kepada masyarakat; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan sertifikasi DPS setelah berkoordinasi dengan Dewan Syari'ah Nasional Majelis Ulama Indonesia."
+                    }
+                  ],
+                  "teks": "DSA sebagaimana dimaksud dalam Pasal 46 berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam melakukan kewenangannya sesuai ayat (1) DSA perlu mempertimbangkan rekomendasi Majelis Permusyawaratan Ulama Aceh dan peraturan perundang-undangan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam menetapkan produk dan/atau transaksi keuangan yang terjadi perbedaan pendapat dalam masyarakat, DSA wajib melakukan koordinasi lebih lanjut dengan DSN"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai DSA diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Dewan Syari'ah Kabupaten/Kota",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "48",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk kepentingan pengaturan, koordinasi dan pengawasan syari'ah di tingkat kabupaten/kota dibentuk DSK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "DSK berfungsi sebagai perwakilan DSN di tingkat kabupaten/kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masa jabatan keanggotaan DSK selama 5 (lima) tahun."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "DSK sebagaimana dimaksud pada ayat (1) dibentuk dengan Peraturan Bupati/ Walikota atas usulan Majelis Permusyawaratan Ulama kahupaten/kota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "49",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengkoordinasi dan konsolidasi antar DPS pada setiap LKS;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melakukan pengawasan terhadap putusan DSN atas produk dan transaksi LKS di Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengawasi LKS lainnya yang belum memiliki DPS sesuai dengan ketentuan peraturan perundang-undangan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menjadi penghubung antara LKS dengan Pemerintah."
+                    }
+                  ],
+                  "teks": "DSK sebagaimana dimaksud dalam Pasal 48 berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penerapan Prinsip Syari'ah pada LKS milik Pemerintah Kabupaten/Kota diatur lebih lanjut oleh Peraturan Bupati/Walikota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam menyelenggarakan kewenangannya sebagaimana dimaksud pada ayat (1) DSK wajib mendapatkan rekomendasi dari Majelis Permusyawaratan Ulama kabupaten/kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai DSK diatur dalam Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "TANGGUNG JAWAB PEMERINTAH ACEH DAN PEMERINTAH KABUPATEN/KOTA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "50",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota bertanggung jawab terhadap pengembangan LKS sesuai Prinsip Syari'ah."
+            },
+            {
+              "nomor": 2,
+              "teks": "Seluruh transaksi keuangan Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib melalui LKS."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "51",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “pendampingan kepada LKS yang bermasalah” adalah berupa bantuan teknis sesuai kewenangan Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melakukan transaksi keuangan dengan LKS menggunakan Prinsip Syari'ah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "dapat melakukan penyertaan modal untuk penguatan LKS; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "memberikan pendampingan kepada LKS yang bermasalah."
+                }
+              ],
+              "teks": "Pengembangan LKS sebagaimana dimaksud dalam Pasal 50 ayat (1) berupa:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "52",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota ikut serta dalam pengembangan sumber daya LKS dalam bentuk pendidikan dan pelatihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "53",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melakukan inventarisasi LKS yang belum berbadan hukum."
+            },
+            {
+              "nomor": 2,
+              "teks": "Inventarisasi LKS sebagaimana dimaksud pada ayat (1) harus diselesaikan paling lambat 1 (satu) tahun sejak Qanun ini diundangkan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "54",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinasi dengan Pemerintah Pusat terkait dengan berbagai program Pembiayaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kerja sama dengan dayah dan masjid, serta pihak/lembaga lainnya; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengembangan jaringan kerjasama antar LKS."
+                }
+              ],
+              "teks": "Untuk mengupayakan peningkatan akses keuangan dan Pembiayaan, Pemerintah Aceh wajib memfasilitasi LKS untuk melakukan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PERLINDUNGAN NASABAH, MITRA, LKS, DAN PENJAMINAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Perlindungan Nasabah, Mitra, dan LKS",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "55",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "hak dan kewajiban LKS dan nasabah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "produk dan persyaratannya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mekanisme Pembiayaan dan manajemen resiko; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penguasaan jaminan/agunan dan eksekusinya."
+                    }
+                  ],
+                  "teks": "Untuk perlindungan nasabah, LKS harus menyediakan informasi terbuka yang meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "56",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "wewenang dan tanggung jawab LKS;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "produk dan persyaratannya yang perlu diketahui oleh mitra; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kemungkinan timbulnya risiko dari masing-masing produk sehubungan transaksi LKS dengan pihak mitra."
+                    }
+                  ],
+                  "teks": "Untuk perlindungan mitra, LKS harus menyediakan informasi terbuka kepada mitra paling sedikit mengenai:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "57",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "OJK atau Lembaga lain sesuai kewenangannya melakukan perlindungan terhadap nasabah, dan mitra LKS."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perlindungan terhadap nasabah dan Mitra LKS yang tidak diatur oleh OJK atau Lembaga yang berwenang lainnya dapat diatur oleh Pemerintah Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "58",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Nasabah Pembiayaan yang dinyatakan dengan sengaja telah melakukan tindakan merugikan LKS dan /atau memiliki karakter tidak amanah sebagaimana yang telah diperjanjikan dalam Akad dapat diberikan sanksi sosial."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai sanksi sosial sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penjaminan nasabah, mitra, dan LKS",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "59",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembiayaan yang diterima oleh nasabah, mitra, dan LKS dijamin oleh Lembaga penjaminan dan/atau Lembaga penjaminan Pembiayaan daerah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Lembaga penjaminan Pembiayaan daerah sebagaimana dimaksud pada ayat (1) dibentuk oleh Pemerintah Aceh melalui Qanun."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PEMBINAAN, PENGATURAN, DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "60",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pembinaan, pengaturan dan pengawasan LKS dilakukan oleh OJK dan/atau Lembaga lainnya sesuai ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kesesuaian dengan Prinsip Syari'ah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kestabilan sistem keuangan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kesehatan LKS;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kelancaran sistem pembayaran;"
+                },
+                {
+                  "label": "e",
+                  "teks": "perlindungan nasabah dan Mitra LKS;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kontribusi sosial kepada masyarakat; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "objek lainnya yang diperlukan."
+                }
+              ],
+              "teks": "Pembinaan, pengaturan, dan pengawasan LKS sebagaimana dimaksud ayat (1) meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengaturan, pembinaan dan pengawasan terhadap transaksi keuangan yang belum melembaga akan diatur oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam kegiatan Pembiayaan berbasis bagi hasil dan Pembiayaan usaha mikro kecil dan menengah Bank Syari'ah wajib memberikan pembinaan dan pendampingan nasabah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "61",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "LKS dan/atau mitra LKS, wajib melaksanakan dan memelihara pencatatan dan/atau pelaporan keuangan sesuai dengan standar akuntansi keuangan syari'ah."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "membuat atau menyebabkan adanya pencatatan palsu dalam pembukuan dan/atau dalam laporan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menghilangkan atau tidak memasukkan informasi yang benar dalam laporan kegiatan usaha, laporan keuangan, atau rekening; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "mengubah, mengaburkan, menyembunyikan, menghapus, atau menghilangkan suatu pencatatan dalam pembukuan atau dalam laporan keuangan, maupun dalam dokumen atau laporan kegiatan usaha."
+                }
+              ],
+              "teks": "Dalam melaksanakan dan memelihara pencatatan dan/atau pelaporan sebagaimana dimaksud pada ayat (1), direksi atau pengurus LKS atau mitra, dilarang:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "62",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Bank Syari'ah dilarang melaksanakan kegiatan usaha yang bertentangan dengan Prinsip Syari'ah, jual beli saham secara langsung di pasar modal, kegiatan peransuransian (kecuali sebagai agen pemasaran), dan kegiatan usaha lainnya yang diatur oleh ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "63",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Setiap aktivitas keuangan lainnya yang bertindak mengumpulkan dana masyarakat harus mendapat izin dari Lembaga yang berwenang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "SANKSI ADMINISTRATIF",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "64",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "denda uang;"
+                },
+                {
+                  "label": "b",
+                  "teks": "peringatan tertulis;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pembekuan kegiatan usaha;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pemberhentian direksi dan/atau pengurus LKS; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "pencabutan izin usaha."
+                }
+              ],
+              "teks": "Setiap LKS dan mitra yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 61, Pasal 62 dan Pasal 63 dikenai sanksi administratif berupa:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelaksanaan dan penerapan sanksi administratif sebagaimana dimaksud pada ayat (1) sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "65",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, lembaga keuangan yang beroperasi di Aceh wajib menyesuaikan dengan Qanun ini paling lama 3 (tiga) tahun sejak Qanun ini diundangkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "66",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Peraturan pelaksanaan Qanun ini harus ditetapkan paling lama 1 (satu) tahun terhitung sejak Qanun ini diundangkan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "67",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Pemerintah Aceh bersama Pemerintah Kabupaten/Kota perlu mendirikan LKS yang berazaskan Al-Qur'an dan Al-Hadis. Pendirian LKS ini dirasakan mendesak sebagai tindak lanjut pelaksanaan Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-pokok Syari'at Islam. Dalam perkembangan ekonomi dewasa ini kehadiran LKS di Aceh dirasakan sudah sangat mendesak karena hal tersebut merupakan salah satu pilar pelaksanaan syari'at Islam di bidang muamalah. kondisi tersebut ditambah lagi dengan banyaknya modal pihak ketiga yang masuk ke Aceh dimana dalam operasionalnya tidak dilaksanakan berdasarkan Prinsip Syariah.",
+    "Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-pokok Syari'at Islam, secara tegas telah mewajibkan bahwa lembaga keuangan yang beroperasi di Aceh wajib dilaksanakan berdasarkan Prinsip Syariah. Oleh Karena itu, kehadiran LKS hari ini di Aceh adalah sebuah keniscayaan yang tidak bisa ditawar-tawar lagi dan semua pihak terkait wajib mendukungnya.",
+    "Dengan adanya Qanun ini, maka kehadiran LKS di Aceh memiliki legalitas yang sah. Qanun ini diharapkan menjadi pedoman, pegangan dan dasar hukum bagi pemegang saham dan stakeholder lainnya dalam menjalankan operasional LKS dimaksud. Qanun ini juga bertujuan untuk melegitimasi operasional LKS yang dilaksanakan berdasarkan Prinsip Syariah, mendorong terwujudnya perekonomian Aceh yang Islami, dan mendorong pertumbuhan pendapatan asli Aceh dan pendapatan asli kabupaten/kota."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2018 M / 23 Rabiul Akhir 1440 H",
+      "jabatan": "Plt. GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Januari 2019 M / 27 Rabiul Akhir 1440 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

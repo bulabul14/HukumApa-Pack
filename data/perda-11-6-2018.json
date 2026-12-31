@@ -1,0 +1,2981 @@
+{
+  "id": "perda-11-6-2018",
+  "slug": "perda-11-6-2018",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "6",
+  "tahun": 2018,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 6 Tahun 2018",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+  "singkatan": "Qanun Aceh 6/2018 Perubahan Penyelenggara Pemilu",
+  "lembaran_negara": "Lembaran Aceh Tahun 2019 Nomor 3, Tambahan Lembaran Aceh Nomor 106",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 6 Tahun 2018",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/f73d63c8-26d1-4dbb-87d5-ee202d681c78"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+      "oleh": "Pasal I",
+      "peraturan": "perda-11-6-2016"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Januari 2019. Mengubah Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia and The Free Aceh Movement Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa dengan diundangkannya Undang-Undang Nomor 7 Tahun 2017 tentang pemilihan Umum serta pasca Putusan Mahkamah Konstitusi Nomor 61/PUU-XV/2017, dan Putusan Mahkamah Konstitusi Nomor 66/PUU-XV/2017, maka Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan Di Aceh tidak lagi sepenuhnya dapat menampung dinamika perkembangan Pemilihan Umum Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Dewan Perwakilan Rakyat Aceh dan Dewan Perwakilan Rakyat Kabupaten/Kota, dan Pemilihan Umum Presiden dan Wakil Presiden serta Pemilihan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota sehingga perlu diubah;",
+      "bahwa pemilihan umum secara langsung, umum, bebas, rahasia, jujur, dan adil sebagai sarana perwujudan kedaulatan rakyat akan berhasil dengan baik apabila dilaksanakan oleh penyelenggara yang mempunyai integritas, profesional dan bertanggungjawab;",
+      "bahwa dalam proses pembentukan Komisi Independen Pemilihan dan Panitia Pengawas Pemilihan (Panwaslih) sebagai penyelenggara Pemilihan Umum di Aceh sebagaimana diatur dalam Pasal 56 dan Pasal 60 Undang-undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, dalam beberapa hal berbeda dengan pembentukan Komisi Pemilihan Umum Provinsi dan Komisi Pemilihan Umum Kabupaten/Kota dan Panitia Pengawas Pemilihan (Panwaslih) di daerah lain (di Indonesia);",
+      "bahwa berdasarkan pertimbangan pada huruf a sampai dengan huruf d, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaga Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 2 Tahun 2008 tentang Partai Politik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 4801), sebagaimana telah diubah dengan Undang-Undang Nomor 2 Tahun 2011 tentang Perubahan Atas Undang-Undang Nomor 2 Tahun 2008 tentang Partai Politik (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 8, Tambahan Lembaga Negara Republik Indonesia Nomor 5189);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan atas Undang Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 23, Tambahan Lembaga Negara Republik Indonesia Nomor 5656), sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 10 Tahun 2016 tentang Perubahan Kedua Atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 130, Tambahan Lembaga Negara Republik Indonesia Nomor 5898);",
+      "Undang-Undang Nomor 7 tahun 2017 tentang Pemilihan Umum (Lembaran Negara Republik Indonesia tahun 2017 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 6109);",
+      "Peraturan Pemerintah Nomor 20 Tahun 2007 tentang Partai Politik Lokal di Aceh (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 46, Tambahan Lembaran Negara Nomor 4711);",
+      "Qanun Aceh Nomor 3 Tahun 2008 tentang Partai Lokal Peserta Pemilihan Umum Anggota Dewan Perwakilan Rakyat Aceh dan Dewan Perwakilan Rakyat Kabupaten/Kota (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2008 Nomor 03, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 13);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 6 TAHUN 2016 TENTANG PENYELENGGARA PEMILIHAN UMUM DAN PEMILIHAN DI ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan Di Aceh (Lembaran Aceh 2016 Nomor 9, Tambahan Lembaran Aceh Nomor 81), diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 1 angka 12, angka 24, angka 25, angka 27, angka 31, dan angka 32, diubah, serta angka 13, angka 14, angka 19, angka 20, angka 22, angka 23, angka 26 dan 30 dihapus sehingga Pasal 1 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "1",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "1",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan perundang-undangan dalam sistem dan prinsip negara kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/Walikota."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                    },
+                    {
+                      "label": "5",
+                      "teks": "Pemerintahan Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh Pemerintah Kabupaten/Kota dan Dewan Perwakilan Rakyat Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                    },
+                    {
+                      "label": "6",
+                      "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "7",
+                      "teks": "Bupati/Walikota adalah Kepala Pemerintahan Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur dan adil."
+                    },
+                    {
+                      "label": "8",
+                      "teks": "Dewan Perwakilan Rakyat yang selanjutnya disingkat DPR adalah Dewan Perwakilan Rakyat sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                    },
+                    {
+                      "label": "9",
+                      "teks": "Dewan Perwakilan Daerah yang selanjutnya disingkat DPD adalah Dewan Perwakilan Daerah sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                    },
+                    {
+                      "label": "10",
+                      "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui Pemilihan Umum."
+                    },
+                    {
+                      "label": "11",
+                      "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui Pemilihan Umum."
+                    },
+                    {
+                      "label": "12",
+                      "teks": "Pemilihan Umum yang selanjutnya disebut Pemilu adalah sarana kedaulatan rakyat untuk memilih anggota DPR, anggota DPD, Presiden dan Wakil Presiden, dan untuk memilih anggota DPRA dan anggota DPRK, yang dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil dalam Negara Kesatuan Republik Indonesia berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                    },
+                    {
+                      "label": "13",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "14",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "15",
+                      "teks": "Pemilihan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota yang selanjutnya disebut Pemilihan adalah semua kegiatan Pemilihan yang meliputi tahapan persiapan Pemilihan, pendaftaran pemilih, penetapan pemilih, pencalonan, kampanye, pelaksanaan Pemilihan, penetapan pengesahan hasil Pemilihan dan pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota."
+                    },
+                    {
+                      "label": "16",
+                      "teks": "Komisi Pemilihan Umum yang selanjutnya disingkat KPU adalah lembaga penyelenggara Pemilu yang bersifat nasional, tetap dan mandiri."
+                    },
+                    {
+                      "label": "17",
+                      "teks": "Komisi Independen Pemilihan yang selanjutnya disingkat KIP adalah KIP Aceh dan KIP Kabupaten/Kota yang merupakan bagian dari KPU yang diberi wewenang oleh Undang-Undang untuk menyelenggarakan Pemilu Presiden dan Wakil Presiden, Pemilu Anggota DPR, DPD, DPRA dan DPRK, serta Pemilihan."
+                    },
+                    {
+                      "label": "18",
+                      "teks": "Panitia Pemilihan Kecamatan yang selanjutnya disingkat PPK adalah panitia yang dibentuk oleh KIP Kabupaten/Kota untuk menyelenggarakan Pemilu di tingkat kecamatan."
+                    },
+                    {
+                      "label": "19",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "20",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "21",
+                      "teks": "Badan Pengawas Pemilu yang selanjutnya disebut Bawaslu adalah lembaga penyelenggara Pemilu yang bertugas mengawasi penyelenggaraan Pemilu di seluruh wilayah Negara Kesatuan Republik Indonesia."
+                    },
+                    {
+                      "label": "22",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "23",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "24",
+                      "teks": "Panitia Pengawas Pemilihan Aceh selanjutnya disingkat Panwaslih Aceh adalah lembaga Pengawas Pemilu dan Pemilihan yang dibentuk oleh Bawaslu berdasarkan usulan DPRA dan merupakan satu kesatuan hirarki dengan Bawaslu Republik Indonesia."
+                    },
+                    {
+                      "label": "25",
+                      "teks": "Panitia Pengawas Pemilihan Kabupaten/Kota adalah lembaga Pengawas Pemilu dan Pemilihan yang dibentuk oleh Bawaslu berdasarkan usulan DPRK dan merupakan satu kesatuan hirarki dengan Bawaslu Republik Indonesia."
+                    },
+                    {
+                      "label": "26",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "27",
+                      "teks": "Panitia Pengawas Pemilihan Kecamatan yang selanjutnya disebut Panwaslih Kecamatan adalah Panitia yang dibentuk oleh Panwaslih Kabupaten/Kota dan bertugas untuk mengawasi jalannya Pemilu dan Pemilihan di wilayah kecamatan."
+                    },
+                    {
+                      "label": "28",
+                      "teks": "Panitia Pemungutan Suara selanjutnya disingkat PPS adalah Panitia yang dibentuk oleh KIP Kabupaten/Kota untuk melaksanakan Pemilu dan Pemilihan di Gampong atau nama lain."
+                    },
+                    {
+                      "label": "29",
+                      "teks": "Kelompok Penyelenggara Pemungutan Suara selanjutnya disingkat KPPS adalah kelompok yang dibentuk oleh PPS untuk melaksanakan pemungutan suara di tempat pemungutan suara."
+                    },
+                    {
+                      "label": "30",
+                      "teks": "Dihapus."
+                    },
+                    {
+                      "label": "31",
+                      "teks": "Panitia Pengawas Pemilihan Gampong atau Pengawas Pemilihan Lapangan yang selanjutnya disebut PPL atau nama lain adalah pengawas yang dibentuk oleh Panwaslih Kecamatan untuk mengawasi Pemilu dan Pemilihan di Gampong atau nama lain."
+                    },
+                    {
+                      "label": "32",
+                      "teks": "Pengawas Tempat Pemungutan Suara yang selanjutnya disebut Pengawas TPS adalah petugas yang dibentuk oleh Panwaslih Kecamatan untuk mengawasi penyelenggaraan Pemilu dan Pemilihan di TPS atau beberapa TPS di wilayah Gampong atau nama lain. 33.Dewan Kehormatan Penyelenggara Pemilu selanjutnya disingkat DKPP adalah lembaga yang bertugas menangani pelanggaran kode etik Penyelenggara Pemilu dan merupakan satu kesatuan fungsi penyelenggaraan Pemilu. 34.Gampong atau nama lain adalah kesatuan masyarakat hukum yang berada di bawah Mukim dan dipimpin oleh Keuchik atau nama lain yang berhak menyelenggarakan urusan rumah tangga sendiri."
+                    }
+                  ],
+                  "teks": "Dalam Qanun ini yang dimaksud dengan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 7 ayat (1) huruf h, huruf k, dan huruf l, ayat (2) huruf g, huruf h dan huruf i, serta ayat (4) huruf b diubah sehingga Pasal 7 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "7",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "7",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjabarkan program dan melaksanakan anggaran serta menetapkan jadwal Pemilu di Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan semua tahapan penyelenggaraan Pemilu anggota DPR, DPD, DPRA dan DPRK di Aceh berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengkoordinasikan, menyelenggarakan, dan mengendalikan tahapan penyelenggaraan Pemilu anggota DPR, DPD, DPRA dan DPRK oleh KIP Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menerima daftar pemilih dari KIP Kabupaten/Kota dan menyampaikannya kepada KPU;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memutakhirkan data pemilih berdasarkan data kependudukan yang disiapkan dan diserahkan oleh Pemerintah Pusat melalui KPU dengan memperhatikan data Pemilu atau Pemilihan terakhir dan menetapkannya sebagai daftar pemilih;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menetapkan dan mengumumkan hasil rekapitulasi penghitungan suara Pemilu anggota DPRA berdasarkan hasil rekapitulasi di KIP Kabupaten/Kota dengan membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan rekapitulasi hasil penghitungan suara Pemilu anggota DPR dan DPD di wilayah Aceh dan mengumumkannya berdasarkan berita acara hasil rekapitulasi penghitungan suara di KIP Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "membuat berita acara penghitungan suara serta membuat sertifikat penghitungan suara dan wajib menyerahkannya kepada saksi peserta Pemilu, Panwaslih Aceh dan KPU;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menerbitkan Keputusan KIP Aceh untuk mengesahkan hasil Pemilu Anggota DPRA dan mengumumkannya;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "mengumumkan calon anggota DPRA terpilih sesuai dengan alokasi jumlah kursi setiap daerah Pemilihan di Aceh dan membuat berita acaranya;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "menindaklanjuti dengan segera rekomendasi Panwaslih Aceh, atas temuan dan laporan adanya dugaan pelanggaran Pemilu;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "mengenakan sanksi administratif dan/atau menonaktifkan sementara anggota KIP Kabupaten/Kota, sekretaris KIP Aceh, dan pegawai sekretariat KIP Aceh yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu berdasarkan rekomendasi Panwaslih Aceh dan/atau ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "menyelenggarakan sosialisasi penyelenggaraan Pemilu dan/atau yang berkaitan dengan tugas dan wewenang KIP Aceh kepada masyarakat;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "melakukan evaluasi dan membuat laporan setiap tahapan penyelenggaraan Pemilu; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "melaksanakan tugas dan wewenang lain yang diberikan oleh KPU dan/atau yang sesuai dengan ketentuan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang KIP Aceh dalam penyelenggaraan Pemilu anggota DPR, DPD, DPRA dan DPRK, meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjabarkan program dan melaksanakan anggaran serta menetapkan jadwal di Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan semua tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden di Aceh berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengoordinasikan, menyelenggarakan, dan mengendalikan tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden oleh KIP Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memutakhirkan data pemilih berdasarkan data kependudukan yang disiapkan dan diserahkan oleh Pemerintah dengan memperhatikan data Pemilu dan/atau Pemilihan terakhir dan menetapkannya sebagai daftar pemilih;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menerima daftar pemilih dari KIP Kabupaten/Kota dan menyampaikannya kepada KPU;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melakukan rekapitulasi hasil penghitungan suara Pemilu Presiden dan Wakil Presiden di Aceh dan mengumumkannya berdasarkan hasil rekapitulasi penghitungan suara di KIP Kabupaten/Kota dengan membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara serta wajib menyerahkannya kepada saksi peserta Pemilu, Panwaslih Aceh, dan KPU;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menindaklanjuti dengan segera rekomendasi Panwaslih Aceh atas temuan dan/atau laporan adanya dugaan pelanggaran Pemilu;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "mengenakan sanksi administratif dan/atau menonaktifkan sementara anggota KIP Kabupaten/Kota, sekretaris KIP Aceh, dan pegawai Sekretariat KIP Aceh yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden berdasarkan rekomendasi Panwaslih Aceh dan/atau ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "melaksanakan sosialisasi penyelenggaraan Pemilu Presiden dan Wakil Presiden dan/atau yang berkaitan dengan tugas dan wewenang KIP Aceh kepada masyarakat;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "melakukan evaluasi dan membuat laporan setiap tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden, dan l melaksanakan tugas dan wewenang lain yang diberikan oleh KPU dan/atau peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang KIP Aceh dalam penyelenggaraan Pemilu Presiden dan Wakil Presiden meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "merencanakan program dan anggaran Pemilihan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "merencanakan dan menetapkan jadwal Pemilihan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyusun dan menetapkan tata kerja KIP Aceh, KIP Kabupaten/Kota, PPK, PPS, dan KPPS dalam Pemilihan Gubernur dan Wakil Gubernur dengan memperhatikan pedoman dari KPU;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyusun dan menetapkan pedoman teknis untuk setiap tahapan penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengkoordinasikan, menyelenggarakan, dan mengendalikan semua tahapan penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur berdasarkan ketentuan peraturan perundang-undangan dengan memperhatikan pedoman dari KPU;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menerima daftar pemilih dari KIP Kabupaten/Kota dalam penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "memutakhirkan data pemilih berdasarkan data kependudukan yang disiapkan dan diserahkan oleh Pemerintah Pusat melalui KPU dengan memperhatikan data Pemilu dan/atau Pemilihan terakhir, dan menetapkannya sebagai daftar pemilih;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menerima pendaftaran pasangan calon Gubernur dan Wakil Gubernur sebagai peserta Pemilihan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "meneliti persyaratan calon Gubernur dan Wakil Gubernur yang diusulkan;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "menetapkan pasangan calon Gubernur dan Wakil Gubernur yang telah memenuhi persyaratan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "menerima pendaftaran dan mengumumkan Tim Kampanye;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "menetapkan dan mengumumkan hasil rekapitulasi penghitungan suara Pemilihan Gubernur dan Wakil Gubernur berdasarkan hasil rekapitulasi penghitungan suara di KIP Kabupaten/Kota dalam wilayah Aceh yang bersangkutan dengan membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara serta wajib menyerahkannya kepada saksi peserta Pemilihan, Panwaslih Aceh, dan KPU;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "menetapkan dan mengumumkan hasil Pemilihan Gubernur dan Wakil Gubernur berdasarkan hasil rekapitulasi penghitungan suara Pemilihan Gubernur dan Wakil Gubernur dari seluruh KIP Kabupaten/Kota dalam wilayah Aceh yang bersangkutan dengan membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "menerbitkan Keputusan KIP Aceh untuk mengesahkan hasil Pemilihan Gubernur dan Wakil Gubernur, dan mengumumkannya;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "mengumumkan calon Gubernur dan Wakil Gubernur terpilih, dan membuat berita acaranya;"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "melaporkan hasil Pemilihan Gubernur dan Wakil Gubernur kepada DPRA dan KPU;"
+                    },
+                    {
+                      "label": "r",
+                      "teks": "menindaklanjuti dengan segera rekomendasi Panwaslih Aceh atas temuan dan laporan adanya dugaan pelanggaran Pemilihan;"
+                    },
+                    {
+                      "label": "s",
+                      "teks": "mengenakan sanksi administratif dan/atau menonaktifkan sementara anggota KIP Kabupaten/Kota, sekretaris KIP Aceh, dan pegawai sekretariat KIP Aceh yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilihan berdasarkan rekomendasi Panwaslih Aceh dan/atau ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "t",
+                      "teks": "melaksanakan sosialisasi penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur, dan/atau yang berkaitan dengan tugas dan wewenang KIP Aceh kepada masyarakat;"
+                    },
+                    {
+                      "label": "u",
+                      "teks": "melaksanakan pedoman yang ditetapkan oleh KPU;"
+                    },
+                    {
+                      "label": "v",
+                      "teks": "memberikan pedoman terhadap penetapan organisasi dan tata cara penyelenggaraan Pemilihan Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota sesuai dengan tahapan yang diatur dalam ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "w",
+                      "teks": "melakukan evaluasi dan membuat laporan penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur; dan"
+                    },
+                    {
+                      "label": "x",
+                      "teks": "melaksanakan tugas dan wewenang lain yang diberikan oleh KPU dan/atau yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang KIP Aceh dalam penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur, meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan semua tahapan penyelenggaraan Pemilu, dan Pemilihan Gubernur dan Wakil Gubernur, dengan tepat waktu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memperlakukan peserta Pemilu dan pemilihan secara adil dan setara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyampaikan semua informasi penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur, kepada masyarakat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaporkan pertanggungjawaban penggunaan anggaran sesuai dengan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyampaikan laporan pertanggungjawaban semua kegiatan penyelenggaraan Pemilu kepada KPU, dan Pemilihan Gubernur dan Wakil Gubernur kepada KPU dan DPRA;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengelola, memelihara, dan merawat arsip/dokumen serta melaksanakan penyusutannya berdasarkan jadwal retensi arsip yang disusun oleh KIP Aceh dan lembaga kearsipan Aceh berdasarkan pedoman yang ditetapkan oleh KPU dan Arsip Nasional Republik Indonesia (ANRI);"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mengelola barang inventaris KIP Aceh berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menyampaikan laporan setiap tahap pelaksanaan Pemilihan Gubernur dan Wakil Gubernur kepada DPRA;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menyampaikan laporan periodik mengenai tahapan penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur kepada KPU dan dengan tembusan kepada Bawaslu;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "membuat berita acara pada setiap rapat pleno KIP Aceh yang ditandatangani oleh ketua dan anggota KIP Aceh;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "menyediakan dan menyampaikan data hasil Pemilu dan Pemilihan Gubernur dan Wakil Gubernur di tingkat provinsi;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "melaksanakan keputusan DKPP; dan"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "melaksanakan kewajiban lain yang diberikan KPU dan/atau yang sesuai dengan ketentuan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "KIP Aceh berkewajiban:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Apabila terjadi hal-hal yang mengakibatkan KIP Aceh tidak dapat menjalankan tugas, wewenang dan kewajibannya sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4), maka tahapan penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur untuk sementara dilaksanakan oleh KPU."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 8 ayat (1) huruf i, huruf 1, huruf m, ayat (2) huruf h, huruf i, huruf j, serta ayat (4) huruf b, huruf i diubah, sehingga Pasal 8 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "8",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "8",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjabarkan program dan melaksanakan anggaran serta menetapkan jadwal di Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan semua tahapan penyelenggaraan di Kabupaten/Kota berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membentuk PPK, PPS, PPDP dan KPPS dalam wilayah kerjanya;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengkoordinasikan dan mengendalikan tahapan penyelenggaraan oleh PPK, PPS, dan KPPS dalam wilayah kerjanya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyampaikan daftar pemilih kepada KIP Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "memutakhirkan data pemilih berdasarkan data kependudukan yang disiapkan dan diserahkan oleh Pemerintah Pusat melalui KPU dan KIP Aceh dengan memperhatikan data Pemilu dan/atau Pemilihan terakhir dan menetapkannya sebagai daftar pemilih;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menetapkan dan mengumumkan hasil rekapitulasi penghitungan suara Pemilu Anggota DPRK berdasarkan hasil rekapitulasi penghitungan suara di PPK dengan membuat berita acara rekapitulasi suara dan sertifikat rekapitulasi suara: -"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan dan mengumumkan rekapitulasi hasil penghitungan suara Pemilu Anggota DPR, DPD, DPRA di Kabupaten/Kota yang bersangkutan berdasarkan berita acara hasil rekapitulasi penghitungan suara di PPK;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "membuat berita acara penghitungan suara dan sertifikat penghitungan suara serta wajib menyerahkannya kepada saksi peserta Pemilu,Panwaslih Kabupaten/Kota, dan KIP Aceh;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "menerbitkan Keputusan KIP Kabupaten /Kota untuk mengesahkan hasil Pemilu Anggota DPRK dan mengumumkannya;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "mengumumkan calon anggota DPRK terpilih sesuai dengan alokasi jumlah kursi setiap daerah Pemilihan di Kabupaten/Kota yang bersangkutan dan membuat berita acaranya;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "menindaklanjuti dengan segera temuan dan laporan yang disampaikan oleh Panwaslih Kabupaten / Kota;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "mengenakan sanksi administratif dan/atau menonaktifkan sementara anggota PPK, anggota PPS, sekretaris KIP Kabupaten/Kota, dan pegawai sekretariat KIP Kabupaten/Kota yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu berdasarkan rekomendasi Panwaslih Kabupaten/Kota dan/atau ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "menyelenggarakan sosialisasi penyelenggaraan Pemilu dan/atau yang berkaitan dengan tugas dan wewenang KIP Kabupaten/Kota kepada masyarakat;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "melakukan evaluasi dan membuat laporan setiap tahapan penyelenggaraan Pemilu; dan"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "melaksanakan tugas dan wewenang lain yang diberikan oleh KPU, KIP Aceh, dan/atau yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang KIP Kabupaten/Kota dalam penyelenggaraan Pemilu anggota DPR, DPD, DPRA dan DPRK meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjabarkan program dan melaksanakan anggaran serta menetapkan jadwal di Kabupaten/ Kota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan semua tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden di Kabupaten/Kota berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membentuk PPK, PPS, PPDP dan KPPS dalam wilayah kerjanya;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengkoordinasikan dan mengendalikan tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden oleh PPK, PPS, PPDP dan KPPS dalam wilayah kerjanya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memutakhirkan data pemilih berdasarkan data kependudukan yang disiapkan dan diserahkan oleh Pemerintah Pusat melalui KPU dan KIP Aceh dengan memperhatikan data Pemilu dan/atau Pemilihan terakhir dan menetapkannya sebagai daftar pemilih;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menyampaikan daftar pemilih kepada KIP Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan rekapitulasi hasil penghitungan suara Pemilu Presiden dan Wakil Presiden di Kabupaten/Kota yang bersangkutan berdasarkan hasil rekapitulasi penghitungan suara di PPK dengan membuat berita acara penghitungan suara dan sertifikat hasil penghitungan suara;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "membuat berita acara penghitungan suara dan sertifikat penghitungan suara serta wajib menyerahkannya kepada saksi peserta Pemilu Presiden dan Wakil Presiden, dan KIP Aceh;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menindaklanjuti dengan segera rekomendasi Panwaslih Kabupaten/Kota atas temuan dan laporan adanya dugaan pelanggaran Pemilu Presiden dan Wakil Presiden;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "mengenakan sanksi administratif dan/atau menonaktifkan sementara anggota PPK, anggota PPS, sekretaris KIP Kabupaten/Kota, dan pegawai sekretariat KIP Kabupaten/Kota yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden berdasarkan rekomendasi Panwaslih Kabupaten/Kota dan/atau ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "melaksanakan sosialisasi penyelenggaraan Pemilu Presiden dan Wakil Presiden dan/atau yang berkaitan dengan tugas dan wewenang KIP Kabupaten/Kota kepada masyarakat;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "melakukan evaluasi dan membuat laporan setiap tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden; dan"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "melaksanakan tugas dan wewenang lain yang diberikan oleh KPU, KIP Aceh, dan/atau yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang KIP Kabupaten/Kota dalam penyelenggaraan Pemilu Presiden dan Wakil Presiden meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan program dan anggaran serta melaksanakan Pemilihan Gubernur dan Wakil Gubernur di Kabupaten/Kota sesuai dengan jadwal yang telah ditetapkan oleh KIP Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "merencanakan program, anggaran dan jadwal Pemilihan Bupati dan Wakil Bupati serta Walikota dan Wakil Walikota di Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyusun dan menetapkan tata kerja KIP Kabupaten/Kota, PPK, PPS, PPDP dan KPPS dalam Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota dengan memperhatikan pedoman dari KPU dan/atau KIP Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyusun dan menetapkan pedoman teknis untuk setiap tahapan penyelenggaraan Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membentuk PPK, PPS, PPDP dan KPPS dalam Pemilihan di wilayah kerjanya;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengkoordinasikan, menyelenggarakan, dan mengendalikan semua tahapan penyelenggaraan Pemilihan berdasarkan ketentuan peraturan perundang-undangan dengan memperhatikan pedoman dari KPU dan/atau KIP Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "memutakhirkan data pemilih berdasarkan data kependudukan yang disiapkan dan diserahkan oleh Pemerintah Pusat melalui KPU dan KIP Aceh dengan memperhatikan data Pemilu dan/atau Pemilihan terakhir dan menetapkannya sebagai daftar pemilih;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menerima daftar pemilih dari PPK dalam penyelenggaraan Pemilihan Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menerima pendaftaran pasangan calon Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota sebagai peserta Pemilihan;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "meneliti persyaratan pasangan calon Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota yang diusulkan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "menetapkan pasangan calon Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota yang telah memenuhi persyaratan;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "menerima pendaftaran dan mengumumkan tim kampanye;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "menetapkan dan mengumumkan hasil rekapitulasi penghitungan suara Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota berdasarkan rekapitulasi hasil penghitungan suara dari seluruh PPK di wilayah Kabupaten/Kota yang bersangkutan;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "menetapkan hasil rekapitulasi penghitungan suara Pemilihan Gubernur dan Wakil Gubernur dalam wilayahnya berdasarkan rekapitulasi hasil penghitungan suara dari seluruh PPK;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "membuat berita acara penghitungan suara serta membuat sertifikat penghitungan suara dan wajib menyerahkannya kepada saksi peserta Pemilihan, Panwaslih Kabupaten/Kota, dan KIP Aceh;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "menerbitkan Keputusan KIP Kabupaten/Kota untuk mengesahkan hasil Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota, dan mengumumkannya;"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "mengumumkan calon Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota terpilih dan dibuatkan berita acaranya;"
+                    },
+                    {
+                      "label": "r",
+                      "teks": "melaporkan hasil Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota kepada DPRK, KIP Aceh dan KPU;"
+                    },
+                    {
+                      "label": "s",
+                      "teks": "menindaklanjuti dengan segera rekomendasi Panwaslih Kabupaten/Kota atas temuan dan laporan adanya dugaan pelanggaran Pemilihan;"
+                    },
+                    {
+                      "label": "t",
+                      "teks": "mengenakan sanksi administratif dan/atau menonaktifkan sementara anggota PPK, anggota PPS, Sekretaris KIP Kabupaten/Kota, dan pegawai Sekretariat KIP Kabupaten/Kota yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilihan berdasarkan rekomendasi Panwaslih Kabupaten/Kota dan/atau ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "u",
+                      "teks": "melaksanakan sosialisasi penyelenggaraan Pemilihan dan/atau yang berkaitan dengan tugas KIP kabupaten /Kota kepada masyarakat;"
+                    },
+                    {
+                      "label": "v",
+                      "teks": "melaksanakan tugas dan wewenang yang berkaitan dengan Pemilihan Gubernur dan Wakil Gubernur berdasarkan ketentuan peraturan perundang-undangan dan pedoman KPU dan/atau KIP Aceh;"
+                    },
+                    {
+                      "label": "w",
+                      "teks": "melakukan evaluasi dan membuat laporan penyelenggaraan Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota;"
+                    },
+                    {
+                      "label": "x",
+                      "teks": "melaporkan hasil Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota kepada DPRK, KIP Aceh dan KPU; dan"
+                    },
+                    {
+                      "label": "y",
+                      "teks": "melaksanakan tugas dan wewenang lain yang diberikan oleh KPU, KIP Aceh, dan/atau yang sesuai dengan ketentuan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Tugas dan wewenang KIP Kabupaten/Kota dalam penyelenggaraan Pemilihan, meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan semua tahapan penyelenggaraan Pemilu dan Pemilihan dengan tepat waktu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memperlakukan peserta Pemilu dan Pemilihan secara adil dan setara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyampaikan semua informasi penyelenggaraan Pemilu dan Pemilihan kepada masyarakat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaporkan pertanggungjawaban penggunaan anggaran sesuai dengan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyampaikan laporan pertanggungjawaban semua kegiatan penyelenggaraan Pemilu dan Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota kepada DPRK, KIP Aceh dan KPU;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengelola, memelihara, dan merawat arsip/dokumen serta melaksanakan penyusutannya berdasarkan jadwal retensi arsip yang disusun oleh KIP Kabupaten/Kota dan lembaga kearsipan Kabupaten/Kota berdasarkan pedoman yang ditetapkan oleh KPU dan Arsip Nasional Republik Indonesia (ANRI);"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mengelola barang inventaris KIP Kabupaten/Kota berdasarkan ketentuan peraturan perundang-undangan:;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menyampaikan laporan setiap tahap pelaksanaan Pemilihan Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota kepada DPRK;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menyampaikan laporan periodik mengenai tahapan penyelenggaraan Pemilu dan Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota kepada DPRK, KIP Aceh dan KPU serta menyampaikan tembusannya kepada Panwaslih Aceh dan Bawaslu;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "membuat berita acara pada setiap rapat pleno KIP Kabupaten/Kota dan ditandatangani oleh ketua dan anggota KIP Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "menyampaikan data hasil Pemilu dan Pemilihan dari tiap-tiap TPS pada tingkat Kabupaten/Kota kepada peserta Pemilu dan Pemilihan paling lama 7 (tujuh) hari setelah rekapitulasi di Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "melaksanakan keputusan DKPP; dan"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "melaksanakan kewajiban lain yang diberikan KPU, KIP Aceh dan/atau yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "KIP Kabupaten/Kota berkewajiban:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Apabila terjadi '” hal-hal yang mengakibatkan KIP Kabupaten/Kota tidak dapat menjalankan tugas, wewenang dan kewajibannya sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4), maka tahapan penyelenggaraan Pemilu dan Pemilihan untuk sementara dilaksanakan oleh KIP Aceh."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 9 huruf d, huruf k, huruf 1 dan huruf m diubah, serta diantara huruf d dan huruf e disisip 1 (satu) huruf yakni huruf dl dan diantara huruf m dan huruf n disisip 1 (satu) huruf yakni huruf ml sehingga Pasal 9 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "9",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "9",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berdomisili di Aceh untuk anggota KIP Aceh, dan di Kabupaten/Kota untuk anggota KIP Kabupaten/Kota, yang dibuktikan dengan Kartu Tanda Penduduk (KTP) yang sah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "taat menjalankan syari'at Islam dan mampu membaca Al-Qur'an dengan baik;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "berusia paling rendah 35 (tiga puluh lima) tahun untuk KIP Aceh dan 30 (tiga puluh) tahun untuk KIP Kabupaten/Kota pada saat pendaftaran, d1. belum pernah menjabat sebagai anggota KIP selama 2 (dua) periode dalam jabatan yang sama;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "setia kepada Pancasila, UUD 1945 dan cita-cita proklamasi 17 Agustus 1945;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mempunyai integritas pribadi yang kuat, jujur, dan adil;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mempunyai pengetahuan dan keahlian di bidang tertentu yang berkaitan dengan penyelenggaraan Pemilu atau mempunyai pengalaman sebagai penyelenggara Pemilu;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "berpendidikan paling rendah Strata Satu (S1) untuk KIP Aceh dan paling rendah Sekolah Lanjutan Tingkat Atas (SLTA) atau sederajat untuk KIP Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "sehat jasmani dan rohani serta bebas dari narkoba, yang dibuktikan dengan surat keterangan/hasil pemeriksaan menyeluruh dari rumah sakit;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "tidak pernah menjadi anggota Partai Politik atau Partai Politik Lokal yang dinyatakan dengan surat pernyataan yang sah atau paling kurang dalam jangka waktu 5 (lima) tahun sebelumnya tidak lagi menjadi anggota partai politik atau partai politik lokal yang dibuktikan dengan surat keterangan dari pengurus partai politik atau partai politik lokal yang bersangkutan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "tidak pernah dipidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih, kecuali ditentukan lain dalam peraturan perundang-undangan yang mengatur mengenai penyelenggara Pemilu dan Pemilihan."
+                    },
+                    {
+                      "label": "l",
+                      "teks": "tidak sedang menjadi tersangka, terdakwa atau terpidana;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "bersedia tidak menduduki jabatan politik, jabatan di pemerintahan, dan/atau badan usaha milik negara/badan usaha milik daerah selama masa keanggotaan apabila terpilih, m1. Bagi Aparatur Sipil Negara pada saat mendaftar harus menunjukkan rekomendasi atasan langsung dan izin Pejabat Pembina Kepegawaian;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "bersedia bekerja penuh waktu;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "bersedia tidak menjadi calon dalam Pemilu setelah terpilih menjadi anggota KIP; dan"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "tidak berada dalam satu ikatan perkawinan dengan sesama penyelenggara Pemilu dan Pemilihan."
+                    }
+                  ],
+                  "teks": "Calon anggota KIP harus memenuhi persyaratan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Huruf dl Yang dimaksud dengan “dalam masa jabatan yang sama” adalah: a. penghitungan 2 (dua) kali masa jabatan dihitung berdasarkan jumlah pelantikan dalam jabatan yang sama, yaitu masa jabatan pertama selama 5 (lima) tahun penuh dan masa jabatan kedua paling singkat selama 2 1/2 (dua setengah tahun) dan sebaliknya: b. jabatan yang sama sebagaimana yang dimaksud dalam huruf a, adalah jabatan anggota KIP Aceh dengan anggota KIP Aceh, Jabatan anggota KIP Kabupaten/Kota dengan anggota KIP Kabupaten/Kota, c. 2 (dua) kali masa jabatan dalam jabatan yang sama meliputi: 1. telah 2 (dua) kali berturut-turut dalam jabatan yang sama, 2. telah 2 (dua) kali dalam jabatan yang sama tidak berturut-turut, atau 3. 2 (dua) kali dalam jabatan yang sama di daerah yang sama atau daerah yang berbeda: dan 4. penghitungan 5 (lima) tahun masa jabatan atau 2 Y» (dua setengah) tahun masa jabatan sebagaimana dimaksud dalam huruf a, dihitung sejak tanggal pelantikan sampai dengan akhir masa jabatan anggota KIP Aceh dan Anggota KIP Kabupaten/Kota."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf l",
+              "isi": [
+                {
+                  "teks": "Yang dikatakan tidak sedang menjadi tersangka, terdakwa atau terpidana, yakni baik pada saat pendaftaran sampai dengan yang bersangkutan dilantik sebagai anggota KIP."
+                }
+              ]
+            },
+            {
+              "label": "Huruf m",
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Huruf m1 Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf n",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf o",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf p",
+              "isi": [
+                {
+                  "teks": "Pelaksanaannya disesuaikan dengan Peraturan Komisi Pemilihan Umum (PKPU) Republik Indonesia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 10 ayat (3) huruf g diubah dan diantara Pasal 10 ayat (3) huruf c dan huruf d disisip 1 (satu) huruf, yakni huruf cl sehingga Pasal 10 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "10",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "10",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPRA membentuk tim independen yang bersifat ad hoc, untuk melakukan penjaringan dan penyaringan calon anggota KIP Aceh paling lambat 3 (tiga) bulan sebelum berakhirnya masa keanggotaan KIP Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tim independen sebagaimana dimaksud pada ayat (1) berjumlah 7 (tujuh) orang, meliputi unsur akademisi, tokoh masyarakat dan Lembaga Swadaya Masyarakat (LSM) dengan memperhatikan keterwakilan perempuan paling sedikit 30% (tiga puluh persen)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia yang berdomisili di Aceh, yang dibuktikan dengan Kartu Tanda Penduduk (KTP) yang sah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berusia paling rendah 30 (tiga puluh) tahun pada saat pendaftaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pendidikan paling rendah Strata 1 (S-1) atau sederajat, cl. mampu membaca Al-Qur'an, sehat jasmani dan rohani serta bebas narkoba;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bersedia tidak menjadi calon anggota KIP serta calon dalam Pemilu dan Pemilihanselama yang bersangkutan menjalankan tugas sebagai tim independen;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak pernah menjadi anggota partai politik atau partai politik lokal yang dinyatakan dengan surat pernyataan yang sah atau paling kurang dalam jangka waktu 5 (lima) tahun sebelumnya tidak lagi menjadi anggota partai politik atau partai politik lokal yang dibuktikan dengan surat keterangan dari pengurus partai politik atau partai politik lokal yang bersangkutan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum yang tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "tidak sedang menjadi tersangka, terdakwa atau terpidana; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mempunyai integritas pribadi yang kuat, jujur, dan adil."
+                    }
+                  ],
+                  "teks": "Anggota tim independen sebagaimana dimaksud pada ayat (2) harus memenuhi syarat sebagai berikut:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Komposisi tim independen sebagaimana dimaksud pada ayat (2) terdiri atas seorang ketua merangkap anggota, seorang sekretaris merangkap anggota, dan 5 (lima) orang anggota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembentukan tim independen sebagaimana dimaksud pada ayat (1) ditetapkan dengan keputusan pimpinan DPRA."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 11 ayat (3) huruf g diubah, sehingga Pasal 11 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "11",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "11",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Tim independen memulai tugasnya paling lambat 5 (lima) hari kerja setelah ditetapkan dengan keputusan Pimpinan DPRA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tim independen sebagaimana dimaksud dalam Pasal 10, melakukan penjaringan dan penyaringan calon anggota KIP Aceh, dan mengajukannya kepada DPRA sebanyak 21 (dua puluh satu) orang."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengumumkan pendaftaran calon anggota KIP Aceh melalui media cetak dan media elektronik lokal;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menerima pendaftaran bakal calon anggota KIP Aceh dalam waktu paling lama 7 (tujuh) hari kerja terhitung sejak pengumuman terakhir;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan penelitian administrasi bakal calon anggota KIP Aceh dalam waktu paling lama 5 (lima) hari kerja, terhitung setelah hari terakhir pendaftaran bakal calon;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengumumkan hasil penelitian administrasi bakal calon anggota KIP Aceh dalam waktu paling lambat 2 (dua) hari kerja setelah hari terakhir penelitian administrasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan seleksi tertulis dalam waktu paling lambat 5 (lima) hari kerja setelah pengumuman hasil penelitian administrasi;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengumumkan nama-nama bakal calon anggota KIP Aceh yang lulus seleksi tertulis paling banyak 42 (empat puluh dua) orang melalui media cetak dan media elektronik lokal;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menerima tanggapan dan masukan rekam jejak bakal calon anggota KIP Aceh dari masyarakat dalam waktu paling lama 7 (tujuh) hari kerja terhitung setelah hari terakhir pengumuman hasil seleksi tertulis;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan seleksi melalui wawancara dengan bakal calon anggota KIP dalam waktu paling lama 7 (tujuh) hari kerja, terhitung setelah hari terakhir penerimaan tanggapan dari masyarakat sebagaimana dimaksud pada huruf g, dan i, menetapkan 21 (dua puluh satu) orang calon anggota KIP Aceh dan mengajukannya kepada DPRA dalam waktu paling lama 3 (tiga) hari kerja setelah hari terakhir wawancara."
+                    }
+                  ],
+                  "teks": "Penjaringan dan penyaringan calon sebagaimana dimaksud pada ayat (1) dilakukan melalui tahapan sebagai berikut:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tim independen menyampaikan laporan pelaksanaan tugasnya kepada DPRA paling lambat 7 (tujuh) hari kerja setelah hasil kerjanya sebagaimana dimaksud pada ayat (3) huruf i, diterima oleh DPRA."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam melaksanakan tugasnya, tim independen dapat meminta bantuan lembaga yang memiliki kompetensi pada bidang yang diperlukan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Tim independen berakhir masa tugas setelah laporannya sebagaimana dimaksud pada ayat (4) diterima oleh DPRA."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Segala biaya untuk keperluan tim independen yang bersifat ad hoc, penjaringan dan penyaringan calon anggota KIP Aceh dibebankan kepada APBA."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 12 ayat (5) diubah, sehingga Pasal 12 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "12",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "12",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPRA menyusun urutan peringkat dari 21 (dua puluh satu) nama calon sebagaimana dimaksud dalam Pasal 11 ayat (2) berdasarkan uji kepatutan dan kelayakan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Uji kepatutan dan kelayakan sebagaimana dimaksud pada ayat (1), dilaksanakan paling lama dalam waktu 7 (tujuh) hari kerja terhitung sejak DPRA menerima hasil kerja tim independen sebagaimana dimaksud dalam Pasal 11 ayat (3) hurufi."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam pelaksanaan tugasnya sebagaimana dimaksud pada ayat (2), DPRA mendelegasikan kepada Komisi yang membidangi Politik, Pemerintahan dan Hukum."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam pelaksanaan tugasnya sebagaimana dimaksud pada ayat (3) Komisi yang membidangi Politik, Pemerintahan dan Hukum dapat dibantu oleh tenaga ahli."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "DPRA menetapkan 7 (tujuh) nama peringkat teratas calon terpilih anggota KIP Aceh dan 7 (tujuh) nama peringkat berikutnya sebagai cadangan dengan Keputusan DPRA."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 13 ditambah 1 (satu) ayat, yakni ayat (5) sehingga Pasal 13 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "13",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "13",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPRA mengusulkan 7 (tujuh) nama calon anggota KIP Aceh peringkat teratas sebagaimana dimaksud dalam Pasal 12 ayat (5) kepada KPU paling lambat 2 (dua) hari kerja setelah Keputusan DPRA ditetapkan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "KPU menetapkan anggota KIP Aceh dengan Keputusan KPU paling lambat 4 (empat) hari kerja setelah Keputusan DPRA diterima secara resmi oleh KPU."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Keputusan KPU sebagaimana dimaksud pada ayat (2) disampaikan kepada Gubernur Aceh, DPRA dan anggota KIP Aceh paling lambat 4 (empat) hari kerja setelah Keputusan KPU ditetapkan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Gubernur Aceh meresmikan/melantik anggota KIP Aceh paling lambat 5 (lima) hari kerja setelah Keputusan KPU diterima secara resmi."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal Gubernur tidak meresmikan/tidak melantik KIP Aceh sebagaimana dimaksud pada ayat (4) sampai dengan 30 (tiga puluh) hari kalender berikutnya, peresmian/pelantikan dapat dilakukan oleh Menteri Dalam Negeri sesuai peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 13 dan Pasal 14 disisip 1 (satu) pasal, yakni Pasal 13A sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "13A",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "13A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal calon anggota KIP terpilih ditetapkan sebagai tersangka, pengucapan sumpah/janji terhadap yang bersangkutan dapat dilaksanakan sepanjang sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal calon anggota KIP terpilih ditetapkan sebagai terdakwa, pengucapan sumpah/janji terhadap yang bersangkutan dapat dilaksanakan sepanjang sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal pengucapan sumpah/janji terhadap calon anggota KIP sebagaimana dimaksud pada ayat (3) dilaksanakan, pada saat itu juga diberhentikan sementara sebagai anggota KIP sampai dengan yang bersangkutan diputus lepas dari tuntutan hukum dan penuntut umum tidak melakukan upaya banding. | !"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal calon anggota KIP terpilih ditetapkan sebagai terpidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap (inkrah), pengucapan sumpah /janji terhadap yang bersangkutan dapat dilaksanakan sepanjang sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal pengucapan sumpah/janji terhadap calon anggota KIP sebagaimana dimaksud pada ayat (5) dilaksanakan, pada saat itu juga diberhentikan sebagai anggota KIP."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 14 ayat (2) dan ayat (3) huruf d dan huruf h diubah, sehingga Pasal 14 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "14",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "14",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPR Kabupaten/Kota membentuk tim independen yang bersifat ad hoc untuk melakukan penjaringan dan penyaringan calon anggota KIP Kabupaten/Kota, dengan Keputusan Pimpinan DPR Kabupaten/Kota, paling lambat 3 (tiga) bulan sebelum berakhirnya masa keanggotaan KIP Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tim independen sebagaimana dimaksud pada ayat (1) berjumlah 5 (lima) orang, dengan memperhatikan keterwakilan perempuan paling sedikit 30 (tiga puluh persen)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia yang berdomisili di Kabupaten/Kota yang bersangkutan,yang dibuktikan dengan Kartu Tanda Penduduk (KTP) yang sah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berusia paling rendah 30 (tiga puluh) tahun pada saat pendaftaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pendidikan paling rendah sarjana (S-1) atau sederajat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Mampu membaca Al-Qur'an, sehat jasmani dan rohani serta bebas narkoba."
+                    },
+                    {
+                      "label": "e",
+                      "teks": "bersedia tidak menjadi calon anggota KIP;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak pernah menjadi anggota partai politik atau partai politik lokal yang dinyatakan dengan surat pernyataan yang sah atau paling kurang dalam jangka waktu 5 (lima) tahun sebelumnya tidak lagi menjadi anggota partai politik atau partai politik lokal yang dibuktikan dengan surat keterangan dari pengurus partai politik atau partai politik lokal yang bersangkutan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum yang tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "tidak sedang menjadi tersangka, terdakwa atau terpidana; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "mempunyai integritas pribadi yang kuat, jujur dan adil. A"
+                    }
+                  ],
+                  "teks": "Anggota tim independen sebagaimana dimaksud pada ayat (2) harus memenuhi syarat sebagai berikut :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Komposisi tim independen sebagaimana dimaksud pada ayat (2) terdiri atas seorang ketua merangkap anggota, seorang sekretaris merangkap anggota, dan 3 (tiga) orang anggota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembentukan tim independen sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Pimpinan DPRK."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 16 ayat (5) diubah, sehingga Pasal 16 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "16",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "16",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPRK menyusun urutan peringkat dari 15 (lima belas) nama calon sebagaimana dimaksud dalam Pasal 15 ayat (2) berdasarkan uji kepatutan dan kelayakan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Uji kepatutan dan kelayakan sebagaimana dimaksud pada ayat (1), dilaksanakan paling lama dalam waktu 5 (lima) hari kerja terhitung sejak DPRK menerima hasil kerja tim independen sebagaimana dimaksud dalam Pasal 15 ayat (4) huruf i."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam pelaksanaan tugasnya sebagaimana dimaksud pada ayat (2), DPRK mendelegasikan kepada Komisi yang membidangi Politik, Pemerintahan dan Hukum."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam pelaksanaan tugasnya Komisi sebagaimana dimaksud pada ayat (3) dapat dibantu oleh tenaga ahli."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "DPRK menetapkan 5 (lima) nama peringkat teratas calon terpilih anggota KIP Kabupaten/Kota dan 5 (lima) nama peringkat berikutnya sebagai cadangan dengan Keputusan DPRK."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 17 ditambah 1 (satu) ayat, yakni ayat (5) sehingga Pasal 17 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "17",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "17",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPRK mengusulkan 5 (lima) nama calon anggota KIP Kabupaten/Kota sebagaimana dimaksud dalam Pasal 16 ayat (4) kepada KPU paling lambat 2 (dua) hari kerja setelah Keputusan DPRK ditetapkan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "KPU menetapkan anggota KIP Kabupaten/Kota dengan Keputusan KPU paling lambat 4 (empat) hari kerja setelah Keputusan DPRK diterima secara resmi oleh KPU."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Keputusan KPU sebagaimana dimaksud pada ayat (2) disampaikan kepada Bupati/Walikota, DPRK dan anggota KIP Kabupaten/Kota yang bersangkutan paling lambat 4 (empat) hari kerja setelah Keputusan KPU ditetapkan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Bupati/Walikota meresmikan / melantik anggota KIP Kabupaten/Kota yang bersangkutan paling lambat 5 (lima) hari kerja setelah keputusan KPU sebagaimana dimaksud pada ayat (3) diterima secara resmi."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal Bupati/Walikota tidak meresmikan/ tidak melantik KIP Kabupaten/Kota sebagaimana dimaksud pada ayat (4) sampai dengan 30 (tiga puluh) hari kalender berikutnya, peresmian/pelantikan dapat dilakukan oleh Gubernur sepanjang memenuhi ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 13,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 31 ayat (5) diubah sehingga Pasal 31 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "31",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "31",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalem menjalankan tugas Pemilu anggota DPR, anggota DPD, anggota DPRA, anggota DPRK dan Pemilu Presiden dan Wakil Presiden, KIP Aceh bertanggung jawab kepada KPU."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam menjalankan tugas Pemilihan Gubernur dan Wakil Gubernur, KIP Aceh bertanggungjawab kepada DPRA dan KPU."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "KIP Aceh menyampaikan laporan kinerja dan penyelenggaraan Pemilu dan Pemilihan secara periodik kepada KPU dan DPRA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal keuangan KIP Aceh bertanggungjawab kepada Gubernur sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "KIP Aceh menyampaikan laporan seluruh tahapan Pemilu dan Pemilihan kepada KPU dan DPRA, yang tembusannya kepada Panwaslih Aceh."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 32 ayat (5) diubah, sehingga Pasal 32 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "32",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "32",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam menjalankan tugas Pemilu anggota DPR, anggota DPD, anggota DPRA, anggota DPRK dan Pemilu Presiden dan Wakil Presiden, KIP Kabupaten/Kota bertanggungjawab kepada KIP Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam menjalankan tugas Pemilihan Bupati dan Wakil Bupati serta Walikota dan Wakil Walikota, KIP Kabupaten/Kota bertanggungjawab kepada DPRK dan KIP Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "KIP Kabupaten/Kota menyampaikan laporan kinerja dan penyelenggaraan Pemilu secara periodik kepada KIP Aceh dan DPRK."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal keuangan KIP Kabupaten/Kota bertanggungjawab kepada Bupati/Walikota sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "KIP Kabupaten/Kota menyampaikan laporan penyelenggaraan seluruh tahapan Pemilu dan tugas lainnya kepada KPU, KIP Aceh dan DPRK, dan tembusannya kepada Panwaslih Aceh dan Panwaslih Kabupaten/Kota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 15,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 34 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "34",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "34",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 16,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 35 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "35",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "35",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 17,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 36 ayat (1), ayat (2) dan ayat (3) diubah serta diantara ayat (2) dan ayat (3) disisip 1 (satu) ayat, yakni ayat (2a), dan diantara ayat (3) dan ayat (4) disisip 1 (satu) ayat, yakni ayat (3a) sehingga Pasal 36 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "36",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "36",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengawasan Pemilu dan Pemilihan di Aceh dilakukan oleh Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Masa Jabatan Panwaslih Aceh dan Panwaslih Kabupaten/Kota adalah 5 (lima) tahun terhitung sejak pengucapan sumpah /janji jabatan."
+                },
+                {
+                  "nomor": "2a",
+                  "teks": "Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS sebagaimana dimaksud pada ayat (1) bersifat ad hoc."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Panwaslih Aceh, Panwaslih Kabupaten/Kota, dibentuk paling lambat 3 (tiga) bulan sebelum tahapan pertama penyelenggaraan pemilu dan/atau Pemilihan dimulai. (3a)Panwaslih Kecamatan dan PPL atau nama lain sebagaimana dimaksud pada ayat (1), dibentuk paling lambat 1 (satu) bulan sebelum tahapan pertama penyelenggaraan Pemilu dan/atau Pemilihan dimulai dan berakhir paling lambat 3 (tiga) bulan setelah seluruh tahapan penyelenggaraan Pemilu dan/atau Pemilihan selesai."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengawas TPS sebagaimana dimaksud pada ayat (1), dibentuk 23 (dua puluh tiga) hari sebelum hari pemungutan suara Pemilu dan/atau Pemilihan dan dibubarkan 7 (tujuh) hari setelah pemungutan suara selesai."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 18,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 37 ayat (4) diubah sehingga Pasal 37 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "37",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "37",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Panwaslih Aceh berkedudukan di ibukota Aceh. 4"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panwaslih Kabupaten/Kota berkedudukan di ibukota Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Panwaslih Kecamatan berkedudukan di ibukota Kecamatan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "PPL atau nama lain dan Pengawas TPS berkedudukan di Gampong atau nama lain."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 19,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 38 ayat (1), ayat (2) huruf d, dan ayat (6) diubah serta ditambah 1 (satu) ayat yakni ayat (7), sehingga Pasal 38 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "38",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "38",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Keanggotaan Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS sebagaimana dimaksud dalam Pasal 37 terdiri atas kalangan masyarakat sipil yang mempunyai kemampuan di bidang pengawasan, dan tidak menjadi anggota partai politik/partai politik lokal."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Panwaslih Aceh sebanyak 5 (lima) orang;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Panwaslih Kabupaten/Kota sebanyak 5 (lima) orang;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Panwaslih Kecamatan sebanyak 3 (tiga) orang;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "PPL atau nama lain setiap Gampong atau nama lain sebanyak 1 (satu) orang; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Pengawas TPS setiap TPS sebanyak 1 (satu) orang."
+                    }
+                  ],
+                  "teks": "Jumlah anggota:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Panwaslih Aceh, Panwaslih Kabupaten/Kota, dan Panwaslih Kecamatan sebagaimana dimaksud pada ayat (1), terdiri atas seorang ketua merangkap anggota dan anggota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketua Panwaslih Aceh, Panwaslih Kabupaten/Kota, dan Panwaslih Kecamatan sebagaimana dimaksud pada ayat (1), dipilih dari dan oleh anggota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Setiap anggota Panwaslih Aceh, Panwaslih Kabupaten/Kota, dan Panwaslih Kecamatan mempunyai hak suara yang sama."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Komposisi keanggotaan Panwaslih Aceh, Panwaslih Kabupaten/Kota, dan Panwaslih Kecamatan dan PPL atau nama lain sebagaimana dimaksud pada ayat (1), memperhatikan paling sedikit 30% (tiga puluh persen) perempuan."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Masa kerja anggota Panwaslih Aceh dan Panwaslih Kabupaten/Kota 5 (lima) tahun terhitung sejak pengucapan sumpah /pelantikan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Ayat 1 Cukup jelas. Ayat 2 Cukup jelas. Ayat 3 Cukup jelas. Ayat 4 Cukup jelas. Ayat 5 Cukup jelas. Ayat 6 Cukup jelas. Ayat 7 Yang dimaksud dengan “pengucapan sumpah /pelantikan” adalah pengucapan sumpah/pelantikan anggota Panwaslih Aceh dan Panwaslih Kabupaten/Kota yang pertama, dan bukan pergantian antarwaktu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 20,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 40 ayat (1), huruf a, huruf b, huruf c, huruf f, huruf h dan huruf i diubah, ayat (2) huruf a, huruf b diubah dan ditambah 1 (satu) huruf yakni huruf c, ayat (3) huruf b, huruf c, huruf d, huruf e diubah dan dihapus 1 (satu) huruf yakni huruf f sehingga Pasal 40 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "40",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "40",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengawasi seluruh tahapan penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur di Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menerima laporan dugaan pelanggaran terhadap pelaksanaan peraturan perundang-undangan mengenai Pemilu dan Pemilihan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyelesaikan temuan dan/atau laporan sengketa penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur yang tidak mengandung unsur pidana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyampaikan temuan dan/atau laporan kepada KIP Aceh untuk ditindaklanjuti;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "meneruskan temuan dan/atau laporan yang bukan kewenangannya kepada instansi yang berwenang;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "meneruskan temuan dan/atau laporan pelanggaran yang mengandung tindak pidana Pemilu dan Pemilihan Gubernur dan Wakil Gubernur kepada Penyidik Polri;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyampaikan laporan kepada Bawaslu sebagai dasar untuk mengeluarkan rekomendasi Bawaslu yang berkaitan dengan adanya dugaan tindakan yang mengakibatkan terganggunya tahapan Pemilihan Gubernur dan Wakil Gubernur di Aceh;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mengawasi pelaksanaan tindak lanjut rekomendasi Bawaslu tentang pengenaan sanksi kepada anggota KIP Aceh, yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "mengawasi pelaksanaan sosialisasi penyelenggaraan Pemilu dan Pemilihan Gubernur dan Wakil Gubernur;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "memberikan rekomendasi kepada KPU untuk menonaktifkan sementara dan/atau mengenakan sanksi administratif atas pelanggaran sebagaimana dimaksud pada huruf f; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "melaksanakan tugas lain dari Bawaslu dan/atau yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Panwaslih Aceh bertugas:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan rekomendasi kepada KIP Aceh untuk menonaktifkan sementara anggota KIP Kabupaten/Kota, yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu dan Pemilihan: &"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan... 'f AN"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan rekomendasi kepada yang berwenang atas temuan dan laporan terhadap tindakan yang mengandung unsur pidana penyelenggaraan Pemilu dan Pemilihan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melaksanakan kewenangan lain yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Dalam pelaksanaan tugas sebagaimana dimaksud pada ayat (1), Panwaslih Aceh berwenang:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bersikap jujur, adil dan tidak diskriminatif dalam menjalankan tugasnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melakukan pembinaan dan pengawasan terhadap pelaksanaan tugas pengawas Pemilu dan Pemilihan pada tingkatan di bawahnya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menerima dan menindaklanjuti laporan yang berkaitan dengan dugaan adanya pelanggaran terhadap pelaksanaan perundang-undangan Pemilu dan Pemilihan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyampaikan laporan hasil pengawasan kepada DPRA dan Bawaslu sesuai dengan tahapan Pemilu dan Pemilihan secara periodik dan/atau berdasarkan kebutuhan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyampaikan temuan dan/atau laporan kepada Bawaslu berkaitan dengan adanya dugaan pelanggaran yang dilakukan oleh KIP Aceh yang mengakibatkan terganggunya penyelenggaraan tahapan Pemilu dan Pemilihan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Dihapus."
+                    }
+                  ],
+                  "teks": "Panwaslih Aceh berkewajiban:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 21,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 41 ayat (1) huruf a, huruf b, huruf c, huruf g, huruf h dan huruf i diubah, ayat (2) huruf a dan huruf b diubah dan ditambah 1 (satu) huruf yakni huruf c, ayat (3) huruf b, huruf c, huruf d dan huruf e diubah dan huruf f dihapus, sehingga Pasal 41 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "41",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "41",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengawasi seluruh tahapan penyelenggaraan Pemilu dan Pemilihan di wilayah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menerima laporan dugaan pelanggaran terhadap pelaksanaan peraturan perundang-undangan mengenai Pemilu dan Pemilihan di wilayah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyelesaikan temuan dan laporan sengketa penyelenggaraan Pemilu dan Pemilihan yang tidak mengandung unsur pidana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyampaikan temuan dan laporan kepada KIP Kabupaten/Kota untuk ditindaklanjuti;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "meneruskan temuan dan/atau laporan yang bukan kewenangannya kepada instansi yang berwenang;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "meneruskan temuan dan/atau laporan pelanggaran yang mengandung tindak pidana Pemilihan kepada Penyidik Polisi Republik Indonesia;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyampaikan laporan kepada Panwaslih Aceh sebagai dasar untuk mengeluarkan rekomendasi Panwaslih Aceh yang berkaitan dengan adanya dugaan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilihan di Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mengawasi pelaksanaan tindak lanjut rekomendasi Panwaslih Aceh tentang pengenaan sanksi kepada anggota KIP Kabupaten/Kota, yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu dan Pemilihan di Aceh;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "mengawasi pelaksanaan sosialisasi penyelenggaraan Pemilu dan Pemilihan; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "melaksanakan tugas lain yang diberikan oleh Bawaslu, Panwaslih Aceh dan/atau yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Panwaslih Kabupaten/Kota bertugas:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan rekomendasi kepada KIP Kabupaten/Kota untuk menonaktifkan sementara anggota PPK, PPS, yang terbukti melakukan tindakan yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu dan Pemilihan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan rekomendasi kepada yang berwenang atas temuan dan laporan terhadap tindakan yang mengandung unsur pidana Pemilu dan Pemilihan."
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melaksanakan kewenangan lain yang diatur dalam peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Dalam pelaksanaan tugas sebagaimana dimaksud pada ayat (1), Panwaslih Kabupaten/Kota berwenang:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bersikap jujur, adil dan tidak diskriminatif dalam menjalankan tugasnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melakukan pembinaan dan pengawasan terhadap pelaksanaan tugas pengawas Pemilu dan Pemilihan pada tingkatan di bawahnya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menerima dan menindaklanjuti laporan yang berkaitan dengan dugaan adanya pelanggaran terhadap pelaksanaan perundang-undangan Pemilu dan Pemilihan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyampaikan laporan hasil pengawasan kepada DPRK, Panwaslih Aceh dan Bawaslu sesuai dengan tahapan Pemilu dan Pemilihan secara periodik dan/atau berdasarkan kebutuhan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyampaikan temuan dan/atau laporan kepada Panwaslih Aceh berkaitan dengan adanya dugaan pelanggaran yang dilakukan oleh KIP Kabupaten/Kota yang mengakibatkan terganggunya penyelenggaraan tahapan Pemilu dan Pemilihan di Kabupaten/Kota; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Dihapus."
+                    }
+                  ],
+                  "teks": "Panwaslih Kabupaten/Kota berkewajiban:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 22,
+          "aksi": "ubah",
+          "instruksi": "Judul Paragraf 3, dalam Bagian Ketiga Bab III diubah dan ketentuan Pasal 42 diubah, sehingga Judul Paragraf 3 dan Pasal 42 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "42",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "42",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tugas, wewenang dan kewajiban Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS didasarkan pada ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 23,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 43 diubah, sehingga Pasal 43 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "43",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "43",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Warga Negara Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "35 (tiga puluh lima tahun) tahun untuk Panwaslih Aceh;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "30 (tiga puluh) tahun untuk Panwaslih Kabupaten/Kota; dan"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "25 (dua puluh lima) tahun untuk Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS."
+                        }
+                      ],
+                      "teks": "berusia paling rendah:"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "taat menjalankan syari'at Islam dan mampu membaca Al-Qur'an dengan baik;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "setia kepada Pancasila sebagai dasar negara, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan cita-cita proklamasi 17 Agustus 1945;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mempunyai integritas pribadi yang kuat, jujur, dan adil;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "' memiliki pengetahuan dan keahlian di bidang yang berkaitan dengan pengawasan;"
+                    },
+                    {
+                      "label": "g",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "Sarjana (S-1) untuk calon anggota Panwaslih Aceh; dan"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "Seolah Lanjutan Tingkat Atas (SLTA) atau sederajat untuk Panwaslih Kabupaten/Kota, Panwa slih Kecamatan, PPL atau nama lain dan Pengawas TPS."
+                        }
+                      ],
+                      "teks": "berpendidikan paling rendah:"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "berdomisili di wilayah Aceh untuk calon anggota Panwaslih Aceh, atau di wilayah Kabupaten/Kota yang bersangkutan untuk calon anggota Panwaslih Kabupaten/Kota, atau di wilayah kecamatan yang bersangkutan untuk calon anggota Panwaslih kecamatan dan di wilayah Gampong yang bersangkutan untuk PPL atau nama lain dan Pengawas TPS, yang dibuktikan dengan Kartu Tanda Penduduk (KTP);"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "sehat jasmani dan rohani berdasarkan hasil pemeriksaan kesehatan menyeluruh dari rumah sakit;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "tidak pernah menjadi anggota partai politik atau partai politik lokal yang dinyatakan secara tertulis dalam surat pernyataan yang sah atau paling singkat dalam jangka waktu 5 (lima) tahun tidak lagi menjadi anggota partai politik atau partai politik lokal yang dibuktikan dengan surat keterangan dari pengurus partai politik atau partai politik lokal yang bersangkutan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "tidak sedang menjadi tersangka, terdakwa atau terpidana;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "bersedia tidak menduduki jabatan politik, jabatan struktural, dan jabatan fungsional dalam jabatan negeri apabila terpilih menjadi anggota Panwaslih;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "bersedia tidak menduduki jabatan di pemerintahan dan Badan Usaha Milik Negara (BUMN)/Badan Usaha Milik Daerah (BUMD) selama masa keanggotaan;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "bersedia bekerja penuh waktu; dan"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "bersedia tidak menjadi calon dalam Pemilu dan Pemilihan, setelah terpilih menjadi anggota Panwaslih."
+                    }
+                  ],
+                  "teks": "Syarat untuk menjadi calon anggota Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS adalah:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Syarat membaca Al-Quran hanya berlaku untuk calon anggota Panwaslih Aceh dan Panwaslih Kabupaten/Kota."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Hurufi Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf l",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf m",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf n",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf o",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf p",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 24,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 44 ayat (1), ayat (3) huruf d diubah, sehingga Pasal 44 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "44",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "44",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Paling lambat 3 (tiga) bulan sebelum tahapan penyelenggaraan setiap Pemilu dan Pemilihan dimulai, DPRA membentuk Panitia Seleksi yang bersifat ad hoc, untuk melakukan penjaringan dan penyaringan calon anggota Panwaslih Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panitia Seleksi sebagaimana dimaksud pada ayat (1) berjumlah 5 (lima) orang, meliputi unsur akademisi, tokoh masyarakat dan Lembaga Swadaya Masyarakat (LSM) dengan memperhatikan keterwakilan perempuan paling sedikit 30% (tiga puluh persen)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia yang berdomisili di Aceh, yang dibuktikan dengan Kartu Tanda Penduduk (KTP);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berusia paling rendah 30 (tiga puluh) tahun pada saat pendaftaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pendidikan paling rendah Strata 1 (S-1) atau sederajat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bersedia tidak menjadi calon anggota Panwaslih serta calon dalam Pemilu dan Pemilihan selama yang bersangkutan menjalankan tugas sebagai Panitia Seleksi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak pernah menjadi anggota partai politik atau partai politik lokal yang dinyatakan dengan surat pernyataan yang sah atau paling kurang dalam jangka waktu 5 (lima) tahun sebelumnya tidak lagi menjadi anggota partai politik atau partai politik lokal yang dibuktikan dengan surat keterangan dari pengurus partai politik atau partai politik lokal yang bersangkutan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum yang tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "tidak sedang menjadi tersangka, terdakwa atau terpidana; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mempunyai integritas pribadi yang kuat, jujur, dan adil."
+                    }
+                  ],
+                  "teks": "Anggota Panitia Seleksi sebagaimana dimaksud pada ayat (2) harus memenuhi syarat sebagai berikut:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Komposisi Panitia Seleksi sebagaimana dimaksud pada ayat (2) terdiri atas seorang ketua merangkap anggota, seorang sekretaris merangkap anggota, dan 5 (lima) orang anggota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembentukan Panitia Seleksi sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Pimpinan DPRA."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 25,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 48 ayat (1), dan ayat (2) huruf d diubah, sehingga Pasal 48 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "48",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "48",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Paling lambat 3 (tiga) bulan sebelum tahapan penyelenggaraan setiap Pemilu dan Pemilihan dimulai, DPRK membentuk Panitia Seleksi yang bersifat ad hoc, untuk melakukan penjaringan dan penyaringan calon anggota Panwaslih Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panitia Seleksi sebagaimana dimaksud pada ayat (1) berjumlah 5 (lima) orang, meliputi unsur akademisi, tokoh masyarakat dan Lembaga Swadaya Masyarakat (LSM) dengan memperhatikan keterwakilan perempuan paling sedikit 30% (tiga puluh persen)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia yang berdomisili di Kabupaten/Kota berkenaan, yang dibuktikan dengan Kartu Tanda Penduduk (KTP);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berusia paling rendah 30 (tiga puluh) tahun pada saat pendaftaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pendidikan paling rendah Strata 1 (S-1) atau sederajat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bersedia tidak menjadi calon anggota Panwaslih serta calon dalam Pemilu dan Pemilihan selama yang bersangkutan menjalankan tugas sebagai Panitia Seleksi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak pernah menjadi anggota partai politik atau partai politik lokal yang dinyatakan dengan surat pernyataan yang sah atau paling kurang dalam jangka waktu 5 (lima) tahun sebelumnya tidak lagi menjadi anggota partai politik atau partai politik lokal yang dibuktikan dengan surat keterangan dari pengurus partai politik atau partai politik lokal yang bersangkutan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum yang tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "tidak sedang menjadi tersangka, terdakwa atau terpidana; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mempunyai integritas pribadi yang kuat, jujur, dan adil."
+                    }
+                  ],
+                  "teks": "Anggota Panitia Seleksi sebagaimana dimaksud pada ayat (2) harus memenuhi syarat sebagai berikut:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Komposisi Panitia Seleksi sebagaimana dimaksud pada ayat (2) terdiri atas seorang ketua merangkap anggota, seorang sekretaris merangkap anggota, dan 5 (lima) orang anggota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembentukan Panitia Seleksi sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Pimpinan DPRK."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 26,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 49 ayat (4) huruf g diubah, sehingga Pasal 49 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "49",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "49",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Panitia Seleksi memulai tugasnya paling lambat 5 (lima) hari kerja setelah ditetapkan dengan keputusan Pimpinan DPRK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Panitia Seleksi sebagaimana dimaksud dalam Pasal 48, melakukan penjaringan dan penyaringan calon anggota Panwaslih Kabupeten/Kota, dan mengajukannya kepada DPRK sebanyak 15 (lima belas) orang."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam melaksanakan tugasnya, Panitia Seleksi dapat meminta bantuan lembaga yang memiliki kompetensi pada bidang yang diperlukan."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengumumkan pendaftaran calon anggota Panwaslih Kabupaten/Kota melalui media cetak dan/atau media elektronik lokal;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menerima pendaftaran calon anggota Panwaslih Kabupaten/Kota dalam waktu paling lama 7 (tujuh) hari kerja terhitung sejak pengumuman terakhir;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan penelitian administrasi calon anggota Panwaslih Kabupaten/Kota dalam waktu paling lama 5 (lima) hari kerja, terhitung setelah hari terakhir pendaftaran calon;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengumumkan hasil penelitian administrasi bakal calon anggota Panwaslih Kabupaten/Kota dalam waktu paling lambat 2 (dua) hari kerja setelah hari terakhir penelitian administrasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan seleksi tertulis dalam waktu paling lambat 5 (lima) hari kerja setelah pengumuman hasil penelitian administrasi;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengumumkan nama-nama calon anggota Panwaslih Kabupaten/Kota yang lulus seleksi tertulis paling banyak 42 (empat puluh dua) orang melalui media cetak dan/atau media elektronik lokal;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menerima tanggapan dan masukan rekam jejak bakal calon Anggota Panwaslih Kabupaten/Kota dari masyarakat dalam waktu paling lama 7 (tujuh) hari kerja terhitung setelah hari terakhir pengumuman hasil seleksi tertulis;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan seleksi melalui wawancara dengan calon anggota Panwaslih Kabupaten/Kota dalam waktu paling lama 7 (tujuh) hari kerja, terhitung setelah hari terakhir penerimaan tanggapan dari masyarakat sebagaimana dimaksud pada huruf g; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menetapkan 15 (lima belas) orang calon anggota Panwaslih Kabupaten/Kota dan mengajukannya kepada DPRK dalam waktu paling lama 3 (tiga) hari kerja setelah hari terakhir wawancara."
+                    }
+                  ],
+                  "teks": "Penjaringan dan penyaringan calon sebagaimana dimaksud pada ayat (1) dilakukan melalui tahapan sebagai berikut:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Panitia Seleksi menyampaikan laporan pelaksanaan tugasnya kepada DPRK paling lambat 7 (tujuh) hari kerja setelah hasil kerjanya sebagaimana dimaksud pada ayat (3) huruf i, diterima oleh DPRK."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Panitia Seleksi berakhir masa tugas setelah laporannya sebagaimana dimaksud pada ayat (4) diterima oleh DPRK."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Segala biaya untuk keperluan Panitia Seleksi yang bersifat ad hoc, penjaringan dan penyaringan calon anggota Panwaslih Kabupaten/Kota dibebankan kepada Anggaran Pendapatan dan Belanja Kabupaten/Kota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 27,
+          "aksi": "ubah",
+          "instruksi": "Judul Paragraf 3, dalam Bagian Kelima Bab III diubah, sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "peraturan": "perda-11-6-2016"
+          },
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "teks": "Paragraf 3 Panitia Pengawas Pemilihan Kecamatan, Panitia Pengawas Pemilihan Gampong atau Pengawas Pemilihan Lapangan dan Pengawas Tempat Pemungutan Suara"
+            }
+          ],
+          "pasal": [],
+          "penjelasan": []
+        },
+        {
+          "no": 28,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 53 diubah, sehingga Pasal 53 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "53",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "53",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Anggota PPL atau nama lain dipilih dan ditetapkan dengan Keputusan Panwaslih Kecamatan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal penyelenggaraan Pemilihan Gubernur dan Wakil Gubernur dilaksanakan beririsan waktunya dengan Pemilihan Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota, Panwaslih Kecamatan menetapkan PPL atau nama lain dalam Pemilihan Bupati dan Wakil Bupati atau Pemilihan Walikota dan Wakil Walikota menjadi PPL atau nama lain dalam Pemilihan Gubernur dan Wakil Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tata cara pengangkatan Anggota PPL atau nama lain dilakukan berdasarkan petunjuk teknis dan petunjuk pelaksanaan yang ditetapkan melalui Keputusan Bawaslu."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 29,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 54 diubah, sehingga Pasal 54 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "54",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "54",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengawas TPS dapat dibentuk oleh Panwaslih Kecamatan berdasarkan usul PPL atau nama lain."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Pembentukan Pengawas TPS hanya dapat dilakukan, apabila dalam 1 (satu) Gampong atau nama lain terdapat lebih dari satu TPS."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 30,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 55 ayat (1), ayat (5), ayat (6) diubah dan ayat (7) dihapus, sehingga Pasal 55 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "55",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "55",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sebelum menjalankan tugas, anggota Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, dan PPL atau nama lain mengucapkan sumpah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengambilan sumpah anggota Panwaslih Aceh dilakukan oleh Bawaslu di depan ketua Mahkamah Syar'iyah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengambilan sumpah Panwaslih Kabupaten/Kota dilakukan oleh Bawaslu di depan Ketua Mahkamah Syar'iyah Aceh atau Mahkamah Syar'iyah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengambilan sumpah Panwaslih Kecamatan, dilakukan oleh Panwaslih Kabupaten/Kota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pengambilan sumpah PPL atau nama lain dan Pengawas TPS dilakukan oleh Panwaslih Kecamatan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Sumpah anggota Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS adalah sebagai berikut: “Demi Allah, saya bersumpah: Bahwa saya akan memenuhi tugas dan kewajiban saya sebagai anggota Panitia Pengawas Pemilihan Aceh/Panitia Pengawas Pemilihan Kabupaten/Kota/Panitia Pengawas Pemilihan Kecamatan/Panitia Pengawas Pemilihan Gampong atau Pengawas Pemilihan Lapangan atau nama lain/Pengawas Tempat Pemungutan Suara dengan sebaik-baiknya sesuai dengan peraturan perundang-undangan dengan berpedoman kepada Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945: Bahwa saya dalam menjalankan tugas dan wewenang akan bekerja dengan sungguh-sungguh, jujur, adil, dan cermat demi suksesnya Pemilu Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Dewan Perwakilan Rakyat Aceh, Dewan Perwakilan Rakyat Kabupaten/Kota, Pemilu Presiden dan Wakil Presiden, Pemilihan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota, tegaknya demokrasi dan keadilan, serta mengutamakan kepentingan Negara Kesatuan Republik Indonesia dari pada kepentingan pribadi atau golongan.”"
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 31,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 56 ayat (3), ayat (4), ayat (5) dan ayat (6) diubah, sehingga Pasal 56 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "56",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "56",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemberhentian anggota Panwaslih Aceh dan Panwaslih Kabupaten/Kota dilakukan oleh Bawaslu."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberhentian anggota Panwaslih Kecamatan dilakukan oleh Panwaslih Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemberhentian anggota PPL atau nama lain dan Pengawas TPS dilakukan oleh Panwaslih Kecamatan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemberhentian anggota Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS sepanjang tidak diatur dalam Qanun ini, dilakukan berdasarkan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "anggota Panwaslih Aceh digantikan oleh calon yang diusulkan oleh DPRA dari calon cadangan anggota Panwaslih Aceh urutan berikutnya yang memenuhi syarat dari hasil Pemilihan yang dilakukan oleh DPRA sebagaimana dimaksud dalam Pasal 46 ayat (5) dan ditetapkan oleh Bawaslu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "anggota Panwaslih Kabupaten/Kota digantikan oleh calon yang diusulkan oleh DPRK dari calon cadangan anggota Panwaslih Kabupaten/Kota urutan berikutnya yang memenuhi syarat dari hasil Pemilihan yang dilakukan oleh DPRK sebagaimana dimaksud dalam Pasal 50 ayat (5) dan ditetapkan oleh Bawaslu;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "anggota Panwaslih Kecamatan digantikan oleh calon cadangan Panwaslih Kecamatan urutan berikutnya yang memenuhi syarat dari hasil Pemilihan yang dilakukan oleh Panwaslih Kabupaten/Kota dan ditetapkan oleh Panwaslih Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "PPL atau nama lain dan Pengawas TPS digantikan oleh calon yang dipilih dan ditetapkan oleh Panwaslih Kecamatan."
+                    }
+                  ],
+                  "teks": "Penggantian anggota Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS yang berhenti sebagaimana dimaksud pada ayat (1) dilakukan dengan ketentuan:"
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Tata cara penggantian anggota Panwaslih Kecamatan, PPL atau nama lain dan Pengawas TPS dilakukan berdasarkan petunjuk teknis dan petunjuk pelaksanaan yang ditetapkan melalui Keputusan Bawaslu."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 32,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 57 ditambah 1 (satu) ayat, yakni ayat (3) sehingga Pasal 57 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "57",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "57",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pada saat Qanun ini disahkan, semua ketentuan peraturan perundang-undangan yang mengatur penyelenggara Pemilu, Pemilihan dan kode etik penyelenggara Pemilu dan Pemilihan dinyatakan berlaku, sepanjang tidak diatur dalam Qanun ini."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sebutan KPU Provinsi dan KPU Kabupaten/Kota dalam peraturan perundang-undangan, dibaca KIP Aceh dan KIP Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Sebutan Bawaslu Propinsi dan Bawaslu Kabupaten/Kota, Panwaslu Kecamatan, Panwaslu Kelurahan/Desa dalam peraturan Perundang-undangan, dibaca Panwaslih Aceh, Panwaslih Kabupaten/Kota, Panwaslih Kecamatan dan PPL atau nama lain."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 33,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 58 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2016 tentang Penyelenggara Pemilihan Umum dan Pemilihan di Aceh",
+            "pasal": "58",
+            "peraturan": "perda-11-6-2016"
+          },
+          "pasal": [
+            {
+              "nomor": "58",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "penjelasan": [],
+      "riwayat": []
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [],
+      "riwayat": []
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Penyelenggaraan Pemilihan Umum secara langsung, umum, bebas, rahasia, jujur dan adil sebagai sarana perwujudan kedaulatan rakyat akan berhasil dengan baik apabila dilaksanakan oleh penyelenggara yang mempunyai integritas, professional dan bertanggungjawab.",
+    "Dalam Qanun ini, penyelenggara Pemilihan Umum di Aceh berbeda dengan provinsi lainnya di Indonesia yang dilaksanakan oleh Komisi Pemilihan Umum (KPU), sedangkan di Aceh oleh Komisi Independen Pemilihan (KIP) sebagai implementasi dari Undang-undang Nomor 11 tahun 2006 tentang Pemerintahan Aceh dan diawasi Badan Pengawas Pemilihan Umum (Bawaslu)/Panitia Pengawas Pemilihan Umum (Panwaslu).",
+    "Untuk penjaringan dan penyaringan anggota KIP yang akan diusulkan oleh DPRA/DPRK ke KPU dibentuk tim independen yang bersifat ad hoc dengan mekanisme dan persyaratan yang dibuat khusus untuk itu.",
+    "Khusus untuk Penyelenggara Pemilihan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati atau Walikota dan Wakil Walikota, pengawasan bukan dilaksanakan oleh Bawaslu/Panwaslu, akan tetapi dilaksanakan oleh Panitia Pengawas Pemilihan (Panwaslih).",
+    "Berdasarkan ketentuan dalam Pasal 60 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Anggota Panitia Pengawas Pemilihan, masing-masing sebanyak 5 (lima) orang yang diusulkan oleh DPRA/DPRK. Panitia Pengawas Pemilihan Aceh dan Kabupaten/Kota dibentuk oleh panitia pengawas tingkat nasional dan bersifat ad hoc. Masa kerja Panitia Pengawas Pemilihan berakhir 3 (tiga) bulan setelah pelantikan Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, serta Walikota dan Wakil Walikota.",
+    "Mengingat penting dan strategisnya peran lembaga penyelenggara Pemilihan Umum dan Pemilihan di Aceh dalam proses demokratisasi untuk mewujudkan kedaulatan rakyat, maka keberadaan lembaga tersebut perlu diatur dengan satu Qanun Aceh tersendiri."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2018 M / 23 Rabiul Akhir 1440 H",
+      "jabatan": "Plt. GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Januari 2019 M / 27 Rabiul Akhir 1440 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

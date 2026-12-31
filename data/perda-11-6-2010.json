@@ -1,0 +1,1481 @@
+{
+  "id": "perda-11-6-2010",
+  "slug": "perda-11-6-2010",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "6",
+  "tahun": 2010,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 6 Tahun 2010",
+  "judul": "Pembentukan Susunan Organisasi dan Tata Kerja Badan Penanggulangan Bencana Aceh",
+  "singkatan": "Qanun Aceh 6/2010 SOTK Badan Penanggulangan Bencana Aceh",
+  "lembaran_negara": "Lembaran Daerah Aceh Tahun 2011 Nomor 03, Tambahan Lembaran Daerah Aceh Nomor 32",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 6 Tahun 2010",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/8ce3696a-3d3b-413f-a7d8-78ef8766a1ec"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut oleh Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh (berlaku 29 Desember 2016). Sebelumnya berlaku sejak 3 Januari 2011 (ditetapkan 31 Desember 2010).",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh",
+        "slug": "perda-11-13-2016",
+        "tanggal": "2016-12-29",
+        "catatan": "Dicabut dan dinyatakan tidak berlaku (Pasal 22 ayat (1) huruf f)."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Memorandum of Understanding (MoU) Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (GAM) menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, yang bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa kondisi geografis, geologis, hidrologis dan demografis Aceh yang rawan terjadi bencana perlu adanya suatu lembaga yang melaksanakan penanggulangan bencana;",
+      "bahwa dalam rangka melaksanakan ketentuan Pasal 10 dan Pasal 100 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, dan Pasal 18, Pasal 19 dan Pasal 25 Undang-Undang Nomor 24 Tahun 2007 tentang Penanggulangan Bencana, perlu membentuk Badan Penanggulangan Bencana Aceh;",
+      "bahwa dalam rangka tertib administrasi dan standardisasi dalam pelaksanaan penanggulangan bencana di Aceh perlu ditetapkan kelembagaan Badan Penanggulangan Bencana Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c dan huruf d perlu membentuk Qanun Aceh tentang Pembentukan Susunan Organisasi dan Tata Kerja Badan Penanggulangan Bencana Aceh."
+    ],
+    "mengingat": [
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 24 Tahun 2007 tentang Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 66, Tambahan Lembaran Republik Indonesia Negara Nomor 4723);",
+      "Peraturan Pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 89, Tambahan Lembaran Negara Republik Indonesia Nomor 4741);",
+      "Peraturan Pemerintah Nomor 21 Tahun 2007 tentang Penyelenggaraan Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 42, Tambahan Lembaran Negara Republik Indonesia Nomor 4828);",
+      "Peraturan Pemerintah Nomor 22 Tahun 2008 tentang Pendanaan dan Pengelolaan Bencana (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 43, Tambahan Lembaran Negara Republik Indonesia Nomor 4829);",
+      "Peraturan Pemerintah Nomor 23 Tahun 2008 tentang Peran Serta : Lembaga Internasional dan Lembaga Asing Non Pemerintah dalam Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 44, Tambahan Lembaran Negara Republik Indonesia Nomor 4830);",
+      "Qanun Aceh Nomor 3 Tahun 2007 tentang Tata Cara Pembentukan Qanun (Lembaran Daerah Tahun 2007 Nomor 03, Tambahan Lembaran Daerah Aceh Nomor 03);",
+      "Qanun Aceh Nomor 8 Tahun 2008 tentang Pelayanan Publik (Lembaran Daerah Tahun 2008 Nomor 08, Tambahan Lembaran Daerah Aceh Nomor 18);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PEMBENTUKAN SUSUNAN ORGANISASI DAN TATA KERJA BADAN PENANGGULANGAN BENCANA ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun : 1945, yang dipimpin oleh seorang gubernur;"
+                },
+                {
+                  "label": "3",
+                  "teks": "Kabupaten/kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Daerah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas gubernur dan perangkat Aceh."
+                },
+                {
+                  "label": "6",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disebut SKPA adalah unsur pembantu gubernur dalam penyelenggaraan Pemerintahan Aceh yang terdiri dari Sekretariat Daerah Aceh dan Sekretariat Dewan Perwakilan Rakyat Aceh, Dinas, Lembaga Teknis Aceh, dan Sekretariat Lembaga Keistimewaan Aceh."
+                },
+                {
+                  "label": "8",
+                  "teks": "Sekretariat Daerah yang Selanjutnya disebut Setda adalah Sekretariat Daerah Aceh."
+                },
+                {
+                  "label": "9",
+                  "teks": "Sekretaris Daerah yang selanjutnya disebut Sekda adalah Sekretaris Daerah Aceh."
+                },
+                {
+                  "label": "10",
+                  "teks": "Badan Penanggulangan Bencana Aceh yang selanjutnya disebut BPBA adalah Satuan Kerja Perangkat Aceh yang dibentuk untuk melaksanakan tugas dan fungsi dalam rangka penanggulangan bencana di Aceh."
+                },
+                {
+                  "label": "11",
+                  "teks": "Kepala Badan Penanggulangan Bencana Aceh yang selanjutnya disebut Kepala BPBA."
+                },
+                {
+                  "label": "12",
+                  "teks": "Unsur Pengarah adalah Unsur Pengarah Penanggulangan Bencana pada BPBA."
+                },
+                {
+                  "label": "13",
+                  "teks": "Anggota Unsur Pengarah adalah unsur yang berasal dari lembaga, instansi dan SKPA serta masyarakat profesional terkait dengan penanggulangan bencana."
+                },
+                {
+                  "label": "14",
+                  "teks": "Masyarakat profesional adalah unsur yang berasal dari pakar, profesional dan tokoh masyarakat yang mempunyai keahlian dalam Penanggulangan Bencana."
+                },
+                {
+                  "label": "15",
+                  "teks": "Unsur Pelaksana adalah unsur pelaksana Penanggulangan Bencana pada BPBA."
+                },
+                {
+                  "label": "16",
+                  "teks": "Pimpinan Unsur Pelaksana adalah setiap kepala pada Unsur Pelaksana Penanggulangan Bencana pada BPBA."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kepala Pelaksana adalah Kepala Pelaksana pada Unsur Pelaksana BPBA."
+                },
+                {
+                  "label": "18",
+                  "teks": "Sekretariat adalah Sekretariat pada Unsur Pelaksana BPBA."
+                },
+                {
+                  "label": "19",
+                  "teks": "Bidang adalah bidang pada Unsur Pelaksana BPBA."
+                },
+                {
+                  "label": "20",
+                  "teks": "Sub Bagian adalah Sub Bagian pada Unsur Pelaksana BPBA."
+                },
+                {
+                  "label": "21",
+                  "teks": "Seksi adalah Seksi pada Unsur Pelaksana BPBA."
+                },
+                {
+                  "label": "22",
+                  "teks": "Kelompok Jabatan Fungsional adalah kelompok jabatan fungsional pada BPBA."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PEMBENTUKAN DAN SUSUNAN ORGANISASI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pembentukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "2",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dengan qanun ini dibentuk Badan Penanggulangan Bencana Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Badan sebagaimana dimaksud pada ayat (1), merupakan SKPA."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Susunan Organisasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "3",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Kepala BPBA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Unsur Pengarah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Unsur Pelaksana,"
+                    }
+                  ],
+                  "teks": "Susunan organisasi BPBA, terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Unsur instansi pemerintah; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Unsur masyarakat profesional/pakar."
+                    }
+                  ],
+                  "teks": "Unsur Pengarah, terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Kepala Pelaksana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Kepala Sekretariat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Bidang Pencegahan dan Kesiapsiagaan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Bidang Kedaruratan dan Logistik; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Bidang Rehabilitasi dan Rekonstruksi."
+                    }
+                  ],
+                  "teks": "Unsur Pelaksana, terdiri dari:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "4",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Sub Bagian Umum;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Sub Bagian Keuangan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Sub Bagian Program dan Pelaporan."
+                    }
+                  ],
+                  "teks": "Kepala Sekretariat sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b, terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Seksi Pencegahan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Seksi Kesiapsiagaan."
+                    }
+                  ],
+                  "teks": "Bidang Pencegahan dan Kesiapsiagaan, sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf c, terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Seksi Kedaruratan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Seksi Logistik."
+                    }
+                  ],
+                  "teks": "Bidang Kedaruratan dan Logistik, sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf d, terdiri dari:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Seksi Rehabilitasi; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Seksi Rekonstruksi."
+                    }
+                  ],
+                  "teks": "Bidang Rehabilitasi dan Rekonstruksi, sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf e, terdiri dari:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Bagan struktur BPBA sebagaimana tercantum dalam lampiran merupakan satu kesatuan dan bagian tidak terpisahkan dari qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Kedudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kepala BPBA sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf a, merupakan pejabat yang diangkat dan diberhentikan oleh gubernur sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kepala BPBA sebagaimana dimaksud pada ayat (1), membawahi unsur pengarah dan unsur pelaksana."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kepala BPBA sebagaimana dimaksud pada ayat (2), berada di bawah dan bertanggung jawab langsung kepada gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Unsur pengarah sebagaimana dimaksud dalam Pasal 3 ayat (2), berada di bawah dan bertanggung jawab langsung kepada Kepala BPBA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Unsur pengarah sebagaimana dimaksud pada ayat (1), dikoordinasikan oleh Kepala BPBA."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Instansi pemerintah di bidang keamanan dan ketertiban; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "SKPA yang terkait penanggulangan bencana."
+                    }
+                  ],
+                  "teks": "Unsur instansi Pemerintah sebagaimana dimaksud dalam Pasal 3, ayat (2), huruf a, terdiri dari:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Tokoh keagamaan dan tokoh masyarakat; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pakar, ahli dan akademisi."
+                    }
+                  ],
+                  "teks": "Unsur Masyarakat Profesional/Pakar sebagaimana dimaksud dalam Pasal 3, ayat (2), huruf b, terdiri dari:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Jumlah unsur pengarah yang berasal dari instansi pemerintah dan masyarakat profesional disesuaikan menurut kebutuhan berdasarkan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Unsur pelaksana sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf C, merupakan unsur pelaksana BPBA yang dipimpin oleh kepala pelaksana yang berada di bawah dan bertanggung jawab secara fungsional kepada Kepala BPBA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kepala pelaksana sebagaimana dimaksud pada ayat (1), mempunyai fungsi membantu dan menjalankan tugas Kepala BPBA sehari-hari."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Sekretariat sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b, dipimpin oleh kepala sekretariat yang berada di bawah dan bertanggung jawab kepada kepala pelaksana."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Bidang sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf c, huruf d dan huruf e, dipimpin oleh kepala bidang yang berada di bawah dan bertanggung jawab kepada kepala pelaksana."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Sub bagian sebagaimana dimaksud dalam Pasal 4 ayat (1), dipimpin oleh kepala sub bagian yang berada di bawah dan bertanggung jawab kepada kepala sekretariat."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Seksi sebagaimana dimaksud dalam Pasal 4 ayat (2), ayat (3) dan ayat (4), dipimpin oleh kepala seksi yang berada di bawah dan bertanggung jawab kepada kepala bidang."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Tugas Pokok, Fungsi dan Kewenangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menetapkan pedoman dan pengarahan sesuai dengan kebijakan Pemerintah Aceh dan Badan Nasional Penanggulangan Bencana terhadap usaha penanggulangan bencana yang mencakup pencegahan bencana, penanganan darurat, rehabilitasi, serta rekonstruksi secara adil dan setara;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan standardisasi dan kebutuhan penyelenggaraan penanggulangan bencana berdasarkan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyusun, menetapkan, dan menginformasikan peta rawan bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyusun dan menetapkan prosedur tetap penanganan bencana;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melaksanakan penyelenggaraan penanggulangan bencana pada wilayahnya;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melaporkan penyelenggaraan penanggulangan bencana kepada gubernur setiap sebulan sekali dalam kondisi normal dan setiap saat dalam kondisi darurat bencana;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mengendalikan pengumpulan dan penyaluran uang dan barang;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "mempertanggungjawabkan penggunaan anggaran yang diterima dari Anggaran Pendapatan dan Belanja Aceh (APBA), dan sumber penerimaan lainnya; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "melaksanakan kewajiban lain sesuai dengan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "BPBA mempunyai tugas:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perumusan dan penetapan kebijakan penanggulangan bencana dan penanganan pengungsi dengan bertindak cepat dan tepat, efektif dan efisien;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengkoordinasian pelaksanaan kegiatan penanggulangan bencana secara terencana, terpadu, dan menyeluruh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelaksanaan penanggulangan bencana secara terintegrasi dalam tahapan prabencana, saat tanggap darurat, dan pasca bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengkoordinasian penanggulangan bencana dengan instansi dan/atau institusi terkait lainnya pada tahap pra bencana dan pasca bencana; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengkoordinasian pengerahan sumber daya manusia, peralatan, logistik dari SKPA, instansi vertikal dan institusi terkait lainnya dalam rangka penanganan darurat bencana."
+                    }
+                  ],
+                  "teks": "Dalam menyelenggarakan tugas sebagaimana dimaksud dalam Pasal 8, BPBA mempunyai fungsi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan perumusan kebijakan penanggulangan bencana pada wilayahnya selaras dengan kebijakan pembangunan daerah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan pengawasan penyusunan perencanaan pembangunan yang memasukkan unsur-unsur kebijakan penanggulangan bencana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melaksanakan kebijakan kerja sama dalam penanggulangan bencana dengan provinsi dan/atau kabupaten/kota lain;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan pengaturan penggunaan teknologi yang berpotensi sebagai sumber ancaman atau bahaya bencana pada wilayahnya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan perumusan kebijakan pencegahan penguasaan dan pengurasan sumber daya alam yang melebihi kemampuan alam pada wilayahnya; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melaksanakan penertiban pengumpulan dan penyaluran uang atau barang pada wilayahnya."
+                    }
+                  ],
+                  "teks": "Untuk melaksanakan fungsi sebagaimana dimaksud dalam Pasal 9, BPBA mempunyai kewenangan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rincian tugas pokok dan fungsi pemangku jabatan struktural di lingkungan BPBA diatur dengan peraturan gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Uraian jabatan struktural dan non struktural di lingkungan BPBA diatur dengan peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "MEKANISME PENETAPAN ANGGOTA UNSUR PENGARAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penetapan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Anggota unsur pengarah dari lembaga, instansi dan SKPA ditetapkan dengan keputusan gubernur sesuai peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Anggota unsur pengarah dari masyarakat profesional ditetapkan berdasarkan prosedur pemilihan dan seleksi."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “sehat jasmani dan rohani” adalah sehat fisik dan jiwa yang dibuktikan dengan surat keterangan dari dokter Pemerintah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “berkelakuan baik” adalah yang dibuktikan dengan Surat Keterangan Catatan Kepolisian Republik Indonesia:"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf h",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “non-partisan” adalah tidak terkait dengan salah satu partai politik nasional dan partai politik lokal."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf i",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “izin dari pejabat yang berwenang” adalah izin yang diberikan secara tertulis oleh direktur, ketua dan rektor yang bersangkutan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf j",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “berdomisili di Aceh” adalah bertempat tinggal di Aceh, dibuktikan dengan Kartu Tanda Penduduk."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “media” adalah surat kabar lokal dan/atau surat kabar nasioanal dan/atau televisi nasioanal dan/atau televisi lokal."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “Lembaga Independen” adalah lembaga yang dibentuk oleh pemerintah atau Pemerintah Daerah namun bekerja secara independen atau tidak memihak (netral)."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “media” adalah surat kabar lokal dan/atau surat kabar nasional dan/atau televisi nasional dan/atau televisi lokal."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "sehat jasmani dan rohani;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "berkelakuan baik;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "berusia paling rendah 30 (tiga puluh) tahun dan paling tinggi 60 (enam puluh) tahun pada saat pendaftaran;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memiliki wawasan kebangsaan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "memiliki pengetahuan akademis dan pengalaman dalam penanggulangan bencana;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "memiliki integritas tinggi;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "non-partisan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "tidak berstatus sebagai Pegawai Negeri atau anggota TNI/Polri, kecuali Dosen yang telah mendapat izin dari pejabat yang berwenang; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "berdomisili di Aceh."
+                    }
+                  ],
+                  "teks": "Calon anggota unsur pengarah dari masyarakat profesional harus memenuhi persyaratan:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pendaftaran dilakukan dengan memberikan kesempatan kepada masyarakat dan diumumkan melalui media;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pendaftaran dan seleksi dilakukan oleh lembaga independen, yang ditunjuk/ditetapkan oleh Kepala BPBA;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "lembaga idependen melakukan seleksi terhadap bakal calon dan menetapkan sekurang-kurangnya 10 (sepuluh) orang calon;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Lembaga independen menyampaikan hasil seleksi kepada Kepala BPBA;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Kepala BPBA mengusulkan 10 (sepuluh) calon anggota unsur pengarah dari masyarakat profesional hasil pemilihan kepada Gubernur; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Gubernur menyampaikan usulan calon anggota unsur pengarah sebagaimana dimaksud pada ayat (2) huruf e kepada DPRA untuk dilakukan uji kepatutan dan uji kelayakan."
+                    }
+                  ],
+                  "teks": "Prosedur pendaftaran dan seleksi anggota unsur pengarah dari masyarakat profesional:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "DPRA menyampaikan hasil uji kepatutan dan uji kelayakan anggota unsur pengarah dari masyarakat profesional kepada gubernur untuk ditetapkan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "BPBA mengumumkan kepada masyarakat anggota unsur pengarah dari masyarakat profesional melalui media:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penetapan anggota unsur pengarah dari masyarakat profesional ditetapkan dengan keputusan gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Masa jabatan anggota unsur pengarah dari masyarakat profesional selama 5 (lima) tahun:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pemberhentian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meninggal dunia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengundurkan diri sebagai anggota unsur pengarah atas kemauan sendiri; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "tidak dapat memenuhi kewajiban sebagai anggota unsur pengarah dan/atau telah melakukan pelanggaran hukum yang telah mendapat putusan pengadilan yang mempunyai kekuatan hukum tetap."
+                    }
+                  ],
+                  "teks": "Anggota unsur pengarah dari masyarakat profesional diberhentikan apabila:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberhentian sebagaimana dimaksud pada ayat (1) dilakukan setelah berkonsultasi dan mendapat persetujuan dari Pimpinan DPRA."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pergantian Antar Waktu",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meninggal dunia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tidak lagi menduduki jabatan di instansinya bagi pegawai negeri sipil dan anggota TNI/Polri;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengundurkan diri sebagai anggota unsur pengarah atas kemauan sendiri; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "tidak dapat memenuhi kewajiban sebagai anggota unsur pengarah dan/atau telah melakukan pelanggaran hukum yang telah mendapat putusan pengadilan yang mempunyai kekuatan hukum tetap. ."
+                    }
+                  ],
+                  "teks": "Pergantian antar waktu anggota unsur pengarah dilakukan sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Calon pengganti antar waktu anggota unsur pengarah dari lembaga, instansi dan SKPA harus berasal dari lembaga, instansi dan SKPA yang diwakilinya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Calon pengganti antar waktu unsur pengarah dari masyarakat profesional berasal dari calon anggota yang telah mengikuti uji kepatutan dan uji kelayakan setelah mendapat persetujuan dari Pimpinan DPRA."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "SATUAN TUGAS",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "BPBA dalam melaksanakan tugasnya dapat membentuk Satuan Tugas Pusat Pengendalian Operasi termasuk satuan tugas reaksi cepat dan satuan tugas lainnya menurut kebutuhan daerah sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Satuan tugas sebagaimana dimaksud pada ayat (1) berada di bawah dan bertanggung jawab langsung kepada kepala sekretariat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KELOMPOK JABATAN FUNGSIONAL",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kelompok jabatan fungsional dapat dibentuk sesuai dengan beban kerja."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kelompok jabatan fungsional sebagaimana dimaksud pada ayat (1), melaksanakan sebagian tugas BPBA sesuai dengan keahlian dan kebutuhan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "ESELON DAN KEPEGAWAIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kepala pelaksana adalah jabatan struktural eselon II.a;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kepala sekretariat adalah jabatan struktural eselon III.a;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kepala bidang adalah jabatan struktural eselon III.a;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kepala sub bagian adalah jabatan struktural eselon IV.a; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "kepala seksi adalah jabatan struktural eselon IV.a."
+                }
+              ],
+              "teks": "Eselonering jabatan struktural unsur pelaksana pada BPBA, terdiri dari:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengangkatan dalam jabatan struktural pada unsur pelaksana berasal dari pegawai negeri sipil yang memiliki kemampuan, pengetahuan, keahlian, pengalaman, ketrampilan, dan integritas yang dibutuhkan dalam penanganan bencana."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kepala pelaksana, kepala sekretariat, kepala bidang, kepala sub bagian, dan kepala seksi diangkat dan diberhentikan oleh gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Jenjang kepangkatan dan formasi kepegawaian ditetapkan sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "TATA KERJA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “koordinasi” adalah adalah peranserta para pemangku kepentingan dalam menata organisasi perangkat . daerah sesuai dengan lingkup kewenangannya, baik lintas sektor maupun antarstrata pemerintahan. Yang dimaksud dengan “integrasi” adalah penyelenggaraan fungsi-fungsi pemerintahan daerah yang dilaksanakan secara terpadu dalam suatu organisasi perangkat daerah. Yang dimaksud dengan “sinkronisasi” adalah konsistensi dalam penataan organisasi perangkat daerah sesuai dengan norma, prinsip, dan standar yang berlaku."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "BPBA dalam melaksanakan tugas menerapkan prinsip koordinasi, integrasi, dan sinkronisasi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kepala pelaksana, kepala sekretariat, kepala bidang, kepala sub bagian, dan kepala seksi melaksanakan sistem pengendalian intern di lingkungan masing-masing."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kepala pelaksana, kepala sekretariat, kepala bidang, kepala sub bagian, dan kepala seksi bertanggung jawab memimpin dan mengkoordinasikan bawahan dan memberikan pengarahan serta petunjuk bagi pelaksanaan tugas bawahan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kepala pelaksana, kepala sekretariat, kepala bidang, kepala sub bagian, dan kepala seksi dalam melaksanakan tugas melakukan pembinaan dan pengawasan terhadap satuan organisasi di bawahnya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Koordinasi penyelenggaraan penanggulangan bencana dapat dilakukan melalui kerjasama dengan lembaga/organisasi dan pihak-pihak lain yang terkait sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kerjasama yang melibatkan peran serta negara lain, lembaga internasional dan lembaga asing non pemerintah dilakukan melalui koordinasi BNPB sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Rapat koordinasi BPBA dengan BPB kabupaten/kota diadakan paling sedikit 1 (satu) kali dalam 1 (satu) tahun atau sewaktu-waktu sesuai dengan kebutuhan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Hubungan Kerja antara BPBA dengan BPB kabupaten/kota bersifat fasilitasi/koordinasi, dan pada saat penanganan darurat bencana BPBA dapat melaksanakan fungsi komando, dan pelaksana."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hubungan kerja antara BPBA dengan BNPB bersifat koordinasi dalam teknis kebencanaan untuk peningkatan kualitas penyelenggaraan penanggulangan bencana."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai tata kerja BPBA diatur oleh Kepala BPBA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Biaya yang diperlukan untuk melaksanakan kegiatan BPBA dibebankan pada Anggaran Pendapatan dan Belanja Aceh (APBA) serta sumber-sumber lainnya yang sah berdasarkan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dengan berlakunya qanun ini, maka segala ketentuan yang bertentangan dengan qanun ini dinyatakan tidak berlaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Aceh merupakan provinsi yang terletak di ujung barat pulau Sumatera, berbatasan dengan Samudera Hindia dan Selat Malaka, serta secara geografis Aceh terletak pada 2°-6° LU dan 95°-98° LS, dengan ketinggian rata-rata 125m diatas permukaan laut, serta memiliki gunung api yang aktif, diantaranya Gunung Seulawah Agam di Kabupaten Aceh Besar, Gunung Burni Teulong di Kabupaten Bener Meriah, Gunung Peut Sagoe di Kabupaten Pidie dan Gunung Cot Simeureungun di Kota Sabang.",
+    "Selanjutnya Aceh terletak diantara 3 (tiga) lempengan bumi, yaitu lempeng Eurosia, Indo Australia dan Pasifik yang memberikan keuntungan dari perspektif dari hasil pertambangan, tetapi juga menjadi rawan bencana apabila dilakukan eksploitasi secara besar-besaran.",
+    "Bahwa berdasarkan indikasi dan letak geografis Aceh tersebut, maka sangat diperlukan suatu Lembaga untuk menangani berbagai persoalan bencana alam dan non alam, oleh karena itu untuk mengimplementasikan pelaksanaan Undang-Undang Nomor 24 Tahun 2007 tentang Penanggulangan Bencana, yang diantaranya menegaskan bahwa Pemerintah Daerah membentuk Badan Penanggulangan Bencana Daerah.",
+    "Sesuai dengan Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah dan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh mempunyai kewenangan untuk mengatur dan membentuk Badan Penanggulangan Bancana Aceh (BPBA) yang ditetapkan dengan Qanun Aceh dan mempedomani Peraturan Pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah dan Peraturan Menteri Dalam Negeri Nomor 46 Tahun 2008 tentang Pedoman Organisasi dan Tata Kerja Badan Penanggulangan Bencana Daerah."
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran: Bagan Struktur Organisasi Badan Penanggulangan Bencana Aceh (BPBA)",
+      "isi": "Memuat bagan visual susunan organisasi BPBA (Kepala BPBA, Unsur Pengarah, Kepala Pelaksana, Sekretariat, 3 Bidang beserta Seksi, dan Kelompok Jabatan Fungsional) pada halaman 17 salinan PDF resmi.",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/8ce3696a-3d3b-413f-a7d8-78ef8766a1ec"
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Daerah Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2010 / 25 Muharam 1432",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "3 Januari 2011 / 28 Muharam 1432",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

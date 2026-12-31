@@ -1,0 +1,2660 @@
+{
+  "id": "perda-11-2-2011",
+  "slug": "perda-11-2-2011",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "2",
+  "tahun": 2011,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 2 Tahun 2011",
+  "judul": "Pengelolaan Lingkungan Hidup",
+  "singkatan": "Qanun Aceh 2/2011 Pengelolaan Lingkungan Hidup",
+  "lembaran_negara": "Lembaran Daerah Aceh Tahun 2011 Nomor 07, Tambahan Lembaran Daerah Aceh Nomor 35",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 2 Tahun 2011",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/1d7a7f0a-4930-4396-8c89-55cccb052f62"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 14 Juli 2011.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Memorandum of Understanding (MoU) Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia (RI) dan Gerakan Aceh Merdeka (GAM) menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, serta para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam negara kesatuan dan konstitusi Republik Indonesia;",
+      "bahwa lingkungan hidup merupakan Anugerah Allah Yang Maha Kuasa dan mempunyai kedudukan serta peranan penting bagi kehidupan, oleh sebab itu perlu dikelola secara adil, bijaksana, dan berkelanjutan serta harus dijaga kelestarian fungsinya;",
+      "bahwa pengelolaan lingkungan hidup harus dilakukan secara bijaksana dengan memperhitungkan kebutuhan generasi masa kini dan masa mendatang sehingga tetap mampu menunjang pembangunan yang berkelanjutan dan berwawasan lingkungan hidup;",
+      "bahwa berdasarkan ketentuan dalam Pasal 148, Pasal 149 dan Pasal 150 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, pengelolaan lingkungan hidup harus disesuaikan dengan jiwa dan semangat Undang-undang Pemerintahan Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c dan huruf d perlu membentuk Qanun Aceh tentang Pengelolaan Lingkungan Hidup;"
+    ],
+    "mengingat": [
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 2043);",
+      "Undang-Undang Nomor 5 Tahun 1984 tentang Perindustrian (Lembaran Negara Republik Indonesia Tahun 1984 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 3274);",
+      "Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumberdaya Alam Hayati dan Ekosistemnya (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3419);",
+      "Undang-Undang Nomor 5 Tahun 1994 tentang Pengesahan United Nations Convention on Biological Diversity (Konvensi Perserikatan Bangsa-bangsa mengenai keanekaragaman Hayati) (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 41);",
+      "Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2004 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 86, Tambahan Lembaran Negara Republik Indonesia Nomor 4412);",
+      "Undang-Undang Nomor 7 Tahun 2004 tentang Sumber Daya Air (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 32, Tambahan Lembaran Negara Republik Indonesia Nomor 4377);",
+      "Undang-Undang Nomor 31 Tahun 2004 tentang Perikanan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 118, Tambahan Lembaran Negara Republik Indonesia Nomor 4433);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437), sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 3844);",
+      "Undang-Undang Republik Indonesia Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 84, Tambahan Lembaran Negara Republik Indonesia Nomor 4739);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059);",
+      "Peraturan Pemerintah Nomor 27 Tahun 1999 tentang Analisis Mengenai Dampak Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 3838);",
+      "Peraturan Pemerintah Nomor 85 Tahun 1999 Pengelolaan Limbah Bahan Berbahaya dan Beracun (B3);",
+      "Peraturan Pemerintah Nomor 54 Tahun 2000 tentang Lembaga Penyedia Jasa Pelayanan Penyelesaian Sengketa Lingkungan Hidup di Luar Pengadilan (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 113, Tambahan Lembaran Negara Republik Indonesia Nomor 3982);",
+      "Peraturan Pemerintah Nomor 16 Tahun 2004 tentang Penatagunaan Tanah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 45, Tambahan Lembaran Negara Republik Indonesia Nomor 4385);",
+      "Peraturan Pemerintah Nomor 26 Tahun 2008 tentang Rencana Tata Ruang Wilayah Nasional (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 48, Tambahan Lembaran Negara Republik Indonesia Nomor 4833);",
+      "Qanun Aceh Nomor 3 Tahun 2007 tentang Tata Cara Pembentukan Qanun (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 03, Tambahan Lembaran Daerah Nomor 03);",
+      "Qanun Aceh Nomor 5 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Dinas, Lembaga Teknis Daerah, dan Lembaga Daerah Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 05, Tambahan Lembaran Daerah Nomor 05;"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENGELOLAAN LINGKUNGAN HIDUP."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah Pusat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Kabupaten/kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Daerah Aceh yang selanjutnya disebut Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan perangkat daerah Aceh."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Lingkungan hidup adalah kesatuan ruang dengan semua benda, daya, keadaan, dan makhluk hidup, termasuk manusia dan perilakunya, yang mempengaruhi alam itu sendiri, kelangsungan perikehidupan, dan kesejahteraan manusia serta makhluk hidup lain."
+                },
+                {
+                  "label": "7",
+                  "teks": "Pengelolaan lingkungan hidup adalah upaya terpadu untuk melestarikan fungsi lingkungan hidup yang meliputi kebijaksanaan penataan, pemanfaatan, pengembangan, pemeliharaan, pemulihan, pengawasan, dan pengendalian lingkungan hidup."
+                },
+                {
+                  "label": "8",
+                  "teks": "Jasa lingkungan adalah imbalan yang dilakukan/diberikan oleh orang, masyarakat, dan/atau pemerintah daerah sebagai pemanfaat jasa lingkungan hidup kepada penyedia jasa lingkungan hidup."
+                },
+                {
+                  "label": "9",
+                  "teks": "Bahan berbahaya dan beracun yang selanjutnya disebut B3 adalah zat, energi, dan/atau komponen lain yang karena sifat, konsentrasi, dan/atau jumlahnya, baik secara langsung maupun tidak langsung, dapat mencemarkan dan/atau merusak lingkungan hidup, dan/atau membahayakan lingkungan hidup, kesehatan, serta kelangsungan hidup manusia dan makhluk hidup lain."
+                },
+                {
+                  "label": "10",
+                  "teks": "Limbah bahan berbahaya dan beracun, yang selanjutnya disebut Limbah B3, adalah sisa suatu usaha dan/atau kegiatan yang mengandung B3."
+                },
+                {
+                  "label": "11",
+                  "teks": "Ekosistem adalah tatanan unsur lingkungan hidup yang merupakan kesatuan utuh-menyeluruh dan saling mempengaruhi dalam membentuk keseimbangan, stabilitas, dan produktivitas lingkungan hidup."
+                },
+                {
+                  "label": "12",
+                  "teks": "Analisis mengenai dampak lingkungan hidup, yang selanjutnya disebut Amdal, adalah kajian mengenai dampak penting suatu usaha dan/atau kegiatan yang direncanakan pada lingkungan hidup yang diperlukan bagi proses pengambilan keputusan tentang penyelenggaraan usaha dan/atau kegiatan."
+                },
+                {
+                  "label": "13",
+                  "teks": "Upaya pengelolaan lingkungan hidup dan upaya pemantauan lingkungan hidup, yang selanjutnya disebut UKL-UPL, adalah pengelolaan dan pemantauan terhadap usaha dan/atau kegiatan yang tidak berdampak penting terhadap lingkungan hidup yang diperlukan bagi proses pengambilan keputusan tentang penyelenggaraan usaha dan/atau kegiatan."
+                },
+                {
+                  "label": "14",
+                  "teks": "Setiap orang adalah orang perseorangan atau badan usaha, baik yang berbadan hukum maupun yang tidak berbadan hukum."
+                },
+                {
+                  "label": "15",
+                  "teks": "Izin lingkungan adalah izin yang diberikan kepada setiap orang yang melakukan usaha dan/atau kegiatan yang wajib amdal atau UKL-UPL dalam rangka perlindungan dan pengelolaan lingkungan hidup sebagai prasyarat untuk memperoleh izin usaha dan/atau kegiatan."
+                },
+                {
+                  "label": "16",
+                  "teks": "Izin usaha dan/atau kegiatan adalah izin yang diterbitkan oleh instansi teknis untuk melakukan usaha dan/atau kegiatan."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kearifan lokal adalah nilai-nilai luhur yang berlaku dalam tata kehidupan masyarakat untuk antara lain melindungi dan mengelola lingkungan hidup secara lestari."
+                }
+              ],
+              "teks": "Dalam qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "ASAS DAN TUJUAN PENGELOLAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "ke-Islam-an;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kearifan lokal;"
+                },
+                {
+                  "label": "c",
+                  "teks": "tanggung jawab;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kelestarian"
+                },
+                {
+                  "label": "e",
+                  "teks": "keberlanjutan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "berkeadilan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "keterbukaan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "keserasian;"
+                },
+                {
+                  "label": "j",
+                  "teks": "keseimbangan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "kebersamaan; dan"
+                },
+                {
+                  "label": "l",
+                  "teks": "kemanfaatan."
+                }
+              ],
+              "teks": "Pengelolaan lingkungan hidup diselenggarakan berdasarkan asas :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melindungi wilayah Aceh dari pencemaran dan/atau kerusakan lingkungan hidup;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menjaga kelestarian fungsi lingkungan hidup;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mencapai keserasian, keselarasan, dan keseimbangan lingkungan hidup;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menjamin keselamatan, kesehatan, dan kehidupan manusia;"
+                },
+                {
+                  "label": "e",
+                  "teks": "menjamin kelangsungan kehidupan makhluk hidup dan kelestarian ekosistem;"
+                },
+                {
+                  "label": "f",
+                  "teks": "menjamin terpenuhinya keadilan generasi masa kini dan generasi masa depan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "menjamin pemenuhan dan perlindungan hak atas lingkungan hidup sebagai bagian dari Hak Asasi Manusia (HAM);"
+                },
+                {
+                  "label": "h",
+                  "teks": "mengendalikan pemanfaatan sumber daya alam secara bijaksana;"
+                },
+                {
+                  "label": "i",
+                  "teks": "mewujudkan pembangunan berkelanjutan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "mengurangi risiko bencana;"
+                },
+                {
+                  "label": "k",
+                  "teks": "mengantisipasi isu lingkungan hidup global; dan"
+                },
+                {
+                  "label": "l",
+                  "teks": "mengendalikan pemanfaatan sumber daya alam sebagai sumber ekonomi."
+                }
+              ],
+              "teks": "Pengelolaan lingkungan hidup bertujuan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "HAK, KEWAJIBAN, DAN LARANGAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Hak",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "4",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan Akses adalah hak atas informasi lingkungan hidup merupakan suatu konsekuensi logis dari hak berperan dalam pengelolaan lingkungan hidup yang berlandaskan pada azas keterbukaan. Hak atas informasi lingkungan hidup akan meningkatkan nilai dan efectivitas peran serta dalam pengelolaan lingkungan hidup, disamping akan membuka peluang bagi masyarakat untuk mengaktualisasikan haknya atas lingkungan yang baik dan sehat. Informasi lingkungan hidup sebagaimana dimaksud pada ayat ini dapat berupa data, keterangan, atau informasi lain yang berkenaan dengan pengelolaan lingkungan hidup yang menurut sifat dan tujuannya memang terbuka untuk diketahui masyarakat, seperti dokumen analisis mengenai dampak lingkungan hidup, laporan, dan evaluasi hasil pemantauan lingkungan hidup, baik pemantauan penaatan maupun pemantauan perubahan kualitas lingkungan hidup dan rencana tata ruang."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang berhak atas lingkungan hidup yang baik dan sehat sebagai bagian dari HAM;"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap orang berhak mendapatkan pendidikan lingkungan hidup, akses informasi dan akses partisipasi dalam memenuhi hak atas lingkungan hidup yang baik dan sehat;"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Setiap orang berhak mengajukan usul dan/atau keberatan terhadap rencana usaha dan/atau kegiatan yang diperkirakan dapat menimbulkan dampak terhadap lingkungan hidup;"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Setiap orang berhak untuk berperan dalam pengelolaan lingkungan hidup sesuai dengan peraturan perundang-undangan;"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Setiap orang berhak melakukan pengaduan akibat dugaan pencemaran dan/atau pengrusakan lingkungan hidup;"
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Tata cara pengaduan sebagaimana dimaksud pada ayat (5) diatur dalam peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Kewajiban",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "program/kegiatan pengelolaan lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "program/kegiatan pembangunan yang berwawasan lingkungan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "program/kegiatan pendidikan pengelolaan lingkungan hidup; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "program/kegiatan sosialisasi dan informasi kepada masyarakat tentang pentingnya menjaga lingkungan."
+                    }
+                  ],
+                  "teks": "Pemerintahan Aceh dan pemerintahan kabupaten/kota wajib mengalokasikan anggaran untuk membiayai :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh melakukan pembinaan dan pengawasan pengelolaan lingkungan hidup di kabupaten/kota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap orang berkewajiban memelihara kelestarian fungsi lingkungan hidup serta mengendalikan pencemaran dan/atau kerusakan lingkungan hidup."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan informasi yang terkait dengan pengelolaan lingkungan hidup secara benar, akurat, terbuka, dan tepat waktu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menjaga keberlanjutan dan mengembalikan fungsi lingkungan hidup;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menaati ketentuan tentang baku mutu lingkungan hidup dan/atau kriteria baku kerusakan lingkungan hidup; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan reklamasi dan rehabilitasi lahan."
+                    }
+                  ],
+                  "teks": "Setiap orang yang melakukan usaha dan/atau kegiatan berkewajiban:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara melakukan reklamasi dan rehabilitasi lahan sebagaimana dimaksud pada ayat (1) huruf d diatur dalam peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Larangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melakukan perbuatan yang mengakibatkan pencemaran dan/atau pengrusakan lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memasukkan B3 yang dilarang menurut peraturan perundang-undangan ke Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memasukkan limbah dan limbah B3 ke dalam wilayah Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "membuang limbah ke media lingkungan hidup Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membuang B3 dan limbah B3 ke media lingkungan hidup Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melepaskan produk rekayasa genetik ke media lingkungan hidup Aceh yang bertentangan dengan peraturan perundang-undangan atau izin lingkungan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan pembukaan lahan dengan cara membakar;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menyusun Amdal tanpa memiliki sertifikat kompetensi penyusun amdal;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "memberikan informasi palsu, menyesatkan, menghilangkan informasi, merusak informasi, atau memberikan keterangan yang tidak benar;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "melakukan kegiatan yang mengubah fungsi kawasan lindung setempat;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "melakukan kegiatan yang tidak mempunyai Amdal, UKL dan UPL; dan/atau"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "kegiatan pemanfaatan sumber daya alam lainnya yang merusak dan/atau mencemarkan lingkungan."
+                    }
+                  ],
+                  "teks": "Setiap orang dilarang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) huruf g memperhatikan dengan sungguh-sungguh kearifan lokal."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PERAN MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat memiliki kesempatan yang seluas-luasnya untuk berperan aktif dalam pengelolaan lingkungan hidup."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengelolaan jasa lingkungan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengurangan risiko bencana;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengawasan sosial;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pemberian saran, pendapat, usul, keberatan, pengaduan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "penyampaian informasi atau laporan; dan/atau"
+                },
+                {
+                  "label": "f",
+                  "teks": "partisipasi aktif masyarakat dalam penyelamatan lingkungan hidup."
+                }
+              ],
+              "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (1) dapat berupa:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "meningkatkan kepedulian dalam pengelolaan lingkungan hidup;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meningkatkan kemandirian, keberdayaan masyarakat, dan kemitraan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menumbuhkembangkan kemampuan dan kepeloporan masyarakat;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menumbuhkembangkan ketanggapsegeraan masyarakat untuk melakukan pengawasan sosial;"
+                },
+                {
+                  "label": "e",
+                  "teks": "mengembangkan dan menjaga budaya dan kearifan lokal dalam rangka pelestarian fungsi lingkungan hidup; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "meningkatkan kesejahteraan masyarakat melalui pengelolaan jasa lingkungan."
+                }
+              ],
+              "teks": "Peran masyarakat sebagaimana dimaksud pada ayat (1) dilakukan untuk:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KEBIJAKAN PENGELOLAAN LINGKUNGAN HIDUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kebijakan pengelolaan lingkungan hidup wajib memperhatikan hak-hak masyarakat untuk kesejahteraan rakyat Aceh."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Kajian Lingkungan Hidup Strategis (KLHS);"
+                },
+                {
+                  "label": "b",
+                  "teks": "rencana tata ruang wilayah Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengurangan risiko bencana;"
+                },
+                {
+                  "label": "d",
+                  "teks": "sumberdaya alam hayati;"
+                },
+                {
+                  "label": "e",
+                  "teks": "sumberdaya alam nonhayati;"
+                },
+                {
+                  "label": "f",
+                  "teks": "sumberdaya buatan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "konservasi sumberdaya alam hayati dan ekosistemnya;"
+                },
+                {
+                  "label": "h",
+                  "teks": "keanekaragaman hayati;"
+                },
+                {
+                  "label": "i",
+                  "teks": "jasa lingkungan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "cagar budaya;"
+                },
+                {
+                  "label": "k",
+                  "teks": "pengelolaan Daerah Aliran Sungai (DAS);"
+                },
+                {
+                  "label": "l",
+                  "teks": "pengelolaan limbah; dan"
+                },
+                {
+                  "label": "m",
+                  "teks": "pengelolaan sampah."
+                }
+              ],
+              "teks": "Kebijakan pengelolaan lingkungan hidup sebagaimana dimaksud pada ayat (1) meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan material ramah lingkungan adalah material yang digunakan untuk kegiatan pembangunan/konstruksi dengan tidak merusak lingkungan dan sudah memiliki izin dari instansi berwenang."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengelolaan lingkungan hidup harus menjamin pelaksanaan pembangunan di Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelaksanaan pembangunan sebagaimana dimaksud pada ayat (1) harus menggunakan material yang ramah lingkungan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengaturan dan tata cara penggunaan material sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan peraturan gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap penanggung jawab usaha yang kegiatan usahanya berdampak penting terhadap lingkungan wajib menyediakan dana jaminan pengelolaan lingkungan hidup."
+            },
+            {
+              "nomor": 2,
+              "teks": "Besarnya dana jaminan pengelolaan lingkungan hidup sebagaimana dimaksud pada ayat (1) disesuaikan dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KAWASAN LINDUNG SETEMPAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kawasan lindung setempat meliputi daerah sempadan sungai, kawasan sekitar danau/waduk, kawasan sumber air, kawasan sempadan pantai, dan ruang terbuka hijau kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Batas kawasan lindung setempat sebagaimana dimaksud pada ayat (1) sesuai dengan batas yang ditetapkan dalam Rencana Tata Ruang Wilayah Aceh dan/atau Rencana Tata Ruang Wilayah Kabupaten/Kota."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kawasan lindung setempat sebagaimana dimaksud pada ayat (1) ditujukan untuk melindungi sumber-sumber air, pelestarian sumber mata air dari kegiatan budidaya yang dapat merusak kualitas air dan kondisi fisik kawasan sekitarnya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengelolaan kawasan lindung setempat dilakukan oleh Pemerintah Aceh, pemerintah kabupaten/kota dan dunia usaha dengan melibatkan masyarakat setempat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemanfaatan kawasan lindung setempat dilakukan sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh, pemerintah kabupaten/kota, dan dunia usaha wajib melakukan pemulihan fungsi kawasan lindung setempat yang telah mengalami kerusakan dengan melibatkan masyarakat setempat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "IMBAL JASA LINGKUNGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan imbal jasa lingkungan hidup adalah imbal yang dilakukan oleh orang, masyarakat, dan/atau pemerintah daerah sebagai pemanfaat jasa lingkungan hidup kepada penyedia jasa lingkungan hidup."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap orang yang memperoleh manfaat jasa lingkungan secara komersial wajib membayar imbal jasa lingkungan kepada penyedia jasa lingkungan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Dana yang diperoleh sebagai hasil pembayaran atas imbal jasa pemanfaatan lingkungan dipergunakan untuk upaya konservasi dan rehabilitasi sumber daya alam serta peningkatan kesejahteraan penyedia jasa lingkungan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Besarnya imbal jasa sebagaimana dimaksud pada ayat (2) disesuaikan dengan manfaat ekonomi yang diterima oleh pengguna jasa lingkungan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pengguna jasa lingkungan berhak mendapatkan kemudahan fasilitas."
+            },
+            {
+              "nomor": 5,
+              "teks": "Ketentuan lebih lanjut mengenai imbal jasa lingkungan diatur dengan Qanun Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PELESTARIAN FUNGSI LINGKUNGAN HIDUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap orang harus melakukan pelestarian fungsi lingkungan hidup."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelestarian fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) harus mengacu pada baku mutu yang ditentukan dalam ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KEWENANGAN DAN KELEMBAGAAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Pertama",
+          "judul": "Kewenangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh berwenang melindungi dan mengelola lingkungan hidup yang menjadi kewenangannya sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf h",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan menentukan baku mutu/parameter pantau sesuai dengan kondisi daerah adalah ukuran, batas, atau kadar polutan yang ditenggang untuk dimasukkan ke media lingkungan disesuaikan dengan daya tampung dan daya dukung lingkungan di daerah setempat."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengatur dan menetapkankan kebijakan dalam rangka pengelolaan lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan dan melaksanakan KLHS tingkat provinsi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengatur pengendalian, peruntukan dan penggunaan lingkungan hidup;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengatur pengelolaan jasa lingkungan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengatur imbal jasa lingkungan bagi upaya pelestarian fungsi lingkungan hidup dan kesejahteraan masyarakat;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mengendalikan kegiatan-kegiatan yang mempunyai dampak dalam pemanfaatan lingkungan hidup;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "memberikan sertifikasi kompetensi penyusun Amdal bagi yang sudah memenuhi syarat;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menentukan skala/besaran wajib Amdal sesuai dengan kondisi daerah;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menentukan baku mutu/parameter pantau sesuai dengan kondisi daerah; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "melakukan pembinaan dan pengawasan pengelolaan lingkungan hidup di kabupaten/kota."
+                    }
+                  ],
+                  "teks": "Kewenangan Pemerintah Aceh sebagaimana dimaksud dalam Pasal 18 meliputi :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Sektoral adalah tugas pokok dan fungsi instansi lainnya diluar instansi lingkungan hidup."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengelolaan lingkungan hidup yang pemanfaatannya dilakukan secara sektoral diatur dengan qanun tersendiri."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Kelembagaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan laboratorium rujukan adalah laboratorium yang ditunjuk oleh Gubernur untuk melakukan kegiatan-kegiatan pengujian parameter lingkungan baik udara, air maupun tanah."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dengan qanun ini Lembaga Teknis Aceh, Badan Pengendalian Dampak Lingkungan (BAPEDAL) Aceh diubah nomenklaturnya menjadi Badan Lingkungan Hidup (BLH) Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "BLH Aceh sebagaimana dimaksud pada ayat (1) didukung oleh laboratorium lingkungan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Laboratorium lingkungan sebagaimana dimaksud pada ayat (2) merupakan laboratorium rujukan bagi kegiatan pengelolaan lingkungan hidup yang dikelola oleh Unit Pelaksana Teknis Badan (UPTB)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KOORDINASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan berkelanjutan adalah kerjasama yang terjalin antara sesama stakeholder dapat dilakukan secara terus menerus."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan Saling Menghormati adalah saling menghargai satu sama lain."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan Kolaboratif adalah dapat bekerjasama dengan baik."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan Kemitraan adalah rekan kerja."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf e",
+              "isi": [
+                {
+                  "teks": "Legalitas adalah pengakuan sah dan resmi secara hukum."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf f",
+              "isi": [
+                {
+                  "teks": "Partisipatif adalah keikutsertaan secara aktif."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengelolaan lingkungan hidup dilakukan secara terkoordinasi."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "berkelanjutan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "saling menghormati;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kolaboratif;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kemitraan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "legalitas; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "partisipatif."
+                }
+              ],
+              "teks": "Koordinasi sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan prinsip:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Koordinasi sebagaimana dimaksud pada ayat (1) dilakukan antara pemerintah Aceh dengan pemerintah kabupaten/kota dan/atau antar sektor secara terintegrasi dan terpadu."
+            },
+            {
+              "nomor": 4,
+              "teks": "Koordinasi antarsektor sebagaimana dimaksud pada ayat (3) dilaksanakan oleh BLH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "DOKUMEN KELAYAKAN LINGKUNGAN DAN PERIZINAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Pertama",
+          "judul": "Dokumen Kelayakan Lingkungan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap rencana usaha dan/atau kegiatan yang berdampak terhadap lingkungan hidup wajib dilengkapi dengan Dokumen Kelayakan Lingkungan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Analisis Mengenai Dampak Lingkungan Hidup (AMDAL);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Upaya Pengelolaan Lingkungan (UKL) dan Upaya Pemantauan Lingkungan (UPL); dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Surat Pernyataan Pengelolaan Lingkungan Hidup."
+                    }
+                  ],
+                  "teks": "Dokumen Kelayakan Lingkungan sebagaimana dimaksud pada ayat (1) dapat berupa:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dokumen Kelayakan Lingkungan sebagaimana dimaksud pada ayat (2) merupakan bagian yang tidak terpisahkan dari proses perizinan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Perizinan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap usaha dan/atau kegiatan yang wajib memiliki AMDAL atau UKL-UPL wajib memiliki izin lingkungan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Izin lingkungan sebagaimana dimaksud pada ayat (1) diterbitkan berdasarkan Keputusan Kelayakan Lingkungan Hidup."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Izin lingkungan sebagaimana dimaksud pada ayat (1) wajib mencantumkan persyaratan yang dimuat dalam keputusan kelayakan lingkungan hidup atau rekomendasi AMDAL atau UKL-UPL."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Keputusan Kelayakan Lingkungan Hidup sebagaimana dimaksud pada ayat (2) diterbitkan setelah adanya rekomendasi dari Komisi Penilai AMDAL bagi kegiatan usaha yang wajib AMDAL."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Izin lingkungan diterbitkan oleh gubernur atau bupati/walikota sesuai dengan kewenangannya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara perizinan lingkungan hidup diatur dalam peraturan gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur atau bupati/walikota, sesuai dengan kewenangannya, wajib menolak permohonan izin lingkungan yang tidak dilengkapi dengan AMDAL atau UKL-UPL atau Surat Pernyataan Kesanggupan Pengelolaan Lingkungan Hidup."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "persyaratan yang diajukan dalam permohonan izin mengandung cacat hukum, kekeliruan, penyalahgunaan, serta ketidakbenaran dan/atau pemalsuan data, dokumen, dan/atau informasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penerbitannya tanpa memenuhi syarat sebagaimana tercantum dalam Keputusan Kelayakan Lingkungan Hidup; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kewajiban yang ditetapkan dalam dokumen Amdal atau UKL-UPL atau Surat Pernyataan Kesanggupan Pengelolaan Lingkungan Hidup tidak dilaksanakan oleh penanggung jawab usaha dan/atau kegiatan."
+                    }
+                  ],
+                  "teks": "Izin lingkungan sebagaimana dimaksud dalam Pasal 24 ayat (1) harus dibatalkan apabila:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Selain ketentuan sebagaimana dimaksud dalam Pasal 25 ayat (2), izin lingkungan dapat dibatalkan melalui Putusan Pengadilan Tata Usaha Negara."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan berdampak penting dalam pasal ini adalah perubahan lingkungan hidup yang Sangat mendasar yang diakibatkan oleh suatu usaha dan atau kegiatan. Dampak penting ditentukan berdasarkan kriteria : a. besarnya jumlah penduduk yang akan terkena dampak rencana usaha dan/atau kegiatan; b. luas wilayah penyebaran dampak; c. intensitas dan lamanya dampak berlangsung; d. banyaknya komponen lingkungan hidup lain yang akan terkena dampak; e. sifat kumulatif dampak; f. berbalik atau tidak berbaliknya dampak; dan/atau g. kriteria lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Gubernur atau bupati/walikota, sesuai dengan kewenangannya, wajib mengumumkan setiap permohonan dan Keputusan Izin Lingkungan bagi usaha/kegiatan yang berdampak penting."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "izin usaha dan/atau kegiatan dibatalkan adalah izin kegiatan yang berhubungan dengan lingkungan hidup, tidak termasuk izin usaha lainnya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "apabila suatu badan usaha beralih melakukan kegiatan lain, tetapi kegiatan tersebut mempunyai relevansi dengan lingkungan hidup, maka dengan sendirinya penanggung jawab badan usaha harus mendapatkan izin sesuai dengan perubahan kegiatan yang dilakukan."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Izin lingkungan merupakan persyaratan untuk memperoleh izin usaha dan/atau kegiatan yang berpotensi menimbulkan pencemaran dan kerusakan lingkungan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal izin lingkungan dicabut, izin usaha dan/atau kegiatan dibatalkan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal usaha dan/atau kegiatan mengalami perubahan, penanggung jawab usaha dan/atau kegiatan wajib memperbarui izin lingkungan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "KEMITRAAN PENGELOLAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengelolaan lingkungan hidup dilakukan dengan pola kemitraan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kemitraan sebagaimana dimaksud pada ayat (1) dilakukan antara pemerintah Aceh, pemerintah kabupaten/kota, dunia usaha, masyarakat, dan pemangku kepentingan lainnya."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan mengenai pola kemitraan sebagaimana dimaksud pada ayat (2) diatur dalam peraturan gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PEMANTAUAN DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Pertama",
+          "judul": "Pemantauan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "BLH wajib melakukan pemantauan terhadap usaha dan/atau kegiatan yang berdampak terhadap lingkungan hidup secara periodik dan/atau sewaktu-waktu sesuai dengan kebutuhan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penaatan persyaratan yang dicantumkan dalam izin melakukan usaha dan/atau kegiatan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "proses produksi yang diperkirakan dapat menjadi sumber pencemaran dan/atau pengrusakan lingkungan hidup;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "sistem pengelolaan limbah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penggunaan sistem peringatan dan pencegahan dini; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "hal-hal lainnya yang diperkirakan mempunyai keterkaitan terhadap kemungkinan pencemaran dan/atau pengrusakan lingkungan hidup."
+                    }
+                  ],
+                  "teks": "Pemantauan sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai pelaksanaan pemantauan diatur dalam peraturan gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penanggung jawab usaha dan/atau kegiatan wajib melakukan pemantauan berdasarkan ketentuan yang disyaratkan dalam izin lingkungan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hasil pemantauan sebagaimana dimaksud pada ayat (1) wajib dilaporkan kepada BLH."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Masyarakat dapat meminta BLH untuk melakukan pemantauan terhadap suatu usaha dan/atau kegiatan yang diduga menimbulkan dampak negatif terhadap lingkungan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Masyarakat dapat melakukan pemantauan lingkungan hidup sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pengawasan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "33",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "BLH wajib melakukan pengawasan terhadap pengelolaan lingkungan hidup yang dilakukan oleh pemegang izin atau penanggung jawab usaha dan/atau kegiatan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelaksanaan pengawasan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "PENANGGULANGAN DAN PEMULIHAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penanggulangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang yang melakukan pencemaran dan/atau pengrusakan lingkungan hidup wajib melakukan penanggulangan pencemaran dan/atau kerusakan lingkungan hidup."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemberian informasi peringatan pencemaran dan/atau kerusakan lingkungan hidup kepada masyarakat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengisolasian pencemaran dan/atau kerusakan lingkungan hidup;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penghentian sumber pencemaran dan/atau kerusakan lingkungan hidup;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengurangan risiko bencana; dan/atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "cara lain yang sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+                    }
+                  ],
+                  "teks": "Penanggulangan pencemaran dan/atau kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) dilakukan dengan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara penanggulangan pencemaran dan/atau kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) diatur dalam peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pemulihan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan remediasi adalah upaya pemulihan pencemaran lingkungan hidup untuk memperbaiki mutu lingkungan hidup."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf c",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan rehabilitasi adalah upaya pemulihan untuk mengembalikan nilai, fungsi, dan manfaat lingkungan hidup termasuk upaya pencegahan kerusakan lahan, memberikan perlindungan, dan memperbaiki ekosistem."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf d",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan restorasi adalah upaya pemulihan untuk menjadikan lingkungan hidup atau bagian-bagiannya berfungsi kembali sebagaimana semula."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang yang melakukan pencemaran dan/atau pengrusakan lingkungan hidup wajib melakukan pemulihan fungsi lingkungan hidup."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penghentian sumber pencemaran dan pembersihan unsur pencemar;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "remediasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "rehabilitasi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "restorasi; dan/atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "cara lain yang sesuai dengan perkembangan ilmu pengetahuan dan teknologi."
+                    }
+                  ],
+                  "teks": "Pemulihan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) dilakukan dengan tahapan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemulihan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (2) diatur dalam peraturan gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "INSENTIF",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "36",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh memberikan insentif kepada setiap orang yang dinyatakan berhasil melakukan pengelolaan lingkungan hidup."
+            },
+            {
+              "nomor": 2,
+              "teks": "Ketentuan lebih lanjut mengenai kriteria dan tatacara pemberian insentif diatur dalam peraturan gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "PENYELESAIAN SENGKETA LINGKUNGAN HIDUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "37",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelesaian sengketa lingkungan hidup dapat ditempuh melalui pengadilan atau di luar pengadilan berdasarkan pilihan secara sukarela para pihak yang bersengketa."
+            },
+            {
+              "nomor": 2,
+              "teks": "Apabila telah dipilih upaya penyelesaian sengketa di luar pengadilan, maka gugatan melalui pengadilan dapat dilakukan setelah tidak tercapai kesepakatan antara para pihak yang bersengketa."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "38",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelesaian sengketa lingkungan hidup di luar pengadilan tidak berlaku terhadap tindak pidana sebagaimana diatur dalam qanun ini."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penyelesaian sengketa lingkungan hidup di luar pengadilan dimaksudkan untuk mencapai kesepakatan mengenai pengembalian suatu hak, besarnya ganti rugi, dan/atau mengenai tindakan tertentu yang harus dilakukan untuk memulihkan fungsi lingkungan hidup."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam penyelesaian sengketa lingkungan hidup di luar pengadilan sebagaimana dimaksud pada ayat (2) dapat digunakan jasa pihak ketiga yang ditunjuk bersama oleh para pihak dan/atau pendampingan organisasi nonpemerintah untuk membantu penyelesaian sengketa lingkungan hidup."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "39",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelesaian sengketa lingkungan hidup melalui pengadilan dimaksudkan untuk memperoleh putusan mengenai pengembalian suatu hak, besarnya ganti rugi, dan/atau tindakan tertentu yang harus dilakukan oleh pihak yang kalah dalam sengketa."
+            },
+            {
+              "nomor": 2,
+              "teks": "Selain untuk melakukan tindakan tertentu sebagaimana dimaksud pada ayat (1), pengadilan dapat menetapkan pembayaran uang paksa atas keterlambatan pelaksanaan tindakan tertentu tersebut setiap hari."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "40",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat berhak mengajukan gugatan perwakilan ke pengadilan dan/atau melaporkan ke penegak hukum terhadap pengrusakan dan pencemaran lingkungan hidup yang merugikan kehidupan masyarakat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hak mengajukan gugatan sebagaimana dimaksud pada ayat (1) terbatas pada tuntutan terhadap pengelolaan lingkungan hidup yang tidak sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "41",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Jika diketahui bahwa masyarakat menderita akibat kerusakan dan/atau pencemaran lingkungan hidup sehingga mempengaruhi kehidupan masyarakat, maka instansi Pemerintah Aceh yang bertanggung jawab di bidangnya dapat melakukan upaya hukum untuk kepentingan masyarakat."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "42",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam rangka tanggung jawab pengelolaan lingkungan hidup, organisasi yang bergerak di bidang lingkungan hidup berhak mengajukan gugatan untuk kepentingan pelestarian fungsi lingkungan hidup."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "berbentuk badan hukum Indonesia;"
+                },
+                {
+                  "label": "b",
+                  "teks": "organisasi tersebut dalam anggaran dasarnya dengan tegas menyebutkan tujuan didirikannya organisasi untuk kepentingan pelestarian fungsi lingkungan hidup; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "telah melaksanakan kegiatan sesuai dengan anggaran dasarnya."
+                }
+              ],
+              "teks": "Organisasi bidang lingkungan hidup yang berhak mengajukan gugatan sebagaimana dimaksud pada ayat (1) harus memenuhi syarat-syarat sebagai berikut:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "SANKSI ADMINISTRASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "43",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dan/atau bupati/walikota menerapkan sanksi administratif kepada penanggung jawab usaha dan/atau kegiatan jika dalam pengawasan ditemukan pelanggaran terhadap izin lingkungan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "teguran lisan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "peringatan tertulis;"
+                },
+                {
+                  "label": "c",
+                  "teks": "paksaan pemerintah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembekukan izin operasi; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "pencabutan izin lingkungan dan/atau izin usaha."
+                }
+              ],
+              "teks": "Sanksi administrasi terdiri atas :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dan/atau bupati/walikota berwenang melakukan paksaan pemerintah terhadap penanggung jawab usaha dan/atau kegiatan untuk mencegah dan mengakhiri terjadinya pelanggaran serta menanggulangi akibat yang ditimbulkan oleh suatu pelanggaran."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "tindakan penyelamatan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penghentian sementara kegiatan produksi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemindahan sarana produksi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "penutupan saluran air limbah atau emisi;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembongkaran;"
+                },
+                {
+                  "label": "f",
+                  "teks": "penyitaan terhadap barang atau alat yang berpotensi menimbulkan pelanggaran;"
+                },
+                {
+                  "label": "g",
+                  "teks": "penghentian sementara seluruh kegiatan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "tindakan lain yang bertujuan untuk menghentikan pelanggaran atau tindakan memulihkan fungsi lingkungan hidup."
+                }
+              ],
+              "teks": "Paksaan pemerintah sebagaimana dimaksud pada ayat (1), meliputi :"
+            },
+            {
+              "nomor": 3,
+              "teks": "Pelaksanaan paksaan pemerintah dilakukan atas beban biaya penanggung jawab usaha dan/atau kegiatan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pihak ketiga yang berkepentingan berhak mengajukan permohonan kepada pejabat yang berwenang untuk melakukan paksaan pemerintah, sebagaimana dimaksud dalam ayat (1)."
+            },
+            {
+              "nomor": 5,
+              "teks": "Paksaan pemerintah sebagaimana dimaksud pada ayat (1), didahului dengan surat perintah dari pejabat yang berwenang."
+            },
+            {
+              "nomor": 6,
+              "teks": "Tindakan penyelamatan, penanggulangan dan/atau pemulihan sebagaimana dimaksud pada ayat (1) dapat diganti dengan pembayaran sejumlah uang tertentu."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Tata cara penetapan beban biaya sebagaimana dimaksud dalam Pasal 44 ayat (3) serta penagihannya disesuaikan dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVIII",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Setiap orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 8, Pasal 23 ayat (1) dan Pasal 24 ayat (1) diancam pidana dan denda sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Setiap orang yang karena kelalaiannya melanggar ketentuan sebagaimana dimaksud dalam Pasal 8, Pasal 23 ayat (1) dan Pasal 24 ayat (1) diancam pidana dan denda sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Akibat kesengajaan atau kelalaian dari pengelolaan lingkungan hidup sebagaimana dimaksud dalam Pasal 46 dan Pasal 47 yang merugikan lingkungan hidup harus memberi kompensasi kepada lingkungan hidup, berupa pemulihan kembali lingkungan hidup."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "49",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Denda sebagaimana dimaksud dalam Pasal 46 dan Pasal 47 merupakan Pendapatan Aceh atau Pendapatan Kabupaten/Kota, dan harus disetor ke Kas Umum Aceh atau Kas Umum Kabupaten/Kota."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIX",
+      "judul": "KETENTUAN PENYIDIKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "50",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain Pejabat Penyidik Umum yang bertugas menyidik tindak pidana, penyidik atas tindak pidana sebagaimana yang dimaksud dalam Pasal 8, Pasal 23 ayat (1) dan Pasal 24 ayat (1), dapat juga dilakukan oleh Pejabat Penyidik Pegawai Negeri Sipil (PPNS) di lingkungan Pemerintah Aceh, yang pengangkatannya dilakukan sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menerima laporan atau pengaduan dari seseorang tentang adanya tindak pidana;"
+                },
+                {
+                  "label": "b",
+                  "teks": "melakukan tindakan pertama pada saat itu ke tempat kejadian dan melakukan pemeriksaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menyuruh berhenti seseorang tersangka dan memeriksa tanda pengenal diri tersangka;"
+                },
+                {
+                  "label": "d",
+                  "teks": "melakukan penyitaan benda atau surat;"
+                },
+                {
+                  "label": "e",
+                  "teks": "mengambil sidik jari dan memotret seseorang;"
+                },
+                {
+                  "label": "f",
+                  "teks": "memanggil seseorang untuk didengar dan diperiksa sebagai tersangka atau saksi;"
+                },
+                {
+                  "label": "g",
+                  "teks": "mendatangkan orang ahli yang diperlukan dalam hubungannya dengan pemeriksaan perkara;"
+                },
+                {
+                  "label": "h",
+                  "teks": "mengadakan penghentian penyidikan setelah mendapat petunjuk dari penyidik umum, bahwa tidak terdapat cukup bukti atau peristiwa tersebut bukan merupakan tindak pidana dan selanjutnya penyidik umum memberitahukan hal tersebut kepada penuntut umum, tersangka atau keluarga; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "mengadakan tindakan lain menurut hukum yang dapat dipertanggung jawabkan."
+                }
+              ],
+              "teks": "Dalam melaksanakan tugas penyidikan, para Pejabat PPNS sebagaimana dimaksud dalam ayat (1) berwenang :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "51",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Bagi usaha dan/atau kegiatan yang telah berjalan dan belum memiliki dokumen kelayakan lingkungan sebagaimana dimaksud dalam Pasal 23, wajib menyusun dokumen kelayakan lingkungan sesuai dengan peraturan perundang-undangan paling lambat 6 (enam) bulan setelah qanun ini disahkan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "52",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat berlakunya qanun ini, maka segala ketentuan yang ada dinyatakan masih berlaku sepanjang tidak bertentangan dengan qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "53",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Semua kegiatan pengelolaan lingkungan hidup yang telah ada sejak ditetapkan qanun ini yang mempunyai dampak penting terhadap lingkungan hidup, wajib mengikuti dan menyesuaikan dengan ketentuan sebagaimana dimaksud dalam qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "54",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Susunan organisasi dan tata kerja BLH tetap berpedoman kepada ketentuan dalam Qanun Aceh Nomor 5 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Dinas, Lembaga Teknis Daerah dan Lembaga Daerah Provinsi Nanggroe Aceh Darussalam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XXI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "55",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum cukup diatur dalam qanun ini sepanjang mengenai pelaksanaannya akan diatur lebih lanjut dengan peraturan gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "56",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pengawasan atas pelaksanaan ketentuan dalam qanun ini, secara teknis dan operasional ditugaskan kepada lembaga yang berkaitan dengan pengelolaan lingkungan hidup."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "57",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Aceh memiliki potensi lingkungan hidup dan sumber daya alam yang sangat kaya, baik di darat, di perairan maupun di udara yang merupakan modal dasar pembangunan Aceh. Potensi lingkungan hidup dan sumber daya alam tersebut harus dikelola secara baik dan bijaksana sehingga dapat menunjang pembangunan yang berkelanjutan dan berwawasan lingkungan di Aceh guna mewujudkan kesejahteraan rakyat Aceh yang lebih bermartabat. Untuk mewujudkan pengelolaan yang berkelanjutan dan berwawasan lingkungan, pengelolaan lingkungan hidup berasaskan ke-Islam-an, kearifan, kemanfaatan, keadilan, kelestarian, kerakyatan, kebersamaan, keterbukaan dan keterpaduan. Adapun sasaran pengelolaan lingkungan hidup diarahkan pada (1) tercapainya keselarasan, keserasian dan keseimbangan antara manusia dan lingkungan; (2) terjaminnya fungsi sumber daya alam untuk kepentingan generasi sekarang dan generasi mendatang; (3) terkendalinya pemanfaatan lingkungan hidup; dan (4) terarahnya kebijakan pengelolaan lingkungan hidup. Pengelolaan lingkungan merupakan bagian integral dari pembangunan berkelanjutan sebagai upaya sadar dan terencana yang memadukan aspek lingkungan hidup, sosial, dan ekonomi ke dalam strategi pembangunan untuk menjamin keutuhan lingkungan hidup serta keselamatan, kemampuan, kesejahteraan, dan mutu hidup generasi masa kini dan generasi masa depan, yang berwawasan lingkungan hidup sehingga harus diberi dasar hukum yang jelas, tegas dan komprehensif. Pengelolaan lingkungan merupakan bagian integral dari pembangunan berkelanjutan yang berwawasan lingkungan hidup sehingga harus diberi dasar hukum yang jelas, tegas dan komprehensif serta dilakukan secara terpadu, baik sebagai suatu sistem ekologi maupun pelaksanaannya. Dalam pelaksanaanya, pengelolaan lingkungan hidup harus memperhatikan prinsip-prinsip pengelolaan agar terdapat keseimbangan dan keselarasan antara pemanfaatan dan upaya pelestariannya.",
+    "Semakin meningkatnya laju pembangunan di segala bidang telah mengakibatkan meningkatnya dampak terhadap lingkungan. Keadaan ini mendorong makin diperlukannya upaya pengendalian sehingga risiko terhadap merosotnya lingkungan hidup dapat ditekan sekecil mungkin.",
+    "Upaya pengendalian lingkungan hidup tidak terlepas dari tindakan pengawasan agar ditaatinya ketentuan peraturan perundang-undangan di bidang lingkungan hidup. Perangkat hukum yang bersifat preventif berupa izin melakukan usaha dan/atau kegiatan yang harus dicantumkan secara tegas, begitu pula syarat dan kewajiban yang harus dipatuhi dan dilaksanakan oleh penanggung jawab usaha dan/atau kegiatan. Ikut sertanya berbagai instansi dalam pengelolaan lingkungan hidup perlu dipertegas, demikian pula batas kewenangannya.",
+    "Terpeliharanya secara berkelanjutan fungsi lingkungan hidup merupakan kegiatan bersama sehingga menuntut tanggung jawab bersama pula. Peranserta anggota masyarakat dapat disalurkan melalui orang-perorangan, organisasi lingkungan hidup (Lembaga Swadaya Masyarakat), kelompok masyarakat adat dan lain-lain, guna memelihara dan meningkatkan daya dukung dan daya tampung lingkungan.",
+    "Peningkatan pendayagunaan berbagai ketentuan hukum, baik hukum administrasi, hukum perdata maupun hukum pidana, dan usaha mengefektifkan penyelesaian sengketa lingkungan hidup di luar pengadilan dibuka seluas-luasnya dalam qanun ini. Disamping itu dibuka pula kemungkinan gugatan perwakilan. Dengan penyelesaian sengketa seperti itu diharapkan akan meningkatkan ketaatan masyarakat terhadap sistem nilai tentang betapa pentingnya pelestarian fungsi dan pengembangan kemampuan lingkungan hidup dalam kehidupan manusia, baik di masa kini maupun masa yang akan datang."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Daerah Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "14 Juli 2011 / 12 Sya'ban 1432",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "14 Juli 2011 / 12 Sya'ban 1432",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

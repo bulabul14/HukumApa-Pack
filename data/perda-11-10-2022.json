@@ -1,0 +1,2290 @@
+{
+  "id": "perda-11-10-2022",
+  "slug": "perda-11-10-2022",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "10",
+  "tahun": 2022,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 10 Tahun 2022",
+  "judul": "Bahasa Aceh",
+  "singkatan": "Qanun Aceh 10/2022 Bahasa Aceh",
+  "lembaran_negara": "Lembaran Aceh Tahun 2023 Nomor 4, Tambahan Lembaran Aceh Nomor 135",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 10 Tahun 2022",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/bb2427df-39e1-4986-be26-932f25cda170"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Januari 2023.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding between The Government of Republic of Indonesia and The Free Aceh Movement), Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa Aceh merupakan salah satu provinsi dalam Negara Kesatuan Republik Indonesia yang memiliki beragam bahasa daerah sebagai alat komunikasi yang perlu dikembangkan, dibina dan dilindungi agar tidak punah;",
+      "bahwa berdasarkan ketentuan Pasal 221 ayat (1), ayat (2) dan ayat (5) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota melindungi, membina, mengembangkan kebudayaan dan kesenian Aceh yang berlandaskan nilai Islam serta Bahasa daerah diajarkan dalam pendidikan sekolah sebagai muatan lokal;",
+      "bahwa berdasarkan amanah ketentuan Pasal 35 ayat (2), Pasal 36 ayat (4), Pasal 37 ayat (2), Pasal 38 ayat (2) dan Pasal 39 Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, penulisan dan publikasi karya ilmiah untuk tujuan atau bidang kajian khusus, penamaan nama geografi, nama bangunan atau gedung, jalan, apartemen atau permukiman, perkantoran, kompleks perdagangan, merek dagang, lembaga usaha, lembaga pendidikan, organisasi, informasi tentang produk barang atau jasa produksi dalam negeri atau luar negeri yang beredar di Aceh, dalam rambu umum, penunjuk jalan, fasilitas umum, spanduk, dan alat informasi lain yang merupakan pelayanan umum serta informasi melalui media massa dapat menggunakan, dilengkapi, dan/atau dapat disertai Bahasa Daerah di Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf d, perlu membentuk Qanun Aceh tentang Bahasa Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) dan Pasal 18B Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4533);",
+      "Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 5035);",
+      "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 5038);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 1 Tahun 2022 tentang Hubungan Keuangan Antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 6757);",
+      "Peraturan Pemerintah Nomor 57 Tahun 2014 tentang Pengembangan, Pembinaan, dan Perlindungan Bahasa dan Sastra, serta Peningkatan Fungsi Bahasa Indonesia (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5554);",
+      "Peraturan Presiden Nomor 11 Tahun 2010 tentang Kerja Sama Pemerintah Aceh dengan Lembaga atau Badan di Luar Negeri;",
+      "Peraturan Presiden Nomor 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 180);",
+      "Qanun Aceh Nomor 8 Tahun 2012 tentang Lembaga Wali Nanggroe (Lembaran Aceh Tahun 2012 Nomor 8, Tambahan Lembaran Aceh Nomor 45) sebagaimana telah diubah dengan Qanun Aceh Nomor 9 Tahun 2013 tentang Perubahan atas Qanun Aceh Nomor 8 Tahun 2012 tentang Lembaga Wali Nanggroe (Lembaran Aceh Tahun 2013 Nomor 9, Tambahan Lembaran Aceh Nomor 53);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG BAHASA ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Bahasa Aceh adalah sebuah bahasa yang dituturkan oleh suku Aceh yang terdapat di wilayah pesisir, sebagian pedalaman dan sebagian kepulauan di Aceh dan digunakan oleh sebagian besar masyarakat Aceh."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "4",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "5",
+                  "teks": "Kabupaten/Kota adalah bagian dari Daerah Provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Republik Indonesia Tahun 1945 yang dipimpin seorang Bupati/Walikota."
+                },
+                {
+                  "label": "6",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Kabupaten/Kota."
+                },
+                {
+                  "label": "7",
+                  "teks": "Bahasa adalah alat komunikasi manusia yang bersifat mana suka, berupa sistem lambang bunyi yang dihasilkan oleh alat ucap manusia secara sadar untuk menyampaikan perasaan, pesan, maksud, dan pendapat kepada pihak lain."
+                },
+                {
+                  "label": "8",
+                  "teks": "Bahasa Negara Kesatuan Republik Indonesia yang selanjutnya disebut Bahasa Indonesia adalah bahasa resmi nasional yang digunakan di seluruh wilayah negara Republik Indonesia."
+                },
+                {
+                  "label": "9",
+                  "teks": "Aksara Aceh adalah aksara yang lazim digunakan untuk menuliskan Bahasa Aceh, yaitu aksara Arab (Jawi atau Arab-Melayu) dan aksara Latin."
+                },
+                {
+                  "label": "10",
+                  "teks": "Sastra Aceh adalah karya kreatif yang berisikan pemikiran, pengalaman, dan penghayatan atas kehidupan yang diungkap secara estetis dalam Bahasa Aceh, tinjauan kritis atas karya sastra dalam Bahasa Aceh, atau tinjauan kritis atas karya sastra Aceh."
+                },
+                {
+                  "label": "11",
+                  "teks": "Penggunaan adalah pemakaian Bahasa Aceh, Aksara Aceh, dan Sastra Aceh dalam kehidupan sehari-hari."
+                },
+                {
+                  "label": "12",
+                  "teks": "Pemeliharaan adalah upaya memelihara dan mempertahankan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh agar tidak hilang dan tetap berada pada sistem budaya Aceh."
+                },
+                {
+                  "label": "13",
+                  "teks": "Pengembangan adalah proses, cara, dan kegiatan mengembangkan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh sesuai perkembangan zaman."
+                },
+                {
+                  "label": "14",
+                  "teks": "Pembinaan adalah proses, cara, dan kegiatan membina Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+                },
+                {
+                  "label": "15",
+                  "teks": "Pelindungan adalah proses, cara, dan kegiatan melindungi Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+                },
+                {
+                  "label": "16",
+                  "teks": "Pelaku adalah masyarakat Aceh yang melakukan kegiatan berkaitan dengan pemeliharaan dan pengembangan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+                },
+                {
+                  "label": "17",
+                  "teks": "Masyarakat Aceh adalah kesatuan hidup manusia yang berinteraksi menurut sistem adat istiadat Aceh yang bersifat kontinyu dan terikat pada rasa identitas Aceh."
+                },
+                {
+                  "label": "18",
+                  "teks": "Kerja Sama adalah usaha bersama antar lembaga pemerintah dan lembaga nonpemerintah, baik dalam maupun luar negeri."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas persatuan” adalah penggunaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh sebagai sarana pemersatu masyarakat Aceh"
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas pelestarian” adalah Bahasa Aceh, Aksara Aceh, dan Sastra Aceh sebagai pelestarian kekayaan budaya yang tak terhingga perlu dijaga keberlangsungan hidupnya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kemanfaatan” adalah penggunaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh mampu memberikan manfaat secara luas bagi kepentingan Masyarakat Aceh dan Pelaku serta digunakan untuk berbagai keperlua."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas partisipasi” adalah Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh dan Pelaku didorong untuk berperan aktif dalam dalam penggunaan dan pembinaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keberlanjutan” adalah Bahasa Aceh, Aksara Aceh, dan Sastra Aceh dilindungi, dikembangkan, dimanfaatkan, dan dibina secara terus-menerus dan berkesinambungan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keberdayagunaan” adalah penggunaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh menjadi faktor penting dalam pembangunan di Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keterpaduan” adalah penggunaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh dilakukan dengan memadukan berbagai unsur atau menyinergikan berbagai komponen terkait serta berkembang dalam dinamika bahasa Indonesia sebagai bahasa nasional dan bahasa asing."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kehormatan” adalah bahwa penggunaan Bahasa Aceh sebagai jati diri yang menunjukkan harga diri, dan kebesaran Aceh sebagai bagian Negara Kesatuan Republik Indonesia."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kebangsaan” adalah bahwa penggunaan Bahasa Aceh harus mencerminkan sifat patriotisme, kepahlawanan, dan nasionalisme yang tinggi untuk tetap setia kepada Negara Kesatuan Republik Indonesia."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kebhinnekatunggalikaan” adalah bahwa penggunaan Bahasa Aceh mencerminkan kesatuan dalam keberagaman Bahasa daerah di Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas ketertiban” adalah bahwa penggunaan Bahasa Aceh harus dapat mewujudkan ketertiban dalam penggunaannya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf l",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kepastian hukum” adalah bahwa penggunaan Bahasa Aceh harus dapat memberikan kepastian hukum dalam penggunaannya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf m",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keseimbangan” adalah bahwa penggunaan Bahasa Aceh harus mencerminkan keseimbangan dalam hal pengadaan, penetapan, dan penggunaannya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf n",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keserasian” adalah bahwa penggunaan Bahasa Aceh harus mencerminkan keserasian dalam hal pengadaan, penetapan, dan penggunaannya."
+                }
+              ]
+            },
+            {
+              "label": "Huruf o",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keselarasan” adalah bahwa penggunaan Bahasa Aceh harus mencerminkan keselarasan dalam hal pengadaan dan penetapan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "persatuan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelestarian;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "partisipasi;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keberlanjutan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "keberdayagunaan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kehormatan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "kebangsaan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "kebhinnekatunggalikaan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "ketertiban;"
+                },
+                {
+                  "label": "l",
+                  "teks": "kepastian hukum;"
+                },
+                {
+                  "label": "m",
+                  "teks": "keseimbangan;"
+                },
+                {
+                  "label": "n",
+                  "teks": "keserasian; dan"
+                },
+                {
+                  "label": "o",
+                  "teks": "keselarasan."
+                }
+              ],
+              "teks": "Penggunaan, Pengembangan, Pembinaan, dan Pelindungan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh dilaksanakan berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memberikan pedoman untuk menentukan langkah-langkah dan tahapan yang sistematik dan terstruktur dalam Penggunaan, Pengembangan, Pembinaan, dan Pelindungan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menyatukan pandangan di antara berbagai bidang pembangunan lainnya di Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menjadi acuan pengaturan serta penyelarasan dalam penyusunan Qanun Kabupaten/Kota mengenai Bahasa; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "menjadi dasar pertimbangan dalam penyusunan program dan kegiatan pembangunan Aceh bidang bahasa."
+                }
+              ],
+              "teks": "Pengaturan Bahasa Aceh dalam Qanun ini bermaksud:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melindungi, mengembangkan, memanfaatkan, dan membina Bahasa Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memperkuat persatuan dan kesatuan Masyarakat Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menjaga kehormatan yang menunjukkan kedaulatan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menciptakan ketertiban, kepastian, dan standardisasi penggunaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh;"
+                },
+                {
+                  "label": "e",
+                  "teks": "memasyarakatkan kembali penggunaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+                }
+              ],
+              "teks": "Pengaturan Bahasa Aceh dalam Qanun ini bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kedudukan dan fungsi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penyelenggaraan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kebijakan dan strategi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Pembinaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Penggunaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Pemeliharaan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "Pengembangan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pelestarian;"
+                },
+                {
+                  "label": "i",
+                  "teks": "penghargaan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "Pembinaan, Pemeliharaan, Pengembagan, Pelestarian dan penghargaan Bahasa daerah di Aceh;"
+                },
+                {
+                  "label": "k",
+                  "teks": "peran serta masyarakat;"
+                },
+                {
+                  "label": "l",
+                  "teks": "Kerja Sama;"
+                },
+                {
+                  "label": "m",
+                  "teks": "pendanaan; dan"
+                },
+                {
+                  "label": "n",
+                  "teks": "pengawasan."
+                }
+              ],
+              "teks": "Ruang lingkup pengaturan dalam Qanun ini meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "KEDUDUKAN DAN FUNGSI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Bahasa Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan bahasa daerah di Aceh adalah bahasa-bahasa yang ada di Aceh. Hingga saat ini belum ada kesepakatan mengenai jumlah bahasa yang ada di Aceh sehingga perlu penambahan Bahasa-Bahasa lain yang digunakan secara turun-temurun oleh Masyarakat Aceh. Berdasarkan data hasil penelitian SLI International (2006) didapati data bahwa Bahasa-Bahasa di Aceh meliputi bahasa Aceh, Alas-Kluet Batak, Gayo, Minangkabau (Aneuk Jamee), Sikule dan Simeulue. Sebelumnya, dalam Kongres Bahasa Daerah di Banda Aceh pada November 2007 (Toha dkk., 2008) disebutkan bahwa di Aceh terdapat tiga belas Bahasa, yaitu Aceh, Gayo, Aneuk Jamee, Kluet, Tamiang, Julo, Haloban, Pak-Pak, Nias, Lekon, Sigulai, Devayan, dan Alas. Hasil kajian ini dapat dikontraskan dengan hasil kajian (sementara) Pusat Bahasa (2008) dan Toha dkk. (2008), yang menggariskan bahwa di Aceh hanya dijumpai 7 bahasa, yaitu Bahasa Aceh, Batak, Devayan, Gayo, Jawa, Minangkabau (Aneuk Jamee), dan Sigulai. Namun, penelitian lebih komprehensif oleh para pakar bahasa di Universitas Syiah Kuala menyebutkan bahwa di Aceh dijumpai Bahasa Aceh, Bahasa Gayo, Bahasa Alas, Bahasa Tamiang, Bahasa Aneuk Jamee, Bahasa Kluet, Bahasa Singkil, Bahasa Sigulai, Bahasa Devayan, dan Bahasa Haloban (Wildan (2002)."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Aceh” adalah Bahasa yang dituturkan di seluruh wilayah Aceh, yaitu di Kota Banda Aceh, Kota Sabang, Aceh Besar, Pidie, Pidie Jaya, Bireuen, Aceh Utara, Kota Lhokseumawe, Aceh Timur, Kota Langsa, Aceh Tamiang, Aceh Jaya, Aceh Barat, Nagan Raya, Aceh Barat Daya, Siemeulue, Aceh Selatan, Aceh Singkil, Subulussalam, Aceh Tenggara, Gayo Luwes, Aceh Tengah, dan Bener Meriah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Gayo” adalah digunakan oleh masyarakat Aceh Tengah, Benar Meriah, Gayo luwes, sebagian masyarakat Aceh Tenggara, dan masyarakat Lokop di Aceh Timur, serta masyarakat Tanah Jambo Aye Aceh Utara dan Tamiang Hulu."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf c",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Tamiang” adalah digunakan oleh masyarakat Kabupaten Aceh Tamiang, terutama di kawasan Bendahara, Kejuruan Muda, Karang Baru, Seruway, dan Tamiang Hulu."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf d",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Alas” adalah digunakan oleh masyarakat di Aceh Tenggara."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf e",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Jamee” adalah digunakan oleh masyarakat di Aceh Selatan, terutama di Kecamatan Labuhan Haji, Sama Dua, Tapak Tuan, Kluet Selatan, dan sebagian Singkil, juga dituturkan oleh sebagian kecil masyarakat Aceh Barat, khususnya di Kaway XVI (Penaga Rayek, Rantau Panjang, Meureubo, Pasi Meugat, dan Ranto Kléng) dan Johan Pahlawan (Padang Seurahét)."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf f",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Kluet” adalah hanya dituturkan oleh masyarakat Kluet Utara dan Kluet Selatan di Kabupaten Aceh Selatan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf g",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Devayan” adalah dituturkan oleh masyarakat masyarakat Simeulue Tengah dan Selatan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf h",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Sigulai” adalah dituturkan oleh masyarakat Simeulue Barat, Alafan, dan Saiang di Kabupaten Simeulue."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf i",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Singkil” adalah dituturkan oleh masyarakat di Kabupaten Singkil dan Kota Subulussalam. Bahasa Singkil sering juga disebut bahasa Julu, Boang, dan Pakpak."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf j",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Bahasa Haloban” adalah hanya dituturkan oleh masyarakat Desa Haloban dan Desa Asantola di Pulau Tuanku, Kepulauan Banyak, Kabupateh Aceh Singkil."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Bahasa Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Bahasa Gayo;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Bahasa Tamiang;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Bahasa Alas;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Bahasa Jamee;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Bahasa Kluet;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "Bahasa Devayan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Bahasa Sigulai;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "Bahasa Singkil;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "Bahasa Haloban; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "Bahasa-Bahasa lain yang digunakan secara turun-temurun oleh Masyarakat Aceh."
+                    }
+                  ],
+                  "teks": "'Bahasa daerah di Aceh meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bahasa Aceh sebagaimana dimaksud dalam Pasal 6 huruf a berkedudukan sebagai Bahasa resmi dan Bahasa persatuan di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kedudukan Bahasa Aceh sebagaimana dimaksud pada ayat (1) merupakan pelengkap dan tetap menjunjung tinggi kedudukan Bahasa Indonesia sebagai Bahasa persatuan, Bahasa resmi negara, dan Bahasa nasional."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kedudukan Bahasa Aceh sebagaimana dimaksud pada ayat (1) tetap menjunjung tinggi kedudukan Bahasa-Bahasa lainnya di Aceh sebagaimana dimaksud dalam Pasal 6 huruf b sampai dengan huruf k, sebagai Bahasa resmi daerah di Kabupaten/Kota masing-masing."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Kabupaten/Kota menetapkan Bahasa resmi daerah di Kabupaten/Kota masing-masing."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penetapan sebagaimana dimaksud pada ayat (1) berdasarkan Bahasa yang dituturkan oleh mayoritas penduduk Kabupaten/Kota setempat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai Bahasa resmi daerah di Kabupaten/Kota diatur dengan Qanun Kabupaten/Kota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sarana informasi dan komunikasi Pemerintahan Aceh pada hari dan tempat tertentu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembentuk karakter dan kepribadian Masyarakat Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "lambang kebanggaan dan identitas Masyarakat Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sarana komunikasi Masyarakat Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Bahasa pengantar dalam pendidikan muatan lokal di Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Bahasa penulisan dan publikasi karya ilmiah untuk tujuan atau bidang kajian khusus;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "sarana pengungkapan serta pengembangan sastra dan budaya Aceh;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Bahasa media lokal di Aceh disertai terjemahan dalam Bahasa Indonesia;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "penamaan nama khas geografi, fasilitas umum, perdagangan, dan lembaga; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "sarana penulisan tambahan rambu umum, penunjuk jalan, fasilitas umum, spanduk, dan alat informasi lain yang merupakan pelayanan umum serta informasi melalui media massa."
+                    }
+                  ],
+                  "teks": "Bahasa Aceh sebagai Bahasa resmi Aceh sebagaimana dimaksud dalam Pasal 7 ayat (1) berfungsi sebagai:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Aksara Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Aksara Arab (Jawi atau Arab-Melayu) dan Aksara Latin dipakai sebagai Aksara Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penulisan Bahasa Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "ekspresi dan apresiasi seni; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "peneguhan jati diri masyarakat."
+                    }
+                  ],
+                  "teks": "Aksara Aceh sebagaimana dimaksud pada ayat (1) berfungsi untuk:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Sastra Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sastra Aceh berkedudukan sebagai sastra Masyarakat Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sarana peningkatan kemampuan masyarakat untuk memahami nilai seni dari budaya Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "sumber kearifan budaya Aceh dalam pembangunan watak dan karakter Masyarakat Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "sumber tata nilai sosial Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sarana penyadaran dan penumbuhan sikap serta penghalusan perasaan dan budi pekerti;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "sarana pengungkapan budaya Aceh dan kearifan lokal;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "sarana peneguhan jati diri ke-Aceh-an dan penumbuh solidaritas kemanusiaan; dan/atau"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "sarana pengenalan, penumbuhan, penghayatan, dan pengamalan nilai-nilai ke-Aceh-an."
+                    }
+                  ],
+                  "teks": "Sastra Aceh sebagaimana dimaksud pada ayat (1) berfungsi sebagai:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENYELENGGARAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur melakukan Pengembangan, Pembinaan, dan Pelindungan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh yang berada di wilayah Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Gubernur melakukan fasilitasi dan koordinasi terhadap Pengembangan, Pembinaan, dan Pelindungan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh yang dilakukan oleh Kabupaten/Kota."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "KEBIJAKAN DAN STRATEGI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "meningkatkan persatuan antar etnis di Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meningkatkan persatuan antar-Kabupaten/Kota;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mengembangkan tata nilai kehidupan dan budaya Aceh sebagai bentuk adat-istiadat yang hidup dan berkembang dalam Masyarakat Aceh;"
+                },
+                {
+                  "label": "d",
+                  "teks": "memanfaatkan dan melestarikan sumber daya manusia;"
+                },
+                {
+                  "label": "e",
+                  "teks": "mendorong peningkatan kesejahteraan masyarakat Aceh dalam bidang ekonomi dan komunikasi yang harmonis; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "memelihara keamanan, ketertiban, dan ketenteraman."
+                }
+              ],
+              "teks": "Kebijakan umum dalam pengaturan Bahasa Aceh sebagai berikut:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menumbuhkan dan meningkatkan kesadaran masyarakat terhadap peran penting Bahasa daerah, terutama Bahasa Aceh dalam peningkatan kualitas kehidupan berbangsa dalam era globalisasi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mendorong partisipasi aktif Masyarakat Aceh dan kontribusi dalam sektor Bahasa terhadap pengembangan Bahasa Aceh dan Bahasa nasional;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menjaga dan mengembangkan budaya lokal yang beraneka ragam sebagai aset Aceh, sesuai dengan tata nilai dan kelembagaan yang secara turun-temurun dipraktikkan dan dipelihara;"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan kualitas Bahasa, sumber daya Bahasa, dan lingkungan secara integral berdasarkan prinsip kesinambungan dan apresiasi terhadap norma dan nilai yang berlaku di Aceh; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "menciptakan hubungan yang harmonis antarsesama manusia dengan lingkungannya untuk meningkatkan kualitas sumber daya manusia di bidang Bahasa."
+                }
+              ],
+              "teks": "Strategi dalam pengaturan Bahasa Aceh sebagai berikut:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PEMBINAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 1",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 2",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 3",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “internalisasi” adalah penghayatan dan penghargaan terhadap nilai-nilai kearifan yang terkandung dalam karya sastra melalui pembelajaran dan kegiatan kreatif lainnya."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 4",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 5",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 6",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) angka 7",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf g",
+              "isi": [
+                {
+                  "teks": "—.Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur melakukan pembinaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) secara teknis dilaksanakan oleh Satuan Kerja Perangkat Aceh yang menyelenggarkan urusan pemerintahan bidang kebudayaan."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengajaran muatan lokal pada semua jalur, jenjang, dan jenis pendidikan;"
+                },
+                {
+                  "label": "b",
+                  "angka": [
+                    {
+                      "label": "1",
+                      "teks": "kompetisi;"
+                    },
+                    {
+                      "label": "2",
+                      "teks": "festival;"
+                    },
+                    {
+                      "label": "3",
+                      "teks": "internalisasi;"
+                    },
+                    {
+                      "label": "4",
+                      "teks": "lomba;"
+                    },
+                    {
+                      "label": "5",
+                      "teks": "sosialiasi;"
+                    },
+                    {
+                      "label": "6",
+                      "teks": "sarasehan/seminar; dan"
+                    },
+                    {
+                      "label": "7",
+                      "teks": "pelatihan."
+                    }
+                  ],
+                  "teks": "penyelenggaraan kegiatan meliputi:"
+                },
+                {
+                  "label": "c",
+                  "teks": "peningkatan kompetensi dan kuantitas guru Bahasa Aceh;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengekspresian seni;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembinaan komunitas dan sanggar;"
+                },
+                {
+                  "label": "f",
+                  "teks": "penetapan hari tertentu untuk praktik penggunaan bagi Masyarakat Aceh; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "penetapan Hari dan Bulan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+                }
+              ],
+              "teks": "Pembinaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh dilakukan melalui:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Selain Pembinaan sebagaimana dimaksud pada ayat (3), Pemerintah Aceh bekerjasama dengan Pemerintah Pusat dan Perguruan Tinggi di Aceh mendorong dan mendukung pendirian Jurusan atau Program Studi Bahasa dan Sastra Aceh di perguruan tinggi."
+            },
+            {
+              "nomor": 5,
+              "teks": "Penetapan sebagaimana dimaksud pada ayat (3) huruf f dan huruf g dilakukan oleh Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PENGGUNAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Bahasa Aceh, Aksara Aceh, dan Sastra Aceh digunakan oleh Masyarakat Aceh dalam kehidupan sehari-hari di Aceh sebagai pelengkap dari Bahasa Indonesia."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penerbitan buku kaidah Bahasa Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penerbitan buku Sastra Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pembakuan dan penerbitan buku Ejaan Bahasa Aceh;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembakuan dan penerbitan kurikulum Bahasa dan Sastra Aceh pada semua jenjang pendidikan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "penerbitan ensiklopedi Bahasa Aceh;"
+                },
+                {
+                  "label": "f",
+                  "teks": "penerbitan ensiklopedi Sastra Aceh; dan/atau"
+                },
+                {
+                  "label": "g",
+                  "teks": "penerbitan buku Pedoman Belajar Bahasa, Aksara, dan Sastra Aceh untuk kepentingan komunikasi secara lisan dan tulisan."
+                }
+              ],
+              "teks": "Selain penggunaan sebagaimana dimaksud pada ayat (1), Bahasa Aceh dapat digunakan juga untuk:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Bahasa Aceh digunakan sebagai mata pelajaran muatan lokal pada semua jalur, jenjang, dan jenis pendidikan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Bahasa Aceh digunakan pada instansi pemerintah dan swasta sebagai alat komunikasi paling sedikit 1 (satu) hari dalam 1 (satu) pekan dengan tetap menjunjung tinggi kedudukan Bahasa Indonesia sebagai Bahasa persatuan, Bahasa resmi negara, dan Bahasa nasional."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam hal diperlukan untuk mempermudah pemahaman masyarakat penerima layanan publik dapat menggunakan Bahasa daerah di Aceh sebagai padanan atau terjemahan Bahasa Indonesia."
+            },
+            {
+              "nomor": 6,
+              "teks": "Aksara Aceh berhuruf Arab-Jawi digunakan untuk penulisan nama kantor instansi pemerintah dan swasta sebagai pelengkap dari penulisan nama dalam Bahasa Indonesia."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Pembinaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemeliharaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Pengembangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pelestarian;"
+                },
+                {
+                  "label": "e",
+                  "teks": "penghargaan."
+                }
+              ],
+              "teks": "Dalam penggunaan Bahasa Aceh, Aksara Aceh, Sastra Aceh perlu dilakukan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PEMELIHARAAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Bahasa Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pewarisan dan pembiasaan penggunaan Bahasa Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penggunaan Bahasa Aceh dalam keluarga, adat istiadat, dan seni budaya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pendokumentasian;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penginventarisasian kosa kata Bahasa Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penyusunan sejarah Bahasa Aceh; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "preservasi."
+                    }
+                  ],
+                  "teks": "Pemeliharaan Bahasa Aceh dilakukan melalui upaya:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemeliharaan sebagaimana dimaksud pada ayat (1) dapat dilaksanakan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh, dan pelaku."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Aksara Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pewarisan dan pembiasaan penggunaan Aksara Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penggunaan Aksara Aceh dalam keluarga, adat istiadat, dan seni budaya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pendokumentasian;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "repatriasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pemutakhiran data pelaku Aksara Aceh secara berkelanjutan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penyusunan sejarah Aksara Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "preservasi;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "penduplikasian; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pembakuan."
+                    }
+                  ],
+                  "teks": "Pemeliharaan Aksara Aceh dilakukan melalui upaya:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemeliharaan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh, dan Pelaku."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Sastra Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pendataan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pentranskripsian;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pentransliterasian;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penerjemahan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengalihwahanaan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penyusunan sejarah Sastra Aceh; dan/atau"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pendirian dan pendayagunaan pusat dokumentasi Sastra Aceh."
+                    }
+                  ],
+                  "teks": "Pemeliharaan Sastra Aceh dilakukan melalui upaya:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemeliharaan sebagaimana dimaksud pada ayat (1) dilakukan terhadap sastra lisan, tulis/cetak, dan elektronik."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemeliharaan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh, dan pelaku."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemeliharaan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENGEMBANGAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Bahasa Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penelitian;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengayaan kosa kata;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penyusunan kurikulum;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penulisan buku;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penyusunan bahan ajar;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penerjemahan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengadaptasian;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "reaktualisasi;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "revitalisasi;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "rekayasa;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "diplomasi;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "publikasi hasil penelitian;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "publikasi hasil pengembangan;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "penyediaan media online;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "pemberdayaan media cetak dan elektronik;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "penyusunan materi ajar Bahasa Aceh untuk penutur asing; dan"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "pemanfaatan teknologi informasi dan komunikasi."
+                    }
+                  ],
+                  "teks": "Pengembangan Bahasa Aceh dilakukan dengan cara:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengembangan sebagaimana dimaksud pada ayat (1) dilakukan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh, dan Pelaku."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Aksara Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penelitian;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengadaptasian;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "reaktualisasi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "revitalisasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "rekayasa;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "festival;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "penyediaan media online;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pemberdayaan media cetak dan elektronik;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pemanfaatan media sosial; dan/atau"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pemanfaatan teknologi informasi dan komunikasi."
+                    }
+                  ],
+                  "teks": "Pengembangan Aksara Aceh dilakukan dengan cara:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengembangan sebagaimana dimaksud pada ayat (1) dilakukan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh, dan Pelaku."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Sastra Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penelitian;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyusunan kurikulum;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penyusunan bahan ajar;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "peningkatan jumlah karya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penyaduran;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pengalihwahanaan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengaktualisasian;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "revitalisasi;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "peningkatan apresiasi;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "publikasi hasil penelitian; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "publikasi hasil pengembangan."
+                    }
+                  ],
+                  "teks": "Pengembangan Sastra Aceh dilakukan melalui:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengembangan sebagaimana “dimaksud pada ayat (1) dilakukan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat Aceh, dan Pelaku."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pengembangan Bahasa Aceh; Aksara Aceh, dan Sastra Aceh diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PELESTARIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "merawat, menjaga, melindungi, mempertahankan, serta mengembangkan Bahasa Aceh; Aksara Aceh, dan Sastra Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "membiasakan masyarakat menulis dalam Bahasa Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "merumuskan Ejaan Bahasa Aceh;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menetapkan penggunaan Ejaan Bahasa Aceh standar; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "menerjemahkan semua Qanun Aceh ke dalam Bahasa Aceh."
+                }
+              ],
+              "teks": "Pelestarian dilakukan melalui upaya-upaya:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PENGHARGAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh memberikan penghargaan kepada pihak yang berjasa dan/atau berprestasi dalam Pembinaan, Pemeliharaan, dan Pengembangan Bahasa Aceh, Aksara Aceh dan Sastra Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penghargaan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai ketentuan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai pemberian, bentuk, dan pelaksanaan pemberian penghargaan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "PEMBINAAN, PEMELIHARAAN, PENGEMBAGAN, PELESTARIAN DAN PENGHARGAAN BAHASA DAERAH DI ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Pembinaan, Pemeliharaan, Pengembangan, pelestarian dan penghargaan oleh Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemeliharaan, Pengembangan dan pelestarian oleh Masyarakat Aceh dan Pelaku."
+                }
+              ],
+              "teks": "Terhadap Bahasa daerah di Aceh sebagaimana dimaksud dalam Pasal 6, dapat dilakukan:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Ketentuan lebih lanjut mengenai Pembinaan, Pemeliharaan, Pengembangan, pelestarian dan penghargaan Bahasa daerah di Aceh oleh Pemerintah Aceh sebagaimana dimaksud pada ayat (1) huruf a diatur dalam Peraturan Gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai pelaksanaan Pembinaan, Pemeliharaan, Pengembangan, pelestarian dan penghargaan Bahasa daerah di Aceh oleh Pemerintah Kabupaten/Kota sebagaimana dimaksud pada ayat (1) huruf a diatur dalam Qanun Kabupaten/Kota mengenai Bahasa daerah resmi Kabupaten/Kota di Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PERAN SERTA MASYARAKAT ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat Aceh dan Pelaku ikut berperan serta dalam upaya Pemeliharaan dan Pengembangan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Masyarakat Aceh dan Pelaku dalam melaksanakan peran serta sebagaimana dimaksud pada ayat (1) dapat berkoordinasi dengan Pemerintah Aceh."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kegiatan yang bersifat inisiatif, partisipatif dan/atau kolaboratif; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "publikasi dan sosialisasi."
+                }
+              ],
+              "teks": "Peran serta Masyarakat Aceh dan Pelaku sebagaimana dimaksud pada ayat (1) dilaksanakan melalui:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "KERJA SAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dapat melakukan Kerja Sama dalam Pembinaan, Pemeliharaan, dan Pengembangan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "provinsi lain;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemerintah Kabupaten/Kota;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pihak ketiga; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "lembaga atau pemerintah daerah di luar negeri sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Kerja Sama sebagaimana dimaksud pada ayat (1) dilakukan dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "PENDANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "pendanaan lain yang sah dan tidak mengikat."
+                }
+              ],
+              "teks": "Pembiayaan untuk Pembinaan, Pemeliharaan, dan Pengembangan Bahasa Aceh, Aksara Aceh, dan Sastra Aceh bersumber dari:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh melakukan pengawasan atas pelaksanaan Qanun ini."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelaksanaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "monitoring; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "evaluasi."
+                }
+              ],
+              "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) diselenggarakan melalui:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dengan berlakunya Qanun ini, Pemerintahan Kabupaten/Kota di Aceh wajib menyesuaikan dan menyelaraskan pengaturan tentang Qanun mengenai Bahasa sesuai dengan kewenangan masing-masing."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penulisan nama kantor sebagaimana dimasuk dalam Pasal 16 ayat (6) dilaksanakan paling lambat 2 (dua) tahun sejak Qanun ini diundangkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "34",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sudah mengatur hal yang menyangkut dengan Bahasa daerah. Pasal 36 disebutkan bahwa Bahasa Negara ialah bahasa Indonesia. Dalam pasal ini merupakan pengakuan sekaligus penegasan secara resmi oleh Negara tentang penggunaan bahasa sebagai jati diri bangsa dan identitas Negara Kesatuan Republik Indonesia. | |",
+    "Dalam naskah Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka, Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia.",
+    "Selanjutnya dalam ketentuan Pasal 221 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, secara konkret mengamanatkan bahwa Pemerintah, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota melindungi, membina, mengembangkan kebudayaan dan kesenian Aceh yang berlandaskan nilai Islam serta Bahasa daerah diajarkan dalam pendidikan sekolah sebagai muatan lokal.",
+    "Bahasa Aceh merupakan jati diri masyarakat Aceh dan identitas Aceh sebagai daerah khusus dalam Negara Kesatuan Republik Indonesia. Bahasa Aceh sebagai simbol ke-Aceh-an menjadi cerminan keistimewaan daerah di dalam tata kenegaraan Indonesia. Dengan demikian, bahasa Aceh bukan hanya sekadar merupakan pengakuan atas Aceh sebagai daerah khusus, melainkan menjadi lambang daerah yang patut dibanggakan warga masyarakat Aceh. Bahasa Aceh menjadi kekuatan yang sanggup menghimpun masyarakat Aceh yang memiliki keragaman bahasa daerah selain bahasa Aceh. Bahasa Aceh memang cenderung berkembang menjadi bahasa perhubungan luas di Propinsi Aceh, yang penggunaannya oleh masyarakat cenderung meningkat dari waktu ke waktu menjadi kebanggaan seluruh masyarakat Aceh.",
+    "Fenomena yang terjadi di Indonesia bahwa Bahasa Daerah sudah tidak memiliki kedudukan yang setara dengan bahasa nasional dan bahasa asing, terutama di kalangan generasi usia muda atau di dunia pendidikan atau pekerjaan, akan berpotensi terjadi kepunahan bahasa daerah di masa yang akan datang. Keadaan ini tentu memerlukan perhatian yang serius dari berbagai kalangan guna membina dan mengembangkan bahasa daerah sebagai identitas daerah. Pemerintah Aceh perlu membina dan mengembangkan bahasa Aceh dan semua bahasa yang ada di Aceh.",
+    "Berdasarkan hal tersebut di atas, persoalan Bahasa Aceh perlu diatur dalam sebuah aturan khusus, yaitu Qanun Aceh tentang Bahasa Aceh. Qanun Aceh tentang Bahasa Aceh ini merupakan jaminan kepastian hukum, keselarasan, keserasian, standardisasi, dan ketertiban di dalam penggunaan bahasa oleh masyarakat Aceh."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "30 Desember 2022 M / 6 Jumadil Akhir 1444 H",
+      "jabatan": "Pj. GUBERNUR ACEH",
+      "nama": "ACHMAD MARZUKI"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Januari 2023 M / 11 Jumadil Akhir 1444 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "BUSTAMI"
+    }
+  }
+}

@@ -1,0 +1,1750 @@
+{
+  "id": "perda-11-1-2023",
+  "slug": "perda-11-1-2023",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "1",
+  "tahun": 2023,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 1 Tahun 2023",
+  "judul": "Rencana Perlindungan dan Pengelolaan Lingkungan Hidup",
+  "singkatan": "Qanun Aceh 1/2023 RPPLH Aceh",
+  "lembaran_negara": "Lembaran Aceh Tahun 2023 Nomor 6, Tambahan Lembaran Aceh Nomor 137",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 1 Tahun 2023",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/0600888c-2282-4bea-9dc2-58254eaaef05"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 9 Mei 2023 untuk jangka waktu 30 tahun (Pasal 6).",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa berdasarkan Pasal 28H Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, lingkungan hidup yang baik dan sehat merupakan hak asasi setiap warga negara Indonesia;",
+      "bahwa kualitas lingkungan hidup yang semakin menurun telah mengancam kelangsungan perikehidupan manusia dan makhluk hidup lainnya sehingga perlu upaya perlindungan dan pengelolaan lingkungan hidup yang sungguh-sungguh dan konsisten oleh semua pemangku kepentingan;",
+      "bahwa berdasarkan ketentuan Pasal 149 ayat (1) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban melakukan pengelolaan lingkungan hidup secara terpadu dengan memperhatikan tata ruang, melindungi sumber daya alam hayati, sumber daya alam nonhayati, sumber daya buatan, konservasi sumber daya alam hayati dan ekosistemnya, cagar budaya, dan keanekaragaman hayati dengan memperhatikan hak-hak masyarakat adat dan untuk sebesar-besarnya bagi kesejahteraan penduduk;",
+      "bahwa berdasarkan ketentuan Pasal 10 ayat (3) Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup, Rencana Perlindungan dan Pengelolaan Lingkungan Hidup Provinsi diatur dengan Peraturan Daerah;",
+      "bahwa berdasarkan Lampiran I huruf K Sub Bidang 1 Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, Pemerintah Provinsi berwenang menyusun Rencana Perlindungan dan Pengelolaan Lingkungan Hidup;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf f perlu membentuk Qanun Aceh tentang Rencana Perlindungan dan Pengelolaan Lingkungan Hidup;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059), Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);",
+      "Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 114, Tambahan Lembaran Negara Republik Indonesia Nomor 5887) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 72 Tahun 2019 tentang Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 187, Tambahan Lembaran Negara Republik Indonesia Nomor 6402);",
+      "Peraturan Pemerintah Nomor 46 Tahun 2017 tentang Instrumen Ekonomi Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 187, Tambahan Lembaran Negara Republik Indonesia Nomor 6402);",
+      "Peraturan Pemerintah Nomor 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 33, Tambahan Lembaran Negara Republik Indonesia Nomor 6634);",
+      "Peraturan Menteri Lingkungan Hidup dan Kehutanan Republik Indonesia Nomor 27 Tahun 2021 tentang Indeks Kualitas Lingkungan Hidup;",
+      "Qanun Aceh Nomor 2 Tahun 2011 tentang Pengelolaan Lingkungan Hidup (Lembaran Daerah Aceh Tahun 2011 Nomor 7, Tambahan Lembaran Daerah Aceh Nomor 35);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG RENCANA PERLINDUNGAN DAN PENGELOLAAN LINGKUNGAN HIDUP."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Rencana Perlindungan dan Pengelolaan Lingkungan Hidup yang selanjutnya disingkat RPPLH adalah perencanaan tertulis yang memuat potensi, masalah lingkungan hidup, serta upaya perlindungan dan pengelolaannya dalam kurun waktu tertentu."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan Menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "3",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri dari Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Lingkungan Hidup adalah kesatuan ruang dengan semua benda, daya, keadaan, dan makhluk hidup, termasuk manusia dan perilakunya, yang mempengaruhi alam itu sendiri, kelangsungan perikehidupan, dan kesejahteraan manusia serta makhluk hidup lain."
+                },
+                {
+                  "label": "7",
+                  "teks": "Perlindungan dan Pengelolaan Lingkungan Hidup adalah upaya sistematis dan terpadu yang dilakukan untuk melestarikan fungsi Lingkungan Hidup dan mencegah terjadinya pencemaran dan/atau kerusakan Lingkungan Hidup yang meliputi perencanaan, pemanfaatan, pengendalian, pemeliharaan, pengawasan, dan penegakan hukum."
+                },
+                {
+                  "label": "8",
+                  "teks": "Ekoregion adalah wilayah geografis yang memiliki kesamaan ciri iklim, tanah, air, flora dan fauna asli, serta pola interaksi manusia dengan alam yang menggambarkan integritas sistem alam dan Lingkungan Hidup."
+                },
+                {
+                  "label": "9",
+                  "teks": "Daya Dukung Lingkungan Hidup adalah kemampuan lingkungan hidup untuk mendukung perikehidupan manusia, makhluk hidup lain, dan keseimbangan antar keduanya."
+                },
+                {
+                  "label": "10",
+                  "teks": "Daya Tampung Lingkungan Hidup adalah kemampuan lingkungan hidup untuk menyerap zat, energi, dan/atau komponen lain yang masuk atau dimasukkan ke dalamnya."
+                },
+                {
+                  "label": "11",
+                  "teks": "Jasa Lingkungan adalah produk sumber daya alam hayati dan ekosistemnya yang berupa manfaat langsung dan/atau manfaat tidak langsung."
+                },
+                {
+                  "label": "12",
+                  "teks": "Inventarisasi Lingkungan Hidup adalah kegiatan klasifikasi, pengumpulan dan analisis data dan informasi lingkungan hidup yang disajikan dalam bentuk geospasial dan nongeospasial."
+                },
+                {
+                  "label": "13",
+                  "teks": "Sumber Daya Alam adalah unsur lingkungan hidup yang terdiri atas sumber daya hayati dan nonhayati yang secara keseluruhan membentuk kesatuan ekosistem."
+                },
+                {
+                  "label": "14",
+                  "teks": "Pemanfaatan Sumber Daya Alam adalah penggunaan sumber daya alam bagi peningkatan kualitas kehidupan dan kesejahteraan masyarakat dengan memperhatikan karakteristik dan fungsi-fungsinya sebagai sumber dan pendukung kehidupan, yang meliputi fungsi ekologi, ekonomi, dan sosial budaya, serta kebutuhan generasi yang akan datang."
+                },
+                {
+                  "label": "15",
+                  "teks": "Pencadangan Sumber Daya Alam adalah upaya menjaga dan mempertahankan ketersediaan, potensi dan mutu sumber daya alam dengan mempertimbangkan keadilan intra dan antar generasi."
+                },
+                {
+                  "label": "16",
+                  "teks": "Indeks Kualitas Lingkungan Hidup yang selanjutnya disingkat IKLH adalah ukuran kuantitatif yang digunakan untuk menggambarkan tingkat kualitas suatu ruang Lingkungan Hidup."
+                },
+                {
+                  "label": "17",
+                  "teks": "Rencana Pembangunan Jangka Panjang Aceh yang selanjutnya disingkat RPJPA adalah dokumen perencanaan pembangunan Aceh untuk periode 20 (dua puluh) tahun."
+                },
+                {
+                  "label": "18",
+                  "teks": "Rencana Pembangunan Jangka Menengah Aceh yang selanjutnya disingkat RPJMA adalah dokumen perencanaan pembangunan Aceh untuk periode 5 (lima) tahun."
+                },
+                {
+                  "label": "19",
+                  "teks": "Kajian Lingkungan Hidup Strategis yang selanjutnya disingkat KLHS adalah rangkaian analisis yang sistematis, menyeluruh, dan partisipatif untuk memastikan bahwa prinsip pembangunan berkelanjutan telah menjadi dasar dan terintegrasi dalam pembangunan suatu wilayah dan/atau kebijakan, rencana, dan/atau program."
+                },
+                {
+                  "label": "20",
+                  "teks": "Keanekaragaman Hayati adalah keanekaragaman diantara organisme hidup baik yang ada di daratan maupun di perairan beserta proses ekologisnya, sehingga terbentuk keanekaragaman genetik di dalam spesies, keanekaragaman di antara spesies dan keanekaragaman ekosistem."
+                },
+                {
+                  "label": "21",
+                  "teks": "Dinas adalah Satuan Kerja Perangkat Aceh yang menyelenggarakan urusan pemerintahan bidang Lingkungan Hidup."
+                },
+                {
+                  "label": "22",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+                },
+                {
+                  "label": "23",
+                  "teks": "Menteri adalah Menteri Lingkungan Hidup dan Kehutanan."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “memperhatikan kepentingan yang lebih besar” termasuk dengan memperhatikan dampak, baik dari sisi positifnya maupun dari sisi negatifnya, terhadap kesejahteraan masyarakat luas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Islam;"
+                },
+                {
+                  "label": "b",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keberlanjutan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "keserasian dan keseimbangan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kepastian hukum;"
+                },
+                {
+                  "label": "f",
+                  "teks": "partisipatif;"
+                },
+                {
+                  "label": "g",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kesejahteraan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "keterbukaan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "memperhatikan kepentingan yang lebih besar; dan"
+                },
+                {
+                  "label": "k",
+                  "teks": "kearifan lokal."
+                }
+              ],
+              "teks": "RPPLH Aceh berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “dokumen perencanaan pembangunan” yaitu dokumen RPJP, RPJM, dan KLHS. Yang dimaksud dengan “dokumen perencanaan spasial” yaitu dokumen RTRW Aceh, RZWP3K (Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil) Aceh, dan RTRW Kabupaten/Kota."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melengkapi, mengintegrasikan, dan memberikan arahan bagi Perlindungan dan Pengelolaan Lingkungan Hidup dalam penyusunan dokumen perencanaan pembangunan dan perencanaan spasial;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengharmonisasikan pembangunan Aceh dengan karakteristik Ekoregion, penggunaan lahan, daya dukung dan daya tampung, Jasa Lingkungan dan IKLH;"
+                },
+                {
+                  "label": "c",
+                  "teks": "melindungi kualitas Jasa Lingkungan dan meningkatkan fungsi Lingkungan Hidup;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menguatkan tata kelola pemerintahan dan peran serta masyarakat untuk pengendalian, pemantauan dan pendayagunaan Lingkungan Hidup;"
+                },
+                {
+                  "label": "e",
+                  "teks": "meningkatkan pengelolaan Sumber Daya Alam dengan mengoptimalkan kondisi dan potensi Jasa Lingkungan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "meningkatkan ketahanan dan kesiapan dalam menghadapi bencana dan perubahan iklim melalui adaptasi dan mitigasi; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "menjadi arahan bagi penyusunan RPPLH Kabupaten/Kota."
+                }
+              ],
+              "teks": "RPPLH Aceh bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “mendukung pemanfaatan Jasa Lingkungan secara berkelanjutan” termasuk pemanfaatan Jasa Lingkungan melalui mekanisme pembayaran Jasa Lingkungan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "terciptanya Lingkungan Hidup yang berkualitas dan berkelanjutan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meminimalkan risiko dan dampak Lingkungan Hidup negatif yang timbul dari pembangunan dan/atau perubahan iklim;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mendukung pemanfaatan Jasa Lingkungan secara berkelanjutan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "tata cara pemanfaatan Jasa Lingkungan sebagaimana dimaksud pada huruf c diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ],
+              "teks": "RPPLH Aceh mempunyai sasaran:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "jangka waktu;"
+                },
+                {
+                  "label": "b",
+                  "teks": "dasar penyusunan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "IKLH;"
+                },
+                {
+                  "label": "d",
+                  "teks": "koordinasi dan kerjasama;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembinaan, monitoring, evaluasi dan pelaporan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "peran serta masyarakat; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "pendanaan."
+                }
+              ],
+              "teks": "Ruang lingkup Qanun RPPLH Aceh meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "JANGKA WAKTU",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Jangka waktu berlaku RPPLH Aceh selama 30 (tiga puluh) tahun sejak Qanun ini berlaku."
+            },
+            {
+              "nomor": 2,
+              "teks": "RPPLH Aceh sebagaimana dimaksud pada ayat (1) dievaluasi paling kurang 1 (satu) kali dalam 5 (lima) tahun."
+            },
+            {
+              "nomor": 3,
+              "teks": "Evaluasi sebagaimana dimaksud pada ayat (2) dilakukan dalam rangka pembaharuan data dan informasi dokumen RPPLH untuk mengetahui pencapaian hasil, kemajuan, dan kendala guna perbaikan RPPLH Aceh."
+            },
+            {
+              "nomor": 4,
+              "teks": "Evaluasi sebagaimana dimaksud pada ayat (2) dilakukan dengan mempertimbangkan dinamika perkembangan karakteristik Ekoregion, penggunaan lahan, daya dukung dan daya tampung, jasa lingkungan dan IKLH."
+            },
+            {
+              "nomor": 5,
+              "teks": "Evaluasi sebagaimana dimaksud pada ayat (2) dan review RPPLH Aceh wajib dikonsultasikan dengan Menteri sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "DASAR PENYUSUNAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Dasar Penyusunan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "karakteristik Ekoregion;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penggunaan lahan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Daya Dukung Lingkungan Hidup dan Daya Tampung Lingkungan Hidup;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Jasa Lingkungan; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "IKLH."
+                    }
+                  ],
+                  "teks": "Penyusunan RPPLH Aceh dilakukan dengan memperhatikan kondisi dan fungsi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyusunan RPPLH Aceh sebagaimana dimaksud pada ayat (1) didasarkan pada hasil Inventarisasi Lingkungan Hidup."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dataran aluvial;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "dataran fluvio-marin;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "gunung api;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "lembah antar pegunungan struktural patahan (terban);"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "lembah antar perbukitan struktural;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pegunungan struktural;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "perbukitan struktural; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pesisir (coast)."
+                    }
+                  ],
+                  "teks": "Ekoregion Aceh sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf a terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ekoregion dengan persentase terluas di Aceh adalah pegunungan struktural, perbukitan struktural dan dataran aluvial."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ekoregion Aceh sebagaimana dimaksud pada ayat (1) dapat dilakukan perubahan, apabila terjadi perubahan karakteristik bentang alam."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bandara/pelabuhan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "danau/waduk;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "hutan lahan kering;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "hutan mangrove;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "hutan rawa;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "hutan tanaman industri;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "ladang;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "lahan terbuka;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "perkebunan;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "permukiman/lahan terbangun;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pertambangan;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "rawa;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "savanna/padang rumput;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "sawah;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "semak belukar;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "sungai; dan"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "tambak."
+                    }
+                  ],
+                  "teks": "Penggunaan lahan sebagaimana dimaksud pada Pasal 7 ayat (1) huruf b terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penggunaan lahan Aceh yang dominan adalah hutan lahan kering, perkebunan, semak belukar, dan sawah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penggunaan lahan sebagaimana dimaksud pada ayat (1) dapat dilakukan perubahan sesuai dengan pola dan struktur ruang."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Daya Dukung Lingkungan Hidup dan Daya Tampung Lingkungan Hidup Aceh sebagaimana dimaksud pada Pasal 7 ayat (1) huruf c diukur dengan pendekatan Jasa Lingkungan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hasil analisis Daya Dukung Lingkungan Hidup dan Daya Tampung Lingkungan Hidup di Aceh menghasilkan nilai indeks berbasis Jasa Lingkungan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Jasa Lingkungan di Aceh sebagaimana dimaksud pada Pasal 7 ayat (1) huruf d ditentukan oleh kondisi Ekoregion, dan/atau dinamika tutupan lahan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Jasa Lingkungan dilindungi dan dikelola untuk sebesar-besarnya bagi kesejahteraan masyarakat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Jasa Lingkungan diklasifikasikan berdasarkan fungsi penyediaan, pengaturan, budaya dan pendukung."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "air bersih;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "serat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bahan bakar; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "sumber daya genetik."
+                    }
+                  ],
+                  "teks": "Fungsi penyediaan sebagaimana dimaksud pada ayat (3) terdiri dari:"
+                },
+                {
+                  "nomor": 5,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "iklim;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tata aliran air dan banjir;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pencegahan dan perlindungan dari bencana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pemurnian air;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengolahan dan penguraian limbah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pemeliharaan kualitas udara;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "penyerbukan alami; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "hama dan penyakit."
+                    }
+                  ],
+                  "teks": "Fungsi pengaturan, sebagaimana dimaksud pada ayat (3) terdiri dari:"
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "tempat tinggal dan ruang hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "rekreasi dan ekowisata; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "estetika."
+                    }
+                  ],
+                  "teks": "Fungsi budaya, sebagaimana dimaksud pada ayat (3) terdiri dari:"
+                },
+                {
+                  "nomor": 7,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kesuburan tanah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "siklus hara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "produksi primer; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "keanekaragaman hayati."
+                    }
+                  ],
+                  "teks": "Fungsi pendukung, sebagaimana dimaksud pada ayat (3) terdiri dari:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Indeks Kualitas Air Laut sebagai indikator nilai IKLH digunakan sejak tahun 2021 sesuai dengan Peraturan Menteri Lingkungan Hidup dan Kehutanan Republik Indonesia Nomor 27 Tahun 2021 tentang Indeks Kualitas Lingkungan Hidup."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Target Perlindungan dan Pengelolaan Lingkungan Hidup diukur dengan IKLH."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "IKLH sebagaimana dimaksud pada ayat (1) dihitung menggunakan indeks kualitas air, kualitas udara, kualitas lahan dan indeks kualitas air laut."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "IKLH dapat menentukan derajat permasalahan lingkungan dan sumber permasalahan dalam pengelolaan Lingkungan Hidup."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "IKLH dapat memberikan informasi kepada pemangku kepentingan tentang kondisi kualitas Lingkungan Hidup."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "RPPLH Aceh disusun dalam sebuah dokumen dengan sistematika sebagai berikut:",
+                  "huruf": [
+                    {
+                      "label": "BAB I",
+                      "teks": "Pendahuluan"
+                    },
+                    {
+                      "label": "BAB II",
+                      "teks": "Kondisi dan Indikasi Daya Dukung dan Daya Tampung Wilayah"
+                    },
+                    {
+                      "label": "BAB III",
+                      "teks": "Permasalahan dan Target Lingkungan Hidup"
+                    },
+                    {
+                      "label": "BAB IV",
+                      "teks": "Arahan Rencana Perlindungan dan Pengelolaan Lingkungan Hidup"
+                    },
+                    {
+                      "label": "BAB V",
+                      "teks": "Arahan Perlindungan dan Pengelolaan Lingkungan Hidup Kabupaten/Kota"
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "RPPLH Aceh sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Qanun ini."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "rencana pemanfaatan dan/atau pencadangan Sumber Daya Alam;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "rencana pemeliharaan dan perlindungan kualitas dan/atau fungsi Lingkungan Hidup;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "rencana pengendalian, pemantauan, serta pendayagunaan dan pelestarian Sumber Daya Alam; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "rencana adaptasi dan mitigasi perubahan iklim."
+                    }
+                  ],
+                  "teks": "Arahan RPPLH Aceh meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Arahan sebagaimana dimaksud pada ayat (1) terdiri atas kebijakan/rencana umum, strategi implementasi dan indikasi program."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengaturan Jasa Lingkungan antar wilayah pemberi manfaat dan penerima manfaat; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "ekosistem esensial Aceh."
+                    }
+                  ],
+                  "teks": "Arahan RPPLH Kabupaten/Kota meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "karakteristik Ekoregion;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "ketersediaan Sumber Daya Alam;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "potensi risiko kerusakan dan pencemaran lingkungan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "potensi risiko bencana; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Wilayah adat dan/atau hak masyarakat hukum adat."
+                    }
+                  ],
+                  "teks": "Rencana pemanfaatan dan pencadangan Sumber Daya Alam sebagaimana dimaksud dalam Pasal 15 ayat (1) huruf a, mempertimbangkan aspek:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sebaran, potensi dan ketersediaan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bentuk penguasaan dari masing-masing jenis Sumber Daya Alam; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "aspirasi masyarakat dalam pemanfaatan Sumber Daya Alam."
+                    }
+                  ],
+                  "teks": "Rencana pemanfaatan dan pencadangan Sumber Daya Alam sebagaimana dimaksud pada ayat (1) dilakukan melalui penetapan kuota masing-masing jenis Sumber Daya Alam yang akan dieksploitasi dengan memperhatikan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Rencana pemanfaatan dan pencadangan sebagaimana dimaksud pada ayat (1) dibagi dalam kurun waktu perencanaan persepuluh tahun."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rencana pemeliharaan dan rencana perlindungan kualitas dan/atau fungsi Lingkungan Hidup sebagaimana dimaksud dalam Pasal 15 ayat (1) huruf b meliputi pemeliharaan dan perlindungan fungsi ekosistem daerah aliran sungai dan upaya mewujudkan ketahanan pangan tanpa mengakibatkan degradasi kawasan hutan maupun ekosistem essensial."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Rencana pemeliharaan dan perlindungan kualitas dan/atau fungsi Lingkungan Hidup sebagaimana dimaksud pada ayat (1), disusun berdasarkan rencana pemanfaatan dan pencadangan Sumber Daya Alam."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemanfaatan Sumber Daya Alam dan Pencadangan Sumber Daya Alam dilakukan sesuai dengan rencana; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pemanfaatan Sumber Daya Alam dilakukan secara efisien dan berkelanjutan."
+                    }
+                  ],
+                  "teks": "Rencana pengendalian, pemantauan, serta pendayagunaan dan pelestarian Sumber Daya Alam sebagaimana dimaksud dalam Pasal 15 ayat (1) huruf c bertujuan untuk:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Rencana pengendalian, pemantauan, serta pendayagunaan dan pelestarian Sumber Daya Alam sebagaimana dimaksud dalam Pasal 15 ayat (1) huruf c memperhatikan tingkat ancaman, pencemaran, dan kerusakan Lingkungan Hidup."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Rencana adaptasi dan mitigasi perubahan iklim sebagaimana dimaksud dalam Pasal 15 ayat (1) huruf d disusun sesuai dengan kebijakan dan kerangka kerja nasional serta kebijakan dan kerangka kerja Aceh."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "INDEKS KUALITAS LINGKUNGAN HIDUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam rangka pengendalian pelaksanaan RPPLH Aceh ditetapkan IKLH Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "IKLH sebagaimana dimaksud pada ayat (1) ditetapkan setiap tahun."
+            },
+            {
+              "nomor": 3,
+              "teks": "Capaian IKLH sebagaimana dimaksud pada ayat (2) dilaksanakan secara bertahap."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan lebih lanjut mengenai IKLH diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KOORDINASI DAN KERJASAMA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Koordinasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur berkewajiban mengkoordinasikan pelaksanaan RPPLH Aceh pada Pemerintah Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Koordinasi sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Dinas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Kerja Sama",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam melaksanakan RPPLH Aceh, Pemerintah Aceh dapat melakukan kerja sama."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "daerah lain;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pihak ketiga; dan/atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "lembaga atau institusi dalam dan luar negeri."
+                    }
+                  ],
+                  "teks": "Kerja sama sebagaimana dimaksud pada ayat (1) dilakukan dengan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tata cara kerja sama sebagaimana dimaksud pada ayat (1), dilaksanakan sesuai kewenangan Aceh dan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PEMBINAAN, MONITORING, EVALUASI DAN PELAPORAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pembinaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur melakukan pembinaan pelaksanaan RPPLH Aceh melalui koordinasi, sosialisasi, bimbingan teknis, pelatihan dan pendampingan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Dinas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Monitoring dan Evaluasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur melakukan monitoring dan evaluasi pelaksanaan RPPLH Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Monitoring dan evaluasi sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Dinas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pelaporan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dinas melaporkan hasil monitoring dan evaluasi pelaksanaan RPPLH Aceh kepada Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Laporan sebagaimana dimaksud pada ayat (1) disampaikan paling sedikit 1 (satu) tahun sekali."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur menyampaikan laporan hasil monitoring dan evaluasi dalam hal capaian IKLH Aceh kepada Pemerintah Pusat melalui Menteri."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara pelaporan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PERAN SERTA MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “masyarakat dapat berperan serta” termasuk kesempatan bagi masyarakat hukum adat dan perempuan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “Pemerintahan Aceh atau pihak terkait” adalah unsur pemerintahan atau pihak yang membidangi urusan lingkungan hidup di Aceh, termasuk di Kabupaten/Kota."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat dapat berperan serta dalam penyusunan dan pelaksanaan RPPLH Aceh."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengawasan; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemberian saran, pendapat, tanggapan, informasi dan/atau pelaporan, baik secara lisan maupun tertulis kepada Pemerintahan Aceh atau pihak terkait."
+                }
+              ],
+              "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (1) dalam bentuk:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENDANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “sumber pendanaan yang sah dan tidak mengikat” sesuai ketentuan peraturan perundang-undangan termasuk sumber pendanaan dari pembayaran berbasis kinerja/pembayaran Jasa Lingkungan dan/atau nilai ekonomi karbon."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "sumber pendanaan lain yang sah dan tidak mengikat sesuai ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Pendanaan pelaksanaan RPPLH Aceh bersumber dari:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, seluruh Qanun Aceh, Peraturan Gubernur dan Kebijakan lainnya yang diterbitkan oleh Pemerintah Aceh berkaitan dengan Perlindungan dan Pengelolaan Lingkungan Hidup, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran",
+      "isi": "Lampiran memuat dokumen Kebijakan, Strategi Implementasi, dan Indikasi Program RPPLH Aceh (halaman 21 sampai 174 pada PDF resmi). Silakan unduh berkas resmi dari tautan JDIH Pemerintah Aceh.",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/0600888c-2282-4bea-9dc2-58254eaaef05"
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Lingkungan Hidup Aceh yang dianugerahkan Allah SWT kepada rakyat dan bangsa Aceh sebagai karunia dan rahmat-Nya yang wajib dilestarikan dan dikembangkan kemampuannya agar dapat tetap menjadi sumber dan penunjang hidup bagi rakyat Aceh serta makhluk hidup lainnya demi kelangsungan dan peningkatan kualitas hidup itu sendiri. Lingkungan Hidup merupakan bagian yang mutlak dari kehidupan manusia, dengan kata lain tidak terlepas dari kehidupan manusia. Manusia mencari makan dan minum serta memenuhi kebutuhan lainnya dari ketersediaan atau sumber-sumber yang diberikan oleh Lingkungan Hidup dan kekayaan alam sebagai sumber pertama dan terpenting bagi pemenuhan berbagai kebutuhannnya.",
+    "Hak atas Lingkungan Hidup yang baik dan sehat merupakan salah satu jenis hak asasi manusia yang wajib mendapatkan perlindungan oleh negara. Realisasi hak atas Lingkungan Hidup yang baik dan sehat untuk mewujudkan pemenuhan hak-hak asasi lainnya, khususnya hak untuk hidup, hak untuk mendapatkan standar kehidupan yang layak, hak kesehatan, dan hak-hak lainnya yang dalam pemenuhannya sangat terkait dengan kondisi Lingkungan Hidup yang baik dan sehat.",
+    "Berdasarkan Pasal 28H ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Lingkungan Hidup yang baik dan sehat merupakan hak asasi dan hak konstitusional bagi setiap warga negara Indonesia. Lebih lanjut berdasarkan Pasal 33 ayat (4), maka pembangunan ekonomi nasional yang dilaksanakan, khususnya melalui upaya Pemanfaatan Sumber Daya Alam wajib berlandaskan prinsip pembangunan berkelanjutan yang berwawasan lingkungan.",
+    "Dari sudut pandang cara terbentuknya, Lingkungan Hidup terbagi menjadi dua bentuk, yaitu Lingkungan Hidup alam (natural environment or the biosphere of his inheritance) dan Lingkungan Hidup buatan (man-made environment or the the technosphere of his creation). Akan tetapi pada saat ini, keseimbangan antara kedua bentuk tersebut mengalami gangguan (out of balance). Keadaan Inilah yang dianggap sebagai awal dari krisis lingkungan, dimana manusia merupakan pelaku sekaligus korban dari krisis lingkungan tersebut.",
+    "Lingkungan Hidup sangat penting bagi kehidupan manusia karena didalamnya terdapat mahluk hidup maupun benda mati yang saling bergantung, jika lingkungan hidup tidak terpelihara maka akan terjadi pencemaran dan kerusakan lingkungan. Kondisi ini dapat mengakibatkan daya dukung, daya tampung, dan produktivitas Lingkungan Hidup menurun yang pada akhirnya menjadi beban sosial.",
+    "Manusia selalu memanfaatkan sumber daya alam lingkungan dalam memenuhi kebutuhan hidupnya yang identik dengan istilah pembangunan. Pembangunan yang terus berjalan selalu memanfaatkan lingkungan baik langsung maupun tidak langsung, meskipun perkembangan ilmu pengetahuan dan teknologi dapat mengatasi batas hambatan yang ditimbulkan alam, namun kenyataannya masalah dan kerusakan lingkungan sulit dihindari sehingga mengganggu dan mengancam keberadaan manusia dan habitat penghuninya.",
+    "Penggunaan sumber daya alam harus selaras, serasi, dan seimbang dengan fungsi Lingkungan Hidup. Sebagai konsekuensinya, maka kebijakan, rencana, dan/atau program pembangunan harus memperhatikan pelestarian Lingkungan Hidup. Oleh karena itu, Lingkungan Hidup di Aceh harus dilindungi dan dikelola dengan baik berdasarkan asas tanggung jawab, asas keberlanjutan, dan asas keadilan. Selain itu, pengelolaan Lingkungan Hidup harus dapat memberikan kemanfaatan ekonomi, sosial dan budaya bagi masyarakat Aceh.",
+    "Guna mencapai kondisi Lingkungan Hidup yang ideal tersebut diperlukanlah perencanaan perlindungan dan pengelolaan Lingkungan Hidup, yang tidak hanya mengatur kondisi Lingkungan Hidup, akan tetapi juga pengelolaan sumber daya alam secara efektif dan efisien, serta menyediakan arahan dan rencana bagi Pemerintah Aceh untuk melaksanakan berbagai kegiatan Perlindungan Dan Pengelolaan Lingkungan Hidup baik berupa kegiatan yang secara langsung maupun tidak langsung.",
+    "Untuk melaksanakan tujuan di atas, diperlukan payung hukum dalam bentuk Qanun Aceh tentang Rencana Perlindungan dan Pengelolaan Lingkungan Hidup sehingga memberikan kepastian hukum dalam perencanaan dan menjadi pedoman bagi Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan pemangku kepentingan lainnya."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "9 Mei 2023 M / 19 Syawal 1444 H",
+      "jabatan": "Pj. GUBERNUR ACEH",
+      "nama": "ACHMAD MARZUKI"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "9 Mei 2023 M / 19 Syawal 1444 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "BUSTAMI"
+    }
+  }
+}
