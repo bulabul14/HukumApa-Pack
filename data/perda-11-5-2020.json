@@ -1,0 +1,2954 @@
+{
+  "id": "perda-11-5-2020",
+  "slug": "perda-11-5-2020",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "5",
+  "tahun": 2020,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 5 Tahun 2020",
+  "judul": "Penyelenggaraan dan Pengelolaan Ibadah Haji dan Umrah",
+  "singkatan": "Qanun Aceh 5/2020 Haji dan Umrah",
+  "lembaran_negara": "Lembaran Aceh Tahun 2021 Nomor 4, Tambahan Lembaran Aceh Nomor 125",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 5 Tahun 2020",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/518badb2-5c29-4d8a-ba23-8f21cfa24fd7"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 24 Maret 2021.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding between The Government of Republic of Indonesia and The Free Aceh Movement), Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa penyelenggaraan dan pengelolaan ibadah haji dan umrah harus berjalan secara aman, nyaman dan tertib serta sesuai dengan ketentuan syariat Islam;",
+      "bahwa semakin meningkatnya daftar tunggu calon jamaah haji Aceh yang akan menunaikan Ibadah Haji, perlu adanya pengaturan penambahan kuota khusus;",
+      "bahwa penyelenggaraan dan pengelolaan ibadah haji dan umrah yang dilaksanakan oleh Pemerintah Pusat dan pihak swasta memerlukan peran aktif Pemerintah Aceh sehingga masyarakat mendapatkan jaminan keamanan, kenyamanan dan kepastian dalam pelaksanaannya;",
+      "bahwa berdasarkan ketentuan Pasal 16 ayat (2) huruf e, Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, penyelenggaraan dan pengelolaan ibadah haji sesuai dengan peraturan perundang-undangan merupakan salah satu urusan wajib lainnya yang menjadi kewenangan Pemerintahan Aceh sebagai pelaksanaan keistimewaan Aceh yang diatur lebih lanjut dalam Qanun Aceh;",
+      "bahwa berdasarkan ketentuan Pasal 36, Pasal 45 dan Pasal 99 Undang-Undang Nomor 8 Tahun 2019 tentang Penyelenggaraan Ibadah Haji dan Umrah, sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja, Pemerintah Aceh dan Pemerintah Kabupaten/ Kota ikut bertanggungjawab dalam penyelenggaraan ibadah haji dan umrah;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf f, perlu membentuk Qanun Aceh tentang Penyelenggaraan dan Pengelolaan Ibadah Haji dan Umrah;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6), Pasal 18B Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 11 Tahun 2010 tentang Cagar Budaya (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 5168);",
+      "Undang-Undang 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58 Tambahan Lembaran Negara Republik Indonesia Nomor 5606);",
+      "Undang-Undang Nomor 8 Tahun 2019 tentang Penyelenggaraan Ibadah Haji dan Umrah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 75 Tambahan Lembaran Republik Indonesia Nomor 6338) sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 245 Tambahan Lembaran Republik Indonesia Nomor 6573);",
+      "Peraturan Presiden Nomor 11 Tahun 2010 tentang Kerjasama Pemerintah Aceh dengan Lembaga atau Badan di Luar Negeri;"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENYELENGGARAAN DAN PENGELOLAAN IBADAH HAJI DAN UMRAH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari Daerah Provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Republik Indonesia tahun 1945 yang dipimpin seorang Bupati/Walikota"
+                },
+                {
+                  "label": "3",
+                  "teks": "Menteri adalah menteri yang menyelenggarakan urusan agama bidang Haji dan Umrah."
+                },
+                {
+                  "label": "4",
+                  "teks": "Wali Nanggroe adalah seorang pemimpin yang bersifat personal dan independen yang memimpin lembaga Wali Nanggroe."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh."
+                },
+                {
+                  "label": "6",
+                  "teks": "Bupati/Walikota adalah Kepala Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "label": "7",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "8",
+                  "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "9",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "10",
+                  "teks": "Kantor Wilayah Kementerian Agama Aceh yang selanjutnya disebut Kanwil Kemenag Aceh adalah instansi vertikal yang menyelenggarakan urusan tertentu dalam bidang agama di Aceh."
+                },
+                {
+                  "label": "11",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Kabupaten/Kota."
+                },
+                {
+                  "label": "12",
+                  "teks": "Kantor Kementerian Agama Kabupaten/Kota yang selanjutnya disebut Kantor Kemenag Kabupaten/Kota adalah instansi vertikal yang menyelenggarakan urusan tertentu dalam bidang agama di Kabupaten/Kota."
+                },
+                {
+                  "label": "13",
+                  "teks": "Ibadah Haji adalah rukun Islam kelima bagi orang yang mampu untuk melaksanakan serangkaian ibadah tertentu di Baitullah, Masyair, serta pada tempat, waktu, dan syarat tertentu."
+                },
+                {
+                  "label": "14",
+                  "teks": "Ibadah Umrah adalah berkunjung ke Baitullah di luar musim haji untuk melaksanakan rukun umrah."
+                },
+                {
+                  "label": "15",
+                  "teks": "Jamaah Haji adalah warga Negara Indonesia yang beragama Islam dan telah mendaftarkan diri untuk menunaikan Ibadah Haji sesuai dengan persyaratan yang ditetapkan."
+                },
+                {
+                  "label": "16",
+                  "teks": "Jamaah Haji Aceh adalah penduduk Aceh yang beragama Islam yang sudah terdaftar dan memenuhi persyaratan yang ditetapkan untuk menunaikan Ibadah Haji."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kuota Tambahan Khusus Haji Aceh adalah Kuota Tambahan Khusus Jamaah Haji Aceh Non-Reguler."
+                },
+                {
+                  "label": "18",
+                  "teks": "Jamaah Haji Aceh Kuota Tambahan Khusus adalah penduduk Aceh berwarga negara Indonesia yang beragama Islam yang sudah terdaftar dan memenuhi persyaratan yang ditetapkan sebagai pengisi Kuota Tambahan Khusus Jamaah Haji Aceh Non-Reguler."
+                },
+                {
+                  "label": "19",
+                  "teks": "Badan Haji Aceh yang selanjutnya disingkat dengan BHA adalah Satuan Kerja pada Pemerintah Aceh yang bertugas menyelenggarakan dan mengelola Kuota Tambahan Khusus Haji Aceh dan dibentuk sesuai dengan kebutuhan."
+                },
+                {
+                  "label": "20",
+                  "teks": "Penyelenggaraan dan Pengelolaan Ibadah Haji adalah kegiatan perencanaan, pengorganisasian, pelaksanaan, pengawasan, evaluasi, dan pelaporan Ibadah Haji."
+                },
+                {
+                  "label": "21",
+                  "teks": "Penyelenggaraan dan Pengelolaan Ibadah Umrah adalah kegiatan perencanaan, pengorganisasian, pelaksanaan, pengawasan, evaluasi, dan pelaporan Ibadah Umrah."
+                },
+                {
+                  "label": "22",
+                  "teks": "Penyelenggaraan Ibadah Haji Reguler adalah Penyelenggaraan Ibadah Haji yang dilaksanakan oleh Pemerintah dengan pengelolaan, pembiayaan dan pelayanannya bersifat umum."
+                },
+                {
+                  "label": "23",
+                  "teks": "Panitia Penyelenggaraan Ibadah Haji Aceh yang selanjutnya disingkat PPIHA adalah panitia haji yang mengelola pelayanan kepada jamaah haji di Aceh dan unsur pendukung lainnya."
+                },
+                {
+                  "label": "24",
+                  "teks": "Panitia Penyelenggaraan Ibadah Haji Kabupaten/Kota yang selanjutnya disebut PPIHK adalah panitia haji yang mengelola pelayanan kepada Jamaah Haji di Kabupaten/Kota dan unsur pendukung lainnya."
+                },
+                {
+                  "label": "25",
+                  "teks": "Petugas Haji Aceh yang selanjutnya disingkat PHA adalah petugas yang menyertai Jamaah Haji yang bertugas memberikan pelayanan berupa bimbingan Ibadah Haji, pelayanan umum dan pelayanan Kesehatan."
+                },
+                {
+                  "label": "26",
+                  "teks": "Kelompok Bimbingan Ibadah Haji dan Umrah yang selanjutnya disingkat KBIHU adalah kelompok yang menyelenggarakan bimbingan ibadah haji dan umrah yang telah mendapat izin dari Menteri."
+                },
+                {
+                  "label": "27",
+                  "teks": "Daerah Asal adalah tempat domisili atau keberangkatan Jamaah Haji Aceh dari Kabupaten/Kota dalam wilayah Aceh."
+                },
+                {
+                  "label": "28",
+                  "teks": "Embarkasi adalah tempat pemberangkatan Jamaah Haji ke Arab Saudi."
+                },
+                {
+                  "label": "29",
+                  "teks": "Debarkasi adalah tempat kedatangan Jamaah Haji dari Arab Saudi."
+                },
+                {
+                  "label": "30",
+                  "teks": "Pelayanan adalah perlakuan yang disediakan bagi Jamaah Haji Aceh atau Jamaah Haji Aceh Kuota Tambahan Khusus meliputi transportasi, akomodasi, konsumsi, kesehatan, pembinaan, keamanan, dan infrastruktur."
+                },
+                {
+                  "label": "31",
+                  "teks": "Wakaf Baitul Asyi adalah harta wakaf peninggalan masyarakat Aceh yang berada di Kerajaan Arab Saudi."
+                },
+                {
+                  "label": "32",
+                  "teks": "Dana Baitul Asyi adalah dana yang dihasilkan dari pengelolaan harta wakaf Baitul Asyi di Arab Saudi."
+                },
+                {
+                  "label": "33",
+                  "teks": "Penyelenggara Perjalanan Ibadah Umrah Aceh yang selanjutnya disingkat PPIUA adalah biro perjalanan wisata yang memiliki perizinan berusaha untuk menyelenggarakan perjalanan Ibadah Umrah yang mendapat rekomendasi dari Pemerintah Aceh."
+                },
+                {
+                  "label": "34",
+                  "teks": "Biaya Penyelenggaraan dan Pengelolaan Ibadah Haji Aceh yang selanjutnya disingkat BPPIHA adalah sejumlah dana yang digunakan untuk operasional penyelenggaraan dan pengelolaan Ibadah Haji Aceh kuota Tambahan khusus."
+                },
+                {
+                  "label": "35",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh yang selanjutnya disingkat APBA adalah rencana keuangan tahunan Pemerintah Aceh yang dibahas dan disetujui bersama oleh Gubernur dan DPRA serta ditetapkan dengan Qanun Aceh."
+                },
+                {
+                  "label": "36",
+                  "teks": "Anggaran Pendapatan dan Belanja Kabupaten/Kota yang selanjutnya disingkat APBK adalah rencana keuangan tahunan Pemerintah Kabupaten/Kota yang dibahas dan disetujui bersama oleh Bupati/Walikota dan DPRK serta ditetapkan dengan Qanun Kabupaten/Kota."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas ke-Aceh-an\" adalah penyelenggaraan dan pengelolaan Ibadah Haji dan Umrah dalam rangka pelaksanaan urusan wajib lainnya yang menjadi keistimewaan dan kekhususan Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas amanah\" adalah Pelayanan Penyelenggaraan Ibadah Haji dilaksanakan dengan penuh tanggung jawab dan menjaga kepercayaan Jemaah Haji yang diberikan kepada penyelenggara."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas keadilan\" bahwa Pelayanan Penyelenggaraan Ibadah Haji dan Umrah berpegang pada kebenaran, tidak berat sebelah, tidak memihak, dan tidak sewenang-wenang."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas kemaslahatan\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah harus dilaksanakan demi kepentingan Jemaah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas kemanfaatan\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah dilaksanakan demi memberikan manfaat kepada Jemaah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas keselamatan\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah harus dilaksanakan demi keselamatan Jemaah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas keamanan\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah harus dilaksanakan dengan tertib, nyaman, dan aman guna melindungi Jemaah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas profesionalitas\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah harus dilaksanakan dengan mempertimbangkan keahlian para pengelolanya. Hurufj Yang dimaksud dengan \"asas transparansi\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah dilakukan secara terbuka dan memudahkan akses masyarakat untuk memperoleh informasi terkait dengan Penyelenggaraan Ibadah Haji dan Umrah, pengelolaan keuangan, dan aset."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan \"asas akuntabilitas\" adalah bahwa Penyelenggaraan Ibadah Haji dan Umrah dilakukan dengan penuh tanggungjawab baik secara etik maupun hukum."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "ke-Islam-an;"
+                },
+                {
+                  "label": "b",
+                  "teks": "ke-Aceh-an;"
+                },
+                {
+                  "label": "c",
+                  "teks": "amanah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kemaslahatan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "keselamatan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kenyamanan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "profesionalitas;"
+                },
+                {
+                  "label": "j",
+                  "teks": "transparansi; dan"
+                },
+                {
+                  "label": "k",
+                  "teks": "akuntabilitas."
+                }
+              ],
+              "teks": "Penyelenggaraan dan Pengelolaan Ibadah Haji dan Umrah berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "“3"
+                }
+              ]
+            },
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memberikan pelayanan yang optimal dalam proses penyelenggaraan ibadah haji mulai dari tahap persiapan di Daerah Asal, Embarkasi, tempat pelaksanaan Ibadah Haji di Arab Saudi, Debarkasi sampai kembali ke Daerah Asal, agar Jamaah Haji memperoleh kemudahan, kenyamanan dan keamanan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "membantu mengurangi beban biaya bagi Jamaah Haji Reguler; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "menertibkan standarisasi biaya dan pelaksanaan Umrah agar adanya kepastian keberangkatan, kepulangan dan terhindar dari manipulasi."
+                }
+              ],
+              "teks": "Penyelenggaraan dan pengelolaan Ibadah Haji dan Umrah bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "wewenang dan tanggungjawab;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penyelenggara dan pengelola;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Kuota Tambahan Khusus Jamaah Haji Aceh;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Penyelenggaraan Kuota Tambahan Khusus Haji Aceh;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembinaan, pengawasan dan evaluasi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Pelayanan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "Baitul Asyi;"
+                },
+                {
+                  "label": "h",
+                  "teks": "Pengelolaan cagar budaya haji;"
+                },
+                {
+                  "label": "i",
+                  "teks": "perlindungan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "koordinasi dan kerjasama;"
+                },
+                {
+                  "label": "k",
+                  "teks": "pembiayaan; dan"
+                },
+                {
+                  "label": "l",
+                  "teks": "'pertanggungjawaban."
+                }
+              ],
+              "teks": "Ruang lingkup pengaturan dalam Qanun ini meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "WEWENANG DAN TANGGUNG JAWAB",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "kesatu",
+          "judul": "Wewenang",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh berwenang melaksanakan Penyelenggaraan dan Pengelolaan Ibadah Haji sebagai urusan wajib lainnya sesuai dengan keistimewaan dan kekhususan Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh berwenang mengawasi dan mengevaluasi Penyelenggaraan dan Pengelolaan Ibadah Umrah di Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Kabupaten/Kota berwenang melaksanakan Penyelenggaraan dan Pengelolaan Ibadah Haji pada tingkat Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Kabupaten/Kota berwenang mengawasi dan mengevaluasi Penyelenggaraan dan Pengelolaan Ibadah Umrah pada tingkat Kabupaten/Kota."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Tanggungjawab",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Penyelenggaraan dan Pengelolaan Ibadah Haji",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "7",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "menetapkan PPIHA;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "menetapkan PHA untuk disampaikan kepada Menteri;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "membagi dan menetapkan kuota haji Aceh ke dalam kuota haji Kabupaten/Kota untuk disampaikan kepada Menteri; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "memberikan santunan kecelakaan, kesehatan dan kematian, bagi Jamaah Haji sejak pelepasan jamaah dari Daerah Asal menuju ke Embarkasi dan dari Debarkasi ke Daerah Asal."
+                        }
+                      ],
+                      "teks": "Pemerintah Aceh dalam Penyelenggaraan dan Pengelolaan Ibadah Haji bertanggungjawab:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "proporsi jumlah penduduk muslim Kabupaten/Kota; dan/atau"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "proporsi jumlah daftar tunggu Jamaah Haji di setiap Kabupaten/Kota."
+                        }
+                      ],
+                      "teks": "Pembagian dan penetapan kuota sebagaimana dimaksud pada ayat (1) huruf c, didasarkan atas pertimbangan:"
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Pembagian dan penetapan kuota sebagaimana dimaksud pada ayat (2) dilaksanakan paling lama 14 (empat belas) hari setelah penetapan kuota Haji Indonesia."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pelaksanaan pembagian dan penetapan kuota sebagaimana dimaksud pada ayat (3) berkoordinasi dengan Kanwil Kemenag Aceh dan berpedoman pada Peraturan Menteri."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Ketentuan lebih lanjut mengenai santunan sebagaimana dimaksud pada ayat (1) huruf d diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "8",
+                  "penjelasan": [
+                    {
+                      "label": "Huruf a",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Huruf b",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Huruf c",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Huruf d",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Huruf e",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “bungong jaroe” adalah pemberian berupa cindera mata yang diberikan oleh pemerintah Kabupaten/Kota sesuai dengan kemampuan daerah setempat pada saat prosesi adat pelepasan keberangkatan Jamaah Haji. Bungong jaroe merupakan kegiatan adat yang hidup dan berkembang dalam masyarakat Aceh sehingga perlu peran Pemerintah Kabupaten/Kota."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "menyediakan transportasi bagi Jamaah Haji dari Daerah Asal ke Embarkasi dan dari Debarkasi ke Daerah Asal;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "menyediakan akomodasi bagi Jamaah Haji sebelum keberangkatan ke Embarkasi dan dari Debarkasi ke Daerah Asal;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "menyediakan konsumsi bagi Jamaah Haji sebelum keberangkatan ke Embarkasi dan dari Debarkasi ke Daerah Asal;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "melaksanakan bimbingan manasik Haji; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "menyediakan bungong jaroe sesuai dengan kemampuan keuangan daerah."
+                        }
+                      ],
+                      "teks": "Pemerintah Kabupaten/Kota dalam penyelenggaraan dan Pengelolaan Ibadah Haji bertanggungjawab:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Penyelenggaraan dan Pengelolaan Ibadah Umrah",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "9",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pemerintah Aceh dalam Penyelenggaraan dan Pengelolaan Ibadah Umrah bertanggungjawab melakukan pengawasan dan evaluasi terhadap pelaksanaan, pembinaan, Pelayanan, dan pelindungan yang dilakukan oleh PPIUA kepada Jamaah Umrah."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Penyelenggaraan dan Pengelolaan Ibadah Umrah sebagaimana dimaksud pada ayat (1) berkoordinasi dengan Menteri."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENYELENGGARA DAN PENGELOLA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penyelenggara dan Pengelola Ibadah Haji",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Umum",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "10",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas. kya"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Pemerintah Pusat;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Pemerintah Aceh; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "Pemerintah Kabupaten/Kota."
+                        }
+                      ],
+                      "teks": "Penyelenggara dan pengelola Ibadah Haji Reguler terdiri dari:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Penyelenggara Haji Khusus dilaksanakan oleh badan hukum setelah memenuhi perizinan berusaha dari Pemerintah Pusat."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Panitia Penyelenggara Ibadah Haji Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "11",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Pemerintah Aceh sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf b dalam pelayanan penyelenggaraan Ibadah Haji membentuk PPIHA."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "12",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "unsur Wali Nanggroe Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "unsur Majelis Permusyawaratan Ulama Aceh;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "unsur Dinas Syariat Islam Aceh;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "unsur Dinas Kesehatan Aceh;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "unsur Dinas Perhubungan Aceh;"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "unsur Kanwil Kemenag Aceh;"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "unsur Sekretariat Daerah Aceh;"
+                        },
+                        {
+                          "label": "h",
+                          "teks": "unsur Baitul Asyi, i."
+                        },
+                        {
+                          "label": "i",
+                          "teks": "unsur akademisi;"
+                        },
+                        {
+                          "label": "j",
+                          "teks": "unsur komunitas persaudaraan haji; dan"
+                        },
+                        {
+                          "label": "k",
+                          "teks": "unsur masyarakat."
+                        }
+                      ],
+                      "teks": "PPIHA sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf a terdiri dari:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Personalia PPIHA sebagimana di maksud pada ayat (1) ditetapkan dengan Keputusan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Petugas Haji Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "13",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "petugas bidang pelayanan umum;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "pembimbing Ibadah Haji; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "petugas bidang pelayanan kesehatan."
+                        }
+                      ],
+                      "teks": "PHA sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf b meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Gubernur menentukan alokasi kuota PHA untuk Pemerintah Aceh dan Pemerintah Kabupaten/Kota berdasarkan asas proporsionalitas."
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "jumlah Jamaah Haji;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "karakter budaya Kabupaten/Kota; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "jenis tugas PHA sebagaimana dimaksud pada ayat (1)."
+                        }
+                      ],
+                      "teks": "Asas proporsionalitas sebagaimana dimaksud pada ayat (2) mempertimbangkan kriteria:"
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pembebanan biaya alokasi PHA untuk Pemerintah Aceh bersumber dari APBA."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pembebanan biaya alokasi PHA untuk Kabupaten/Kota bersumber dari APBK."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "Dalam hal Pemerintah Kabupaten/Kota tidak menganggarkan biaya alokasi PHA, maka kuota PHA-nya menjadi kuota PHA Pemerintah Aceh."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "14",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pemerintah Aceh menerima permohonan calon PHA kouta Pemerintah Aceh dari masyarakat."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pemerintah Kabupaten/Kota yang telah mengalokasikan anggaran sebagaimana dimaksud dalam Pasal 13 ayat (5) mengusulkan calon PHA ke Pemerintah Aceh."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Calon PHA sebagaimana dimaksud pada ayat (1) dan ayat (2) diseleksi bersama oleh Pemerintah Aceh dan Kanwil Kemenag Aceh."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Calon PHA hasil seleksi sebagaimana dimaksud pada ayat (3) ditetapkan oleh Gubernur dan disampaikan kepada Menteri."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "15",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1) huruf a",
+                      "isi": [
+                        {
+                          "teks": "Memiliki KTP Aceh paling kurang 5 (lima) tahun terakhir."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf b",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf c",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf d",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf e",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf f",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf g",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf h",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf i",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas. Hurufj Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (1) huruf k",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf a",
+                      "isi": [
+                        {
+                          "teks": "Memiliki KTP Aceh paling kurang 5 (lima) tahun terakhir."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf b",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf c",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf d",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf e",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf f",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf g",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf h",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf i",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas. Hurufj Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf a",
+                      "isi": [
+                        {
+                          "teks": "Memiliki KTP Aceh paling kurang 5 (lima) tahun terakhir."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf b",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf c",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas. 1)"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf d",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf e",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf f",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3) huruf g",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (4)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "warga Negara Indonesia yang memiliki Kartu Tanda Penduduk Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "beragama Islam;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mampu membaca Al-Quran;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "laki-laki;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "berumur paling rendah 25 (dua puluh lima) tahun dan paling tinggi 55 (lima puluh lima) tahun saat mendaftar;"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "sehat jasmani, rohani dan bebas narkotika berdasarkan hasil pemeriksaan kesehatan dari rumah sakit pemerintah;"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "berkemampuan manajerial;"
+                        },
+                        {
+                          "label": "h",
+                          "teks": "memahami ilmu manasik haji dan alur perjalanan Ibadah Haji dan peraturan penghajian;"
+                        },
+                        {
+                          "label": "i",
+                          "teks": "diutamakan sudah menunaikan Ibadah Haji atau Umrah;"
+                        },
+                        {
+                          "label": "j",
+                          "teks": "diutamakan berpendidikan paling rendah Sarjana (strata 1) atau sederajat; dan"
+                        },
+                        {
+                          "label": "k",
+                          "teks": "diutamakan mampu berbahasa Arab, Inggris dan bahasa daerah yang ada di Aceh."
+                        }
+                      ],
+                      "teks": "PHA Bidang Pelayanan Umum sebagaimana dimaksud dalam Pasal 13 ayat (1) huruf a, harus memenuhi persyaratan sebagai berikut:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "warga Negara Indonesia yang yang memiliki Kartu Tanda Penduduk Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "beragama Islam;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mampu membaca Al-Quran;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "berumur paling rendah 30 (tiga puluh) tahun dan paling tinggi 65 (enam puluh lima) tahun saat mendaftar;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "sehat jasmani, rohani dan bebas narkotika berdasarkan hasil pemeriksaan kesehatan dari rumah sakit pemerintah;"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "berkemampuan manajerial;"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "sudah pernah menunaikan ibadah haji;"
+                        },
+                        {
+                          "label": "h",
+                          "teks": "memahami ilmu Figih Haji dan manasik Haji; dan"
+                        },
+                        {
+                          "label": "i",
+                          "teks": "diutamakan mampu berbahasa Arab, Inggris dan bahasa daerah yang ada di Aceh,"
+                        }
+                      ],
+                      "teks": "PHA Bidang Pembimbing Ibadah Haji sebagaimana dimaksud dalam Pasal 13 ayat (1) huruf b, harus memenuhi persyaratan sebagai berikut:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "warga Negara Indonesia yang memiliki Kartu Tanda Penduduk Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "beragama Islam;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mampu membaca Al-Qur'an, d."
+                        },
+                        {
+                          "label": "d",
+                          "teks": "berumur paling rendah 25 (dua puluh lima) tahun dan paling tinggi 55 (lima puluh lima) tahun saat mendaftar;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "sehat jasmani, rohani dan bebas narkotika berdasarkan hasil pemeriksaan kesehatan dari rumah sakit pemerintah"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "berprofesi dokter dan/atau perawat;"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "memiliki kemampuan dan komitmen terhadap pelayanan kesehatan jamaah haji; dan"
+                        },
+                        {
+                          "label": "h",
+                          "teks": "diutamakan mampu berbahasa Arab, Inggris dan bahasa daerah yang ada di Aceh."
+                        }
+                      ],
+                      "teks": "PHA bidang kesehatan sebagaimana dimaksud dalam Pasal 13 ayat (1) huruf c, harus memenuhi persyaratan sebagai berikut:"
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Persyaratan PHA selain sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) juga harus mempertimbangkan persyaratan lainnya yang ditetapkan oleh Menteri."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "16",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pelatihan dan pembekalan PHA dilaksanakan oleh Pemerintah Aceh bekerjasama dengan Kanwil Kemenag Aceh."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dalam pelaksanaan kerjasama pelatihan dan pembekalan PHA sebagaimana dimaksud pada ayat (1) Pemerintah Aceh menyediakan biaya uang saku, transportasi, akomodasi dan konsumsi bagi peserta PHA selama pelatihan dan pembekalan."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penyelenggara dan Pengelola Ibadah Umrah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggara dan Pengelola Ibadah Umrah di Aceh dilaksanakan oleh PPIUA."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberangkatkan melalui Bandara Sultan Iskandar Muda menuju Bandara King Abdul Aziz Jeddah atau Bandara lainnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan manasik umrah kepada Jamaah Umrah paling kurang 1 (satu) minggu sebelum keberangkatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyampaikan kepastian tanggal berangkat, visa, penerbangan dan hotel di Arab Saudi paling lambat 1 (satu) bulan setelah pendaftaran;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memberangkatkan jamaah paling lambat 6 (enam) bulan setelah pendaftaran; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengutip biaya perjalanan Ibadah Umrah sesuai dengan standar yang telah ditetapkan oleh Menteri."
+                    }
+                  ],
+                  "teks": "PPIUA dalam memberangkatkan Jamaah Umrah yang berasal dari Aceh berkewajiban:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal PPIUA gagal memberangkatkan Jamaah Umrah sebagaimana dimaksud pada ayat (2), PPIUA wajib mengembalikan biaya perjalanan ibadah umrah yang telah disetor kepada calon Jamaah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Aceh dapat mengusulkan pencabutan perizinan berusaha kepada Pemerintah Pusat bagi PPIUA yang tidak melaksanakan kewajibannya sebagaimana dimaksud pada ayat (2) dan ayat (3). (5)"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Aceh dapat mengintruksikan Pemerintah Kabupaten/Kota untuk mencabut Surat Izin Tempat Usaha (SITU) dan Surat Izin Usaha Perdagangan (SIUP) bagi PPIUA yang tidak melaksanakan kewajibannya sebagaimana dimaksud pada ayat (2) dan ayat (3)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "KUOTA TAMBAHAN KHUSUS JAMAAH HAJI ACEH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Paduka Yang Mulia Wali Nanggroe Aceh dan Gubernur dapat mengajukan permohonan Kuota Tambahan Khusus Jamaah Haji Aceh kepada Pemerintah Kerajaan Arab Saudi melalui Pemerintah Pusat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kuota Tambahan Khusus Jamaah Haji Aceh sebagaimana dimaksud pada ayat (1) merupakan Kuota Tambahan Khusus Jamaah Haji Aceh Non Reguler yang diberikan oleh Pemerintah Kerajaan Arab Saudi untuk melaksanakan Ibadah Haji melalui Pemerintah Indonesia."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kuota Tambahan Khusus Jamaah Haji Aceh sebagaimana dimaksud pada ayat (2) hanya diberikan kepada Jamaah Haji Aceh dan tidak dapat dialihkan menjadi kuota nasional."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Kuota Tambahan Khusus Jamaah Haji Aceh sebagaimana dimaksud pada ayat (2) tidak mempengaruhi penetapan jumlah Kuota Haji Reguler Aceh yang bersumber dari kuota haji nasional tahunan. ,"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Kuota Tambahan Khusus Jamaah Haji Aceh sebagaimana dimaksud pada ayat (2) tidak mempengaruhi atau mengurangi porsi alokasi Anggaran Pendapatan dan Belanja Negara untuk pembiayaan penyelenggaraan haji reguler Aceh."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Jamaah yang melaksanakan ibadah Haji melalui kuota Tambahan Khusus Jamaah Haji Aceh memiliki hak dan kewajiban yang sama seperti Jamaah Haji Kuota Reguler Aceh lainnya."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Jamaah Haji Aceh Kuota Tambahan Khusus memiliki hak yang sama seperti Jamaah Haji Aceh Reguler dalam hal pengembalian biaya living cost dan penerimaan porsi pembagian harta wagaf Baitul Asyi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pembiayaan Kuota Tambahan Khusus Haji Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembiayaan penyelenggaraan dan pengelolaan Kuota Tambahan Khusus Haji Aceh bersumber dari BPPIHA, APBA, APBK dan/atau lainnya yang sah dan tidak mengikat."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "petang"
+                    },
+                    {
+                      "label": "a",
+                      "teks": "penerbangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pelayanan akomodasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelayanan konsumsi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelayanan transportasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pelayanan di Arafah, Mudzalifah, dan Mina;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "perlindungan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pelayanan di Embarkasi atau Debarkasi;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pelayanan keimigrasian;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pertanggungan asuransi syariah dan perlindungan lainnya;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "dokumen perjalanan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "biaya hidup;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "pembinaan Jamaah Haji di tanah air dan di Arab Saudi;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "pelayanan umum di dalam negeri dan di Arab Saudi; dan"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pengelolaan BHA."
+                    }
+                  ],
+                  "teks": "Pembiayaan penyelenggaraan dan pengelolaan Kuota Tambahan Khusus Haji Aceh meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pembiayaan sebagaimana dimaksud pada ayat (2) disetor melalui Bank Syariah milik Pemerintah Aceh, Pemerintah Kabupaten/Kota dan/atau Pemerintah Pusat."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PENYELENGGARAAN KUOTA TAMBAHAN KHUSUS HAJI ACEH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penyelenggara",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggaraan Kuota Tambahan Khusus Haji Aceh menjadi tanggungjawab Pemerintah Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "membentuk BHA;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan besaran BPPIHA tahunan untuk Kuota Tambahan Khusus Haji Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membentuk PPIHA; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menetapkan personil PHA tambahan untuk Kuota Tambahan Khusus Haji Aceh."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam melaksanakan tanggung jawab sebagaimana dimaksud pada ayat (1) berwenang:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Badan Haji Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "BHA dapat dibentuk oleh Gubernur sesuai dengan kebutuhan yang berada di bawah dan bertanggungjawab kepada Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "BHA berwenang menjalankan tugas dan fungsi penyelenggaraan dan pengelolaan Kuota Tambahan Khusus Haji Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "BHA dalam melaksanakan tanggung jawabnya berkoordinasi dengan Pemerintah Kerajaan Arab Saudi, Kanwil Kemenag Aceh, Pemerintah Kabupaten/Kota, dan pihak terkait lainnya."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pendaftaran;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penentuan persyaratan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelunasan BPPIHA;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengembalian BPPIHA;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengisian kuota;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pelayanan dokumen perjalanan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "penyediaan akomodasi;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "penyediaan konsumsi;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pelayanan transportasi;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pelayanan kesehatan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pengaturan PPIHA;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "penetapan personil PHA kuota khusus;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "pembinaan;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pengawasan;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "evaluasi; dan"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "pelaporan."
+                    }
+                  ],
+                  "teks": "Penyelenggaraan dan pengelolaan oleh BHA mencakup:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Pembentukan BHA sebagaimana dimaksud dalam Pasal 20 ayat (2) huruf a diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PEMBINAAN, PENGAWASAN DAN EVALUASI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pembinaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembinaan Jamaah Haji meliputi penyuluhan dan bimbingan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyuluhan dan bimbingan bagi Jamaah Haji dilaksanakan mulai dari tahap persiapan, pelaksanaan manasik, perjalanan, pelaksanaan Ibadah Haji di Arab Saudi, dan sampai kembali ke Asrama Haji Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilaksanakan secara terencana, terstruktur, terukur, dan terpadu sesuai dengan standar pembinaan yang ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan bagi Jamaah Haji yang masuk dalam kategori berhak melunasi Biaya Penyelenggara Ibadah Haji dan BPPIHA dalam alokasi kuota reguler dan kuota khusus Haji Aceh tahun berjalan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam melaksanakan pembinaan Jamaah Haji sebagaimana dimaksud pada ayat (1) dilaksanakan dengan menggunakan panduan pembinaan Jamaah Haji Aceh."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Panduan pembinaan Jamaah Haji disusun oleh SKPA yang menyelenggarakan urusan pemerintahan bidang Syariat Islam."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Selain pembinaan sebagaimana dimaksud dalam Pasal 25 ayat (1) Jamaah Haji Aceh juga mendapatkan pembinaan pasca Haji."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaan pasca Haji sebagaimana dimaksud pada ayat (1) dilaksanakan oleh SKPA dan SKPK yang menyelenggarakan urusan pemerintahan bidang Syariat Islam bekerja sama dengan komunitas Persaudaraan Haji."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pembinaan ibadah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembinaan muamalah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pembinaan akhlak. Bagiari Kedua Penanggung Jawab Pembinaan"
+                    }
+                  ],
+                  "teks": "pembinaan pasca Haji sebagaimana dimaksud pada ayat (2) meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh, Pemerintah Kabupaten/Kota dan/atau Kantor Kemenag Kabupaten/Kota bertanggung jawab menyelenggarakan pembinaan bagi Jamaah Haji pada masing-masing Kabupaten/Kota sesuai dengan kewenangannya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Kelompok Bimbingan Ibadah Haji dan Umrah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Bimbingan manasik haji dan umrah selain yang diselenggarakan oleh Pemerintah Kabupaten/Kota dapat diselenggarakan oleh KBIHU."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "berbadan hukum yayasan atau perkumpulan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki izin dari Kementrian Agama;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mempunyai susunan pengurus yang tidak dijabat oleh Pegawai Negeri Sipil Kementerian Agama yang masih aktif; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki tenaga pembimbing yang mempunyai kompetensi di bidang perjalanan haji, kesehatan, dan manasik haji yang dibuktikan dengan sertifikat pembimbing manasik."
+                    }
+                  ],
+                  "teks": "KBIHU sebagaimana di maksud pada ayat (1) harus memenuhi persyaratan sebagai berikut:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai persyaratan memperoleh izin KBIHU, evaluasi, standar bimbingan dan pendampingan, serta akreditasi KBIHU sesuai dengan Peraturan Menteri."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Bimbingan Manasik Haji dan Umrah sebagaimana dimaksud pada ayat (1) dilaksanakan sebelum keberangkatan. (5)"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemberian materi bimbingan manasik haji dan umrah sebagaimana dimaksud pada ayat (2) diberikan dalam bentuk teori dan praktik dengan berpedoman pada panduan Manasik haji dan umrah yang dikeluarkan oleh SKPA yang menyelenggarakan urusan pemerintahan bidang Syariat Islam."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Pengawasan dan Evaluasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengawasan dan evaluasi Penyelenggaraan dan Pengelolaan Ibadah Haji dan Umrah oleh Pemerintah Aceh dilakukan secara internal dan eksternal."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawasan dan evaluasi internal sebagaimana dimaksud pada ayat (1) dilakukan oleh DPRA dan Inspektorat Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengawasan dan evaluasi eksternal sebagaimana dimaksud pada ayat (1) dilakukan oleh Badan Pemeriksa Keuangan Republik Indonesia dan masyarakat."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengawasan dan Evaluasi Penyelenggaraan dan Pengelolaan Ibadah Haji dan Umrah oleh Pemerintah Kabupaten/Kota dilakukan secara internal dan eksternal."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawasan dan evaluasi internal sebagaimana dimaksud pada ayat (1) dilakukan oleh DPRK dan Inspektorat Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengawasan dan evaluasi eksternal sebagaimana dimaksud pada ayat (1) dilakukan oleh Badan Pemeriksa Keuangan Republik Indonesia dan masyarakat."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PELAYANAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Transportasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Kabupaten/Kota bertanggungjawab memberikan pelayanan transportasi kepada Jamaah Haji Kabupaten/Kota selama keberangkatan dan kepulangan Ibadah Haji."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan trasportasi kepada Jamaah Haji sebagaimana yang dimaksud pada ayat (1) meliputi transportasi darat, laut dan udara dari daerah asal ke Embarkasi dan dari Debarkasi ke Daerah asal."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sewa mobil/bus;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tiket pesawat dan kapal pergi pulang;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "asuransi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengamanan (,) d.. pengamanan dan pramuantar;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Pelayanan bagasi; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "makan, minum dan snack pergi pulang."
+                    }
+                  ],
+                  "teks": "Komponen Pembiayaan Pelayanan transportasi darat, laut dan udara Jamaah Haji dari Daerah Asal ke Embarkasi dan dari Debarkasi ke Daerah Asal sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Transportasi Jamaah Haji darat bersifat khusus (carter) dan bukan transportasi umum (reguler)."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pelayanan transportasi Jamaah Haji dari Daerah Asal menuju Embarkasi dan dari Debarkasi ke Daerah Asal dilaksanakan oleh PPIHK."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Penyedia transportasi adalah perusahaan trasportasi berbadan hukum."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Standar biaya Pelayanan transportasi Jamaah Haji sebagaimana dimaksud pada ayat (2) dan ayat (3) ditetapkan dengan Keputusan Bupati/Walikota."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Biaya Pelayanan transportasi sebagaimana dimaksud pada ayat (7) diberikan kepada Jamaah Haji reguler yang berangkat haji pada tahun berjalan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukupjelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tanggung jawab Pemerintah Kabupaten/Kota terhadap Pelayanan Jamaah Haji sebagaimana dimaksud dalam Pasal 28 dibebankan pada APBK."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dapat menyediakan angkutan transportasi darat bagi Jamaah Haji Aceh di Arab Saudi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyediaan angkutan transportasi sebagaimana dimaksud pada ayat (1) berkoordinasi dengan Pemerintah Pusat dan/atau Pemerintah Arab Saudi."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pelayanan transportasi sebagaimana dimaksud dalam Pasal 28 dan Pasal 30 wajib memperhatikan aspek keamanan, keselamatan, kenyamanan, dan efisiensi serta melaksanakannya sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Akomodasi dan Konsumsi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Kabupaten/Kota wajib menyediakan akomodasi bagi Jamaah Haji reguler tanpa memungut biaya tambahan dari Jamaah Haji di luar biaya haji yang telah ditetapkan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Akomodasi bagi Jamaah Haji reguler harus memenuhi standar kelayakan dengan memperhatikan aspek kesehatan, keamanan, kenyamanan, dan kemudahan Jamaah Haji dari Daerah Asal ke Embarkasi dan dari Debarkasi ke Daerah Asal. Pasal Li"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "33",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Kabupaten/Kota wajib menyediakan konsumsi bagi Jamaah Haji reguler tanpa memungut biaya tambahan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Konsumsi diberikan kepada Jamaah Haji selama di Daerah Asal menuju Embarkasi dan dari Debarkasi menuju Daerah Asal."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan konsumsi dilakukan oleh PPIHK."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyediaan konsumsi kepada Jamaah Haji dilakukan dengan memenuhi standar kesehatan, kebutuhan gizi, tepat waktu, tepat jumlah, cita rasa Aceh dan Nusantara."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dapat menyediakan akomodasi dan konsumsi bagi Jamaah Haji Aceh di Arab Saudi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyediaan akomodasi dan konsumsi sebagaimana dimaksud pada ayat (1) berkoordinasi dengan Pemerintah Pusat dan/atau Pemerintah Arab Saudi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Kesehatan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Kabupaten/Kota bertanggung jawab memberikan Pelayanan kesehatan kepada calon Jamaah Haji pada masa persiapan dan kepada Jamaah Haji pada masa pemulangan berdasarkan standar yang ditetapkan oleh Menteri Kesehatan Republik Indonesia."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan kesehatan pada masa persiapan mulai dari pemberangkatan dari Daerah Asal menuju Debarkasi Banda Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan kesehatan pada masa pemulangan mulai dari Debarkasi Banda Aceh ke Daerah Asal."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pencegahan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pertolongan pertama;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pemeliharaan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pemeriksaan; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengobatan. 9"
+                    }
+                  ],
+                  "teks": "Pelayanan kesehatan sebagaiman dimaksud pada ayat (2) dan ayat (3) meliputi tindakan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pelayanan Kesehatan mulai dari Embarkasi, perjalanan menuju Arab Saudi, di Arab Saudi, perjalanan kembali ke Debarkasi dan selama berada di Debarkasi, dilakukan oleh Tenaga Kesehatan Haji Aceh (TKHA) bekerjasama dengan Tenaga Kesehatan Haji Indonesia (TKHI) pada kloter yang bersangkutan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Infrastruktur",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "asrama haji dan fasilitasnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "teknologi informasi pelayanan penyelenggaraan haji; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pusat layanan haji terpadu."
+                    }
+                  ],
+                  "teks": "Infrastruktur pelayanan haji berupa pembangunan, pengembangan dan pemeliharaan sarana dan prasarana pendukung penyelenggaraan Ibadah Haji yang meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembangunan, pengembangan dan pemeliharaan infrastruktur dilaksanakan oleh Pemerintah Pusat, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "BAITUL ASYI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh berwenang menetapkan daftar penerima dana Baitul Asyi yang diamanahkan penyalurannya oleh Kerajaan Arab Saudi melalui Nazir yang ditunjuk."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dana Baitul Asyi diberikan dalam bentuk sejumlah uang atau dalam bentuk lainnya kepada masyarakat Aceh yang menunaikan Ibadah Haji sesuai ketentuan dalam ikrar wakaf Baitul Asyi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dana Baitul Asyi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "39",
+              "penjelasan": [
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Orang Aceh” adalah setiap individu yang lahir di Aceh atau memiliki garis keturunan Aceh, baik yang ada di Aceh maupun di luar Aceh dan mengakui dirinya sebagai orang Aceh (sesuai dengan Pasal 211 ayat (1) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh)"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jamaah Haji asal Aceh; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Orang Aceh yang menetap di Mekkah Arab Saudi."
+                    }
+                  ],
+                  "teks": "Dana Baitul Asyi diberikan kepada:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Kriteria Penerima",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "40",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jamaah Haji Aceh yang dibuktikan dengan Kartu Tanda Penduduk dan Kartu Keluarga; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mahasiswa Aceh yang menjadi tenaga musiman (temus) di musim haji atau menunaikan Ibadah Haji yang dibuktikan dengan paspor yang beralamat di Aceh,"
+                    }
+                  ],
+                  "teks": "Penerima dana Baitul Asyi dari Jamaah Haji asal Aceh sebagaimana dimaksud dalam Pasal 39 huruf a harus memenuhi persyaratan sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Orang Aceh yang menetap di Arab Saudi sebagaimana dimaksud dalam Pasal 39 huruf b mengikuti aturan Nazir Wagaf Baitul Asyi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Mekanisme Penyaluran Dana Wagaf Baitul Asyi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "41",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penerima dana wagaf Baitul Asyi diusulkan oleh Gubernur Aceh kepada Nazir Wagaf (pengelola) Baitul Asyi di Arab Saudi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Disalurkan secara tunai atau non tunai oleh Nazir Wagaf dibantu oleh petugas penghubung Pemerintah Aceh dan PHA yang ditunjuk."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Kerjasama Pengelolaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "42",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Wali Nanggroe Aceh dan Gubernur melakukan kerjasama dengan Nazir Baitul Asyi dalam rangka pengelolaan harta wakaf."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk melakukan kerja sama sebagaimana dimaksud pada ayat (1), Pemerintah Aceh berkewajiban menelusuri semua dokumen aset yang berkaitan dengan Baitul Asyi."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PENGELOLAAN CAGAR BUDAYA HAJI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "43",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "b",
+                  "teks": "asrama haji yang terletak di pulau rubiah kota Sabang; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "sumur haji yang terletak di gampong Kuta Timu Kota Sabang."
+                }
+              ],
+              "teks": "Cagar budaya haji Aceh meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kota Sabang berwenang dan bertanggung jawab melaksanakan pelestarian dan pengelolaan Cagar Budaya Haji sebagaimana dimaksud dalam Pasal 43."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perlindungan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengembangan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemanfaatan."
+                }
+              ],
+              "teks": "Pelestarian Cagar Budaya Haji meliputi:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelaksanaan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengawasan."
+                }
+              ],
+              "teks": "Pengelolaan Cagar Budaya Haji meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PERLINDUNGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “sebelum” adalah pada saat Jemaah haji dilepaskan dari daerah asal sampai ke Embarkasi oleh pejabat setempat. Yang dimaksud dengan “setelah” adalah adalah pada saat Jemaah haji tiba di Debarkasi sampai ke daerah asal."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur sesuai kewenangannya bertanggung jawab memberikan pelindungan kepada Jamaah Haji dan PHA sebelum dan setelah melaksanakan Ibadah Haji."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "hukum;"
+                },
+                {
+                  "label": "b",
+                  "teks": "keamanan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "jiwa;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kecelakaan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "kesehatan."
+                }
+              ],
+              "teks": "Pelindungan kepada Jamaah Haji dan PHA sebagaimana dimaksud pada ayat (1) terdiri atas pelindungan:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Perlindungan jiwa sebagaimana dimaksud pada ayat (2) huruf c, diberikan dalam bentuk santunan kematian sesuai kemampuan keuangan daerah."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam memberikan pelindungan kepada Jamaah Haji dan PHA sebagaimana dimaksud pada ayat (1), Gubernur berkoordinasi dengan kementerian dan lembaga terkait."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KOORDINASI DAN KERJASAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Pasal Ka"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur berkoordinasi dengan pimpinan instansi vertikal terkait di Aceh dan Pemerintah Kabupaten/Kota dalam Penyelenggaraan dan Pengelolaan Ibadah Haji. (2)"
+            },
+            {
+              "nomor": 2,
+              "teks": "Instansi vertikal sebagaimana dimaksud pada ayat (1) diantaranya adalah Kanwil Kemenag Aceh, Kantor Wilayah Direktorat Jenderal Kekayaan Negara Kementerian Keuangan, Kantor Wilayah Kementerian Hukum dan Hak Azasi Manusia, Kantor Otoritas Bandara dan Kantor Kesehatan Pelabuhan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pembiayaan untuk pembinaan Jamaah Haji dapat dibebankan pada APBA, APBK dan/atau Kanwil Kemenag Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembiayaan untuk akomodasi dan konsumsi Jamaah Haji dibebankan pada APBK."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pembiayaan dan atribut/kelengkapan untuk PHA dibebankan pada APBA dan/atau APBK serta sumber lainnya yang sah dan tidak mengikat."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pembiayaan untuk Pelatihan dan pembekalan PHA dibebankan pada APBA."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pembiayaan infrastruktur Pelayanan haji berupa pembangunan, pengembangan dan pemeliharaan sarana dan prasarana pendukung dilaksanakan sesuai ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 6,
+              "teks": "Pembiayaan untuk Pelayanan transportasi dari Daerah Asal ke Embarkasi dan dari Debarkasi ke Daerah Asal dibebankan pada APBK."
+            },
+            {
+              "nomor": 7,
+              "teks": "Pembiayaan untuk santunan kematian bagi Jamaah Haji dibebankan pada APBA sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PERTANGGUNGJAWABAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pelayanan dan pembiayaan untuk penyelenggaraan Ibadah Haji di Aceh diberikan dan dikelola oleh BHA."
+            },
+            {
+              "nomor": 2,
+              "teks": "BHA sebagaimana dimaksud pada ayat (1) wajib menyampaikan laporan pertanggungjawaban tentang pelayanan dan pengelolaan pembiayaan penyelenggaraan Ibadah Haji kepada Gubernur paling lambat 30 (tiga puluh) hari kerja setelah penyelenggaraan ibadah haji selesai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "49",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Ibadah Haji merupakan rukun Islam kelima yang wajib dilaksanakan oleh setiap orang Islam yang memenuhi syarat istitaah, baik secara finansial, fisik, maupun mental, sekali seumur hidup.",
+    "Di samping itu, kesempatan untuk menunaikan Ibadah Haji yang semakin terbatas juga menjadi syarat dalam menunaikan kewajiban Ibadah Haji. Sehubungan dengan hal tersebut, Penyelenggaraan Ibadah Haji harus didasarkan pada prinsip keadilan untuk memperoleh kesempatan yang sama bagi setiap warga negara Indonesia yang beragama Islam.",
+    "Pada dasarnya Penyelenggaraan Ibadah Haji merupakan tugas nasional karena jumlah Jemaah Haji Indonesia yang sangat besar, melibatkan berbagai instansi dan lembaga, baik dalam negeri maupun luar negeri, dan berkaitan dengan berbagai aspek, antara lain bimbingan, transportasi, kesehatan, akomodasi, dan keamanan. Di samping itu, Penyelenggaraan Ibadah Haji dilaksanakan di negara lain dalam waktu yang sangat terbatas yang menyangkut nama baik dan martabat bangsa Indonesia di luar negeri, khususnya di Arab Saudi. Di sisi lain adanya upaya untuk melakukan peningkatan kualitas Penyelenggaraan Ibadah Haji merupakan tuntutan reformasi dalam penyelenggaraan pemerintahan yang bersih dan tata kelola pemerintahan yang baik. Sehubungan dengan hal tersebut, Penyelenggaraan Ibadah Haji perlu dikelola secara profesional dan akuntabel dengan mengedepankan kepentingan Jemaah Haji dengan prinsip nirlaba.",
+    "Untuk menjamin Penyelenggaraan Ibadah Haji yang adil, profesional, dan akuntabel dengan mengedepankan kepentingan Jemaah, serta meningkatkan kualitas Penyelenggaraan Ibadah Haji secara terus-menerus dan berkesinambungan yang meliputi pembinaan, pelayanan, dan perlindungan terhadap Jemaah Haji sejak mendaftar sampai kembali ke tanah air.",
+    "Untuk menjamin Penyelenggaraan Ibadah Haji yang adil, profesional, dan akuntabel dengan mengedepankan kepentingan Jemaah, serta meningkatkan kualitas Penyelenggaraan Ibadah Haji secara terus-menerus dan berkesinambungan yang meliputi pembinaan, pelayanan, dan perlindungan terhadap Jemaah Haji sejak mendaftar sampai kembali ke tanah air. Pembinaan haji diwujudkan dalam bentuk pembimbingan, penyuluhan, dan penerangan kepada masyarakat dan Jemaah Haji. Pelayanan diwujudkan dalam bentuk pemberian layanan administrasi dan dokumen, transportasi, kesehatan, serta akomodasi dan konsumsi. Perlindungan diwujudkan dalam bentuk jaminan keselamatan dan keamanan Jemaah Haji selama menunaikan Ibadah Haji.",
+    "Karena Penyelenggaraan Ibadah Haji merupakan tugas nasional dan menyangkut martabat serta nama baik bangsa, kegiatan Penyelenggaraan Ibadah Haji menjadi tanggung jawab Pemerintah Pusat. Namun, partisipasi masyarakat merupakan bagian yang tidak terpisahkan dari sistem dan manajemen Penyelenggaraan Ibadah Haji. Partisipasi masyarakat tersebut direpresentasikan dalam Penyelenggaran Ibadah Haji Khusus dan bimbingan Ibadah Haji yang tumbuh dan berkembang dalam masyarakat. Untuk terlaksananya partisipasi masyarakat dengan baik, diperlukan pengaturan, pengawasan, dan pengendalian dalam rangka memberikan perlindungan kepada Jemaah Haji.",
+    "Di samping menunaikan Ibadah Haji, setiap warga negara Indonesia yang beragama Islam dianjurkan menunaikan Ibadah Umrah bagi yang mampu dalam rangka meningkatkan kualitas keimanannya. Ibadah Umrah juga dianjurkan bagi mereka yang telah menunaikan kewajiban Ibadah Haji. Karena minat masyarakat Aceh untuk menunaikan Ibadah Umrah sangat tinggi, perlu pengaturan agar masyarakat Aceh dapat menunaikan Ibadah Umrah dengan aman dan baik serta terlindungi kepentingannya. Pengaturan tersebut meliputi pembinaan, pelayanan administrasi, pengawasan kepada penyelenggara perjalanan ibadah umrah, dan perlindungan terhadap Jemaah Umrah.",
+    "Pelaksanaan Ibadah Haji merupakan rangkaian ibadah keagamaan yang telah dijamin dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Oleh karena itu, negara bertanggung jawab atas Penyelenggaraan Ibadah Haji sebagaimana diamanatkan dalam Pasal 29 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Secara nasional ketentuan yang mengatur mengenai Pelayanan Penyelenggaraan Ibadah Haji dan Umrah diatur dalam Undang-Undang Nomor 8 Tahun 2008 tentang Penyelenggaraan Ibadah Haji dan Umrah.",
+    "Setelah reformasi, terjadi pergeseran kekuasaan di Indonesia, terutama sekali dari kekuasaan yang sentralistik kepada desentralisasi. Secara umum pergeseran tersebut mengakibatkan daerah memiliki kewenangan yang lebih dalam mengatur rumah tanggannya. Berdasarkan ketentuan Pasal 18B Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, sistem pemerintahan Negara Kesatuan Republik Indonesia menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 mengakui: dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan Undang-Undang.",
+    "Berdasarkan perjalanan ketatanegaraan Republik Indonesia, Aceh merupakan satuan Pemerintahan Daerah yang bersifat khusus atau istimewa terkait dengan salah satu karakter khas sejarah perjuangan masyarakat Aceh yang memiliki ketahanan dan daya juang tinggi.",
+    "Ketahanan dan daya juang tinggi tersebut bersumber dari pandangan hidup yang berlandaskan syari'at Islam yang melahirkan budaya Islam yang kuat, sehingga Aceh menjadi daerah modal bagi perjuangan dalam merebut dan mempertahankan kemerdekaan Negara Kesatuan Republik Indonesia.",
+    "Berdasarkan beberapa pertimbangan di atas, atas persetujuan bersama Dewan Perwakilan Rakyat Republik Indonesia dan Presiden Republik Indonesia, Pemerintah Indonesia pada tanggal 1 Agustus 2006 telah mengesahkan dan mengundangkan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (UUPA).",
+    "Dalam Pasal 16 ayat (2) UUPA, dengan tegas diatur Urusan wajib lainnya yang menjadi kewenangan Pemerintahan Aceh yang merupakan pelaksanaan keistimewaan Aceh yang antara lain meliputi: a. penyelenggaraan kehidupan beragama dalam bentuk pelaksanaan syari'at Islam bagi pemeluknya di Aceh dengan tetap menjaga kerukunan hidup antarumat beragama, b. penyelenggaraan kehidupan adat yang bersendikan agama Islam, c. penyelenggaraan pendidikan yang berkualitas serta menambah materi muatan lokal sesuai dengan syari'at Islam, d. peran ulama dalam penetapan kebijakan Aceh, dan e. Penyelenggaraan Dan Pengelolaan Ibadah Haji sesuai dengan peraturan perundang-undangan.",
+    "Selanjutnya pada ketentuan ayat (4) Pasal 16 UUPA tersebut, disebutkan bahwa pelaksanaan ketentuan pelaksanaan keistimewaan Aceh tersebut diatur lebih lanjut dalam Qanun Aceh dengan berpedoman pada peraturan perundang-undangan.",
+    "Berkaitan dengan tindak lanjut tersebut, hanya 1 (satu) pelaksanaan keistimewaan Aceh sebagai amanah UUPA yang belum diatur dalam Qanun Aceh, yakni mengenai Penyelenggaraan Dan Pengelolaan Ibadah Haji sesuai dengan peraturan perundang-undangan.",
+    "Disamping itu berdasarkan ketentuan dalam Pasal 36, Pasal 45 dan Pasal 99 Undang-Undang Nomor 8 Tahun 2019 tentang Penyelenggaraan Ibadah Haji dan Umrah, Pemerintah Aceh dan Pemerintah Kabupaten/Kota ikut bertanggungjawab dalam Penyelenggaraan Ibadah Haji dan Umrah.",
+    "Oleh karena itu, dengan berlandaskan pada ketentuan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan Undang-Undang Nomor 8 Tahun 2019 tentang Penyelenggaraan Ibadah Haji dan Umrah, maka pengaturan tentang Pelayanan Penyelenggaraan Ibadah Haji dan Umrah perlu diatur dalam suatu Qanun Aceh."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "30 Desember 2020 M / 15 Jumadil Awal 1442 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "24 Maret 2021 M / 10 Sya'ban 1442 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "TAQWALLAH"
+    }
+  }
+}

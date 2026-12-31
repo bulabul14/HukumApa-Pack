@@ -1,0 +1,975 @@
+{
+  "id": "perda-11-7-2012",
+  "slug": "perda-11-7-2012",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "7",
+  "tahun": 2012,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 7 Tahun 2012",
+  "judul": "Dana Abadi Pengembangan Sumber Daya Manusia Aceh",
+  "singkatan": "Qanun Aceh 7/2012 Dana Abadi SDM Aceh",
+  "lembaran_negara": "Lembaran Aceh Tahun 2012 Nomor 7",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 7 Tahun 2012",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/41bab9e0-85d8-4048-b946-597aca9dec2d"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut dan dinyatakan tidak berlaku oleh Qanun Aceh Nomor 6 Tahun 2025 tentang Dana Abadi Pendidikan Aceh. Salinan PDF JDIH (11 hlm.) mengosongkan tanggal hari pada November 2012 dan tidak menyertakan Penjelasan.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 6 Tahun 2025",
+        "slug": "perda-11-6-2025",
+        "tanggal": "2025-06-26",
+        "catatan": "Mencabut dan menyatakan tidak berlaku Qanun Aceh Nomor 7 Tahun 2012."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa pendidikan yang diselenggarakan di Aceh merupakan satu kesatuan dengan sistem pendidikan nasional yang disesuaikan dengan karakteristik, potensi, dan kebutuhan masyarakat setempat;",
+      "bahwa pendidikan sebagai upaya pengembangan sumber daya manusia untuk mengantarkan penduduk Aceh kepada kehidupan yang lebih berkualitas perlu didukung dengan pendanaan yang memadai dan berkelanjutan;",
+      "bahwa berdasarkan ketentuan dalam Pasal 295 Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan dan Pasal 45 Qanun Aceh Nomor 5 Tahun 2008 tentang Penyelenggaraan Pendidikan, Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat membentuk Dana Abadi Pendidikan untuk menjamin kelangsungan pembiayaan pendidikan yang diatur dengan Qanun tersendiri;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, sampai dengan huruf d, perlu membentuk Qanun Aceh tentang Dana Abadi Pengembangan Sumber Daya Manusia Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6), Pasal 18A dan Pasal 18B Undang-Undang Dasar Negara Kesatuan Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Peraturan Pemerintah Nomor 48 Tahun 2008 tentang Pendanaan Pendidikan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 91, Tambahan Lembaran Negara Republik Indonesia Nomor 4864);",
+      "Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 23, Tambahan Lembaran Negara Republik Indonesia Nomor 5105) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 66 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 5157);",
+      "Qanun Aceh Nomor 1 Tahun 2008 tentang Pengelolaan Keuangan Aceh (Lembaran Daerah Aceh Tahun 2008 Nomor 01, Tambahan Lembaran Daerah Aceh Nomor 11);",
+      "Qanun Aceh Nomor 5 Tahun 2008 tentang Penyelenggaraan Pendidikan (Lembaran Daerah Aceh Tahun 2008 Nomor 05, Tambahan Lembaran Daerah Aceh Nomor 15);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG DANA ABADI PENGEMBANGAN SUMBER DAYA MANUSIA ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "3",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "4",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Daerah Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "5",
+                  "teks": "Dana Abadi Pengembangan Sumber Daya Manusia Aceh yang selanjutnya disebut Dana Abadi Pengembangan SDM Aceh adalah dana yang bersifat lestari yang disisihkan untuk pembangunan Sumber Daya Manusia Aceh."
+                },
+                {
+                  "label": "6",
+                  "teks": "Investasi adalah penempatan aset untuk memperoleh keuntungan baik dalam jangka pendek maupun jangka panjang."
+                },
+                {
+                  "label": "7",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh yang selanjutnya disingkat APBA merupakan rencana keuangan tahunan Pemerintah Aceh yang dibahas dan disetujui bersama oleh Gubernur dan DPRA serta ditetapkan dengan Qanun."
+                },
+                {
+                  "label": "8",
+                  "teks": "Badan Pengelola Dana Abadi Pengembangan Sumber Daya Manusia Aceh selanjutnya disebut BAPELDA PASDAM Aceh adalah lembaga yang dibentuk untuk melaksanakan tugas pengelolaan Dana Abadi Pengembangan SDM Aceh sesuai dengan Qanun Aceh ini."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "TUJUAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dana Abadi Pengembangan SDM Aceh bertujuan untuk membiayai pengembangan sumber daya manusia Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "beasiswa;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penghargaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "riset;"
+                },
+                {
+                  "label": "d",
+                  "teks": "dana pendamping; dan/atau"
+                },
+                {
+                  "label": "e",
+                  "teks": "bantuan pendidikan."
+                }
+              ],
+              "teks": "Pengembangan sumber daya manusia Aceh sebagaimana di maksud dalam Pasal 2 meliputi :"
+            },
+            {
+              "nomor": 2,
+              "teks": "Beasiswa dan bantuan biaya pendidikan sebagaimana dimaksud pada ayat (1) diberikan untuk program pendidikan di dalam dan luar negeri."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "SUMBER",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Dana Cadangan Pemerintah Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Dana Otonomi Khusus;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Tambahan Dana Bagi Hasil Migas;dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "Pendapatan lain-lain yang sah."
+                }
+              ],
+              "teks": "Dana Abadi Pengembangan SDM Aceh bersumber dari :"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Bilyet Giro Dana Abadi Pendidikan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Bilyet Giro Dana Cadangan Pendidikan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Bilyet Giro Dana Cadangan Umum;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Deposito Dana Abadi Pendidikan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "Deposito Dana Cadangan Umum."
+                }
+              ],
+              "teks": "Dana Cadangan Pemerintah Aceh sebagaimana dimaksud pada ayat (1) huruf a meliputi :"
+            },
+            {
+              "nomor": 3,
+              "teks": "Dana cadangan sebagaimana dimaksud pada ayat (2), selanjutnya digabungkan menjadi modal awal BAPELDA PASDAM Aceh, yang di simpan dalam 1 (satu) rekening deposito BAPELDA PASDAM Aceh pada Bank Aceh Syariah."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dana Abadi Pengembangan SDM Aceh sebagaimana dimaksud pada ayat (1) sebesar 2% (dua persen) dari total Anggaran Belanja APBA setiap tahunnya yang disampaikan oleh Pemerintah Aceh."
+            },
+            {
+              "nomor": 5,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Sumbangan atau bantuan yang tidak mengikat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Wakaf;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Infak dan Shadaqah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Hibah; dan/atau"
+                },
+                {
+                  "label": "e",
+                  "teks": "Wasiat."
+                }
+              ],
+              "teks": "Dana Abadi Pengembangan SDM Aceh yang bersumber dari pendapatan lain-lain yang sah sebagaimana dimaksud pada ayat (1) huruf d, bersumber dari:"
+            },
+            {
+              "nomor": 6,
+              "teks": "Dana Abadi Pengembangan SDM Aceh sebagaimana di maksud pada ayat (5) huruf a sampai dengan huruf e, ditempatkan dalam rekening tersendiri oleh BAPELDA PASDAM Aceh pada Bank Aceh Syariah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PENEMPATAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dana Abadi Pengembangan SDM Aceh sebagaimana dimaksud dalam Pasal 4 ayat (1) ditempatkan pada rekening BAPELDA PASDAM Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "BADAN PENGELOLA DANA ABADI PENGEMBANGAN SUMBER DAYA MANUSIA ACEH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pembentukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dengan Qanun ini dibentuk Badan Pengelola Dana Abadi Pengembangan Sumber Daya Manusia Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "BAPELDA PASDAM Aceh sebagaimana dimaksud pada ayat (1) merupakan lembaga non struktural pada Pemerintah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "BAPELDA PASDAM Aceh sebagaimana dimaksud pada ayat (1) mengelola Dana Abadi Pengembangan SDM Aceh dan sumber-sumber lain-lain yang sah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Susunan dan Kedudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Unsur Pengarah; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Unsur Pelaksana."
+                    }
+                  ],
+                  "teks": "Susunan organisasi BAPELDA PASDAM Aceh, terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Ketua merangkap anggota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Wakil Ketua merangkap anggota; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Anggota, berjumlah 5 (lima) orang."
+                    }
+                  ],
+                  "teks": "Unsur Pengarah sebagaimana dimaksud pada ayat (1), huruf a, terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Sekretariat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Divisi Keuangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Divisi Beasiswa;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Divisi Penghargaan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Divisi Riset;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Divisi Dana Pendamping; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "Divisi Bantuan Pendidikan."
+                    }
+                  ],
+                  "teks": "Unsur Pelaksana sebagaimana dimaksud pada ayat (1), huruf b, terdiri dari:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Sub Bagian Umum dan Rumah Tangga; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Sub Bagian Program dan Perencanaan."
+                    }
+                  ],
+                  "teks": "Sekretariat sebagaimana dimaksud pada ayat (3) huruf a, terdiri dari:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Masing-masing Divisi sebagaimana dimaksud pada ayat (3) huruf b, sampai dengan huruf g terdiri paling banyak 2 (dua) Sub Divisi."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ketua sebagaimana dimaksud dimaksud dalam Pasal 7 ayat (2) huruf a merupakan kepala BAPELDA PASDAM Aceh berada di bawah dan bertanggung jawab kepada Gubernur Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wakil Ketua dan anggota sebagaimana dimaksud dalam Pasal 7 ayat (2) huruf b dan huruf c berada di bawah dan bertanggung jawab kepada Ketua."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sekretariat sebagaimana dimaksud dalam Pasal 7 ayat (3) huruf a dipimpin oleh seorang Kepala Sekretariat berada di bawah dan bertanggung jawab kepada Kepala BAPELDA PASDAM Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Masing-masing Divisi sebagaimana dimaksud dalam Pasal 7 ayat (3) huruf b sampai dengan huruf g dipimpin oleh seorang Kepala Divisi berada di bawah dan bertanggung jawab kepada Kepala Sekretariat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masing-masing Sub Bagian sebagaimana dimaksud dalam Pasal 7 ayat (4) huruf a dan huruf b dipimpin oleh seorang Kepala Sub Bagian berada di bawah dan bertanggung jawab kepada Kepala Sekretariat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Masing-masing Sub Divisi sebagaimana dimaksud dalam Pasal 7 ayat (5) dipimpin oleh seorang Kepala Sub Divisi berada di bawah dan bertanggung jawab kepada Kepala Divisi"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Tugas, Fungsi dan Kewenangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyusun Rencana Kerja Tahunan (RKT);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan syarat-syarat dalam menerima dana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan penerima dana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengusahakan sumber-sumber dana lain yang sah untuk Dana Abadi Pengembangan SDM Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengadakan kerjasama dengan lembaga atau badan terkait di dalam dan luar negeri, dalam rangka pelaksanaan program/kegiatan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melaporkan secara berkala kepada Gubernur mengenai kinerja dan perkembangan realisasi Dana Abadi Pengembangan SDM Aceh dengan tembusan kepada DPRA paling kurang 6 (enam) bulan sekali; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mempublikasikan ikhtisar laporan tahunan Dana Abadi Pengembangan SDM Aceh pada papan pengumuman dan media massa."
+                    }
+                  ],
+                  "teks": "BAPELDA PASDAM Aceh mempunyai tugas:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penetapan Rencana Kerja Tahunan (RKT);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyusunan Rencana Strategis Bisnis, Rencana Bisnis dan Anggaran (RBA);"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengelolaan dan pengembangan Dana Abadi Pengembangan SDM Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penyaluran Dana Abadi Pengembangan SDM Aceh serta monitoring dan evaluasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penyusunan dan pelaksanaan anggaran, akuntansi dan penyelesaian transaksi (setelmen), serta pelaporan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pengendalian intern dan penerapan manajemen risiko dengan prinsip kehati-hatian terhadap pelaksanaan tugas."
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengelolaan sumber daya manusia, urusan umum dan kerumahtanggaan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "penetapan syarat-syarat dan penentuan penerima yang dibiayai dengan hasil Dana Abadi Pengembangan SDM Aceh dan sumber dana lainnya yang sah;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pengkoordinasian sumber-sumber dana lain yang sah untuk Dana Abadi Pengembangan SDM Aceh;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pelaksanaan kerjasama dengan lembaga atau badan terkait di dalam dan luar negeri, dalam rangka pelaksanaan program/kegiatan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pelaporan kinerja dan perkembangan realisasi Dana Abadi Pengembangan SDM Aceh; dan"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "pelaksanaan publikasikan ikhtisar laporan tahunan Dana Abadi Pengembangan SDM Aceh."
+                    }
+                  ],
+                  "teks": "Dalam menyelenggarakan tugas sebagaimana dimaksud dalam Pasal 10, BAPELDA PASDAM Aceh mempunyai fungsi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyiapkan Rencana Kerja Tahunan (RKT);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menetapkan syarat-syarat dalam menerima dana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan penerima dana;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melakukan intensifikasi dan ekstensifikasi sumber-sumber dana lain yang sah untuk Dana Abadi Pengembangan SDM Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyelenggarakan kerjasama dengan lembaga atau badan terkait di dalam dan luar negeri, dalam rangka pelaksanaan program/kegiatan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menyiapkan laporan secara berkala kepada Gubernur mengenai kinerja dan perkembangan realisasi Dana Abadi Pengembangan SDM Aceh dengan tembusan kepada DPRA paling kurang 6 (enam) bulan sekali; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan publikasi ikhtisar laporan tahunan Dana Abadi Pengembangan SDM Aceh pada papan pengumuman dan media massa."
+                    }
+                  ],
+                  "teks": "Untuk melaksanakan fungsi sebagaimana dimaksud dalam Pasal 11 BAPELDA PASDAM Aceh mempunyai kewenangan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ketua, Wakil Ketua dan Anggota sebagaimana dimaksud dalam Pasal 7 ayat (2) mempunyai tugas, fungsi dan kewajiban yang diatur lebih lanjut dalam Peraturan Kepala BAPELDA PASDAM Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kepala Sekretariat, Divisi, Sub Bagian dan Sub Divisi sebagaimana dimaksud dalam Pasal 7 ayat (3), ayat (4) dan ayat (5) mempunyai tugas, fungsi dan kewajiban yang diatur lebih lanjut dalam Peraturan Kepala BAPELDA PASDAM Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bagan susunan organisasi BAPELDA PASDAM Aceh sebagaimana terlampir merupakan bagian yang tidak terpisahkan dari Qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Pengangkatan dan Pemberhentian",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Unsur Pengarah",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "14",
+                  "penjelasan": [],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Keanggotaan Unsur Pengarah BAPELDA PASDAM Aceh diangkat dan diberhentikan oleh Gubernur berdasarkan hasil uji kelayakan dan kepatutan yang dilakukan DPRA."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Hasil persetujuan DPRA sebagaimana dimaksud pada ayat (1) diberitahukan kepada Wali Nanggroe."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "15",
+                  "penjelasan": [],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "meninggal dunia;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengundurkan diri;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "tidak dapat memenuhi kewajiban sebagai anggota;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "melakukan pelanggaran hukum yang telah mendapat putusan pengadilan yang mempunyai kekuatan hukum tetap; dan/ atau"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "tidak dapat melaksanakan tugas secara berkelanjutan atau berhalangan tetap."
+                        }
+                      ],
+                      "teks": "Keanggotaan Unsur Pengarah BAPELDA PASDAM Aceh diberhentikan apabila yang bersangkutan:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pemberhentian sebagaimana dimaksud pada ayat (1) dilakukan oleh Gubernur setelah mendapat persetujuan Pimpinan DPRA."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Calon pengganti terhadap anggota yang diberhentikan sebagaimana dimaksud pada ayat (1) berasal dari nomor urut tertinggi hasil uji kelayakan dan kepatutan (fit and proper test) oleh DPRA."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Unsur Pelaksana",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "16",
+                  "penjelasan": [],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Kepala Sekretariat diangkat dan diberhentikan oleh Gubernur Aceh atas usul Kepala BAPELDA PASDAM Aceh."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Kepala Divisi, Kepala Sub Bagian dan Kepala Sub Divisi diangkat dan diberhentikan oleh Gubernur Aceh atas usul Kepala Sekretariat melalui Kepala BAPELDA PASDAM Aceh ."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Masa Kerja",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Masa kerja Keanggotaan Unsur Pengarah dan Unsur Pelaksana BAPELDA PASDAM Aceh selama 5 (lima) tahun terhitung sejak pengucapan sumpah/pelantikan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Hak Keuangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Gaji dan/atau Penghasilan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Honorarium Kegiatan."
+                    }
+                  ],
+                  "teks": "Dalam melaksanakan tugas, fungsi dan kewajiban Keanggotaan Unsur Pengarah dan Unsur Pelaksana BAPELDA PASDAM Aceh dapat memperoleh hak-hak keuangan sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Gaji dan/atau Penghasilan, honorarium kegiatan sebagaimana dimaksud pada ayat (1) huruf a dan huruf b diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Tata Kerja",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Unsur Pengarah",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "19",
+                  "penjelasan": [],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Dalam hal Kepala BAPELDA PASDAM Aceh tidak dapat melaksanakan tugas karena berhalangan, maka Wakil Ketua melaksanakan tugas-tugas Ketua dan Kepala BAPELDA PASDAM Aceh."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Unsur Pelaksana",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "20",
+                  "penjelasan": [],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Dalam hal Kepala Sekretariat tidak dapat melaksanakan tugas karena berhalangan, maka Kepala BAPELDA PASDAM Aceh dapat menunjuk salah seorang Kepala Divisi untuk melaksanakan tugas-tugas Kepala Sekretariat."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dalam hal Kepala Divisi tidak dapat melaksanakan tugas karena berhalangan, maka Kepala Sekretariat menunjuk salah seorang Kepala Sub Divisi untuk melaksanakan tugas-tugas Kepala Divisi."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PENGELOLAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dana Abadi Pengembangan SDM Aceh dapat diinvestasikan dalam portofolio investasi yang menguntungkan dengan mempertimbangkan tingkat risiko investasi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hasil dari penempatan dalam portofolio investasi Aceh sebagaimana dimaksud pada ayat (1) dapat menambah Dana Abadi Pengembangan SDM Aceh dan/ atau membiayai program kegiatan BAPELDA PASDAM Aceh."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengaturan lebih lanjut tentang penempatan Dana Abadi Pengembangan SDM Aceh ditetapkan dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PERTANGGUNGJAWABAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "BAPELDA PASDAM Aceh bertanggungjawab kepada Gubernur."
+            },
+            {
+              "nomor": 2,
+              "teks": "BAPELDA PASDAM Aceh melaporkan secara tertulis pelaksanaan tugas dan keadaan keuangan paling kurang 1 (satu) kali dalam 6 (enam) bulan kepada Gubernur dengan tembusan disampaikan kepada DPRA dan Lembaga Wali Nanggroe."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pertanggungjawaban Dana Abadi Pengembangan SDM Aceh diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengawasan pelaksanaan tugas BAPELDA PASDAM Aceh dilakukan oleh Gubernur, DPRA dan Lembaga Wali Nanggroe."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tata cara Pengawasan Dana Abadi Pengembangan SDM Aceh diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dengan terbentuknya BAPELDA PASDAM Aceh, Lembaga Pengembangan Sumber Daya Manusia Aceh (LPSDM Aceh) yang sudah dibentuk dan berjalan diintegrasikan ke dalam BAPELDA PASDAM Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tata cara pengintegrasian sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "Nopember 2012 / Muharram 1434",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "Nopember 2012 / Muharram 1434",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

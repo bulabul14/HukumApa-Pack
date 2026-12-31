@@ -1,0 +1,3617 @@
+{
+  "id": "perda-11-9-2018",
+  "slug": "perda-11-9-2018",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "9",
+  "tahun": 2018,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 9 Tahun 2018",
+  "judul": "Penyelenggaraan Pendidikan Dayah",
+  "singkatan": "Qanun Aceh 9/2018 Pendidikan Dayah",
+  "lembaran_negara": "Lembaran Aceh Tahun 2019 Nomor 6, Tambahan Lembaran Aceh Nomor 109",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 9 Tahun 2018",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/23182f56-50c8-4c94-b7ce-6859913f8433"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 8 Januari 2019.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa Al-Quran dan Al-Hadits adalah dasar utama agama Islam yang membawa rahmat bagi seluruh alam dan telah menjadi keyakinan serta pegangan hidup Masyarakat Aceh;",
+      "bahwa dalam rangka pelaksanaan Nota kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of understanding between The Goverment of Republic of Indonesia and The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa Aceh sebagai bagian dari Negara Kesatuan Republik Indonesia, sesuai ketentuan Pasal 16 ayat (2) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintahan Aceh dalam melaksanakan urusan wajib lainnya yang merupakan pelaksanaan keistimewaan Aceh berwenang antara lain dalam penyelenggaraan kehidupan beragama dalam bentuk pelaksanaan syariat Islam bagi pemeluknya di Aceh dengan tetap menjaga kerukunan hidup antar umat beragama serta penyelenggaraan pendidikan yang berkualitas;",
+      "bahwa berdasarkan amanah Pasal 125 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, syari'at Islam yang dilaksanakan di Aceh meliputi aqidah, syariah dan akhlak yang diatur lebih lanjut dengan Qanun Aceh;",
+      "bahwa berdasarkan amanah Pasal 218 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh dan Pemerintah Kabupaten/Kota menetapkan kebijakan mengenai penyelenggaraan pendidikan formal, pendidikan dayah dan pendidikan non formal lain melalui penetapan kurikulum inti dan standar mutu bagi semua jenis dan jenjang pendidikan sesuai dengan peraturan perundang-undangan;",
+      "bahwa Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan sebagaimana telah diubah dengan Qanun Aceh Nomor 9 Tahun 2015 tentang Perubahan Atas Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan, belum secara komprehensif mengatur mengenai penyelenggaran pendidikan dayah sehingga perlu adanya Qanun Aceh tersendiri;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf f, perlu membentuk Qanun Aceh tentang Penyelenggaraan Pendidikan Dayah;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Kesatuan Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonomi Propinsi Atjeh dan perubahan peraturan pembentukan Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 2 Tahun 2012 tentang Hibah Daerah (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 5272);",
+      "Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-Pokok Syariat Islam (Lembaran Aceh Tahun 2014 Nomor 9, Tambahan Lembaran Aceh Nomor 68);",
+      "Qanun Aceh Nomor 7 Tahun 2015 tentang Pembagian Urusan Pemerintahan Yang Berkaitan Dengan Syariat Islam Antara Pemerintahan Aceh dan Pemerintahan Kabupaten/Kota (Lembaran Aceh Tahun 2015 Nomor 1, Tambahan Lembaran Aceh Nomor 75);",
+      "Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh (Lembaran Aceh Tahun 2016 Nomor 16, Tambahan Lembaran Aceh Nomor 87);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENYELENGGARAAN PENDIDIKAN DAYAH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "3",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Kabupaten/Kota."
+                },
+                {
+                  "label": "5",
+                  "teks": "Bupati/Walikota adalah kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Pendidikan adalah usaha sadar dan terencana untuk mewujudkan suasana belajar dan proses pembelajaran agar peserta didik secara aktif mengembangkan potensi dirinya untuk memiliki kekuatan spiritual keagamaan, pengendalian diri, kepribadian, kecerdasan, akhlak mulia, serta keterampilan yang diperlukan dirinya, masyarakat, bangsa dan negara."
+                },
+                {
+                  "label": "7",
+                  "teks": "Dayah adalah lembaga pendidikan Islam yang berbasis masyarakat dan dipimpin oleh seorang Ulama mengajarkan kitab turats yang muktabar dalam pemahaman ahlussunnah waljama'ah (fasya'irah dan maturidiyah) kepada santri-santri yang menetap atau pemondokan bagi thullab atau thalabahnya."
+                },
+                {
+                  "label": "8",
+                  "teks": "Pendidikan Dayah adalah satuan Pendidikan yang khusus menyelenggarakan Pendidikan agama Islam yang bersumber dari kitab kuning (kutub al-turats) bertujuan untuk mengembangkan kemampuan, pengetahuan, dan keterampilan thalabah untuk menjadi ahli ilmu agama Islam (mutafaqqih fiddin) atau menjadi muslim yang memiliki keterampilan dan keahlian untuk membangun kehidupan yang islami dalam masyarakat."
+                },
+                {
+                  "label": "9",
+                  "teks": "Penyelenggaraan Pendidikan Dayah adalah kegiatan pelaksanaan komponen sistem Pendidikan Dayah pada satuan atau program Pendidikan Dayah pada jenis dan jenjang Pendidikan Dayah agar proses Pendidikan Dayah dapat berlangsung sesuai dengan tujuan Pendidikan Dayah."
+                },
+                {
+                  "label": "10",
+                  "teks": "Penyelenggara Pendidikan Dayah adalah Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota dan Masyarakat yang menyelenggarakan Pendidikan Dayah pada jenis dan jenjang Pendidikan Dayah."
+                },
+                {
+                  "label": "11",
+                  "teks": "Pengelolaan Pendidikan Dayah adalah pengaturan kewenangan dalam penyelenggaraan Sistem Pendidikan Dayah oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, masyarakat, dan satuan Pendidikan Dayah agar proses Pendidikan Dayah dapat berlangsung sesuai dengan tujuan Pendidikan Dayah."
+                },
+                {
+                  "label": "12",
+                  "teks": "Sistem Pendidikan Dayah adalah keseluruhan komponen Pendidikan Dayah yang saling terkait secara terpadu untuk mencapai tujuan Pendidikan Dayah."
+                },
+                {
+                  "label": "13",
+                  "teks": "Rencana Strategis Pendidikan Dayah Aceh yang selanjutnya disebut Renstra Pendidikan Dayah Aceh adalah dokumen perencanaan yang sifatnya strategis memuat program dan kegiatan Pendidikan Dayah 5 (lima) tahunan sebagai pedoman bagi pelaksana dan pemangku kepentingan sektor Pendidikan Dayah di Aceh."
+                },
+                {
+                  "label": "14",
+                  "teks": "Standar Pendidikan Dayah adalah kriteria minimal berdasarkan Standar Pendidikan Dayah ditambah keistimewaan dan kekhususan Aceh."
+                },
+                {
+                  "label": "15",
+                  "teks": "Pendidik adalah setiap orang yang berkualifikasi sebagai guree/teungku Dayah atau nama lain yang sesuai dengan kekhususannya, serta berpartisipasi dalam menyelenggarakan Pendidikan Dayah."
+                },
+                {
+                  "label": "16",
+                  "teks": "Thalabah adalah peserta didik yang menetap di Dayah dan berusaha mengembangkan potensi diri melalui proses pembelajaran yang tersedia pada Jenis, jenjang, dan Jenis Pendidikan Dayah."
+                },
+                {
+                  "label": "17",
+                  "teks": "Tenaga Kependidikan adalah setiap orang yang mengabdikan diri dan diangkat untuk menunjang Penyelenggaraan Pendidikan Dayah."
+                },
+                {
+                  "label": "18",
+                  "teks": "Jenis Pendidikan Dayah adalah Pendidikan yang dilalui Thalabah untuk mengembangkan potensi diri dalam suatu proses Pendidikan Dayah yang sesuai dengan tujuan Pendidikan Dayah."
+                },
+                {
+                  "label": "19",
+                  "teks": "Jenjang Pendidikan Dayah adalah tahapan Pendidikan Dayah yang ditetapkan berdasarkan tingkat perkembangan Thalabah, tujuan yang akan dicapai, dan kemampuan yang dikembangkan."
+                },
+                {
+                  "label": "20",
+                  "teks": "Satuan Pendidikan Dayah adalah kelompok layanan Pendidikan Dayah yang menyelenggarakan Pendidikan Dayah pada setiap jenjang dan program Pendidikan Dayah."
+                },
+                {
+                  "label": "21",
+                  "teks": "Ula adalah Jenjang Pendidikan Dayah Dasar yang diselenggarakan pada satuan Pendidikan Dayah setara dengan ibtidaiyah."
+                },
+                {
+                  "label": "22",
+                  "teks": "Wustha adalah Jenjang Pendidikan Dayah menengah pertama yang diselenggarakan pada satuan Pendidikan Dayah setara dengan tsanawiyah."
+                },
+                {
+                  "label": "23",
+                  "teks": "Ulya adalah Jenjang Pendidikan Dayah menengah atas yang diselenggarakan pada satuan Pendidikan Dayah setara dengan 'aliyah."
+                },
+                {
+                  "label": "24",
+                  "teks": "Ma'had Aly (Dayah Manyang) adalah lembaga Pendidikan Dayah yang mempunyai kajian tingkat tinggi dan kelas thautiah dalam Penyelenggaraan Pendidikan Dayah."
+                },
+                {
+                  "label": "25",
+                  "teks": "Dayah Salafiyah adalah satuan Pendidikan Dayah yang menfokuskan diri pada kajian kitab kuning (kutubut turats muktabarah) yang berbahasa Arab."
+                },
+                {
+                  "label": "26",
+                  "teks": "Dayah Terpadu adalah satuan Pendidikan Dayah yang mengajarkan kitab kuning (kutubut turats muktabarah) serta dipadukan dengan sekolah atau madrasah."
+                },
+                {
+                  "label": "27",
+                  "teks": "Dayah Madrasah Ulumul Quran adalah satuan Pendidikan Dayah pada tahfizul Qur'an Penyelenggaraan Pendidikan Dayah agama Islam dalam bahasa Arab dan berbagai ilmu yang mendukungnya."
+                },
+                {
+                  "label": "28",
+                  "teks": "Standar Pelayanan Minimal Pendidikan Dayah yang selanjutnya disingkat SPM-PD adalah ketentuan tentang jenis, jenjang dan mutu pelayanan dasar yang merupakan urusan wajib yang berhak diperoleh bagi setiap Thalabah dalam Pendidikan Dayah secara minimal."
+                },
+                {
+                  "label": "29",
+                  "teks": "Kurikulum adalah acuan dalam proses belajar mengajar pada lembaga Pendidikan Dayah agar pembelajaran lebih terarah, terukur dan tepat sasaran."
+                },
+                {
+                  "label": "30",
+                  "teks": "Pembelajaran adalah proses interaksi Thalabah dengan Pendidik dan sumber belajar pada suatu lingkungan belajar."
+                },
+                {
+                  "label": "31",
+                  "teks": "Penilaian adalah proses pengumpulan dan pengolahan informasi untuk mengukur pencapaian hasil belajar Thalabah."
+                },
+                {
+                  "label": "32",
+                  "teks": "Akreditasi Dayah yang selanjutnya disebut Akreditasi adalah pengakuan dan Penilaian terhadap lembaga Pendidikan Dayah tentang kelayakan dan kinerja berdasarkan kriteria yang telah ditetapkan."
+                },
+                {
+                  "label": "33",
+                  "teks": "Kompetensi adalah seperangkat pengetahuan, keterampilan dan perilaku yang harus dimiliki, dihayati, dan dikuasai oleh teungku dalam melaksanakan tugas keprofesionalan."
+                },
+                {
+                  "label": "34",
+                  "teks": "Masyarakat adalah kelompok warga negara Indonesia non pemerintah yang mempunyai perhatian dan peranan dalam bidang Pendidikan Dayah."
+                },
+                {
+                  "label": "35",
+                  "teks": "Sistem Informasi Manajemen Pendidikan Dayah adalah layanan informasi yang menyajikan data kependidikan Dayah meliputi satuan Pendidikan Dayah, Kurikulum, Thalabah, tenaga Pendidik dan Kependidikan Dayah, prasarana dan sarana, pembiayaan, dan kebijakan Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota serta peranserta Masyarakat yang dapat diakses oleh berbagai pihak yang memerlukan."
+                },
+                {
+                  "label": "36",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh yang selanjutnya disingkat APBA merupakan rencana keuangan tahunan Pemerintah Aceh yang dibahas dan disetujui bersama oleh Gubernur dan DPRA serta ditetapkan dengan Qanun Aceh."
+                },
+                {
+                  "label": "37",
+                  "teks": "Anggaran Pendapatan dan Belanja Kabupaten/Kota yang selanjutnya disingkat APBK merupakan rencana keuangan tahunan Pemerintah Kabupaten/Kota yang dibahas dan disetujui bersama oleh Bupati/Walikota dan DPRK serta ditetapkan dengan Qanun Kabupaten/Kota."
+                },
+                {
+                  "label": "38",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat SKPA adalah perangkat Pemerintah Aceh."
+                },
+                {
+                  "label": "39",
+                  "teks": "Satuan Kerja Perangkat Kabupaten/Kota yang selanjutnya disingkat SKPK adalah perangkat Pemerintah Kabupaten /Kota."
+                },
+                {
+                  "label": "40",
+                  "teks": "Tambahan Dana Bagi Hasil Minyak dan Gas Bumi selanjutnya disebut TDBH Migas adalah dana yang bersumber dari penerimaan anggaran pendapatan dan belanja negara yang menjadi bagian penerimaan Pemerintah Aceh."
+                },
+                {
+                  "label": "41",
+                  "teks": "Dana Otonomi Khusus selanjutnya disebut Dana Otsus adalah dana yang bersumber dari penerimaan anggaran pendapatan dan belanja negara yang menjadi bagian penerimaan Pemerintah Aceh."
+                },
+                {
+                  "label": "42",
+                  "teks": "Kerjasama adalah usaha bersama dalam rangka meningkatkan kesejahteraan rakyat, yang didasarkan pada pertimbangan efisiensi dan efektifitas pelayanan publik serta saling menguntungkan."
+                },
+                {
+                  "label": "43",
+                  "teks": "Pemberdayaan Ekonomi Dayah adalah usaha untuk meningkatkan pendapatan Dayah sehingga Dayah mandiri dan berkesinambungan dalam sektor ekonomi guna mewujudkan Penyelenggaraan Pendidikan Dayah yang berkualitas."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksudkan dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keislaman” adalah Penyelenggaraan Pendidikan Dayah di Aceh berdasarkan pada ajaran agama Islam."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kebangsaan” adalah Penyelenggaraan Pendidikan Dayah di Aceh berdasarkan pada falsafah bangsa Indonesia, yaitu Pancasila."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “ke-Acehan” adalah Penyelenggaraan Pendidikan Dayah di Aceh berdasarkan pada nilai-nilai sosial budaya Masyarakat Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kebenaran” adalah Penyelenggaraan Pendidikan Dayah di Aceh harus mementingkan nilai kebenaran."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kemanusiaan” adalah Penyelenggaraan Pendidikan Dayah di Aceh harus mementingkan nilai-nilai kemanusiaan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keadilan” adalah Penyelenggaraan Pendidikan Dayah di Aceh harus adil."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kemanfaatan” adalah Penyelenggaraan Pendidikan Dayah di Aceh h arus mengenai hal-hal yang bermanfaat bagi Masyarakat Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keterjangkauan” adalah Penyelenggaraan Pendidikan Dayah di Aceh harus relatif murah sehingga terjangkau bagi Masyarakat yang kurang beruntung."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keteladanan” adalah Penyelenggaraan Pendidikan Dayah di Aceh harus menjadi t eladan bagi semua pihak yang terkait dengan Pendidikan Dayah."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keanekaragaman” adalah model Penyelenggaraan Pendidikan Dayah di Aceh terdiri dari Dayah Salafiah dan/atau Dayah Terpadu. Huruf 1 Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf m",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "manhaj ahlussunnah waljamaah (asya'irah dan maturidiyah);"
+                },
+                {
+                  "label": "c",
+                  "teks": "kebangsaan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "ke-Acehan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kebenaran;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kemanusiaan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "keterjangkauan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "keteladanan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "keanekaragaman;"
+                },
+                {
+                  "label": "l",
+                  "teks": "profesionalitas; dan"
+                },
+                {
+                  "label": "m",
+                  "teks": "nondiskriminasi."
+                }
+              ],
+              "teks": "Penyelenggaraan Pendidikan Dayah berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelenggaraan Pendidikan Dayah bermaksud untuk mengembangkan seluruh potensi Thalabah dalam rangka mewujudkan Masyarakat yang mandiri, berperadaban dan bermartabat menurut ajaran agama Islam."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "beriman dan bertagwa kepada Allah SWT;"
+                },
+                {
+                  "label": "b",
+                  "teks": "berakhlak mulia;"
+                },
+                {
+                  "label": "c",
+                  "teks": "berpengetahuan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "cerdas;"
+                },
+                {
+                  "label": "e",
+                  "teks": "cakap;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kreatif;"
+                },
+                {
+                  "label": "g",
+                  "teks": "mandiri;"
+                },
+                {
+                  "label": "h",
+                  "teks": "demokratis; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "' bertanggungjawab."
+                }
+              ],
+              "teks": "Tujuan Penyelenggaraan Pendidikan Dayah adalah untuk mengembangkan seluruh potensi Thalabah menjadi manusia yang:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kesesuaian dengan kearifan lokal;"
+                },
+                {
+                  "label": "b",
+                  "teks": "perlakuan kepada semua Thalabah tanpa membedakan suku, ras, dan keturunan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pembudayaan dan pemberdayaan Thalabah berlangsung sepanjang hayat;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengembangan potensi Thalabah dilakukan secara sistematik, terpadu, dan terarah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pemberian keteladanan, motivasi, keimanan, kecerdasan, dan kreativitas pada Thalabah;"
+                },
+                {
+                  "label": "f",
+                  "teks": "peran serta Masyarakat dalam penyelenggaraan dan peningkatan kapasitas mutu Pendidikan Dayah;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pengembangan ilmu pengetahuan dan teknologi dengan menjunjung tinggi hak asasi manusia, nilai budaya, dan kemajemukan suku bangsa, serta penghormatan asas demokrasi dan keadilan; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "efektif, efisien, transparan dan akuntabel."
+                }
+              ],
+              "teks": "Penyelenggaraan Pendidikan Dayah berdasarkan prinsip:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Sistem Pendidikan Dayah diselenggarakan secara salafiyah dan/atau terpadu untuk mencapai tujuan Pendidikan Dayah."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai Sistem Pendidikan Dayah sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Program pembangunan Pendidikan Dayah berpedoman pada Rencana Pembangunan Jangka Menengah Aceh dan Renstra Pendidikan Dayah Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Renstra Pendidikan Dayah Aceh sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "KEWENANGAN PENYELENGGARAAN PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berwenang menyelenggarakan Pendidikan Dayah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota menyelenggarakan Pendidikan Dayah yang beraqidah Islamiyah sesuai dengan manhaj ahlusunnah waljamaah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh sebagaimana dimaksud pada ayat (1) menyelenggarakan Pendidikan Dayah pada semua jenis dan jenjangnya."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bidang kebijakan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bidang pembiayaan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "bidang Kurikulum dan pengajaran;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bidang prasarana dan sarana ;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "bidang pembinaan terhadap pimpinan, Pendidik, Tenaga Kependidikan dan Thalabah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "bidang penjaminan dan pengendalian mutu Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "bidang Pengelolaan Dayah terpencil, Dayah perbatasan dan Dayah Madrasah Ulumul Qur'an;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "bidang Kerjasama;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "bidang Pemberdayaan Ekonomi Dayah; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "bidang lainnya sesuai dengan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Kewenangan sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya melaksanakan keistimewaan dan kekhususan Aceh dalam bidang Pendidikan Dayah yang bermutu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Bidang Kebijakan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menetapkan Renstra Pendidikan Dayah Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan koordinasi dan sinkronisasi kebijakan dan program Pendidikan Dayah antar kabupaten/kota;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan Standar Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaksanakan sosialisasi Standar Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melaksanakan fasilitasi peningkatan Kompetensi tenaga Pendidik dan Tenaga Kependidikan Dayah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melaksanakan pengawasan terhadap pendirian Satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyelenggarakan Pengelolaan Dayah binaan Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melaksanakan pemantauan dan evaluasi Satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menyelenggarakan dan/atau mengelola Pendidikan Dayah bagi Thalabah yang berkebutuhan khusus;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "membantu memfasilitasi pendirian Ma'had Aly dan program studi yang dibutuhkan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "memberikan dukungan sumber daya terhadap Penyelenggaraan Dayah Ma'had Aly;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "menyelenggarakan Sistem Informasi Manajemen Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "menyelenggarakan penelitian dan pengembangan yang berkaitan dengan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "memfasilitasi Kerjasama antar Dayah dan /atau pihak lain di dalam dan luar negeri; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "memfasilitasi pengawasan, pengendalian, dan pembinaan terhadap Pendidikan Dayah Ma'had Aly."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang kebijakan, berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Pendidikan Dayah dalam bidang kebijakan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Bidang Pembiayaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan pengelolaan TDBH Migas untuk membiayai program dan kegiatan Pendidikan Dayah di Aceh setiap tahun anggaran;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan pengelolaan Dana Otsus untuk membiayai program dan kegiatan Pendidikan Dayah setiap tahun anggaran;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menetapkan alokasi dana Pendidikan Dayah paling kurang 3094 (tiga puluh persen) dari alokasi dana Pendidikan Aceh berdasarkan program dan kegiatan yang akan dicapai pada tahun berkenaan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaksanakan pembiayaan Pendidikan Dayah Salafiyah dan Dayah Terpadu sesuai ketentuan perundang-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memberikan bantuan pembiayaan untuk Dayah yang diselenggarakan oleh Masyarakat;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menyediakan pembiayaan Penyelenggaraan Dayah Milik Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyediakan biaya Penyelenggaraan Pendidikan Dayah Thalabah yang berkebutuhan khusus;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menyediakan biaya Penyelenggaraan Pendidikan Dayah unggulan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menyediakan pembiayaan penjaminan mutu Satuan Pendidikan Dayah sesuai jenis dan jenjangnya;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "memberikan bantuan pembiayaan kepada Satuan Pendidikan Dayah Ma'had Aly sesuai dengan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "memfasilitasi penyediaan biaya penyelenggaraan proses evaluasi hasil belajar Thalabah pada Dayah; dan"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "melaksanakan koordinasi terhadap pengelolaan dana dekonsentrasi dan dana tugas pembantuan bidang Pendidikan termasuk Pendidikan Dayah yang bersumber dari anggaran pendapatan dan belanja negara sesuai peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang pembiayaan, berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai pengelolaan pembiayaan dan bantuan pembiayaan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Bidang Kurikulum dan Pengajaran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melakukan koordinasi dan supervisi pengembangan Kurikulum tingkat satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyusun Kurikulum Dayah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melaksanakan sosialisasi dan mengimplementasikan standar isi, standar proses, standar Penilaian, dan standar Kompetensi lulusan Dayah; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memfasilitasi penyusunan, implementasi Kurikulum dan mengawasi pelaksanaan Kurikulum Dayah Salafiyah dan Dayah Terpadu:"
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang Kurikulum dan pengajaran, berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai Kurikulum Dayah sebagaimana dimaksud pada ayat (1) huruf b diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Bidang Prasarana dan Sarana",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan SPM-PD prasarana dan sarana Pendidikan Dayah pada Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan SPM-PD prasarana dan sarana Dayah Salafiyah dan Dayah Terpadu;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyusun dan menentukan kebutuhan prasarana dan sarana untuk Dayah Salafiyah dan Dayah Terpadu;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "membina dan mengawasi penggunaan bantuan prasarana dan sarana Pendidikan Dayah Salafiyah dan Dayah Terpadu; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menyediakan sarana dasar dan fasilitas pendukung bagi Dayah milik Pemerintah Aceh."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang prasarana dan sarana, berwenang:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Bidang Pembinaan Terhadap Pimpinan, Pendidik, Tenaga Kependidikan dan Thalabah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "merencanakan, melaksanakan dan mengawasi proses pembinaan pimpinan dan Tenaga Kependidikan Dayah pada semua satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan pengangkatan, penempatan dan pemberhentian Pendidik '” dan Tenaga Kependidikan Dayah/guru kontrak untuk Dayah sesuai dengan ketentuan: ."
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memfasilitasi peningkatan mutu Pendidik dan Tenaga Kependidikan Dayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "meningkatkan kesejahteraan, memberikan penghargaan dan perlindungan kepada Pendidik dan Tenaga Kependidikan Dayah; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan pembinaan terhadap Pendidik dan Tenaga Kependidikan Dayah."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang pembinaan terhadap pimpinan dan tenaga Pendidik, berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Pendidikan Dayah dalam bidang pembinaan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Bidang Penjaminan dan Pengendalian Mutu Pendidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memfasilitasi pelaksanaan evaluasi hasil belajar pada Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan supervisi dan fasilitasi pada Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melaksanakan evaluasi pencapaian Standar Pendidikan Dayah pada setiap satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaksanakan proses Akreditasi Pendidikan Dayah Salafiyah dan Dayah Terpadu;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengevaluasi pelaksanaan penjaminan dan pengendalian mutu pada setiap Satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menyediakan kitab sesuai dengan Kurikulum, muatan lokal, kitab panduan bagi teungku dan kitab pengayaan untuk Pendidikan Dayah Salafiyah dan Dayah Terpadu; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mengawasi dan mengevaluasi proses penyediaan kitab yang dipergunakan oleh Thalabah, teungku dan kitab-kitab pengayaan yang digunakan sebagai sumber belajar sesuai dengan pedoman ahlussunah waljamaah."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang penjaminan dan pengendalian mutu Pendidikan, berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai penjaminan dan pengendalian mutu Pendidikan Dayah sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedelapan",
+          "judul": "Bidang Pengelolaan Dayah Terpencil, Dayah Perbatasan dan Dayah Madrasah Ulumul Qur'an",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang pengelolaan Dayah terpencil, Dayah perbatasan dan Dayah Madrasah Ulumul Qur'an, berwenang membangun dan mengelola Dayah terpencil, Dayah perbatasan dan Dayah Madrasah Ulumul Qur'an."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai pengelolaan Dayah terpencil, Dayah perbatasan dan Dayah Madrasah Ulumul Qur'an sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesembilan",
+          "judul": "Bidang Kerjasama",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berwenang mengatur dan menjalin Kerjasama dengan lembaga atau badan pemerintah dan/atau nonpemerintah dari dalam dan/atau luar negeri untuk pengembangan Pendidikan Dayah yang sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang Kerjasama, berwenang memfasilitasi Kerjasama Dayah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut men genai Kerjasama sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesepuluh",
+          "judul": "Bidang Pemberdayaan Ekonomi Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memfasilitasi pengembangan unit usaha produktif Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memfasilitasi pengelolaan aset Dayah secara produktif;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memfasilitasi pembinaan pemberdayaan ekonomi produktif Dayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "membantu penyediaan modal usaha ekonomi produktif Dayah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membantu mengupayakan sumber-sumber pendapatan mandiri untuk pengembangan ekonomi Dayah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "memfasilitasi peran serta Masyarakat dalam pemberdayaaan usaha ekonomi produktif Dayah; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melaksanakan pembinaan , pengawasan dan evaluasi terhadap pemberdayaaan usaha ekonomi produktif Dayah."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dalam menyelenggarakan Pendidikan Dayah pada bidang pemberdayaan ekonomi, berwenang:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai pemberdayaaan usaha ekonomi Dayah sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "HAK DAN KEWAJIBAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Kewajiban Pemerintah Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjamin Penyelenggaraan Pendidikan Dayah yang bermutu merata, adil dan beraqidah islamiyah sesuai dengan manhaj ahlusunnah waljamaah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyelenggarakan pelatihan tenaga Pendidik dan kependidikan Dayah sesuai kebutuhan satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memberikan layanan dan kemu dahan Pendidikan Dayah sesuai dengan Standar Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menjamin tersedianya dana Pendidikan Dayah sesuai peraturan perundangan-undangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membantu dana Pendidikan Dayah sesuai dengan peraturan perundang-undangan:;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "menjaga dan memelihara lingkungan Pendidikan Dayah yang kondusif bagi peningkatan prestasi Thalabah; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menyediakan sarana dan prasarana Dayah Milik Pemerintah Aceh."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh sesuai dengan kewenangannya berkewajiban:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Hak dan Kewajiban Penduduk Aceh",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mendapatkan Pendidikan Dayah yang bermutu;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mendapatkan Pendidikan Ula, Wustha, Ulya dan Ma'had Aly;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memperoleh Pendidikan Dayah khusus bagi anak yang memiliki kelainan fisik disabilitas, emosional, mental, intelektual dan/atau sosial;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memperoleh Pendidikan Dayah khusus bagi anak yang memiliki potensi kecerdasan dan/atau bakat istimewa; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mendapatkan Pendidikan Dayah layanan khusus bagi Masyarakat adat, penduduk yang menetap di daerah terpencil, perbatasan, korban bencana, korban konflik bersenjata dan konflik sosial serta anak yang menghadapi masalah sosial serta tidak mampu dari segi ekonomi."
+                    }
+                  ],
+                  "teks": "Setiap penduduk Aceh yang beragama Islam berhak:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Hak dan Kewajiban Pimpinan, Pendidik dan Tenaga Kependidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Pemberian tunjangan dan/atau honorarium merupakan hak dari jerih payah atau jasa yang telah diberikan oleh pimpinan, Pendidik dan Tenaga Kependidikan Dayah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Jaminan sosial merupakan jaminan perlindungan bagi pekerja yang diamanatkan Undang-Undang tentang Sistem Jaminan Sosial Nasional."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "insentif sesuai kemampuan keuangan daerah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perlindungan hukum dalam pelaksanaan tugas;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penghargaan sesuai dengan pengabdian;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "tunjangan dan/atau honorarium dari Satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "iuran perlindungan jaminan sosial: dan f hak lainnya yang diamanatkan sesuai peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Pimpinan, Pendidik dan Tenaga Kependidikan Dayah berhak mendapatkan:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai hak sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengembangkan Sistem Pendidikan Dayah yang beraqidah islamiyah sesuai manhaj ahlussunnah waljamaah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan tugas dan pengabdiannya dengan penuh tanggung jawab;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membantu Thalabah agar berkembang sesuai dengan tujuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "meningkatkan kualitas pribadi, kemampuan dan keterampilan profesional sesuai dengan tuntutan perkembangan ilmu pengetahuan, teknologi, dan seni yang tidak bertentangan dengan syariat Islam ;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menjunjung tinggi kode etik;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "berbusana sesuai syariat Islam;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "mencegah penyalahgunaan narkoba, pornografi, pornoaksi dan perbuatan lainnya yang bertentangan dengan syariat Islam;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menjaga dan mentaati peraturan dan/atau tata tertib Satuan Pendidikan Dayah."
+                    }
+                  ],
+                  "teks": "Pimpinan, Pendidik dan Tenaga Kependidikan Dayah berkewajiban:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai kewajiban sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Hak dan Kewajiban Thalabah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mendapatkan Pendidikan Dayah yang bermutu sesuai Standar Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memilih lembaga dan/atau bidang Pendidikan Dayah yang sesuai dengan minat, bakat dan kemampuannya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memilih untuk pindah ke Dayah atau lembaga Pendidikan lainnya;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mendapatkan beasiswa atau bantuan biaya Pendidikan."
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mendapatkan perlindungan dari perlakuan yang bertentangan dengan syariat Islam, hukum, dan adat istiadat Aceh."
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mendapatkan bahan ajar, alat peraga dan bahan penunjang lainnya."
+                    }
+                  ],
+                  "teks": "Thalabah pada setiap Pendidikan Dayah berhak:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai beasiswa atau bantuan biaya Pendidikan sebagaimana dimaksud pada ayat (1) huruf (d) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjaga dan mentaati peraturan dan/atau tata tertib Satuan Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berbusana sesuai syariat Islam;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengikuti proses Pembelajaran;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menghormati guru/ teungku Dayah atau nama lain dan Tenaga Kependidikan Dayah lainnya; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mencegah penyalahgunaan narkoba, pornografi, pornoaksi dan perbuatan lainnya yang bertentangan dengan syariat islam."
+                    }
+                  ],
+                  "teks": "Thalabah pada setiap Pendidikan Dayah berkewajiban:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Hak dan kewajiban Orang Tua",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang tua berhak memilih Satuan Pendidikan Dayah dan memperoleh informasi mengenai perkembangan Pendidikan anaknya."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mendukung proses belajar mengajar di Dayah; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mendukung dan menghormati ketentuan dan peraturan yang berlaku di setiap Satuan Pendidikan Dayah."
+                    }
+                  ],
+                  "teks": "Setiap orang tua berkewajiban:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PROGRAM PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pendidikan Dayah Salafiyah; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pendidikan Dayah Terpadu."
+                    }
+                  ],
+                  "teks": "Program Pendidikan Dayah terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pendidikan Dayah Salafiyah dan Dayah Terpadu sebagaimana dimaksud pada ayat (1) huruf a dan huruf b, dapat diselenggarakan oleh Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota, yayasan, kelompok Masyarakat dan perseorangan, sesuai manhaj ahlusunnah waljamaah bermazhab Syafi'i dengan menghargai mazhab ahlussunah waljamaah lainnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyelenggaraan Pendidikan Dayah Salafiyah dan Dayah Terpadu sebagaimana dimaksud pada ayat (2) dilakukan melalui tatap muka."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pendidikan Dayah Salafiyah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pendidikan Dayah Salafiyah dilaksanakan secara terstruktur dan berjenjang."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pendidikan Dayah Salafiyah bertujuan untuk mengembangkan pengetahuan, keterampilan dan sikap melalui proses belajar mengajar pola tradisional yang terfokus pada pembacaan kitab kuning (kutubut turats) berbahasa arab untuk mencetak kader ulama yang memiliki karakter seorang yang berilmu, memiliki kekuatan spiritual yang tinggi, dan berakhak mulia."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Lulusan Pendidikan Dayah Salafiyah yang lembaganya terakreditasi dapat disetarakan dengan lulusan Pendidikan formal sesuai dengan jenjangnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Akreditasi terhadap Satuan Pendidikan Dayah Salafiyah sebagaimana dimaksud pada ayat (3) dilakukan oleh Badan Akreditasi Dayah Aceh."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Badan Akreditasi Dayah Aceh sebagaimana dimaksud pada ayat (4) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pendidikan Dayah Terpadu",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pendidikan Dayah Terpadu diselenggarakan secara terstruktur dan berjenjang."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dayah Terpadu merupakan lembaga Pendidikan Dayah Salafiyah dan menyelenggarakan Pendidikan formal."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dayah Terpadu bertujuan untuk mengembangkan pengetahuan, keterampilan dan sikap melalui proses belajar mengajar dan harus dipadukan dengan Kurikulum Pendidikan Dayah Salafiyah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Akreditasi terhadap Satuan Pendidikan Dayah Terpadu sebagaimana dimaksud pada ayat (2) dilakukan oleh Badan Akreditasi Dayah Aceh."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "JENJANG PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Ula;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Wustha;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Ulya; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "Ma'had “Aly (Dayah Manyang)."
+                }
+              ],
+              "teks": "Jenjang Pendidikan Dayah terdiri dari:"
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Ula",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ula merupakan Jenjang Pendidikan Dayah di tingkat dasar berusia antara 6 (enam) tahun sampai 15 (lima belas) tahun."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ula sebagaimana dimaksud pada ayat (1) bertujuan untuk memperoleh dan mengembangkan pengetahuan, sikap, dan kemampuan baca kitab kuning (kutub al-turats) untuk melanjutkan ke jenjang Wustha."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan Penyelenggaraan Ula dilaksanakan sesuai dengan SPM-PD."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Lulusan Ula disyaratkan mam pu membaca kitab kuning (kutub al-turats) dan khatam memb aca Al-Qur'an dengan tajwid yang benar."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Ula diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Wustha",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Wustha merupakan Jenjang Pendidikan Dayah di tingkat dasar lanjutan dengan masa belajar 3 (tiga) tahun."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wustha sebagaimana dimaksud pada ayat (1) bertujuan untuk memperoleh dan mengembangkan pengetahuan, sikap, dan kemampuan membaca kitab kuning (kutub al-turats) untuk melanjutkan ke jenjang Pendidikan Ulya/ 'Aliyah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan Penyelenggaraan Pendidikan Wustha dilaksanakan sesuai dengan SPM-PD."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Lulusan Pendidikan Wustha disyaratkan mampu membaca kitab kuning dan mampu menghafal Al-Qur'an juz 30 (tiga puluh)."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Pendidikan Wustha diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Ulya",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ulya merupakan Jenjang Pendidikan Dayah di tingkat menengah dengan masa belajar 3 (tiga) tahun."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ulya sebagaimana dimaksud pada ayat (1) bertujuan untuk memperoleh dan mengembangkan pengetahuan, sikap, dan kemampuan membaca kitab kuning untuk melanjutkan ke jenjang Pendidikan Ma'had Aly (Dayah Manyang)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan Penyelenggaraan Pendidikan Ulya dilaksanakan sesuai dengan SPM-PD."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Lulusan Jenjang Pendidikan Ulya disyaratkan mampu membaca kitab kuning dan diharapkan mampu menghafal 5 (lima) juz Al-Qur'an."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Pendidikan Dayah Ulya diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Ma'had Aly (Dayah Manyang)",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ma'had Aly (Dayah Manyang) merupakan Jenjang Pendidikan Dayah tingkat tinggi dengan masa belajar 4 (empat) tahun."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ma'had Aly (Dayah Manyang) sebagaimana dimaksud pada ayat (1) bertujuan untuk melahirkan lulusan yang ahli dalam bidang ilmu agama Islam (mutafaqqih fiddin) dan mengembangkan ilmu agama Islam berbasis kitab kuning."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan Penyelenggaraan Ma'had Aly (Dayah Manyang) dilaksanakan sesuai dengan SPM Pendidikan Ma'had Aly (Dayah Manyang)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Lulusan Pendidikan Ma'had Aly (Dayah Manyang) disyaratkan mampu membaca kitab kuning dan diharapkan mampu menghafal 8 (delapan) juz Al-Qur'an."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Pendidikan Ma'had Aly (Dayah Manyang) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "KURIKULUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kurikulum yang digunakan pada setiap Jenjang Pendidikan Dayah harus mengacu pada kearifan lokal Dayah dan dapat ditambah dengan Kurikulum nasional."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kurikulum sebagaimana dimaksud pada ayat (1) harus memenuhi standar minimal Kurikulum Dayah."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kurikulum Dayah yang digunakan pada setiap Jenjang Pendidikan Dayah sebagaimana yang dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PIMPINAN, PENDIDIK DAN TENAGA KEPEN DIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pimpinan, Pendidik dan Tenaga Kependidikan Dayah harus memiliki Kompetensi dan berpengalaman dalam bidangnya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pimpinan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pimpinan Dayah diangkat oleh yayasan Pendidikan Dayah dan/atau lembaga Pendidikan Dayah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pimpinan Dayah sebagaimana dimaksud pada ayat (1), dapat dievaluasi setiap saat kinerjanya oleh yayasan Pendidikan Dayah dan/atau lembaga Pendidikan Dayah."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Mempunyai kualifikasi paling rendah Pendidikan Dayah tingkat Ulya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki pengalaman mengajar sebagai teungku Dayah/ teungku rangkang paling sedikit 8 (delapan) tahun berdasarkan surat keterangan dari Dayah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki kharismatik, Kompetensi, kepribadian dan manajerial."
+                    }
+                  ],
+                  "teks": "Pimpinan Dayah harus memenuhi syarat sebagai berikut:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pendidik",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Lembaga Pendidikan Dayah harus memiliki tenaga Pendidik yang disebut dengan teungku Dayah/ustadz atau sebutan lain sesuai dengan keahliannya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Teungku Dayah/ustazd atau nama lain bertugas membimbing, mengasuh, mendidik dan mengajar Thalabah."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "39",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memiliki kualifikasi sesuai dengan Jenjang Pendidikan Dayah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berakhlak mulia, memiliki Kompetensi, profesional, kepribadian, dan berjiwa sosial;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mampu membaca Al-Quran secara fasih, membaca dan memahami kitab kuning;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "tidak pernah dihukum dan/atau tidak pernah melakukan perbuatan tercela; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "sehat jasmani dan rohani:"
+                    }
+                  ],
+                  "teks": "Teungku Dayah/ustadz atau nama lain harus memenuhi persyaratan sebagai berikut:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "40",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Teungku Dayah/ustadz atau nama lain yang bertugas di Dayah berhak mendapat pembinaan dari Dinas Pendidikan Dayah Aceh, dan memperoleh insentif setiap bulan yang ditetapkan dalam Keputusan Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai pemberian dan besaran insentif diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "41",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam rangka meningkatkan mutu dan profesionalisme teungku Dayah/ustadz atau nama lain, Pemerintah Aceh dan Pemerintah Kabupaten/Kota serta lembaga Pendidikan Dayah dan/atau yayasan berkewajiban membina dan memfasilitasi peningkatan mutu pada semua jenis dan Jenjang Pendidikan Dayah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Tenaga Kependidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "42",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "tenaga administrasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tenaga pengasuhan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pustakawan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "petugas media;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "petugas medis;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "teknisi; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "petugas lainnya sesuai kebutuhan."
+                    }
+                  ],
+                  "teks": "Tenaga Kependidikan Dayah terdiri atas:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "43",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengembangan profesionalisme untuk meningkatkan mutu Tenaga Kependidikan Dayah dilakukan oleh Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PRASARANA DAN SARANA PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Prasarana dan sarana Pendidikan Dayah merupakan tanggung jawab Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota dan penyelenggara Satuan Pendidikan Dayah sesuai dengan kewenangannya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Masyarakat dapat berpartisipasi membantu prasarana dan sarana Pendidikan Dayah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Satuan Pendidikan Dayah harus memenuhi kriteria minimum prasarana dan sarana Pendidikan Dayah sesuai dengan SPM-PD."
+            },
+            {
+              "nomor": 2,
+              "teks": "Satuan Pendidikan Dayah bertanggungjawab atas Pengelolaan pemeliharaan prasarana dan sarana Pendidikan Dayah yang berada di bawah kewenangannya."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban memenuhi kebutuhan Prasarana dan Sarana Dayah sesuai dengan kemampuan keuangan daerah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan lebih lanjut mengenai Prasarana dan Sarana sebagaimana dimaksud dalam Pasal 44 dan Pasal 45 diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PEMBERDAYAAN EKONOMI DAYAH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2) huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kegiatan ekonomi kreatif lainnya” seperti penerbitan, percetakan, penelitian, dan lain-lain."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Untuk meningkatkan kemandirian, Dayah melakukan pemberdayaan ekonomi yang didasarkan pada pertimbangan kesejahteraan Dayah dan berbasis syariah."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "membentuk unit usaha; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "melakukan kegiatan ekonomi kreatif lainnya."
+                }
+              ],
+              "teks": "Pemberdayaan Ekonomi Dayah sebagaimana dimaksud pada ayat (1) dapat dilakukan dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengelola aset Dayah secara produktif;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengupayakan sumber-sumber pendapatan mandiri untuk pengembangan Dayah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "meningkatkan pendapatan asli Dayah, dan memberdayakan pendapatan Masyarakat di lingkungan Dayah."
+                }
+              ],
+              "teks": "Pembentukan unit usaha atau kegiatan ekonomi kreatif lainnya sebagaimana dimaksud dalam Pasal 47 Ayat (2) bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "49",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koperasi Dayah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "baitul giradh/baitul mal wat tamwil;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pertanian, perkebunan, peternakan dan perikanan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "bentuk unit usaha lainnya."
+                }
+              ],
+              "teks": "Unit usaha sebagaimana dimaksud dalam Pasal 48 huruf a dapat berbentuk:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "50",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Pemerintah Pusat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemerintah Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Pemerintah Kabupaten/Kota;"
+                },
+                {
+                  "label": "d",
+                  "teks": "internal Dayah; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "lembaga lainnya dalam dan/atau luar negeri yang sah dan tidak mengikat."
+                }
+              ],
+              "teks": "Pembiayaan Pemberdayaan Ekonomi Dayah sebagaimana dimaksud dalam Pasal 48 dapat berasal dari :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "51",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan lebih lanjut mengenai Pemberdayaan Ekonomi Dayah sebagaimana dimaksud dalam Pasal 46 dan Pasal 49 diatur dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KERJASAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "52",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengembangan dan peningkatan mutu Dayah dapat dilakukan melalui Kerjasama dengan mempertimbangkan efisiensi dan efektifitas."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengembangan dan peningkatan sarana dan prasarana;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengembangan dan peningkatan kapasitas;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pemberdayaan ekonomi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "penelitian dan pengembangan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "tatakelola dan manajemen; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "teknologi dan informasi."
+                }
+              ],
+              "teks": "Kerjasama sebagaimana dimaksud pada ayat (1) dapat berbentuk:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Pemerintah Pusat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemerintah Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Pemerintah Kabupaten/Kota; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "lembaga lainnya dalam dan/atau luar negeri yang sah dan tidak mengikat."
+                }
+              ],
+              "teks": "Kerjasama sebagaimana dimaksud pada ayat (1) dapat dilakukan dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PENDANAAN PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Tanggung Jawab Pendanaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "53",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pendanaan Pendidikan Dayah merupakan tanggung jawab bersama antara Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota sesuai kewenangannya dan Masyarakat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota mengalokasikan anggaran paling sedikit 30% (tiga puluh persen) dari alokasi anggaran bidang Pendidikan pada APBA dan APBK untuk memenuhi kebutuhan Penyelenggaraan Pendidikan Dayah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penggunaan alokasi anggaran Pendidikan Dayah paling sedikit sebesar 30% (tiga puluh persen) diperuntukkan bagi peningkatan mutu sesuai Renstra Pendidikan Dayah Aceh."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Alokasi dana Pendidikan Dayah yang bersumber dari APBA atau APBK sebagaimana dimaksud pada ayat (2) diperuntukkan bagi Penyelenggaraan Pendidikan Dayah pada semua jenis dan Jenjang Pendidikan Dayah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Alokasi dana Pendidikan Dayah yang bersumber dari APBA atau APBK sebagaimana dimaksud pada ayat (2) diperuntukkan bagi pengembangan Pendidikan Dayah, dan dapat diperuntukkan bagi pengembangan Pendidikan Dayah non tipe, balai pengajian dan Dayah yang bersifat khusus yang ditetapkan dengan Keputusan Gubernur."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pengalokasian dana Pendidikan Dayah sebagaimana dimaksud pada ayat (2) dan ayat (3) dilakukan secara proporsional yang ditetapkan dalam APBA atau APBK setiap tahun anggaran."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Sumber Pendanaan Pendidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "54",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pendapatan Asli Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Dana Perimbangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "TDBH Migas;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Dana Otsus; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pendapatan sah lainnya."
+                    }
+                  ],
+                  "teks": "Pendanaan Pendidikan Dayah dapat bersumber dari:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat menerima dana hibah dari dalam dan/atau luar negeri untuk Penyelenggaraan Pendidikan Dayah sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pengalokasian dana Pendidikan Dayah sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Dana Abadi Pendidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "55",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat menyediakan dana abadi Pendidikan Dayah untuk menjamin kelangsungan pembiayaan Pendidikan Dayah Aceh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Pengelolaan Dana Pendidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "56",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "yang dimaksud dengan “DOKA” adalah Dana Otsus Aceh Kabupaten/Kota yang diperuntukkan dan ditransfer untuk membiayai program dan kegiatan pembangunan Kabupaten/Kota."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dana prasarana dan sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "biaya operasional Dayah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "honorarium/insentif;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "peningkatan sumber daya manusia;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pembinaan Thalabah;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "beasiswa Thalabah (dalam dan luar negeri);"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengembangan ekonomi produktif; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "biaya penunjang kurikuler dan ekstrakurikuler."
+                    }
+                  ],
+                  "teks": "Dana Pendidikan Dayah diperuntukan bagi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "adil;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "efisien;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "transparans;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "akuntabel; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "partisipatif."
+                    }
+                  ],
+                  "teks": "Prinsip pengelolaan dana Pendidikan Dayah berdasarkan:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengelolaan dana operasional Dayah yang bersumber dari Pemerintah Aceh dan /atau Pemerintah Kabupaten/Kota digunakan untuk operasional Dayah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengelolaan dana operasional Dayah untuk Dayah perbatasan dan Dayah MUO berdasarkan hasil musyawarah pimpinan dan teungku Dayah yang disetujui oleh Dinas Pendidikan Dayah Aceh."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pengelolaan dana Pendidikan Dayah yang berasal dari TDBH Migas dilakukan sepenuhnya oleh Pemerintah Aceh."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pengelolaan dana Pendidikan Dayah yang berasal dari Dana Otsus Aceh dan DOKA dialokasikan sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PENGELOLAAN PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "57",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melaksanakan kebijakan Pendidikan Dayah dan mengembangkan Standar Pendidikan Dayah untuk meningkatkan mutu Pendidikan Dayah di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh menyelenggarakan Pendidikan Dayah tipe At (plus), tipe A, tipe B, tipe C dan non tipe pada jenjang Pendidikan yang memenuhi Standar Pendidikan Dayah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai tipe Dayah sebagaimana dimaksud ayat (2) diatur dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Aceh menyelenggarakan Dayah perbatasan dan Dayah Madrasah Ulumul Quran (MUO) yang memenuhi Standar Pendidikan Dayah Aceh."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Kabupaten/Kota menyelenggarakan Pendidikan Dayah non tipe dan balai pengajian yang memenuhi Standar Pendidikan Dayah Aceh."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan lebih lanjut mengenai Dayah perbatasan dan Dayah Madrasah Ulumul Ouran yang menjadi kewenangan Pemerintah Aceh sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "58",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengelolaan Pendidikan Dayah dilaksanakan berdasarkan SPM-PD dengan prinsip manajemen berbasis Dayah sesuai peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pembinaan Thalabah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "59",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembinaan Thalabah diselenggarakan sebagai bagian dari pelaksanaan Pendidikan Dayah dan pengembangan generasi muda."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaan Thalabah diselenggarakan oleh Dayah bersama Pemerintah Aceh, Pemerintah Kabupaten/Kota dan Masyarakat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pembinaan Thalabah sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan dalam bentuk kegiatan ekstrakurikuler dan konseling."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Sistem Informasi Manajemen Pendidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "60",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten / Kota merencanakan, melaksanakan dan mengembangkan Sistem Informasi Manajemen Pendidikan Dayah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perencanaan pengembangan Sistem Informasi Manajemen Pendidikan Dayah didasarkan pada data dan informasi yang akurat dan dapat dipertanggungjawabkan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Sistem Informasi Manajemen Pendidikan Dayah sebagaimana dimaksud pada ayat (2) dikembangkan sesuai dengan Sistem Informasi Manajemen Pendidikan Dayah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Sistem Informasi Manajemen Pendidikan Dayah memberikan akses informasi administrasi Pendidikan Dayah dan akses sumber Pembelajaran kepada Satuan Pendidikan Dayah pada semua jenjang dan Jenis Pendidikan Dayah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Data dan informasi sebagaimana dimaksud pada ayat (H) berasal dari Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Sistem Informasi Manajemen Pendidikan Dayah sebagaimana dimaksud pada ayat (4) dilaksanakan oleh Dinas Pendidikan Dayah Aceh berkoordinasi dengan SKPA dan SKPK serta instansi vertikal yang membidangi Pendidikan Dayah."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara Penyelenggaraan Sistem Informasi Manajemen Pendidikan Dayah diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "PERAN SERTA MASYARAKAT DALAM PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "61",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Untuk meningkatkan peran serta Masyarakat dalam Pendidikan Dayah, pada setiap Satuan Pendidikan Dayah dibentuk komite Pendidikan Dayah."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembentukan komite Pendidikan Dayah scbagaimana dimaksud pada ayat (1) dilakukan sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "62",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat wajib memberikan dukungan sumber daya dan bertanggungjawab terhadap keamanan, kenyamanan dan keberlangsungan proses belajar mengajar dalam Penyelenggaraan Pendidikan Dayah."
+            },
+            {
+              "nomor": 2,
+              "teks": "Masyarakat melalui majelis Pendidikan Aceh atau komite Pendidikan Dayah dapat berperan serta dalam perencanaan, pelaksanaan, dan pengawasan program Pendidikan Dayah serta dalam peningkatan mutu Pendidikan Dayah di Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "63",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam hal terjadinya permasalahan dan konflik di Dayah perlu diberdayakan komite Pendidikan Dayah sebagai perwakilan orang tua/wali Thalabah untuk melakukan penyelesaian secara internal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "PENGAWASAN, PEMANTAUAN, EVALUASI DAN AKREDITASI PENDIDIKAN DAYAH",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pengawasan Penyelenggaraan Pendidikan Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "64",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengawasan terhadap Penyelenggaraan Pendidikan Dayah dilakukan untuk menjamin terlaksananya prinsip transparansi, akuntabilitas, berkesinambungan dan partisipatif dalam Penyelenggaraan Pendidikan Dayah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan Masyarakat melalui Majelis Pendidikan Dayah Aceh sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "65",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Pusat, Pemerintah Aceh, Pemerintah Kabupaten/Kota dan Masyarakat bertanggungjawab atas penyelenggaraan pengawasan Pendidikan Dayah yang efektif sesuai kewenangannya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "66",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengawasan proses belajar mengajar menurut jenjang pada Pendidikan Dayah dilaksanakan oleh pengawas sesuai kewenangannya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pemantauan dan Evaluasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "67",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Pusat, Pemerintah Aceh dan Pemerintah Kabupaten/ Kota melaksanakan pemantauan dan evaluasi atas Penyelenggaraan Pendidikan Dayah sesuai kewenangannya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemantauan dan evaluasi Pendidikan Dayah sebagaimana dimaksud pada ayat (1) dilakukan secara sistematis berdasarkan indikator kinerja yang terukur disusun oleh SKPA dan SKPK serta instansi vertikal yang membidangi Pendidikan"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemantauan dan evaluasi dilakukan terhadap Thalabah, Pendidik, Tenaga Kependidik an Dayah, lembaga Penyelenggara Pendidikan Dayah, dan Penyelenggaraan Pendidikan Dayah untuk semua jenjang dan program Pendidikan Dayah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemantauan dan evaluasi Pendidikan Dayah dilakukan oleh badan/lembaga/satuan kerja pemerintah sesuai peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "68",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penilaian hasil belajar Thalabah dilakukan melalui ujian akhir Dayah."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penilaian melalui ujian akhir Dayah mencakup aspek pengetahuan, sikap, akhlak dan keterampilan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kelulusan peserta didik berdasarkan hasil ujian akhir Dayah."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai Penilaian hasil Ujian Akhir sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) ditetapkan dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Akreditasi Tipe Dayah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "69",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Akreditasi terhadap lembaga dan Satuan Pendidikan Dayah dilakukan oleh Pemerintah Aceh melalui Badan Akreditasi Dayah Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Badan Akreditasi Dayah Aceh dibentuk oleh Pemerintah Aceh paling lambat 6 (enam) bulan setelah pengesahan qanun ini."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai Akreditasi Pendidikan Dayah sebagaimana dimaksud pada ayat (1), dan ayat (2) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "PEMBERIAN HIBAH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "70",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Pusat, Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat memberikan hibah kepada Dayah."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemberian hibah kepada Dayah bertujuan untuk pengembangan dan kemandirian Dayah."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemberian hibah sebagaimana dimaksud pada ayat (1) dapat dilakukan secara berkelanjutan setiap tahunnya melalui kode rekening khusus anggaran."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pembukaan kode rekenin g khusus anggaran sebagaimana dimaksud pada ayat (3) dilakukan oleh Pemerintah Aceh melalui SKPA penunjang urusan pemerintahan bidang keuangan Aceh."
+            },
+            {
+              "nomor": 5,
+              "teks": "Ketentuan lebih lanjut mengenai tata cara pemberian hibah Sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4) diatur dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "KETENTUAN LAIN-LAIN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "71",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Ketentuan mengenai Penyelengaraan Pendidikan Dayah yang diatur dalam Qanun ini berlaku secara mutatis mutandis untuk Kabupaten/Kota sesuai dengan kewenangannya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penetapan Dayah non tipe, balai pengajian dan Dayah yang bersifat khusus ditetapkan dengan Keputusan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVIII",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "72",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelenggara satuan Pendidikan Dayah yang telah ada, tetap diakui dan wajib melakukan penyesuaian paling lama 2 (dua) tahun terhitung sejak Qanun ini diundangkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIX",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "73",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, semua peraturan dan ketentuan yang berkaitan dengan Penyelenggaraan Pendidikan Dayah dinyatakan masih tetap berlaku sepanjang belum diganti tidak bertentangan dengan ketentuan dalam Qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "74",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Dalam perjalanan sejarah mulai abad ke-17 sampai dengan pertengahan abad ke-19, Aceh mencapai puncak kejayaannya dalam bidang ilmu pengetahuan, politik, hukum, pertahanan dan ekonomi. Puncak keemasan Aceh tersebut berkaitan erat dengan pemberlakuan syariat Islam secara kaffah sebagai pedoman hidup rakyat Aceh dalam segala aspek kehidupan bermasyarakat, berbangsa dan bernegara. Kondisi tersebut tercermin dalam ungkapan bijak “Adat bak Poe Teumeureuhom, Hukom bak Syiah Kuala, Qanun bak Putroe Phang, Reusam bak Laksamana\". Ungkapan itu adalah pencerminan bahwa syariat Islam telah menyatu dan menjadi pedoman hidup bagi Masyarakat Aceh melalui peranan para ulama, sebagai pewaris para rasul (waratsatul anbiya).",
+    "Kehadiran para ulama ini tidak lepas dari peran lembaga Pendidikan Dayah di Aceh, kehadiran Dayah Pendidikan di Aceh sebelum hadirnya Pendidikan umum mewarnai kehidupan sosial Masyarakat Aceh dan menjadi bagian dari kehidupan Masyarakat Aceh, tunduk dan taat kepada ajaran Islam serta memperhatikan fatwa ulama. Penghayatan terhadap ajaran Islam kemudian melahirkan budaya Aceh yang tercermin dalam kehidupan adat yang hidup dan berkembang dalam Masyarakat.",
+    "Kehadiran Undang-Undang Nomor 11 tahun 2006 tentang Pemerintahan Aceh telah membuka ruang kepada lembaga Pendidikan Dayah untuk hadir kembali dan berperan dalam kehidupan Masyarakat. Berdasarkan Qanun Aceh Nomor 5 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Dinas, Lembaga Teknis Daerah, dan Lembaga Daerah Provinsi Nanggroe Aceh Darussalam, Pemerintah Aceh telah membentuk Badan Pembinaan Pendidikan Dayah Aceh yang merupakan perangkat daerah sebagai unsur pendukung Pemerintah Aceh dibidang pembinaan Pendidikan Dayah. Dan selanjutnya berdasarkan Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh. Badan Pembinaan Pendidikan Dayah Aceh disesuaikan menjadi Dinas Pendidikan Dayah Aceh.",
+    "Qanun Penyelenggaraan Pendidikan Aceh belum sepenuhnya dapat menjawab dan menaungi Penyelenggaraan Pendidikan Dayah. Oleh karena itu perlu adanya upaya legislasi Pendidikan Dayah melalui Qanun, agar menjadi prinsip umum Penyelenggaraan Pendidikan Dayah di Aceh. Karena itu, upaya legislasi Pendidikan Dayah dalam Qanun ini adalah sebagai upaya agar dalam Penyelenggaraan Pendidikan Dayah di Aceh nantinya dapat lebih terencana, terarah, terpadu, sistematis, serta sesuai dengan harapan para ulama, Masyarakat Aceh dan ketentuan yang berlaku. Dengan berlandaskan Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh dan Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, maka pengaturan tentang Penyelenggaraan Pendidikan Dayah perlu diatur dalam suatu Qanun."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2018 M / 23 Rabiul Akhir 1440 H",
+      "jabatan": "Plt. GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "8 Januari 2019 M / 2 Jumadil Awal 1440 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

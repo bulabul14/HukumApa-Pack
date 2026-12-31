@@ -1,0 +1,1077 @@
+{
+  "id": "perda-11-8-2010",
+  "slug": "perda-11-8-2010",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "8",
+  "tahun": 2010,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 8 Tahun 2010",
+  "judul": "Susunan Organisasi dan Tata Kerja Dinas Registrasi Kependudukan Aceh",
+  "singkatan": "Qanun Aceh 8/2010 SOTK Dinas Registrasi Kependudukan",
+  "lembaran_negara": "Lembaran Daerah Aceh Tahun 2011 Nomor 05, Tambahan Lembaran Daerah Aceh Nomor 34",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 8 Tahun 2010",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/ee05e145-e7c9-40de-833f-7e24cc09a4e6"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut oleh Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh (berlaku 29 Desember 2016). Sebelumnya berlaku sejak 3 Januari 2011 (ditetapkan 31 Desember 2010).",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh",
+        "slug": "perda-11-13-2016",
+        "tanggal": "2016-12-29",
+        "catatan": "Dicabut dan dinyatakan tidak berlaku (Pasal 22 ayat (1) huruf e)."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa berdasarkan Pasal 18B Undang-Undang Dasar 1945 dan dalam rangka pelaksanaan Poin 1.1.2 dan Point 1.4.2 Memorandum of Understanding (MoU) Helsinki 15 Agustus 2005 antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (GAM), menegaskan komitmen untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan dan Konstitusi Republik Indonesia;",
+      "bahwa dalam rangka pelaksanaan koordinasi, pengelolaan, penyajian, bimbingan, pembinaan dan pengawasan administrasi kependudukan, diperlukan kegiatan yang integral, sistematis, berkelanjutan dan profesional;",
+      "bahwa untuk melaksanakan ketentuan dalam Pasal 16 ayat (1) huruf l dan ayat (4), Pasal 212 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, dan Pasal 22 ayat (4) huruf e Peraturan pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah, maka perlu diatur Susunan Organisasi dan Tata Kerja Dinas Registrasi Kependudukan Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Qanun Aceh tentang Susunan Organisasi dan Tata Kerja Dinas Registrasi Kependudukan Aceh;"
+    ],
+    "mengingat": [
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaga Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaga Negara Republik Indonesia Tahun 1974 Nomor",
+      "Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-undang Nomor 43 Tahun 1999 tentang perubahan atas Undang-undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaga Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintah Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negera Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 12 Tahun 2006 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 4634);",
+      "Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 4674);",
+      "Peraturan Pemerintah Nomor 37 Tahun 2007 tentang Pelaksanaan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaga Negara Republik Indonesia Tahun 2007 Nomor 80, Tambahan Lembaran Negara Republik Indonesia Nomor 4736);",
+      "Peraturan Pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah (Lembaran Negara Republik Indonesia Nomor 89, Tambahan Lembaran Negara Republik Indonesia Nomor 4741);",
+      "Qanun Aceh Nomor 3 Tahun 2007 tentang Tata Cara Pembentukan Qanun (Lembaran Daerah Nanggroe Aceh Darussalam tahun 2007 Nomor 03, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 03);",
+      "Qanun Aceh Nomor 6 Tahun 2008 tentang Penyelenggaraan Administrasi Kependudukan (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2008 Nomor 06, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam 16);"
+    ],
+    "persetujuan": [
+      "Dengan persetujuan bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG SUSUNAN ORGANISASI DAN TATA KERJA DINAS REGISTRASI KEPENDUDUKAN ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;"
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Kabupaten/kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Aceh adalah pemerintahan daerah provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Daerah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas gubernur dan perangkat Aceh."
+                },
+                {
+                  "label": "6",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disebut SKPA adalah unsur pembantu gubernur dalam penyelenggaraan Pemerintahan Aceh yang terdiri dari Sekretariat Daerah Aceh dan Sekretariat Dewan Perwakilan Rakyat Aceh, Dinas, Lembaga Teknis Aceh, dan Sekretariat Lembaga Keistimewaan Aceh."
+                },
+                {
+                  "label": "8",
+                  "teks": "Sekretariat Daerah yang selanjutnya disebut setda adalah Sekretariat Daerah Aceh."
+                },
+                {
+                  "label": "9",
+                  "teks": "Sekretaris Daerah yang selanjutnya disebut sekda adalah Sekretaris Daerah Aceh."
+                },
+                {
+                  "label": "10",
+                  "teks": "Registrasi adalah suatu sistem pendataan yang disusun berdasarkan rangkaian kegiatan penataan dan penertiban dalam penerbitan dokumen dan data kependudukan melalui pendaftaran penduduk, pencatatan sipil, pengelolaan informasi administrasi kependudukan serta pendayagunaan hasilnya untuk pelayanan publik dan pembangunan sektor lain."
+                },
+                {
+                  "label": "11",
+                  "teks": "Dinas Registrasi Kependudukan Aceh adalah Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "12",
+                  "teks": "Kepala Dinas adalah Kepala Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "13",
+                  "teks": "Sekretariat adalah Sekretariat Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "14",
+                  "teks": "Sekretaris adalah Sekretaris pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "15",
+                  "teks": "Bidang adalah Bidang pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "16",
+                  "teks": "Kepala Bidang adalah kepala bidang pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "17",
+                  "teks": "Unit Pelaksana Teknis Dinas yang selanjutnya disingkat UPTD adalah Unit Pelaksanaan Teknis Dinas pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "18",
+                  "teks": "Kepala Unit Pelaksanaan Teknis Dinas yang selanjutnya disebut kepala UPTD adalah Kepala Unit Pelaksana Teknis Dinas pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "19",
+                  "teks": "Sub Bagian adalah Sub Bagian pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "20",
+                  "teks": "Kepala Sub Bagian adalah kepala sub bagian pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "21",
+                  "teks": "Seksi adalah seksi pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "22",
+                  "teks": "Kepala Seksi adalah kepala seksi pada Dinas Registrasi Kependudukan Aceh."
+                },
+                {
+                  "label": "23",
+                  "angka": [
+                    {
+                      "label": "24",
+                      "teks": "Kelompok Jabatan Fungsional adalah kelompok jabatan fungsional pada Dinas Registrasi Kependudukan Aceh."
+                    }
+                  ],
+                  "teks": "Eselonering adalah tingkatan jabatan struktural:"
+                }
+              ],
+              "teks": "Dalam qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PEMBENTUKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dengan qanun ini dibentuk Susunan Organisasi dan Tata Kerja Dinas Registrasi Kependudukan Aceh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "ORGANISASI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Susunan dan Kedudukan",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Dinas Registrasi Kependudukan Aceh",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "3",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Kepala Dinas;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Sekretariat;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "Bidang Pendataan Kependudukan;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "Bidang Database dan Teknologi Informasi;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "Bidang Pembinaan dan Perkembangan Kependudukan;"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "Unit Pelaksana Teknis Dinas (UPTD); dan"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "Kelompok Jabatan Fungsional."
+                        }
+                      ],
+                      "teks": "Susunan organisasi Dinas Registrasi Kependudukan Aceh terdiri atas :"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Sub Bagian Umum dan Kepegawaian;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Sub Bagian Program dan Pelaporan; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "Sub Bagian Keuangan."
+                        }
+                      ],
+                      "teks": "Sekretariat sebagaimana dimaksud pada ayat (1) huruf b, terdiri dari :"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Seksi Pendaftaran Kependudukan; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Seksi Dokumentasi Pencatatan Sipil."
+                        }
+                      ],
+                      "teks": "Bidang Pendataan Kependudukan sebagaimana dimaksud pada ayat (1) huruf c, terdiri dari:"
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Seksi Sistem Teknologi Informasi dan Penyusunan Aplikasi; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Seksi Database dan Pelayanan Informasi."
+                        }
+                      ],
+                      "teks": "Bidang Database dan Teknologi Informasi sebagaimana dimaksud pada ayat (1) huruf d, terdiri dari:"
+                    },
+                    {
+                      "nomor": 5,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Seksi Perkembangan Kependudukan; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Seksi Pembinaan Sumber Daya Manusia."
+                        }
+                      ],
+                      "teks": "Bidang Pembinaan dan Perkembangan Kependudukan sebagaimana dimaksud pada ayat (1) huruf e, terdiri dari:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Unit Pelaksanaan Teknis Dinas",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "4",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Dinas Registrasi Kependudukan Aceh dapat membentuk UPTD untuk melaksanakan sebagian kegiatan teknis operasional dan/atau kegiatan teknis penunjang."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pembentukan UPTD ditetapkan dengan peraturan gubernur berdasarkan kebutuhan dan beban kerja sesuai dengan peraturan perundang-undangan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "UPTD sebagaimana dimaksud pada ayat (1) terdiri dari sub bagian tata usaha, kelompok jabatan fungsional dan/atau paling banyak 2 (dua) seksi."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Bagan struktur organisasi UPTD sebagaimana tercantum dalam Bagan Struktur Organisasi Dinas Regristasi Kependudukan Aceh."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Kedudukan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "5",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Dinas Registrasi Kependudukan Aceh adalah unsur pelaksana Pemerintah Aceh di bidang admiministrasi kependudukan dan pencatatan sipil."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dinas Registrasi Kependudukan Aceh dipimpin oleh seorang kepala dinas yang berada di bawah dan bertanggung jawab kepada gubernur melalui Sekda."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Sekretariat dipimpin oleh seorang sekretaris yang berada di bawah dan bertanggungjawab kepada kepala dinas."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Bidang dipimpin oleh seorang kepala bidang yang berada di bawah dan bertanggungjawab kepada kepala dinas."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "UPTD dipimpin oleh seorang kepala UPTD yang berada di bawah dan bertanggungjawab kepada kepala dinas melalui sekretaris."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "Sub Bagian dipimpin oleh seorang kepala sub bagian yang berada di bawah dan bertanggungjawab kepada sekretaris."
+                    },
+                    {
+                      "nomor": 7,
+                      "teks": "Seksi dipimpin oleh seorang kepala seksi yang berada di bawah dan bertanggung jawab kepada kepala bidang."
+                    },
+                    {
+                      "nomor": 8,
+                      "teks": "Sub bagian tata usaha pada UPTD dipimpin oleh seorang kepala sub bagian tata usaha yang berada dibawah dan bertanggung jawab kepada kepala UPTD."
+                    },
+                    {
+                      "nomor": 9,
+                      "teks": "Kepala Seksi pada UPTD dipimpin oleh seorang kepala seksi yang berada dibawah dan bertanggung jawab kepada kepala UPTD."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Tugas Pokok, Fungsi dan Kewenangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dinas Registrasi Kependudukan Aceh mempunyai tugas melaksanakan urusan pemerintahan umum dan pembangunan di bidang administrasi kependudukan dan pencatatan sipil Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyelenggarakan kegiatan bidang kependudukan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyelenggarakan kegiatan di bidang data dan teknologi informasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyelenggarakan kegiatan di bidang pencatatan sipil; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaksanakan kegiatan ketatausahaan/sekretariatan."
+                    }
+                  ],
+                  "teks": "Dinas Registrasi Kependudukan Aceh mempunyai tugas pokok melaksanakan urusan pemerintahan Aceh di bidang penyelenggaraan pendataan dan pemutakhiran data administrasi kependudukan dan Catatan sipil yang valid dan akurat, dengan tugas adalah:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pelaksanaan penerbitan Kartu Identitas Aceh (KIA);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penetapan sistem penomoran registrasi penduduk Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "perlindungan dan pemeliharaan kerahasiaan data penduduk Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelaksanaan koordinasi penyelenggaraan administrasi kependudukan dengan instansi vertikal, lembaga pemerintah nonkementerian dan lembaga peradilan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pelaksanaan koordinasi penyelenggaraan urusan administrasi kependudukan dengan dan antar kabupaten/kota;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pelaksanaan bimbingan teknis dalam kegiatan pendaftaran penduduk dan pencatatan sipil;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengelolaan, penyajian dan pendayagunaan data kependudukan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pelaksanaan supervisi dalam kegiatan verifikasi dan validasi data kependudukan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pelaksanaan pembinaan dan sosialisasi administrasi kependudukan kepada kabupaten/kota, instansi vertikal, lembaga pemerintah nonkementerian dan lembaga peradilan serta kepada masyarakat;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "pelaksanaan kerjasama dengan organisasi kemasyarakatan dalam dan luar negeri, perguruan tinggi dan organisasi internasional;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pelaksanaan pengawasan antar instansi terkait melalui rapat koordinasi, konsultasi dan pencegahan; dan"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "pelaksanaan tugas-tugas kedinasan lainnya yang diberikan gubernur sesuai bidang tugasnya."
+                    }
+                  ],
+                  "teks": "Untuk melaksanakan tugas sebagaimana dimaksud dalam Pasal 6, Dinas Registrasi Kependudukan Aceh mempunyai fungsi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan informasi data kependudukan kepada pihak terkait;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan sentralisasi data kependudukan Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menjamin kerahasiaan data pribadi penduduk Aceh;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaksanakan validasi data penduduk Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "meminta informasi data pada instansi terkait;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melaksanakan bimbingan, supervisi dan konsultasi pelaksanaan pendaftaran penduduk dan pencatatan sipil;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melaksanakan pembinaan dan sosialisasi penyelenggaraan administrasi kependudukan Aceh;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melaksanakan pengelolaan dan penyajian data kependudukan Aceh; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "melaksanakan koordinasi, pengawasan dan pengendalian penyelenggaraan administrasi kependudukan Aceh."
+                    }
+                  ],
+                  "teks": "Untuk menyelengarakan fungsi sebagaimana dimaksud dalam Pasal 7, Dinas Registrasi Kependudukan Aceh mempunyai kewenangan:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "KELOMPOK JABATAN FUNGSIONAL",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Kelompok jabatan fungsional adalah unsur pelaksanaan teknis yang mempunyai tugas melaksanakan sebagian tugas pokok dinas sesuai bidang keahlian dan kebutuhan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kelompok jabatan fungsional sebagaimana dimaksud dalam Pasal 9 terdiri dari sejumlah tenaga dalam jenjang jabatan fungsional yang terbagi dalam berbagai kelompok sesuai dengan keahliannya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kelompok jabatan fungsional sebagaimana dimaksud pada ayat (1) dipimpin oleh seorang tenaga fungsional senior yang ditunjuk oleh kepala dinas dan bertanggung jawab kepada kepala dinas."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kelompok jabatan fungsional sebagaimana dimaksud pada ayat (1) ditentukan berdasarkan kebutuhan dan beban kerja."
+            },
+            {
+              "nomor": 4,
+              "teks": "Jenis jabatan fungsional sebagaimana dimaksud pada ayat (1) diatur sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KEPEGAWAIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kepala Dinas diangkat dan diberhentikan oleh gubernur atas usul sekda."
+            },
+            {
+              "nomor": 2,
+              "teks": "Sekretaris, kepala bidang, kepala UPTD, kepala sub bagian, kepala seksi, kepala sub bagian tata usaha dan kepala seksi pada UPTD diangkat dan diberhentikan oleh gubernur atas usul kepala dinas."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Jenjang kepangkatan dan formasi kepegawaian ditetapkan sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "ESELONERING",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kepala dinas adalah jabatan struktural Eselon II.a;"
+                },
+                {
+                  "label": "b",
+                  "teks": "sekretaris adalah jabatan struktural Eselon III.a;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kepala bidang adalah jabatan struktural Eselon III.a;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kepala UPTD adalah jabatan struktural Eselon III.a;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kepala sub bagian adalah jabatan struktural Eselon IV.a;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kepala seksi adalah jabatan struktural Eselon IV.a; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "kepala sub bagian tata usaha dan kepala seksi pada UPTD adalah jabatan struktural eselon IV.a."
+                }
+              ],
+              "teks": "Eselonering jabatan struktural pada Dinas Registrasi Kependudukan Aceh adalah:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "TATA KERJA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam melaksanakan tugas setiap pimpinan unit organisasi dan kelompok jabatan fungsional dalam lingkup dinas, wajib menerapkan prinsip-prinsip koordinasi, integrasi, sinkronisasi dan simplifikasi secara vertikal dan horizontal baik dalam lingkungan masing-masing maupun antar satuan organisasi di lingkungan Pemerintah Aceh serta dengan instansi lain di luar Pemerintah Aceh sesuai dengan tugas masing-masing."
+            },
+            {
+              "nomor": 2,
+              "teks": "Setiap pimpinan organisasi wajib mengawasi bawahannya masing-masing dan bila terjadi penyimpangan agar mengambil langkah-langkah yang diperlukan sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Setiap pimpinan satuan organisasi bertanggung jawab memimpin dan mengkoordinasikan bawahannya masing-masing dan memberikan bimbingan serta petunjuk dalam pelaksanaan tugas."
+            },
+            {
+              "nomor": 4,
+              "teks": "Setiap kepala unit kerja wajib mengikuti dan mematuhi petunjuk serta bertanggungjawab kepada atasan masing-masing dan menyiapkan laporan berkala secara tepat pada waktunya."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam melaksanakan tugas setiap pimpinan satuan organisasi wajib mengadakan rapat dinas secara berkala."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam hal kepala dinas tidak dapat menjalankan tugasnya karena berhalangan sementara atau berhalangan tetap, gubernur dapat menunjuk salah seorang pejabat untuk mewakili kepala dinas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Segala biaya yang diperlukan untuk melaksanakan kegiatan Dinas Registrasi Kependudukan Aceh dibebankan kepada Anggaran Pendapatan dan Belanja Aceh (APBA) serta sumber-sumber lain yang sah sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KETENTUAN LAIN-LAIN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Rincian tugas pokok pemangku jabatan struktural sampai dengan Eselon III dan tugas pokok serta fungsi pemangku jabatan struktural Eselon IV pada Dinas Registrasi Kependudukan Aceh diatur dengan peraturan gubernur."
+            },
+            {
+              "nomor": 2,
+              "teks": "Uraian jabatan masing-masing pemangku jabatan struktural dan non struktural di lingkungan Dinas Registrasi Kependudukan Aceh diatur dengan peraturan gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dinas Registrasi Kependudukan Aceh dapat membentuk UPTD yang ditetapkan dengan peraturan gubernur sesuai dengan kebutuhan: dan"
+            },
+            {
+              "nomor": 4,
+              "teks": "Bagan Struktur Organisasi Dinas Registrasi Kependudukan Aceh merupakan satu kesatuan dan bagian tidak terpisahkan dari qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Sepanjang belum dilakukan penataan kelembagaan berdasarkan qanun ini, maka urusan pemerintahan di bidang kependudukan dan pencatatan sipil dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam qanun ini, sepanjang mengenai peraturan pelaksanaannya, akan diatur lebih lanjut dengan peraturan gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dengan berlakunya qanun ini maka semua ketentuan yang bertentangan : dengan qanun ini dicabut dan dinyatakan tidak berlaku."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Dengan diundangkannya Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (UUPA), mengharuskan Pemerintah Aceh untuk menyesuaikan organisasi perangkat daerah dengan urusan wajib dan pilihan sesuai dengan kewenangannya. Kebutuhan tersebut telah diakomodir dalam Pasal 100 ayat (1) UUPA bahwa “Perangkat Daerah Aceh terdiri dari atas Sekretariat Daerah Aceh, Sekretariat DPR Aceh, Dinas Aceh, dan Lembaga Teknis Aceh yang diatur dalam Qanun Aceh”.",
+    "Dalam bidang administrasi kependudukan, sesuai dengan ketentuan Pasal 6 Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan, Pemerintah provinsi berkewajiban dan bertanggungjawab menyelenggarakan urusan Administrasi Kependudukan, yang dilakukan oleh gubernur dengan kewenangan meliputi:",
+    "a. koordinasi penyelenggaraan administrasi kependudukan:",
+    "b. pemberian bimbingan, supervisi, dan konsultasi pelaksanaan pendaftaran penduduk dan pencatatan sipil",
+    "c. pembinaan dan sosialisasi penyelenggaraan administrasi kependudukan:",
+    "d. pengelolaan dan penyajian data kependudukan berskala provinsi: dan",
+    "e. koordinasi pengawasan atas penyelenggaraan administrasi kependudukan.",
+    "Untuk melaksanakan kewenangan tersebut, diperlukan suatu perangkat daerah yang menanganinya. Pembentukan Satuan Kerja Perangkat Aceh (SKPA) harus sesuai dengan ketentuan perundang-undangan dan keberadaan organisasi tersebut haruslah ditujukan sebagai upaya untuk melaksanakan kepemerintahan yang baik yang efisien, efektif, akuntabel serta profesional. Tanpa terpenuhinya prasyarat tersebut di dalam sebuah organisasi dan perangkat Aceh, bisa dipastikan akan sulit bagi masyarakat untuk dapat “menikmati” pembangunan yang dilaksanakan di Aceh.",
+    "Dalam pembentukan Organisasi Daerah, Pasal 2 Peraturan Pemerintah Nomor 41 Tahun 2007 ini menetapkan ketentuan sebagai berikut:",
+    "(1) Pembentukan organisasi perangkat daerah ditetapkan dengan peraturan daerah dengan berpedoman pada peraturan pemerintah ini.",
+    "(2) Peraturan daerah sebagaimana dimaksud pada ayat (1) mengatur mengenai susunan, kedudukan, tugas pokok organisasi perangkat daerah.",
+    "(3) Rincian tugas, fungsi, dan tata kerja sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan peraturan gubernur/bupati/walikota.",
+    "Berdasarkan ketentuan Pasal 2 Peraturan Pemerintah ini menjadi jelas bahwa Pemerintah Aceh dalam pembentukan SKPA harus melakukan penyesuaian berdasarkan pedoman yang diatur dalam Peraturan Pemerintah Nomor 41 Tahun 2007 tersebut, dimana pengaturan SKPA tersebut diatur dengan qanun.",
+    "Dengan demikian, pengelolaan informasi administrasi kependudukan di Aceh dilakukan oleh sebuah dinas melalui pembangunan sistem informasi administrasi kependudukan, dengan tujuan antara lain meningkatkan kualitas pelayanan pendaftaran penduduk dan pencatatan sipil dapat berjalan sebagaimana yang diharapkan."
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran I: Bagan Struktur Organisasi Dinas Registrasi Kependudukan Aceh",
+      "isi": "Memuat bagan visual susunan organisasi Dinas Registrasi Kependudukan Aceh (Kepala Dinas, Sekretariat, 3 Bidang beserta Seksi, UPTD, dan Kelompok Jabatan Fungsional) pada halaman 15 sampai 16 salinan PDF resmi.",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/ee05e145-e7c9-40de-833f-7e24cc09a4e6"
+    }
+  ],
+  "penutup": "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Daerah Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2010 M / 25 Muharram 1432 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "3 Januari 2011 M / 28 Muharram 1432 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

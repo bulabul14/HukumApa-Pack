@@ -1,0 +1,588 @@
+{
+  "id": "perda-11-2-2013",
+  "slug": "perda-11-2-2013",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "2",
+  "tahun": 2013,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 2 Tahun 2013",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+  "singkatan": "Qanun Aceh 2/2013 Perubahan I Dana Migas dan Otsus",
+  "lembaran_negara": "Lembaran Aceh Tahun 2013 Nomor 2, Tambahan Lembaran Aceh Nomor 48 (pada salinan PDF batang tubuh tercetak Lembaran Aceh Tahun 2012 Nomor 2)",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 2 Tahun 2013",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/dca6e1e2-1ae3-4467-b4c4-469fa1960565"
+    },
+    {
+      "judul": "Salinan lengkap beserta Penjelasan (TLA Nomor 48; salah katalog tahun 2003 di JDIH Aceh)",
+      "peran": "penjelasan",
+      "url": "https://jdih.acehprov.go.id/dih/detail/86a912f0-6b29-4086-9918-b552ac48a93a"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+      "peraturan": "perda-11-2-2008",
+      "oleh": "Pasal I"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 25 Maret 2013. Perubahan pertama atas Qanun Aceh Nomor 2 Tahun 2008 (kemudian diubah lagi oleh Qanun Aceh Nomor 10 Tahun 2016, Nomor 1 Tahun 2018, dan Nomor 6 Tahun 2024).",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa berdasarkan ketentuan Pasal 181 ayat (3) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh mendapat Tambahan Dana Bagi Hasil Minyak dan Gas Bumi sebesar 55% untuk minyak dan 40% untuk Pertambangan Gas Bumi;",
+      "bahwa selain mendapat tambahan dana bagi hasil sebagaimana tersebut pada huruf a, berdasarkan Pasal 183 Ayat (2) Undang-Undang Nomor 11 Tahun 2006, Pemerintah Aceh juga mendapat Dana Otonomi Khusus setara 2% (dua persen) pagu Dana Alokasi Umum Nasional untuk Tahun 2008 sampai dengan Tahun 2022 dan setara 1% (satu persen) pagu Dana Alokasi Umum Nasional untuk Tahun 2023 sampai dengan tahun 2028;",
+      "bahwa pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan penggunaan Dana Otonomi Khusus untuk mewujudkan kesejahteraan masyarakat dengan memperhatikan keseimbangan pembangunan antara Kabupaten/Kota dalam wilayah Aceh;",
+      "bahwa berdasarkan Pasal 182 Ayat (6) dan Pasal 183 Ayat (4) Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, ketentuan lebih lanjut mengenai tata cara pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan pengunaan Dana Otonomi Khusus, diatur dalam Qanun Aceh;",
+      "bahwa untuk terwujudnya pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan pengunaan Dana Otonomi Khusus sebagaimana dimaksud dalam huruf c, perlu mengubah beberapa ketentuan dalam Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a sampai dengan huruf f, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172 Tambahan Lembaran Negara Nomor 3893);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintah Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437), sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Nomor 4633);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 2 TAHUN 2008 TENTANG TATA CARA PENGALOKASIAN TAMBAHAN DANA BAGI HASIL MINYAK DAN GAS BUMI DAN PENGGUNAAN DANA OTONOMI KHUSUS."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak Dan Gas Bumi Dan Penggunaan Dana Otonomi Khusus (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2008 Nomor 12, Tambahan, Lembaran Daerah Provinsi Nanggroe Aceh Darussakam Nomor 12) diubah sebagai berikut :",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "sisip",
+          "instruksi": "Diantara ketentuan Pasal 1 angka 18 dan angka 19 disisipkan angka 18a yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "1"
+          },
+          "pasal": [
+            {
+              "nomor": "1",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "18a. Musyawarah Perencanaan Pembangunan Otonomi Khusus yang selanjutnya disingkat Musrenbang Otsus adalah forum penyusunan rencana program dan kegiatan pembangunan Aceh dan pembangunan kabupaten/kota yang bersumber dari dana otonomi khusus yang dikuti oleh wakil Pemerintah Aceh dan wakil Pemerintah Kabupaten/Kota serta dapat mengikutsertakan elemen atau wakil masyarakat lainnya;"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Angka 18a: Cukup jelas"
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 4 ayat (2) diubah, sehingga Pasal 4 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "4"
+          },
+          "pasal": [
+            {
+              "nomor": "4",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Paling sedikit 30% (tiga puluh persen) dari pendapatan sebagaimana dimaksud dalam Pasal 2, dialokasikan untuk membiayai program dan kegiatan pembangunan pendidikan di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dana yang dialokasikan untuk membiayai program dan kegiatan pembangunan pendidikan sebagaimana dimaksud pada ayat (1) diatur sesuai dengan ketentuan dalam Qanun Aceh tentang Penyelenggaraan Pendidikan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Paling banyak 70% (tujuh puluh persen) dari pendapatan sebagaimana dimaksud dalam Pasal 2, dialokasikan untuk membiayai program dan kegiatan pembangunan lainnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Program dan kegiatan pembangunan sebagaimana dimaksud pada ayat (3) adalah program dan kegiatan pembangunan yang strategis, mempunyai daya dorong yang kuat dan berpengaruh signifikan terhadap pencapaian kesejahteraan masyarakat Aceh yang lebih baik, nyata dan adil."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Program dan kegiatan pembangunan sebagaimana dimaksud pada ayat (1) dan ayat (3) disepakati bersama antara Pemerintah Aceh dengan Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Program dan kegiatan pembangunan yang sudah disepakati bersama sebagaimana dimaksud pada ayat (5) dilaksanakan oleh Pemerintah Aceh."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 6 ayat (1) diubah, sehingga Pasal 6 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "6"
+          },
+          "pasal": [
+            {
+              "nomor": "6",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyusunan program dan kegiatan sebagaimana dimaksud dalam Pasal 4 ayat (1) dan ayat (3) berpedoman kepada RPJP Aceh dan mengacu kepada RPJM Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pendanaan Program dan kegiatan sebagaimana dimaksud pada ayat (1) setiap tahun dianggarkan dalam APBA."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1): Yang dimaksud dengan “berpedoman” adalah hal-hal yang memberikan arah dan koridor. Yang dimaksud dengan “mengacu” adalah hal-hal yang dianggap mendasar harus identik. RPJP Aceh menjadi acuan dalam penyusunan RPJP Kabupaten/Kota yang memuat visi, misi, dan arah pembangunan jangka panjang Kabupaten/Kota. Sedangkan RPJM Kabupaten/Kota disusun dengan memperhatikan RPJM Aceh. Oleh karena itu, penyusunan program dan kegiatan dana Otsus Kab/kota sinergi dengan RPJP Aceh dan RPJM Aceh.",
+            "Ayat (2): Cukup jelas"
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 7 ayat (2) dan ayat (3) diubah dan diantara ayat (2) dan ayat (3) disisip 1 (satu) ayat baru, yakni ayat (2a), sehingga Pasal 7 berbunyi sebagai berikut",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "7"
+          },
+          "pasal": [
+            {
+              "nomor": "7",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kriteria dan persyaratan seleksi program dan kegiatan pembangunan yang dapat dibiayai dari Tambahan Dana Bagi Hasil Minyak dan gas bumi sebagaimana dimaksud dalam Pasal 4 ayat (3) setiap tahun ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Kabupaten/Kota menyiapkan usulan program dan kegiatan pembangunan sesuai dengan kriteria dan persyaratan seleksi sebagaimana dimaksud pada ayat (1) dalam batas pagu yang dialokasikan kepadanya sebagaimana dimaksud dalam Pasal 5 ayat (2)."
+                },
+                {
+                  "nomor": "2a",
+                  "teks": "Usulan program dan kegiatan yang dimaksud dalam Pasal 5 ayat (2) yang disampaikan kepada Pemerintah Aceh, terlebih dahulu dibahas dalam Musrenbang Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Kabupaten/Kota menyampaikan usulan program dan kegiatan pembangunan sebagaimana dimaksud pada ayat (2) kepada Pemerintah Aceh melalui mekanisme Musrenbang Aceh untuk program dan kegiatan pembangunan tahun anggaran berikutnya."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 11 ayat (1) dan ayat (6) diubah, serta diantara ayat (1) dan ayat (2) disisipkan 1 (satu) ayat, yakni ayat (1a), dan setelah ayat (6) ditambah 1 (satu) ayat, yakni ayat (7), sehingga Pasal 11 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "11"
+          },
+          "pasal": [
+            {
+              "nomor": "11",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Sebesar 60% (enam puluh persen) dialokasikan untuk program dan kegiatan pembangunan Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Sebesar 40% (empat puluh persen) dialokasikan untuk program dan kegiatan pembangunan Kabupaten/Kota."
+                    }
+                  ],
+                  "teks": "Pengalokasian Dana Otonomi Khusus sebagaimana dimaksud dalam Pasal 8 dilakukan dengan perimbangan sebagai berikut :"
+                },
+                {
+                  "nomor": "1a",
+                  "teks": "Dana sebagaimana dimaksud pada ayat (1) huruf a, selain diperuntukkan untuk program dan kegiatan pembangunan yang menjadi kewenangan Pemerintah Aceh juga dialokasikan paling banyak 1% (satu per seratus) untuk pembangunan ibukota Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dana sebagaimana dimaksud pada ayat (1) huruf b. dibagi antar kabupaten/kota setiap tahun dengan menggunakan suatu formula yang memperhatikan keseimbangan kemajuan pembangunan antar kabupaten/kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Formula penghitungan besaran alokasi sebagaimana dimaksud pada ayat (2) menggunakan beberapa indikator seperti jumlah penduduk, luas wilayah, Indeks Pembangunan Manusia (IPM), Indeks Kemahalan Konstruksi (IKK) dan indikator lainnya yang relevan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Formula penghitungan besaran alokasi sebagaimana dimaksud pada ayat (3) ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam memperhitungkan formula sebagaimana dimaksud pada ayat (2) Pemerintah Aceh wajib menyiapkan data dan informasi yang diperlukan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Anggaran sebagaimana dimaksud pada ayat (2) dialokasikan dalam bentuk dana transfer yang setiap tahun ditetapkan oleh Gubernur setelah mendapat persetujuan DPRA."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Tata Cara Penyaluran Dana Otonomi Khusus kepada Pemerintah Kabupaten/Kota dalam bentuk dana transfer sebagaimana dimaksud ayat (7) dilakukan dengan cara pemindahbukuan sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1) huruf a: Yang dimaksud dengan penggunaan dana dalam ketentuan ini adalah selain diperuntukkan untuk program dan kegiatan pembangunan yang menjadi kewenangan Pemerintah Aceh juga pembangunan daerah terisolir, daerah tertinggal, gampong dan daerah perbatasan.",
+            "Ayat (1) huruf b: Cukup jelas",
+            "Ayat (1a): Cukup jelas",
+            "Ayat (2): Cukup jelas",
+            "Ayat (3): Cukup jelas",
+            "Ayat (4): Cukup jelas",
+            "Ayat (5): Yang dimaksud dengan data dan informasi yang diperlukan adalah data yang valid, akurat dari sumber yang resmi (Badan Pusat Statistik).",
+            "Ayat (6): Yang dimaksud dengan persetujuan DPRA adalah persetujuan DPRA setelah mendapat pertimbangan dari alat kelengkapan DPRA terkait.",
+            "Ayat (6a): Cukup jelas"
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 11 dan Pasal 12 disisipkan 1 (satu) Pasal baru yakni Pasal 11A yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "11"
+          },
+          "pasal": [
+            {
+              "nomor": "11A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Tahap I disalurkan pada bulan April sebesar 30% (tiga puluh persen) dari alokasi, setelah APBA tahun berkenaan ditetapkan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Tahap II disalurkan pada bulan Agustus sebesar 45% (empat puluh lima persen) dari alokasi yang dilaksanakan paling lambat 15 (lima belas) hari kerja setelah Laporan Realisasi Penyerapan Dana Otonomi Khusus tahap I diterima oleh Dinas Keuangan Aceh; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Tahap III disalurkan pada bulan November sebesar 25% (dua puluh lima persen) dari alokasi yang dilaksanakan paling lambat 15 (lima belas) hari kerja setelah Laporan Realisasi Penyerapan Dana Otonomi Khusus tahap II diterima oleh Dinas Keuangan Aceh."
+                    }
+                  ],
+                  "teks": "Penyaluran Dana Otonomi Khusus kepada Pemerintah Kabupaten/Kota sebagaimana dimaksud dalam Pasal 11 ayat (7), dilaksanakan secara bertahap dengan rincian sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal laporan Penyerapan Dana Otonomi Khusus sebagaimana dimaksud pada ayat (b) dan ayat (c) menunjukkan tidak adanya realisasi penggunaan, penyaluran Dana Otonomi Khusus ditunda sampai dengan disampaikannya laporan konsolidasi penggunaan dana atas pelaksanaan kegiatan Dana Otonomi Khusus."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal sampai dengan akhir tahun berjalan Dana Otonomi Khusus telah direalisasikan oleh Pemerintah Kabupaten/Kota sesuai dengan pagu yang telah ditetapkan, maka kepada Pemerintah Kabupaten/Kota bersangkutan diberikan penghargaan (reward)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal sampai dengan akhir tahun berjalan Dana Otonomi Khusus tidak direalisasikan oleh Pemerintah Kabupaten/Kota sesuai dengan pagu yang telah ditetapkan, maka kepada Pemerintah Kabupaten/Kota bersangkutan dikenakan sanksi (punishment)."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai penghargaan (reward) dan sanksi (punishment) sebagaimana dimaksud pada ayat (3) dan ayat (4) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 12 ayat (1), ayat (2), ayat (3), (ayat (4), ayat (6), ayat (7) dan ayat (8) diubah, serta diantara ayat (3) dan ayat (4) disisipkan 1 (satu) ayat, yakni ayat ((3a) dan setelah ayat (9) ditambah 1 (satu) ayat baru, yakni ayat (10), sehingga Pasal 12 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "12"
+          },
+          "pasal": [
+            {
+              "nomor": "12",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyusunan program dan kegiatan sebagaimana dimaksud dalam Pasal 10 ayat (1) dan ayat (2) berpedoman kepada RPJP Aceh dan RPJP Kabupaten/Kota serta mengacu kepada RPJM Aceh dan RPJM Kabupaten/Kota ."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam penyusunan program dan kegiatan sebagaimana dimaksud pada ayat (1), Pemerintah Aceh setiap tahunnya menetapkan kriteria dan persyaratan seleksi program dan kegiatan pembangunan dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Kabupaten/Kota menyiapkan usulan program dan kegiatan pembangunan sesuai dengan kriteria dan persyaratan seleksi sebagaimana dimaksud pada ayat (2) dalam batas pagu yang dialokasikan kepadanya sebagaimana dimaksud dalam Pasal 11 ayat (6)."
+                },
+                {
+                  "nomor": "3a",
+                  "teks": "Usulan program dan kegiatan yang dimaksud pada ayat (3) yang disampaikan kepada Pemerintah Aceh, terlebih dahulu dibahas dalam Musrenbang Kabupaten/Kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Kabupaten/Kota menyampaikan usulan program dan kegiatan pembangunan sebagaimana dimaksud pada ayat (3) kepada Pemerintah Aceh melalui Musrenbang Otsus yang diadakan khusus untuk penyusunan program dan kegiatan pembangunan dana otonomi khusus tahun anggaran berikutnya."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Usulan program dan kegiatan pembangunan sebagaimana dimaksud pada ayat (3) disertai rincian anggaran dan dokumen pendukung lainnya sesuai dengan persyaratan sebagaimana dimaksud pada ayat (1)."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pemerintah Kabupaten/Kota memprioritaskan usulan program dan kegiatan yang bersifat tahun jamak sesuai dengan RPJM Aceh dan RPJM Kabupaten/Kota."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Pemerintah Aceh mengkaji dan menyetujui usulan program dan kegiatan yang disampaikan oleh Pemerintah Kabupaten/kota dalam Musrenbang Otsus berdasarkan kriteria dan persyaratan seleksi sebagaimana dimaksud pada ayat (2)."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (7), dilakukan oleh Tim Anggaran Pemerintah Aceh (TAPA)."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Apabila Pemerintah Kabupaten/Kota dalam tahun anggaran tertentu tidak dapat menyampaikan usulan program dan kegiatan yang memenuhi kriteria dan persyaratan seleksi sebagaimana dimaksud pada ayat (2), maka Pemerintah Aceh wajib membantu Pemerintah Kabupaten/kota untuk menyusun program dan kegiatan untuk dilaksanakan di Kabupaten/Kota yang bersangkutan."
+                },
+                {
+                  "nomor": 10,
+                  "teks": "Program dan Kegiatan Otonomi Khusus alokasi Kabupaten/Kota yang telah ditetapkan dalam Musrenbang Otsus, dalam pelaksanaannya tidak dapat dilakukan perubahan secara sepihak oleh Pemerintah Kabupaten/Kota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1): Yang dimaksud dengan “berpedoman” adalah hal-hal yang memberikan arah dan koridor. Yang dimaksud dengan “mengacu” adalah hal-hal yang dianggap mendasar harus identik. RPJP Aceh menjadi acuan dalam penyusunan RPJP Kabupaten/Kota yang memuat visi, misi, dan arah pembangunan jangka panjang Kabupaten/Kota. Sedangkan RPJM Kabupaten/Kota disusun dengan memperhatikan RPJM Aceh. Oleh karena itu, penyusunan program dan kegiatan dana Otsus Kab/kota sinergi dengan RPJP Aceh dan RPJM Aceh.",
+            "Ayat (2): Cukup jelas",
+            "Ayat (3): Cukup jelas",
+            "Ayat (3a): Cukup jelas",
+            "Ayat (4): Cukup jelas",
+            "Ayat (5): Cukup jelas",
+            "Ayat (6): Cukup jelas",
+            "Ayat (7): Cukup jelas",
+            "Ayat (8): Cukup jelas",
+            "Ayat (9): Cukup jelas",
+            "Ayat (9a): Cukup jelas"
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 13 dan Pasal 14 disisipkan 1 (satu) Bab baru dan 1 (satu) Pasal baru, yakni BAB IIIA dan Pasal 13A yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "13"
+          },
+          "pasal": [
+            {
+              "nomor": "13A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Program dan kegiatan yang bersumber dari Tambahan Dana Bagi Hasil Minyak dan Gas baik untuk alokasi Pemerintah Aceh dan Pemerintah Kabupaten/Kota serta Dana Otonomi Khusus alokasi Pemerintah Aceh diadministrasikan pada satu kode kegiatan khusus dalam Rencana Kegiatan Anggaran (RKA)/ Dokumen Pelaksanaan Anggaran (DPA) SKPA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Program dan kegiatan yang bersumber dari Dana Otonomi Khusus alokasi Pemerintah Kabupaten/Kota diadministrasikan pada satu kode kegiatan khusus Rencana Kegiatan Anggaran (RKA)/ Dokumen Pelaksanaan Anggaran (DPA) Satuan Kerja Perangkat Kabupaten/Kota (SKPK)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam rangka penyaluran dana transfer ke Pemerintah Kabupaten/Kota, Bendahara Umum/Kuasa Bendahara Umum Pemerintah Kabupaten/Kota membuka Rekening Khusus."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pembukaan rekening khusus sebagaimana dimaksud pada ayat (3) digunakan untuk menampung penyaluran dana transfer ke Pemerintah Kabupaten/Kota dengan nama depan Rekening Otonomi Khusus Kabupaten/Kota yang bersangkutan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pembukaan rekening khusus sebagaimana dimaksud pada ayat (3) dan ayat (4) diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "catatan_bab": "BAB IIIA KODE KEGIATAN KHUSUS",
+          "penjelasan": [
+            "Satu kode kegiatan khusus dimaksudkan untuk memudahkan labelisasi program dan kegiatan yang bersumber dari Tambahan Dana Bagi Hasil Minyak dan Gas serta Dana Otonomi Khusus."
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 16 dan Pasal 17 disisipkan 2 (dua) Pasal baru",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "16"
+          },
+          "pasal": [
+            {
+              "nomor": "16A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan DPRA melakukan pengawasan terhadap perencanaan, pengalokasian, pelaksanaan dan pertanggungjawaban terhadap program dan kegiatan yang bersumber dari Tambahan Dana Bagi Hasil Minyak dan Gas Bumi serta Dana Otonomi Khusus"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawasan terhadap perencanaan, pengalokasian, pelaksanaan dan pertanggungjawaban oleh Pemerintah Aceh sebagaimana dimaksud pada ayat (1) dilaksanakan oleh 1 (satu) Unit Pelaksana Teknis pada Bappeda Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Susunan Organisasi dan Tata Kerja Unit Pelaksana Teknis sebagaimana dimaksud pada ayat (2) dibentuk dengan Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "nomor": "16B",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh melakukan evaluasi terhadap Rancangan Qanun Kabupaten/Kota tentang Anggaran Pendapatan dan Belanja Kabupaten/Kota yang memuat program dan kegiatan Dana Otonomi Khusus."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Evaluasi sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan kepada hasil kesepakatan Musrenbang Otsus sebagaimana dimaksud dalam Pasal 7 ayat (3)."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Pasal 16A: Cukup jelas",
+            "Pasal 16B: Cukup jelas"
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 17 dan Pasal 18 disisipkan 1 (satu) BAB baru dan 1 (satu) Pasal baru, yakni BAB VIIA dan Pasal 17A yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "17"
+          },
+          "pasal": [
+            {
+              "nomor": "17A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur berwenang melakukan tindakan sanksi administrasi terhadap Pemerintah Kabupaten/Kota yang tidak melaksanakan program, kegiatan dan anggaran yang telah menjadi hasil kesepakatan Musrenbang Otsus sebagaimana dimaksud dalam Pasal 7 ayat (3)."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sanksi sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "catatan_bab": "BAB VIIA SANKSI ADMINISTRASI",
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 18 diubah, sehingga Pasal 18 berbunyi sebagai berikut.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus",
+            "peraturan": "perda-11-2-2008",
+            "pasal": "18"
+          },
+          "pasal": [
+            {
+              "nomor": "18",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengalokasian Dana Otonomi Khusus untuk Tahun Anggaran 2013 tetap menggunakan Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        }
+      ],
+      "penjelasan": [],
+      "riwayat": []
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [
+        "Cukup jelas"
+      ],
+      "riwayat": []
+    }
+  ],
+  "penjelasan_umum": [
+    "Pendapatan Aceh yang bersumber dari Dana Otonomi Khusus, pengelolaannya perlu dilakukan secara tertib, taat kepada peraturan perundang-undangan, efektif, efisien, transparan dan akuntabel, bertanggungjawab serta memperhatikan rasa keadilan, kepatutan, dan manfaat untuk masyarakat.",
+    "Penyampaian usulan program dan kegiatan baik yang dialokasikan untuk pembangunan Aceh maupun yang dialokasikan untuk pembangunan Kabupaten/Kota harus melalui mekanisme Musyawarah Perencanaan Pembangunan (Musrenbang). Sedangkan penyusunan program dan kegiatannya harus dibahas secara seksama dalam forum Musrenbang Aceh dengan mengikutsertakan setiap elemen masyarakat. Pelaksanaan program dan kegiatan harus mengindahkan prinsip-prinsip Good Governance serta memperhatikan jadwal proses perencanaan.",
+    "Oleh karena itu, demi terwujudnya pengelolaan Dana Otonomi Khusus tersebut, perlu mengubah beberapa ketentuan dalam Qanun Aceh Nomor 2 Tahun 2008 tentang Tata Cara Pengalokasian Tambahan Dana Bagi Hasil Minyak dan Gas Bumi dan Penggunaan Dana Otonomi Khusus."
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Maret 2013 M / 13 Jumadil Awal 1434 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Maret 2013 M / 13 Jumadil Awal 1434 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

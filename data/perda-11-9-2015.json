@@ -1,0 +1,980 @@
+{
+  "id": "perda-11-9-2015",
+  "slug": "perda-11-9-2015",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "9",
+  "tahun": 2015,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 9 Tahun 2015",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+  "singkatan": "Qanun Aceh 9/2015 Perubahan Penyelenggaraan Pendidikan",
+  "lembaran_negara": "Lembaran Aceh Tahun 2016 Nomor 3, Tambahan Lembaran Aceh Nomor 77",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 9 Tahun 2015",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/e6808b7e-5a50-494f-9524-35689e9df4d7"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+      "oleh": "Pasal I"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak diundangkan pada 8 Januari 2016 (pada salinan PDF resmi tertulis salah ketik 8 Januari 2015 / 27 Rabiul Awal 1437; ditetapkan 31 Desember 2015 / 19 Rabiul Awal 1437). NOREG Qanun Aceh (3/2016).",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa kewenangan Penyelenggaraan Pendidikan merupakan salah satu aspek penting dalam Penyelenggaraan Pendidikan Aceh;",
+      "bahwa dengan berlakunya Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah sebagaimana diubah beberapa kali terakhir dengan Undang Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang Undang Nomor 23 Tahun 2015 tentang Pemerintahan Daerah, terjadi perubahan dalam kewenangan Penyelenggaraan Pendidikan;",
+      "bahwa dengan terjadinya perubahan dalam kewenangan Penyelenggraan Pendidikan sebagaimana dimaksud dalam huruf b, perlu dilakukan perubahan atas Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf c, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan atas Undang Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 23, Tambahan Lembaran Negara Republik Indonesia Nomor 5105);",
+      "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan (Lembaran Aceh Tahun 2014 Nomor 12, Tambahan Lembaran Aceh Nomor 71);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 11 TAHUN 2014 TENTANG PENYELENGGARAAN PENDIDIKAN."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan (Lembaran Aceh Tahun 2014 Nomor 12, Tambahan Lembaran Aceh Nomor 71); diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Diantara huruf b dan huruf c Pasal 9, ditambah 1 (satu) huruf, yakni huruf b1, huruf c dan d diubah sehingga Pasal 9 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "9"
+          },
+          "pasal": [
+            {
+              "nomor": "9",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Peserta Didik pada setiap Satuan Pendidikan di Aceh berkewajiban:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "menjaga dan mentaati norma-norma Pendidikan dan tata tertib Satuan Pendidikan;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "berbusana muslim/muslimah bagi yang beragama Islam;"
+                    },
+                    {
+                      "huruf": "b1",
+                      "teks": "bebas dari penyalahgunaan Narkotika, Alkohol, Psykotropika dan Zat Adiktif lainnya (NAPZA);"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "tidak terlibat pornografi dan pornoaksi; dan"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "mengikuti proses pembelajaran, menghormati guru dan tenaga kependidikan serta menghargai sesama peserta didik."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf b1: Penanganan Peserta Didik yang menyalahgunakan Narkotika, Alkohol, Psykotropika dan Zat Adiktif lainnya (NAPZA) akan ditangani secara khusus dan/atau dimasukkan ke sekolah sederajat.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas."
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "sisip",
+          "instruksi": "Diantara huruf c dan huruf d Pasal 13, ditambah 1 (satu) huruf, yakni huruf c1 sehingga Pasal 13 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "13"
+          },
+          "pasal": [
+            {
+              "nomor": "13",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya berkewajiban:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "memberikan layanan dan kemudahan pendidikan sesuai dengan Standar Nasional Pendidikan (SNP);"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "menjamin penyelenggaraan pendidikan yang bermutu, merata, adil dan islami;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "menyediakan tenaga pendidik dan Tenaga Kependidikan sesuai kebutuhan Satuan Pendidikan;"
+                    },
+                    {
+                      "huruf": "c1",
+                      "teks": "menjamin akses yang seluas-luasnya bagi peserta didik untuk memperoleh hak-haknya;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "menjamin tersedianya dana Pendidikan sesuai peraturan perundangan-undangan; dan"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "menjaga dan memelihara lingkungan yang kondusif bagi peningkatan prestasi peserta didik."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Yang dimaksud dengan “merata dan adil” adalah semua peserta didik dijamin mendapatkan layanan dan kesempatan pendidikan tanpa diskriminasi.",
+            "Huruf b1: Cukup jelas.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas."
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 15 ayat (1) huruf g, huruf j dan huruf n diubah, diantara huruf e dan huruf f ditambah 1 (satu) huruf yakni huruf e1, diantara huruf g dan huruf h ditambah 1 (satu) huruf, yakni huruf g1, huruf h dihapus, ayat (2) dihapus sehingga Pasal 15 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "15"
+          },
+          "pasal": [
+            {
+              "nomor": "15",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam penyelenggaraan pendidikan bidang kebijakan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf a, Pemerintah Aceh berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "menetapkan Renstra Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melaksanakan koordinasi dan sinkronisasi kebijakan dan program Pendidikan antar Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "menetapkan Standar Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "melaksanakan sosialisasi dan Standar Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "melaksanakan fasilitasi peningkatan kompetensi pendidik dan Tenaga Kependidikan;"
+                    },
+                    {
+                      "huruf": "e1",
+                      "teks": "melaksanakan peningkatan kompetensi pendidik dan Tenaga Kependidikan pada Pendidikan Menengah dan Pendidikan Khusus;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "melaksanakan pengawasan terhadap pendirian Satuan Pendidikan Menengah dan Pendidikan Nonformal;"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "memberikan izin dan mencabut pendirian Satuan Pendidikan Menengah dan pendidikan khusus;"
+                    },
+                    {
+                      "huruf": "g1",
+                      "teks": "menyelenggarakan Pendidikan Menengah dan pendidikan khusus;"
+                    },
+                    {
+                      "huruf": "h",
+                      "teks": "dihapus."
+                    },
+                    {
+                      "huruf": "i",
+                      "teks": "melaksanakan pemantauan dan evaluasi Satuan Pendidikan Dasar, Pendidikan Menengah dan Pendidikan Nonformal;"
+                    },
+                    {
+                      "huruf": "j",
+                      "teks": "menyelenggarakan dan/atau mengelola pendidikan berbasis keunggulan lokal pada Pendidikan Menengah dan pendidikan khusus;"
+                    },
+                    {
+                      "huruf": "k",
+                      "teks": "memberikan dukungan sumber daya terhadap penyelenggaraan Perguruan Tinggi;"
+                    },
+                    {
+                      "huruf": "l",
+                      "teks": "menyelenggarakan sistem informasi manajemen Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "m",
+                      "teks": "memfasilitasi pendirian universitas, institut, sekolah tinggi/ ma’had ‘aly, politeknik, akademi, fakultas, jurusan dan/atau program studi yang dibutuhkan Aceh;"
+                    },
+                    {
+                      "huruf": "n",
+                      "teks": "memfasilitasi dan mengawasi penyelenggaraan Pendidikan Dayah/Pesantren; dan"
+                    },
+                    {
+                      "huruf": "o",
+                      "teks": "melaksanakan pengawasan, pengendalian, dan pembinaan terhadap perguruan tinggi swasta dan asing yang beroperasi di Aceh bersama dengan Majelis Pendidikan Daerah sesuai peraturan perundang-undangan."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1)",
+            "Huruf a: Cukup jelas",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas.",
+            "Huruf f: Cukup jelas.",
+            "Huruf g: Cukup jelas.",
+            "Huruf g1: Cukup Jelas.",
+            "Huruf h: Cukup jelas.",
+            "Huruf h1: Cukup jelas.",
+            "Huruf i: Cukup jelas.",
+            "Huruf j: Cukup jelas.",
+            "Huruf k: Cukup jelas.",
+            "Huruf l: Sistem informasi manajemen pendidikan Aceh terintegrasi dengan Sistem Informasi Manajemen Pendidikan Nasional.",
+            "Huruf m: Cukup jelas.",
+            "Huruf n: Cukup jelas.",
+            "Huruf o: Cukup jelas.",
+            "Ayat (2): Cukup Jelas."
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 16 lama diubah menjadi ayat (1), huruf c, huruf d, huruf e, huruf g, huruf h, dan huruf i diubah serta ditambah 1 (satu) ayat, yakni ayat (2), sehingga Pasal 16 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "16"
+          },
+          "pasal": [
+            {
+              "nomor": "16",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam penyelenggaraan pendidikan bidang kebijakan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf a, Pemerintah Kabupaten/Kota berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "menetapkan Renstra Pendidikan Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melaksanakan pencapaian Standar Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "menyelenggarakan PAUD, Pendidikan Dasar, Pendidikan Nonformal dan balai pengajian atau nama lain;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "memberikan dan mencabut izin pendirian satuan Pendidikan Dasar, Pendidikan Nonformal dan balai pengajian atau nama lain;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "menyelenggarakan dan/atau mengelola pendidikan berbasis keunggulan lokal pada pendidikan dasar;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "memberikan dukungan sumberdaya terhadap penyelenggaraan perguruan tinggi;"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "memfasilitasi pendirian universitas, institut, sekolah tinggi/ma’had ‘aly, politeknik, akademi, fakultas, jurusan dan/atau program studi yang dibutuhkan Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "h",
+                      "teks": "memfasilitasi dan pengawasan penyelenggaraan Pendidikan Dayah/Pesantren dan balai pengajian atau nama lain;"
+                    },
+                    {
+                      "huruf": "i",
+                      "teks": "melaksanakan pemantauan dan evaluasi Satuan Pendidikan Dasar dan Pendidikan Nonformal; dan"
+                    },
+                    {
+                      "huruf": "j",
+                      "teks": "menyelenggarakan Sistem Informasi Manajemen Pendidikan Kabupaten/Kota."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai pencapaian Standar Pendidikan Aceh sebagaimana dimaksud pada ayat (1) huruf b diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas.",
+            "Huruf f: Cukup jelas.",
+            "Huruf g: Cukup jelas.",
+            "Huruf h: Cukup jelas.",
+            "Huruf i: Cukup jelas.",
+            "Huruf j: Sistem Informasi Manajemen Pendidikan Kabupaten/ Kota terintegrasi dengan Sistem Informasi Manajemen Pendidikan Aceh dan Nasional."
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 19 lama diubah menjadi ayat (1), huruf b dihapus, huruf d diubah, diantara huruf b dan huruf c ditambah 1 (satu) huruf, yakni huruf b1, dan ditambah 1 (satu) ayat, yakni ayat (2) sehingga Pasal 19 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "19"
+          },
+          "pasal": [
+            {
+              "nomor": "19",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam Penyelenggaraan Pendidikan bidang Kurikulum dan pengajaran sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf c, Pemerintah Aceh berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "koordinasi dan supervisi pengembangan Kurikulum tingkat Satuan Pendidikan pada Pendidikan Dasar dan Pendidikan Menengah;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "dihapus."
+                    },
+                    {
+                      "huruf": "b1",
+                      "teks": "mengimplementasikan Kurikulum nasional pada Satuan Pendidikan Jenjang Pendidikan Menengah dan Pendidikan Khusus;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "mengawasi pelaksanaan Kurikulum nasional;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "menyusun Kurikulum Aceh yang islami pada jenjang PAUD, Pendidikan Dasar; Pendidikan Menengah; dan Pendidikan Khusus;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "melaksanakan sosialisasi dan mengimplementasikan standar isi, standar proses, standar penilaian, dan standar kompetensi lulusan;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "memfasilitasi penyusunan Kurikulum dayah salafiah;"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "memfasilitasi implementasi Kurikulum pada Pendidikan Formal dan Pendidikan Nonformal; dan"
+                    },
+                    {
+                      "huruf": "h",
+                      "teks": "membantu mengawasi pelaksanaan Kurikulum pendidikan agama pada sekolah umum dan madrasah."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai Kurikulum dan pengajaran sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 20 huruf a dan huruf c diubah sehingga Pasal 20 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "20"
+          },
+          "pasal": [
+            {
+              "nomor": "20",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam Penyelenggaraan Pendidikan bidang Kurikulum dan pengajaran sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf c, Pemerintah Kabupaten/Kota berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "mengimplementasikan Kurikulum nasional dan Kurikulum Aceh pada jenjang Pendidikan Dasar;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melakukan koordinasi dan supervisi pengembangan Kurikulum Satuan Pendidikan pada Pendidikan Dasar;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "memfasilitasi pelaksanaan Kurikulum dayah salafiah;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "melaksanakan sosialisasi dan mengimplementasi standar isi, standar proses, standar penilaian, dan standar kompetensi lulusan;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "mengimplementasi, mengawasi dan mengevaluasi Kurikulum tingkat satuan pendidikan pada Pendidikan Formal dan Pendidikan Nonformal; dan"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "mengimplementasi Kurikulum Aceh yang islami."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 22 huruf a, huruf b, huruf d, huruf f diubah dan huruf c dihapus sehingga Pasal 22 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "22"
+          },
+          "pasal": [
+            {
+              "nomor": "22",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam Penyelenggaraan Pendidikan bidang sarana dan prasarana Pendidikan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf d, Pemerintah Kabupaten/Kota berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "melaksanakan Standar Pelayanan Minimal (SPM) dan Standar Nasional Pendidikan (SNP) pada Pendidikan Dasar;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melaksanakan Standar Pelayanan Minimal (SPM) sarana dan prasarana untuk PAUD dan Pendidikan Diniyah;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "dihapus."
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "melaksanakan Standar Pelayanan Minimal (SPM) sarana dan prasarana pendidikan untuk daerah terpencil, terbelakang dan terluar yang menjadi kewenangannya;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "mengawasi penggunaan bantuan sarana dan prasarana pendidikan;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "menyusun dan menentukan buku muatan lokal untuk Pendidikan Dasar mengacu pada Kurikulum Aceh serta mengawasi penggunaannya;"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "mengawasi penggunaan buku panduan pendidik untuk PAUD Kurikulum Aceh; dan"
+                    },
+                    {
+                      "huruf": "h",
+                      "teks": "mengawasi dan mengevaluasi buku teks pelajaran, buku panduan pendidik, dan buku pengayaan yang digunakan untuk sumber belajar pada Kurikulum nasional."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Cukup jelas",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas.",
+            "Huruf f: Yang dimaksud dengan kewenangan “menyusun dan menentukan buku muatan lokal” adalah dalam menyusun kurikulum Aceh termasuk menyusun kurikulum muatan lokal dan penyusunan buku-buku bahan ajar untuk itu.",
+            "Huruf g: Cukup jelas.",
+            "Huruf h: Cukup jelas."
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 23 huruf a, huruf b, huruf c, dan huruf f diubah sehingga Pasal 23 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "23"
+          },
+          "pasal": [
+            {
+              "nomor": "23",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam Penyelenggaraan Pendidikan Bidang pendidik dan tenaga kependidikan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf e, Pemerintah Aceh berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "merencanakan kebutuhan Pendidik dan Tenaga Kependidikan pada semua satuan pendidikan dan pendidikan khusus sesuai dengan kewenangannya;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melaksanakan pengangkatan, penempatan dan pemberhentian Pendidik dan Tenaga Kependidikan PNS untuk semua satuan pendidikan sesuai dengan kewenangannya;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "melaksanakan pengangkatan, penempatan dan pemberhentian Pendidik dan Tenaga Kependidikan pada Unit Pelaksana Teknis Dinas (UPTD) dan pendidikan khusus sesuai dengan kewenangannya;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "memfasilitasi peningkatan mutu Pendidik dan Tenaga Kependidikan pada Dayah Salafiah dan Diniyah;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "memfasilitasi permintaan terhadap kebutuhan kepala sekolah antar Kabupaten/Kota sesuai dengan peraturan perundang-undangan;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "menetapkan sistem dan mekanisme seleksi Pendidik dan Tenaga Kependidikan sesuai dengan peraturan perundang-undangan;"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "memberikan persetujuan perpindahan Pendidik dan Tenaga Kependidikan PNS antar-Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "h",
+                      "teks": "meningkatkan kesejahteraan, memberikan penghargaan dan perlindungan kepada pendidik dan tenaga kependidikan pada setiap satuan pendidikan; dan"
+                    },
+                    {
+                      "huruf": "i",
+                      "teks": "melakukan pembinaan terhadap Pendidik dan Tenaga Kependidikan pada setiap Satuan Pendidikan."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai Penyelenggaraan Pendidikan bidang pendidik dan Tenaga Kependidikan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1)",
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas.",
+            "Huruf f: Cukup jelas.",
+            "Huruf g: Pemerintah Aceh memberikan persetujuan mengenai perpindahan Pendidik dan Tenaga kependidikan PNS antar Kabupaten/Kota, atas usulan Pemerintah Kabupaten/Kota.",
+            "Yang dimaksud dengan pendidik dan Tenaga Kependidikan disini tidak termasuk dosen.",
+            "Huruf h: Cukup jelas.",
+            "Huruf i: Cukup jelas.",
+            "Ayat (2): Cukup jelas."
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 24 huruf a, huruf b dan huruf c diubah sehingga Pasal 24 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "24"
+          },
+          "pasal": [
+            {
+              "nomor": "24",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam Penyelenggaraan Pendidikan bidang pendidik dan Tenaga Kependidikan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf e, Pemerintah Kabupaten/Kota berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "merencanakan kebutuhan Pendidik dan Tenaga Kependidikan pada semua Satuan Pendidikan yang diselenggarakan oleh Kabupaten/kota;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melaksanakan pengangkatan, penempatan dan pemberhentian Pendidik dan Tenaga Kependidikan untuk semua satuan pendidikan, sesuai dengan kewenangannya atas usulan dinas yang membidangi Pendidikan Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "melaksanakan pengangkatan dan penempatan kepala sekolah PNS untuk PAUD, Pendidikan Dasar, atas usulan dinas yang membidangi pendidikan Kabupaten/Kota sesuai dengan kewenangannya;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "melaksanakan pembinaan terhadap Pendidik dan Tenaga Kependidikan; dan"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "meningkatkan kesejahteraan, memberikan penghargaan dan perlindungan profesi Pendidik dan Tenaga Kependidikan."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Mengenai pengangkatan dan penempatan kepala sekolah PNS disini termasuk kepala sekolah pada sekolah umum, sekolah luar biasa, dan sekolah berkebutuhan khusus.",
+            "Huruf d: Cukup jelas",
+            "Huruf e: Cukup jelas"
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 25 huruf c dan huruf f diubah, diantara huruf d dan huruf e Pasal 25 ditambah 2 (dua) huruf, yakni huruf d1 dan huruf d2 sehingga Pasal 25 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "25"
+          },
+          "pasal": [
+            {
+              "nomor": "25",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam Penyelenggaraan Pendidikan bidang penjaminan dan pengendalian mutu pendidikan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) furuf f, Pemerintah Aceh berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "membantu pelaksanaan ujian nasional Pendidikan Dasar, Pendidikan Menengah dan Pendidikan Nonformal;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "membantu penyediaan biaya penyelenggaraan proses evaluasi hasil belajar peserta didik pada sekolah/madrasah dan dayah yang berskala provinsi;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "melaksanakan supervisi dan fasilitasi satuan Pendidikan Dasar, Pendidikan Menengah dan Pendidikan Dayah/Pesantren untuk pengendalian mutu Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "melaksanakan evaluasi pencapaian Standar Pendidikan Aceh pada setiap Satuan Pendidikan di Aceh;"
+                    },
+                    {
+                      "huruf": "d1",
+                      "teks": "melaksanakan penilaian kinerja pengelolaan, satuan, jalur, jenjang, dan jenis pendidikan pada Pendidikan Menengah dan pendidikan khusus;"
+                    },
+                    {
+                      "huruf": "d2",
+                      "teks": "melaksanakan penilaian pencapaian Standar Pendidikan Aceh dan standar pelayanan minimal pada Pendidikan Menengah dan pendidikan khusus;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "membantu pelaksanaan akreditasi Pendidikan Dasar dan Menengah;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "melaksanakan akreditasi Pendidikan Dayah/Pesantren; dan"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "mengevaluasi pelaksanaan pengendalian mutu pada setiap Satuan Pendidikan."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai supervisi dan fasilitasi, evaluasi pencapaian Standar Pendidikan Aceh dan akreditasi Pendidikan Dayah sebagaimana dimaksud pada ayat (1) huruf c, huruf d, dan huruf g diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 26 huruf a sampai dengan huruf e diubah, sehingga Pasal 26 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "26"
+          },
+          "pasal": [
+            {
+              "nomor": "26",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam penyelenggaraan pendidikan bidang penjaminan dan pengendalian mutu pendidikan sebagaimana dimaksud dalam Pasal 14 ayat (1) dan ayat (3) huruf f, Pemerintah Kabupaten/Kota berwenang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "membantu pelaksanaan ujian nasional Pendidikan Dasar dan Pendidikan Menengah; Madrasah, Pendidikan Dayah/Pesantren dan Pendidikan Diniyah;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "melaksanakan koordinasi, fasilitasi, pemantauan, dan evaluasi pelaksanaan ujian akhir Sekolah/Madrasah, Dayah/Pesantren dan Diniyah dalam Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "membantu biaya penyelenggaraan ujian akhir Sekolah/Madrasah, Dayah/Pesantren dan Diniyah dalam Kabupaten/Kota sesuai dengan peraturan perundang-undangan;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "melaksanakan penilaian kinerja pengelolaan, satuan, jalur, jenjang, dan jenis pendidikan pada PAUD dan Pendidikan Dasar di Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "melaksanakan penilaian pencapaian Standar Pendidikan Aceh dan standar pelayanan minimal pada PAUD dan Pendidikan Dasar di Kabupaten/Kota;"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "membantu Pemerintah dalam akreditasi Pendidikan Nonformal;"
+                    },
+                    {
+                      "huruf": "g",
+                      "teks": "supervisi dan fasilitasi satuan pendidikan PAUD, Pendidikan Dasar, Pendidikan Menengah dan Pendidikan Nonformal dalam penjaminan mutu untuk memenuhi Standar Pendidikan Aceh;"
+                    },
+                    {
+                      "huruf": "h",
+                      "teks": "supervisi dan fasilitasi penjaminan dan pengendalian mutu pada Satuan Pendidikan berbasis keunggulan lokal; dan"
+                    },
+                    {
+                      "huruf": "i",
+                      "teks": "mengevaluasi pelaksanaan, dampak penjaminan dan dampak pengendalian mutu Satuan Pendidikan dalam Kabupaten/Kota."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "hapus",
+          "instruksi": "Frasa Paragraph 1 Pendidikan Anak Usia Dini (PAUD) diantara Pasal 28 dan Pasal 29 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "28"
+          },
+          "pasal": [],
+          "penjelasan": []
+        },
+        {
+          "no": 13,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 29 ayat (1), ayat (2) huruf c, ayat (3) huruf c dan ayat (4) huruf b diubah, sehingga Pasal 29 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "29"
+          },
+          "pasal": [
+            {
+              "nomor": "29",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "PAUD dapat diselenggarakan melalui jalur:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "Pendidikan formal; dan/atau"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "Pendidikan Nonformal dan Informal."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 2,
+                  "teks": "PAUD pada jalur Pendidikan Formal sebagaimana dimaksud pada ayat (1) huruf a berbentuk:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "Taman Kanak-kanak (TK);"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "Raudhatul Athfal (RA); atau"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "Satuan pendidikan sejenis."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 3,
+                  "teks": "PAUD pada jalur Pendidikan Nonformal sebagaimana dimaksud pada ayat (1) huruf b berbentuk:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "Kelompok Bermain (KB);"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "Taman Penitipan Anak (TPA); atau"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "Satuan pendidikan sejenis."
+                    }
+                  ]
+                },
+                {
+                  "nomor": 4,
+                  "teks": "PAUD pada jalur Pendidikan Informal sebagaimana dimaksud pada ayat (1) huruf berbentuk:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "pendidikan dalam keluarga; atau"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "pendidikan yang diselenggarakan oleh masyarakat."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas"
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 88 huruf e dan huruf f diubah sehingga Pasal 88 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan",
+            "pasal": "88"
+          },
+          "pasal": [
+            {
+              "nomor": "88",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pendidik, Tenaga Kependidikan, dan Peserta Didik pada satuan jenjang pendidikan dilarang:",
+                  "huruf": [
+                    {
+                      "huruf": "a",
+                      "teks": "tawuran;"
+                    },
+                    {
+                      "huruf": "b",
+                      "teks": "merokok;"
+                    },
+                    {
+                      "huruf": "c",
+                      "teks": "berpakaian tidak sopan;"
+                    },
+                    {
+                      "huruf": "d",
+                      "teks": "berkomunikasi secara tidak patut;"
+                    },
+                    {
+                      "huruf": "e",
+                      "teks": "penyalahgunaan media alat eletronik (gadget) pada saat proses belajar mengajar; dan"
+                    },
+                    {
+                      "huruf": "f",
+                      "teks": "larangan lainnya yang ditentukan oleh peraturan perundang-undangan dan sekolah/madrasah/dayah/pesantren."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "penjelasan": []
+        }
+      ],
+      "penjelasan": [
+        "Angka 3 (Pasal 14 — tercatat pada Penjelasan resmi meski tidak ada dalam batang tubuh Pasal I): Cukup jelas."
+      ],
+      "riwayat": []
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [
+        "Cukup jelas."
+      ],
+      "riwayat": []
+    }
+  ],
+  "penjelasan_umum": [
+    "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah diundangkan pada Tanggal 30 September 2014. Undang-Undang ini menggantikan Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah, yang dianggap sudah tidak sesuai lagi dengan perkembangan zaman dan tuntutan otonomi daerah.",
+    "Khusus berkaitan dengan pembagian urusan pemerintahan pusat dengan pemerintahan daerah dalam bidang Pendidikan. Dalam Pasal 12 ayat 1 disebutkan bahwa Pendidikan merupakan salah satu urusan pemerintahan wajib, terkait dengan pelayanan dasar yakni pelayanan publik untuk memenuhi kebutuhan dasar warga negara.",
+    "Kewenangan pengelolaan Pendidikan yang diatur dalam Undang-Undang baru ini mengalami perubahan, baik yang menyangkut dengan kewenangan Pemerintah, Kewenangan Provinsi maupun Kewenangan Kabupaten/Kota. Adanya perubahan ini tentunya berimplikasi pada kewenangan pengelolaan Penyelenggaraan Pendidikan di Aceh. Oleh karena itu, perlu dilakukan perubahan atas Qanun Aceh Nomor 11 Tahun 2014 tentang Penyelenggaraan Pendidikan, terutama yang menyangkut dengan pembagian kewenangan Penyelenggaraan Pendidikan antara Pemerintah Aceh dengan Pemerintah Kabupaten/Kota."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2015 / 19 Rabiul Awal 1437",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "8 Januari 2015 / 27 Rabiul Awal 1437 (tertulis 2015 pada salinan resmi; sesuai 27 Rabiul Awal 1437 / Lembaran Aceh Tahun 2016 Nomor 3 adalah 8 Januari 2016)",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

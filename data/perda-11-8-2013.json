@@ -1,0 +1,3636 @@
+{
+  "id": "perda-11-8-2013",
+  "slug": "perda-11-8-2013",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "8",
+  "tahun": 2013,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 8 Tahun 2013",
+  "judul": "Kepariwisataan",
+  "singkatan": "Qanun Aceh 8/2013 Kepariwisataan",
+  "lembaran_negara": "Lembaran Aceh Tahun 2013 Nomor 8, Tambahan Lembaran Aceh Nomor 52",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 8 Tahun 2013",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/ef21bf9d-65b1-49bc-9a3d-2f3b19a2939a"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 13 Desember 2013 (pada PDF resmi tanggal hijriah pengundangan tercetak 9 Shafar 1434, seharusnya 1435).",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia and The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan, dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa kekayaan potensi alam, budaya, sejarah, dan kekhususan yang dimiliki Aceh merupakan anugerah Allah yang mempunyai fungsi dan peranan penting bagi kehidupan masyarakat dan wilayah Aceh;",
+      "bahwa penyelenggaraan kepariwisataan di Aceh merupakan upaya untuk mewujudkan peningkatan kesejahteraan rakyat melalui perluasan dan pemerataan kesempatan berusaha dan lapangan kerja, mendorong pembangunan dan meningkatkan pendapatan Aceh, menumbuhkan rasa cinta tanah air, serta melestarikan sejarah dan budayanya;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Qanun Aceh tentang Kepariwisataan;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 tahun 1956 tentang Pembentukan Daerah Otonomi Provinsi Aceh dan Perubahan Peraturan Pembentukan Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia tahun 1990 Nomor 49, Tambahan Lembaran Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaann (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 39, Tambahan Lembaran Republik Indonesia Nomor 4279);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437), sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 3844);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 10 Tahun 2009 tentang Kepariwisataan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 11, Tambahan Lembaran Republik Indonesia Nomor 4966);",
+      "Undang-Undang Nomor 28 tahun 2009 tentang Pajak daerah dan Retribusi daerah (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 5049);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Republik Indonesia Nomor 5059);",
+      "Undang-Undang Nomor 11 Tahun 2010 tentang Cagar Budaya (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 130, Tambahan Lembaran Republik Indonesia Nomor 5168);",
+      "Peraturan Pemerintah Nomor 67 Tahun 1996 tentang Penyelenggaraan Kepariwisataan (Lembaran Negara Republik Indonesia Tahun 1996 Nomor 101, Tambahan Lembaran Republik Indonesia Nomor 3658);",
+      "Peraturan Pemerintah Nomor 23 Tahun 2004 tentang Badan Nasional Sertifikasi Profesi (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 78, Tambahan Lembaran Republik Indonesia Nomor 4408);",
+      "Peraturan Pemerintah Nomor 52 Tahun 2012 tentang Sertifikasi Kompetensi Dan Sertifikasi Usaha di Bidang Pariwisata (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 29, Tambahan Lembaran Republik Indonesia Nomor 5111);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG KEPARIWISATAAN."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintah Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia Tahun 1945, yang dipimpin oleh seorang gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus urusan pemerintah dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/wali kota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Aceh adalah pemerintahan daerah provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintah yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintahan Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh Pemerintah Kabupaten/Kota dan Dewan Perwakilan Rakyat Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "6",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "7",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "8",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Kabupaten/Kota."
+                },
+                {
+                  "label": "9",
+                  "teks": "Bupati/walikota adalah Kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "10",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "11",
+                  "teks": "Wisata adalah kegiatan perjalanan atau sebagian dari kegiatan tersebut yang dilakukan secara sukarela serta bersifat sementara untuk menikmati objek dan daya tarik wisata."
+                },
+                {
+                  "label": "12",
+                  "teks": "Wisatawan adalah orang yang melakukan kegiatan wisata."
+                },
+                {
+                  "label": "13",
+                  "teks": "Pariwisata adalah segala sesuatu yang berhubungan dengan wisata, termasuk pengusahaan obyek dan daya tarik wisata serta usaha-usaha yang terkait dengan bidang tersebut."
+                },
+                {
+                  "label": "14",
+                  "teks": "Kepariwisataan adalah segala sesuatu yang berhubungan dengan penyelenggaraan pariwisata."
+                },
+                {
+                  "label": "15",
+                  "teks": "Usaha Pariwisata adalah kegiatan yang bertujuan menyelenggarakan jasa pariwisata, menyediakan atau mengusahakan objek dan daya tarik wisata, usaha sarana pariwisata, dan usaha lain yang terkait dengan bidang tersebut."
+                },
+                {
+                  "label": "16",
+                  "teks": "Objek dan Daya Tarik Wisata adalah segala sesuatu yang menjadi sasaran wisata."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kawasan Pariwisata adalah kawasan dengan luas tertentu yang dibangun atau disediakan untuk memenuhi kebutuhan pariwisata."
+                },
+                {
+                  "label": "18",
+                  "teks": "Restoran adalah suatu jenis usaha jasa makan minum yang bertempat di sebahagian atau seluruh bangunan yang permanen, dilengkapi dengan tempat penyimpanan, pengolahan, penyajian, dan penjualan makanan dan minuman bagi pengunjung di tempat usahanya."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "ASAS, TUJUAN DAN FUNGSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “iman dan Islam” adalah penyelenggaraan kepariwisataan di Aceh harus sesuai dengan tuntunan agama Islam."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keterbukaan” adalah setiap wisatawan dapat dengan mudah mengakses dan memperoleh informasi mengenai penyelenggaraan kepariwisataan di Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “adat, budaya dan kearifan lokal” adalah penyelenggaraan kepariwisatan di Aceh harus menghormati ketentuan adat, budaya, dan nilai-nilai kearifan yang hidup dan berlaku dalam masyarakat."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "iman dan Islam;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kenyamanan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kerakyatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kebersamaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kelestarian;"
+                },
+                {
+                  "label": "g",
+                  "teks": "keterbukaan; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "adat, budaya dan kearifan lokal."
+                }
+              ],
+              "teks": "Penyelenggaraan kepariwisataan Aceh berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Penyelenggaraan kepariwisataan di Aceh bertujuan untuk menggali dan mengangkat semua potensi baik alam, buatan dan sumber daya manusia untuk peningkatan pendapatan Aceh dan pendapatan kabupaten/kota serta masyarakat, mengenai pendapatan pendapatan Aceh dan pendapatan kabupaten/kota diatur sesuai dengan kewenangannya masing-masing."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "melestarikan, mempromosikan, mendayagunakan, dan meningkatkan mutu objek dan daya tarik wisata;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengangkat nilai-nilai sejarah dan budaya Aceh yang islami sebagai daya tarik wisata;"
+                },
+                {
+                  "label": "c",
+                  "teks": "memperluas lapangan kerja dan memeratakan kesempatan berusaha; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan Pendapatan Asli Aceh menuju kesejahteraan dan kemakmuran rakyat."
+                }
+              ],
+              "teks": "Penyelenggaraan kepariwisataan Aceh bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mensyukuri nikmat Allah SWT;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meningkatkan rasa cinta dan kebanggaan terhadap tanah air;"
+                },
+                {
+                  "label": "c",
+                  "teks": "meningkatkan taraf hidup jasmani dan rohani;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menambah pengetahuan dan pengalaman; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "membangun jiwa kewirausahaan."
+                }
+              ],
+              "teks": "Penyelenggaraan kepariwisataan Aceh berfungsi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "KEWENANGAN PEMERINTAH ACEH DAN PEMERINTAH KABUPATEN/KOTA DI BIDANG KEPARIWISATAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menyusun dan menetapkan rencana induk pembangunan kepariwisataan Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengoordinasikan penyelenggaraan kepariwisataan Aceh;"
+                },
+                {
+                  "label": "c",
+                  "teks": "melaksanakan pendaftaran, pencatatan, dan pendataan pendaftaran usaha pariwisata;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menetapkan destinasi pariwisata Aceh;"
+                },
+                {
+                  "label": "e",
+                  "teks": "menetapkan daya tarik wisata Aceh;"
+                },
+                {
+                  "label": "f",
+                  "teks": "memfasilitasi promosi destinasi pariwisata dan produk pariwisata yang berada di Aceh;"
+                },
+                {
+                  "label": "g",
+                  "teks": "memelihara aset Pemerintah Aceh yang menjadi daya tarik wisata Aceh;"
+                },
+                {
+                  "label": "h",
+                  "teks": "mengalokasikan anggaran kepariwisataan; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "membentuk tim khusus untuk membantu Instansi yang menangani bidang Kepariwisataan."
+                }
+              ],
+              "teks": "Pemerintah Aceh berwenang:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menyusun dan menetapkan rencana induk pembangunan kepariwisataan kabupaten/kota;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menetapkan destinasi pariwisata kabupaten/kota;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menetapkan daya tarik wisata kabupaten/kota;"
+                },
+                {
+                  "label": "d",
+                  "teks": "melaksanakan pendaftaran, pencatatan, dan pendataan pendaftaran usaha pariwisata;"
+                },
+                {
+                  "label": "e",
+                  "teks": "mengatur penyelenggaraan dan pengelolaan kepariwisataan di wilayahnya;"
+                },
+                {
+                  "label": "f",
+                  "teks": "memfasilitasi dan melakukan promosi destinasi pariwisata dan produk pariwisata yang berada di wilayahnya;"
+                },
+                {
+                  "label": "g",
+                  "teks": "memfasilitasi pengembangan daya tarik wisata baru;"
+                },
+                {
+                  "label": "h",
+                  "teks": "menyelenggarakan pelatihan dan penelitian kepariwisataan dalam lingkup kabupaten/kota;"
+                },
+                {
+                  "label": "i",
+                  "teks": "memelihara dan melestarikan daya tarik wisata yang berada di wilayahnya;"
+                },
+                {
+                  "label": "j",
+                  "teks": "menyelenggarakan bimbingan masyarakat sadar wisata; dan"
+                },
+                {
+                  "label": "k",
+                  "teks": "mengalokasikan anggaran kepariwisataan."
+                }
+              ],
+              "teks": "Pemerintah Kabupaten/Kota berwenang:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban mengalokasikan anggaran untuk memajukan pembangunan kepariwisataan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengalokasian anggaran sebagaimana dimaksud pada ayat (1) termasuk pembangunan pelestarian objek wisata budaya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PENELITIAN DAN PENGEMBANGAN PARIWISATA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Kewenangan Pemerintah Aceh dalam melaksanakan penelitian dan pengembangan pariwisata dimaksudkan untuk mensinergikan pengembangan pariwisata antar Kabupaten/Kota baik penelitian dan pengembangan menjadi masukan untuk Kabupaten/Kota."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam rangka mewujudkan pembangunan kepariwisataan di Aceh dilaksanakan kegiatan penelitian dan pengembangan kepariwisataan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengumpulan data kepariwisataan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "identifikasi objek dan daya tarik wisata baik yang telah dipromosikan maupun yang berpotensi untuk dikembangkan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengembangan usaha-usaha jasa pariwisata; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengembangan usaha-usaha sarana pariwisata."
+                }
+              ],
+              "teks": "Kegiatan penelitian dan pengembangan kepariwisataan sebagaimana dimaksud pada ayat (1) meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemerintah Aceh berwenang melaksanakan kegiatan penelitian dan pengembangan pariwisata."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan lebih lanjut tentang tatacara pelaksanaan sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Kegiatan penelitian dan pengembangan sebagaimana dimaksud dalam Pasal 8 ayat (3) di Kabupaten/Kota menjadi kewenangan Pemerintah Kabupaten/Kota setelah berkonsultasi dan berkoordinasi dengan Pemerintah Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penelitian dan pengembangan pariwisata dilakukan dengan memperhatikan potensi dan sumber daya yang dimiliki baik sumber daya alam, sumber daya manusia, maupun nilai-nilai sejarah, budaya dan kearifan lokal yang islami, dan berorientasi pada pelestarian nilai-nilai sejarah dan budaya masyarakat serta lingkungan hidup."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penyusunan dan pembuatan Rencana Induk Pembangunan Pariwisata Aceh (RIPPA);"
+                },
+                {
+                  "label": "b",
+                  "teks": "pembuatan site plan kawasan pariwisata; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "penyusunan rencana srategis pengembangan pariwisata."
+                }
+              ],
+              "teks": "Hasil penelitian dan pengembangan sebagaimana dimaksud dalam Pasal 8 ayat (2) dapat dijadikan sebagai dasar untuk:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "USAHA PARIWISATA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Pertama",
+          "judul": "Penggolongan Usaha",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Penetapan jenis usaha pariwisata lain merupakan sifat dinamis pariwisata yang dilaksanakan sesuai dengan perkembangan dalam masyarakat."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "usaha jasa pariwisata;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengusahaan objek dan daya tarik wisata; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "usaha sarana pariwisata."
+                    }
+                  ],
+                  "teks": "Usaha pariwisata digolongkan dalam 3 (tiga) jenis, yaitu:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Selain usaha pariwisata sebagaimana dimaksud pada ayat (1), Pemerintah Aceh berwenang menetapkan usaha pariwisata lainnya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Pelaksanaan tugas ini juga dilaksanakan oleh Pemerintah Kabupaten/Kota secara terpadu sesuai dengan kewenangan antara Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengembangan Usaha Pariwisata Aceh ditujukan untuk tercapainya manfaat yang sebesar-besarnya untuk meningkatkan ekonomi bagi masyarakat, terutama masyarakat sekitar objek dan daya tarik wisata, dan akselerasi pembangunan Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk mencapai tujuan pengembangan usaha Pariwisata Aceh sebagaimana yang dimaksud pada ayat (1), Pemerintah Aceh melaksanakan pembinaan, pengendalian, perizinan dan pengawasan usaha secara terpadu, terarah dan bertanggung jawab dengan menjaga kelangsungan usaha pariwisata bagi kemakmuran dan kesejahteraan masyarakat."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Usaha Jasa Pariwisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “jasa wisata syariat” adalah jasa wisata tarikat dan zikir, atraksi seni sufistik, pengobatan tradisional, dan wisata syariat Islam lainnya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf h",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf j",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf k",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Peraturan Gubernur yang dimaksud dalam ayat ini termasuk pengaturan kewenangan antara Pemerintah Aceh dan Pemerintah Kabupaten/Kota untuk menerbitkan izin usaha jasa pariwisata."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa wisata syariat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa biro perjalanan wisata;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa pramuwisata;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "jasa konvensi, perjalanan insentif dan pameran;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "jasa penyelenggaraan kegiatan hiburan dan rekreasi;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "jasa konsultan pariwisata;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "jasa informasi pariwisata;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "jasa makanan dan minuman;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "jasa penyediaan akomodasi;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "jasa spa; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "jasa wisata kesehatan."
+                    }
+                  ],
+                  "teks": "Usaha Jasa Pariwisata meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Selain Usaha Jasa Pariwisata sebagaimana dimaksud pada ayat (1) Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat menetapkan jenis usaha jasa pariwisata lainnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berwenang mengeluarkan izin usaha jasa pariwisata sebagaimana dimaksud pada ayat (1) sesuai dengan kewenangannya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Syarat-syarat untuk memperoleh izin dan ketentuan lain mengenai pelaksanaan kegiatan usaha jasa pariwisata diatur lebih lanjut dalam Peraturan Gubernur/Bupati/Wali Kota."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pengusahaan Objek dan Daya Tarik Wisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Objek dan daya tarik wisata digolongkan berdasarkan jenis dan pemanfaatannya."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Objek dan daya tarik wisata ciptaan Allah yang berwujud alam, flora, dan fauna;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Objek dan daya tarik wisata hasil karya manusia seperti museum, peninggalan purbakala, peniggalan sejarah, seni budaya, wisata agro, wisata tirta, wisata buru, wisata petualangan alam, taman rekreasi dan tempat hiburan; dan"
+                    }
+                  ],
+                  "teks": "Objek dan daya tarik wisata terdiri atas:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Selain objek dan daya tarik wisata sebagaimana dimaksud pada ayat (2), Pemerintah Aceh dapat menetapkan objek dan daya tarik wisata lainnya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berwenang melakukan pengusahaan objek dan daya tarik wisata."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Badan usaha, atau perorangan dapat melakukan pengusahaan objek dan daya tarik wisata, setelah mendapatkan izin dari Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tata cara mendapatkan izin sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Gubernur dan Peraturan Bupati/Wali Kota."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengusahaan objek dan daya tarik wisata sebagaimana dimaksud dalam Pasal 15 dilakukan dengan cara mengusahakan, mengelola, dan membuat objek-objek baru sebagai objek dan daya tarik wisata."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "nilai-nilai Islam;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "adat-istiadat, serta kearifan lokal;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kehidupan ekonomi dan sosial budaya;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kelestarian budaya dan mutu lingkungan hidup; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kelangsungan usaha pariwisata."
+                    }
+                  ],
+                  "teks": "Pengusahaan objek dan daya tarik wisata dilakukan dengan memperhatikan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengusahaan objek dan daya tarik wisata meliputi kegiatan membangun dan mengelola objek dan daya tarik wisata beserta prasarana dan sarana yang diperlukan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengusahaan objek dan daya tarik wisata alam;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengusahaan objek dan daya tarik wisata budaya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengusahaan objek dan daya tarik wisata minat khusus; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pengusahaan objek dan daya tarik wisata tirta."
+                    }
+                  ],
+                  "teks": "Pengusahaan objek dan daya tarik wisata dikelompokkan ke dalam:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat menetapkan jenis pengusahaan objek dan daya tarik wisata yang termasuk di dalam tiap-tiap kelompok sebagaimana yang dimaksud pada ayat (1)."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengusahaan objek dan daya tarik wisata alam merupakan usaha pemanfaatan sumber daya alam dan tata lingkungan untuk dijadikan potensi wisata."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sumber daya alam dan tata lingkungan yang telah ditetapkan sebagai potensi wisata dijadikan sasaran wisata;"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "potensi kemanfaatan yang bisa diperoleh oleh wilayah dan masyarakat sekitarnya; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perkiraan jumlah frekuensi dari wisatawan yang datang akan berkunjung ke sumber daya alam tersebut."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota menetapkan sumber daya alam tertentu sebagai objek dan daya tarik wisata alam dengan memperhatikan:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengusahaan objek dan daya tarik wisata alam dapat disertai dengan penyelenggaraan pertunjukan seni budaya yang dapat memberi nilai tambah terhadap objek dan daya tarik wisata alam yang bersangkutan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengusahaan objek dan daya tarik wisata budaya merupakan usaha pemanfaatkan seni budaya bangsa yang telah ditetapkan sebagai objek dan daya tarik wisata untuk dijadikan sasaran wisata."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengusahaan objek dan daya tarik wisata budaya yang berupa cagar budaya dan cagar alam atau peninggalan sejarah lainnya diselenggarakan berdasarkan Peraturan Perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengusahaan objek dan daya tarik wisata minat khusus merupakan usaha pemanfaatan sumber daya alam dan atau potensi seni budaya bangsa untuk dijadikan sasaran wisata minat khusus."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyelenggara usaha wisata minat khusus wajib memberikan perlindungan asuransi terhadap wisatawan yang melakukan kegiatan wisata minat khusus yang beresiko tinggi."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengusahaan wisata tirta dan usaha marina/usaha wisata selam (perairan) meliputi kegiatan usaha yang menyelenggarakan sarana usaha terapung dalam wilayah tertentu serta penyelenggaran rekreasi dan olah raga air yang dikelola secara komersil."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memenuhi ketentuan-kententuan sebagaimana ditetapkan dalam Qanun ini;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memelihara mutu objek wisata dan lingkungan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyediakan mushalla;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memberi perlindungan, menjaga keselamatan, dan memberi pelayanan prima kepada setiap pengunjung;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menjalankan usahanya sesuai dengan tata cara pengusahaan objek wisata;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "memenuhi ketentuan Peraturan Perundang-undangan yang menyangkut dengan tenaga kerja, kegiatan usaha sanitasi, hygiene, dan lingkungan hidup;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan dan memyelesaikan analisis mengenai dampak lingkungan (AMDAL) bagi kegiatan yang direncanakan dan study evaluasi mengenai dampak lingkungan (SEMDAL) bagi kegiatan yang sudah berjalan; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melakukan pengendalian limbah padat, cair dan gas yang dapat merusak lingkungan hidup serta dapat memenuhi standar baku mutu lingkungan sesuai dengan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Pelaku usaha objek dan daya tarik wisata wajib:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Usaha objek wisata terbuka bagi penanaman modal dalam negeri dan/atau penanaman modal asing sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Izin usaha ini dilaksanakan dengan berbagai pertimbangan dan masukan dari Kabupaten/Kota dimana lokasi objek wisata tersebut berada."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berwenang menerbitkan izin usaha kepariwisataan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Izin usaha kepariwisataan sebagaimana dimaksud pada ayat (1) berlaku selama 5 (lima) tahun dan dapat diperpanjang sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tata cara dan persyaratan pendaftaran usaha pariwisata ditetapkan dengan Peraturan Gubernur atau peraturan Bupati/Wali Kota sesuai dengan kewenangannya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Masyarakat memiliki kesempatan yang sama dan seluas-luasnya untuk berperan aktif dalam penyelenggaraan kepariwisataan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam rangka proses pengambilan keputusan, Pemerintah Aceh dan pemerintah Kabupaten/Kota dapat mengikutsertakan masyarakat sebagaimana yang dimaksud pada ayat (1) melalui penyampaian saran, pendapat, dan pertimbangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan pemerintah Kabupaten/Kota melaksanakan pembinaan kepariwisataan dalam bentuk pengaturan, pemberian bimbingan dan pengawasan terhadap penyelenggaraan kepariwisataan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembinaan kepariwisataan diarahkan untuk mewujudkan dan memelihara kelestarian, keutuhan objek dan daya tarik wisata, dan pengembangannya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaan kepariwisataan dengan memberikan kesempatan kepada masyarakat setempat untuk ikut serta dalam pembangunan, pengembangan, pengelolaan, dan pemilikan kawasan pariwisata."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan masyarakat dapat menyelenggarakan pendidikan kepariwisataan untuk memenuhi kebutuhan tenaga ahli dan tenaga terampil bersertifikat di bidang kepariwisataan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tenaga terampil bersertifikat sebagaimana dimaksud pada ayat (1) diberikan oleh lembaga sertifikasi."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh, Pemerintah Kabupaten/Kota berkewajiban mengeluarkan kartu izin/lisensi kepada tenaga terampil yang telah lulus uji kompetensi sesuai dengan tingkatan kewenangannya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pendidikan tenaga kepariwisataan sebagaimana yang dimaksud pada ayat (1) merupakan bagian dari Sistem Pendidikan Nasional."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "penyediaan jasa-jasa lainnya termasuk penyelenggaraan atraksi kesenian, atraksi budaya, atraksi wisata, usaha hiburan lainnya dan usaha warung makanan/minuman."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap pemberian izin usaha dan daftar ulang dikenakan retribusi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Besarnya retribusi yang dimaksud pada ayat (1) diatur dalam Qanun."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengusahaan objek dan daya tarik wisata meliputi pembangunan, pengelolaan sarana dan prasarana serta penyediaan jasa-jasa lainnya, dengan mengembangkan dan memanfaatkan sumber objek dan daya tarik wisata dalam batas wilayah yang ditetapkan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pengusahaan objek dan daya tarik wisata ditetapkan oleh instansi yang menangani bidang kepariwisataan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penerimaan retribusi objek dan daya tarik wisata sebagaimana dimaksud pada ayat (1) disetor kepada kas Aceh/Kabupaten/Kota sesuai dengan kewenangannya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Petugas pemungut retribusi diberikan insentif yang besarannya sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Usaha Sarana Pariwisata",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "33",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Apabila dipandang perlu Pemerintah Aceh dapat menggolongkan jenis usaha pariwisata lain yang berkembang dalam masyarakat sebagai Usaha Sarana Pariwisata."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penyediaan akomodasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyediaan makan dan minum;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penyediaan angkutan wisata;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penyediaan sarana wisata tirta; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kawasan wisata."
+                    }
+                  ],
+                  "teks": "Jenis usaha sarana pariwisata meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Selain jenis usaha sarana pariwisata sebagaimana dimaksud pada ayat (1), Pemerintah Aceh/Pemerintah Kabupaten/Kota dapat menetapkan jenis usaha sarana pariwisata lainnya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Termasuk usaha akomodasi lainnya sebagaimana dimaksud pada huruf b adalah hotel melati, penginapan remaja, bungalow, asrama, home stay, bumi perkemahan dan persinggahan karavan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "usaha hotel berbintang; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "usaha penyediaan akomodasi lainnya."
+                    }
+                  ],
+                  "teks": "Usaha penyediaan akomodasi secara umum berupa:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyelenggaraan usaha penyediaan akomodasi harus berdasarkan izin."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh berwenang untuk menerbitkan izin usaha hotel berbintang."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Kabupaten/Kota berwenang untuk menerbitkan izin usaha penyediaan akomodasi lainnya."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut tentang tata cara dan syarat untuk mendapatkan izin usaha hotel berbintang diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha hotel berbintang dapat berbentuk badan usaha atau usaha perseorangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Usaha hotel berbintang sebagaimana dimaksud pada ayat (1) mempunyai maksud dan tujuan semata-mata berusaha dalam usaha hotel berbintang sesuai dengan persyaratan dan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Modal usaha hotel berbintang dapat dimiliki oleh penanam modal dalam negeri dan penanam modal asing sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Termasuk dalam jasa lainnya, selain juga pelayanan makanan dan minuman seperti pelayanan pencucian pakaian/loundry, jasa sewa kenderaan dan jasa pelayanan lainnya."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengusahaan hotel berbintang merupakan penyediaan jasa penginapan sesuai dengan peraturan dan persyaratan yang ditetapkan dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengusahaan hotel berbintang dapat mengadakan jasa pelayanan makanan dan minuman dan jasa lainnya sesuai dengan syariat dan perundang-undangan sebagai jasa tambahan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberi kenyamanan kepada tamu hotel;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberi laporan singkat tentang penghunian kamar secara berkala setiap 3 (tiga) bulan kepada gubernur melalui instansi yang menangani bidang kepariwisataan Aceh;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memberikan kesempatan kepada pihak yang berwenang untuk melakukan pemeriksaan apabila dibutuhkan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menjaga dan mencegah penggunaan hotel berbintang dari kegiatan yang dapat mengganggu keamanan dan ketertiban umum serta melanggar syariat Islam;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melakukan upaya peningkatan sumber daya manusia secara terus menerus berdasarkan standarisasi dan sertifikasi kompetensi;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "memelihara hygienis dan sanitasi dalam hotel dan lingkungan pekarangannya;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "menetapkan persyaratan penghunian kamar, termasuk tarif kamar yang diletakkan pada tempat yang mudah dilihat dan dibaca oleh tamu hotel; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "melampirkan perubahan persetujaun prinsip dan izin usaha pada setiap perubahan nama atau pemindahtanganan pemilik hotel berbintang."
+                    }
+                  ],
+                  "teks": "Pengelola hotel berbintang berkewajiban:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk membangun hotel berbintang dan/atau penambahan kamar harus mendapatkan izin prinsip membangun."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk mengusahakan hotel berbintang harus memiliki izin usaha."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Izin prinsip membangun dan izin usaha hotel berbintang 1 (satu) dan 2 (dua) diterbitkan oleh Bupati/Walikota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Izin prinsip membangun dan izin usaha hotel berbintang 3 (tiga) keatas diterbitkan oleh Gubernur setelah mendapat rekomendasi Bupati/Walikota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Izin prinsip membangun hotel berbintang sebagaimana dimaksud pada ayat (1) berlaku 1 (satu) tahun terhitung sejak ditetapkan dan dapat diperpanjang kembali paling banyak 2 (dua) kali."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Izin usaha hotel berbintang berlaku untuk jangka waktu tidak terbatas dengan ketentuan setiap 3 (tiga) tahun wajib didaftarkan kembali kepada Gubernur."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Persetujuan prinsip dan izin usaha dikeluarkan oleh gubernur paling lama 1 (satu) bulan sejak permohonan diterima lengkap dan benar."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "39",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Permohonan persetujuan izin prinsip diajukan kepada Gubernur melalui Dinas Kebudayaan dan Pariwisata Aceh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Upaya pengelolaan lingkungan dan usaha pemantauan lingkungan dilaksanakan oleh Tim Penilai AMDAL Provinsi Aceh dengan mengikuti ketentuan Peraturan Perundang-undangan di Bidang AMDAL."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "untuk memperoleh persetujuan prinsip membangun hotel berbintang 3 (tiga) keatas, permohonan diajukan secara tertulis kepada gubernur dengan tembusan kepada DPRA, sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengusaha setelah mandapat persetujuan prinsip wajib menyusun upaya pengelolaan lingkungan dan usaha pemantauan lingkungan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Untuk mendapatkan izin usaha hotel berbintang 3 (tiga) keatas, permohonan diajukan kepada Gubernur sesuai dengan Peraturan Perundang-undangan."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Izin usaha yang telah dimiliki sebelumnya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Tanda bukti pembayaran pajak/retribusi tahun sebelumnya/terakhir; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Laporan perkembangan usaha."
+                    }
+                  ],
+                  "teks": "Permohonan pendaftaran ulang izin usaha ditujukan kepada Gubernur dengan melampirkan:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Izin usaha tidak boleh dipindahtangankan, kecuali dengan persetujuan tertulis dari Gubernur melalui instansi yang menangani bidang Kepariwisataan Aceh."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "diperoleh secara tidak sah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perubahan bentuk dan jenis usaha tanpa izin;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "perluasan usaha tanpa izin; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melanggar peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Izin usaha dapat dicabut apabila:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "40",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Biaya untuk mendapatkan persetujuan prinsip selanjutnya diatur dalam Qanun Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "41",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemungutan biaya persetujuan prinsip atau izin usaha dilakukan oleh bendaharawan khusus penerima yang ditunjuk dan ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hasil pemungutan biaya tersebut disetor ke Kas Aceh sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "42",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam rangka pembinaan, pengawasan dan pengendalian, setiap pengelola hotel berbintang wajib memeriksakan kesehatan karyawan/karyawati serta mengadakan pemeriksaan mutu air dari segi hygienis dan sanitasi paling kurang 1 (satu) kali dalam 1 (satu) tahun yang harus dibuktikan dengan surat keterangan dari instansi yang menangani bidang kesehatan Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaan, pengawasan dan pengendalian pelaksanaan qanun ini dilaksanakan oleh Gubernur atau pejabat yang ditunjuk."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam melaksanakan pembinaan, pengawasan dan pengendalian Gubernur dapat meminta laporan kepada pengelola hotel berbintang."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "43",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha penyediaan makanan dan minuman merupakan usaha pengelolaan, penyediaan makanan dan minuman."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "usaha restoran; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "usaha penyediaan makan dan minum lainnya sesuai syariat."
+                    }
+                  ],
+                  "teks": "Usaha penyediaan makanan dan minuman secara umum berupa:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "44",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Kegiatan usaha restoran meliputi kegiatan pengelolaan, penyediaan dan pelayanan makanan dan minuman serta dapat pula menyelenggarakan pertunjukkan atau hiburan sebagai pelengkap sesuai dengan kearifan lokal."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "45",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggaraan usaha penyediaan makan dan minum harus berdasarkan izin."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaan, pengembangan, pengawasan, pengendalian dan penyelenggaraan perizinan usaha restoran, menjadi kewenangan Pemerintah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah kabupaten/kota berwenang untuk menerbitkan izin usaha penyediaan makan dan minum lainnya sesuai syariat selain restoran."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut tentang tata cara dan syarat untuk mendapatkan izin usaha restoran diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "46",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha restoran yang seluruh modalnya dimiliki oleh warga negara Indonesia dapat berbentuk badan usaha, perseroan terbatas, koperasi atau perorangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Usaha restoran dengan modal bersama antara warga negara Indonesia dan warga negara asing berbentuk perseroan terbatas."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "47",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengusahaan restoran meliputi penyediaan jasa pelayanan makan dan minum kepada tamu sesuai dengan persyaratan yang akan diatur dalam Peraturan Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Jasa pelayanan restoran sebagaimana dimaksud pada ayat (1), apabila menyelenggarak an hiburan atau pertunjukan oleh artis/penyanyi harus mengindahkan syariat Islam dan Qanun."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "48",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Tanggung jawab yang dimaksud dalam ayat ini merupakan sanksi yang merujuk kepada ketentuan pidana atau perdata hukum positif."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengelola restoran berkewajiban memberi kenyamanan kepada para tamu, mencegah kegiatan-kegiatan yang dapat mengganggu keamanan dan ketertiban serta melanggar syariat Islam."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengelola restoran berkewajiban memelihara dan memenuhi persyaratan kesehatan lingkungan dan hygienis di dalam lingkup restoran dan/atau bar dan memenuhi ketentuan perizinan kerja, keselamatan kerja dan jaminan sosial bagi karyawan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengelola restoran bertanggung jawab dalam hal terjadi kecelakaan karena kelalaiannya terhadap pengunjung dan diharuskan mengganti kerugian yang diderita pengunjung."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "49",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Penggunaan tenaga kerja warga negara asing dalam restoran harus mendapat izin kerja sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "50",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Gubernur melimpahkan kewenangan perizinan kepada Satuan Kerja Perangkat Aceh yaitu Dinas Kebudayaan dan Pariwisata Aceh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "persetujuan prinsip;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pendaftaran perizinan usaha; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Izin-izin lainnya sesuai dengan Peraturan Perundang-undangan."
+                    }
+                  ],
+                  "teks": "Untuk mengusahakan restoran harus memiliki persetujuan dan izin sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Persetujuan prinsip dan pendaftaran perizinan usaha dikeluarkan oleh Pemerintah Aceh paling lama 1 (satu) bulan sejak permohonan diterima lengkap dan benar."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Persetujuan prinsip berlaku 1 (satu) tahun dan dapat diperpanjang kembali 1 (satu) kali."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pendaftaran izin usaha berlaku untuk jangka waktu tidak terbatas dengan ketentuan setiap 3 (tiga) tahun, pengusaha yang bersangkutan wajib mendaftar kembali kepada Pemerintah Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "51",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "data usaha restoran yang direncanakan akan dibangun;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kartu tanda penduduk (KTP);"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "akte pendirian perusahaan bagi yang berbadan hukum;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bukti kepemilikan/penguasaan hak atas tanah;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "gambar rencana bangunan dan peta lokasi bangunan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "surat keterangan dukungan masyarakat adat setempat."
+                    }
+                  ],
+                  "teks": "Untuk memperoleh persetujuan prinsip sebagaimana dimaksud dalam Pasal 50, permohonan harus diajukan secara tertulis kepada Gubernur dengan tembusan kepada DPRA dengan melampirkan :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengelola restoran setelah mendapat persetujuan prinsip wajib menyusun Upaya Pengelolaan Lingkungan (UKL) dan Upaya Pemantauan Lingkungan (UPL)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "salinan persetujuan prinsip;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "salinan Izin Mendirikan Bangunan (IMB) sesuai fungsi usahanya;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "salinan Izin Undang-Undang Gangguan (HO); dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "salinan Surat Izin Tempat Usaha (SITU)."
+                    }
+                  ],
+                  "teks": "Untuk mendapatkan izin usaha restoran, permohonan ditujukan kepada gubernur dengan melampirkan:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Permohonan perpanjangan izin usaha/pendaftaran ulang ditujukan kepada gubernur dengan melampirkan a. izin usaha yang telah dimiliki sebelumnya; b. tanda bukti pembayaran pajak/retribusi tahun yang bersangkutan; dan c. laporan perkembangan usaha."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Izin usaha tidak boleh dipindahtangankan kecuali dengan persetujuan tertulis dari Gubernur."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memperoleh izin usaha secara tidak sah; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tidak memenuhi ketentuan sebagaimana ditetapkan dalam Qanun ini dan Peraturan Perundang-undangan lainnya."
+                    }
+                  ],
+                  "teks": "Izin usaha dapat dicabut apabila:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "52",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam rangka pembinaan setiap usaha restoran diwajibkan mengadakan pemeriksaan kesehatan karyawan/karyawati serta mengadakan pemeriksaan makanan dan minuman dari segi hygienis dan sanitasi paling kurang sekali dalam setahun yang harus dibuktikan dengan surat keterangan yang dikeluarkan oleh Instansi yang menangani bidang kesehatan Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembinaaan, pengendalian dan pengawasan pelaksanaan qanun ini dilaksanakan oleh Gubernur atau pejabat yang ditunjuk."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Apabila dipandang perlu, Gubernur atau pejabat yang ditunjuk dapat meminta laporan kepada pengelola restoran."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "53",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap pemberian persetujuan prinsip dan izin usaha restoran dapat dipungut biaya yang diatur dalam Qanun Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "54",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemungutan biaya persetujuan prinsip atau izin usaha dilakukan oleh bendaharawan khusus penerima yang ditunjuk dan ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hasil pemungutan biaya tersebut disetor kepada kas Aceh sesuai dengan Peraturan Perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "55",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Kegiatan pembinaan, pengembangan, pengawasan dan pengendalian usaha penyediaan makan dan minum lainnya selain restoran menjadi tanggung jawab Kabupaten/kota berkoordinasi dengan Pemerintah Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "56",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Usaha penyediaan angkutan wisata dapat dilakukan oleh usaha angkutan khusus wisata, atau usaha angkutan umum yang juga menyediakan angkutan khusus wisata, atau usaha angkutan umum yang dapat dipergunakan sebagai angkutan wisata."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "57",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggaraan kegiatan usaha penyediaan angkutan wisata harus berdasarkan izin."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh berwenang melaksanakan tugas pembinaan, pengembangan, pengawasan, penyediaan dan penyelenggaraan perizinan usaha penyediaan angkutan wisata."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut tentang mekanisme dan syarat perizinan usaha penyediaan angkutan wisata diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "58",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha penyediaan sarana wisata tirta merupakan usaha yang kegiatannya menyediakan dan mengelola prasarana dan sarana serta jasa-jasa lainnya yang berkaitan dengan wisata tirta."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan wisata tirta dapat dilaksanakan di laut, sungai, danau, rawa dan waduk."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penetapan suatu kawasan sebagai kawasan wisata tirta dilakukan oleh Pemerintah Aceh dengan memperhatikan kebutuhan pengembangan pariwisata dan tata ruang."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "59",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengusahaan sarana wisata tirta dilaksanakan harus berdasarkan izin."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan perizinan sebagaimana dimaksud pada ayat (1) menjadi kewenangan Pemerintah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut tentang tata cara dan persyaratan untuk memperoleh izin usaha wisata tirta diatur dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "60",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Usaha kawasan pariwisata merupakan usaha yang kegiatannya membangun fasilitas atau mengelola kawasan dengan luas tertentu untuk memenuhi kebutuhan pariwisata."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penetapan suatu kawasan sebagai kawasan pariwisata dilakukan oleh Pemerintah Aceh sesuai dengan tata ruang kawasan dan berdasarkan rencana pengembangan kepariwisataan Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "61",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penyewaan lahan yang telah dilengkapi dengan prasarana sebagai tempat untuk menyelenggarakan usaha pariwisata."
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyediaan bangunan-bangunan untuk menunjang usaha pariwisata di dalam kawasan pariwisata dan penyewaan fasilitas pendukung lainnya."
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyelenggarakan sendiri usaha pariwisata lain dalam kawasan pariwisata yang bersangkutan."
+                    }
+                  ],
+                  "teks": "Kegiatan usaha kawasan pariwisata, meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "62",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggaraan usaha kawasan pariwisata dilaksanakan harus berdasarkan izin."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kegiatan perizinan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Pemerintah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut tentang tata cara dan persyaratan untuk mendapatkan izin usaha kawasan pariwisata diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "STANDARISASI DAN SERTIFIKASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "63",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Tenaga kerja di bidang kepariwisataan harus memiliki standar kompetensi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Standar kompetensi sebagaimana dimaksud pada ayat (1) dilakukan melalui sertifikasi kompetensi."
+            },
+            {
+              "nomor": 3,
+              "teks": "Sertifikasi kompetensi dilakukan oleh lembaga sertifikasi profesi yang telah mendapat lisensi sesuai dengan ketentuan Peraturan Perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "64",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Produk, pelayanan, dan pengelolaan usaha pariwisata harus memiliki standar usaha."
+            },
+            {
+              "nomor": 2,
+              "teks": "Standar usaha sebagaimana dimaksud pada ayat (1) dilakukan melalui sertifikasi usaha."
+            },
+            {
+              "nomor": 3,
+              "teks": "Sertifikasi usaha sebagaimana dimaksud pada ayat (2) dilakukan oleh lembaga mandiri yang berwenang sesuai dengan ketentuan Peraturan Perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMASARAN DAN PROMOSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "65",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Penyelenggaraan kegiatan pemasaran dan promosi oleh Pemerintah Aceh dilaksanakan bersama-sama dengan Pemerintah Kabupaten/Kota dan selanjutnya Pemerintah Kabupaten/Kota berkewajiban untuk menyampaikan bahan-bahan promosi kabupaten/kotanya masing-masing kepada Pemerintah Aceh."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Untuk memajukan kegiatan kepariwisataan di Aceh serta mencapai visi dan misi pariwisata, Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban menyelenggarakan kegiatan pemasaran dan promosi."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "66",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penyediaan, penyebaran dan pemberian informasi pariwisata Aceh kepada wisatawan dan badan-badan lain yang memerlukan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "analisis pasar pariwisata;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keikutsertaan pada event-event dalam dan luar negeri; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "menyelenggarakan pertunjukan seni dan budaya Aceh kepada wisatawan dan pada event-event tertentu."
+                }
+              ],
+              "teks": "Kegiatan pemasaran dan promosi sebagaimana dimaksud dalam Pasal 65 meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "67",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemasaran dan promosi pariwisata Aceh diselenggarakan oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemasaran dan promosi pariwisata sebagaimana dimaksud pada ayat (1) dapat bekerjasama dengan badan usaha lainnya."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kabupaten/kota dapat menyelenggarakan kegiatan promosi dan pemasaran kepariwisataannya dengan terlebih dahulu melakukan konsultasi dan koordinasi dengan Pemerintah Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "68",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelenggaraan pemasaran dan promosi sebagaimana dimaksud dalam Pasal 65 dilaksanakan berdasarkan izin."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh berwenang menyelenggarakan perizinan sebagaimana dimaksud dalam ayat (1)."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut tentang tata cara dan persyaratan perizinan kegiatan pemasaran dan promosi diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PERANSERTA MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "69",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat, tokoh adat, dan ulama memiliki kesempatan yang sama dan seluas-luasnya untuk berperanserta dalam penyelenggaraan kepariwisataan Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Peranserta masyarakat sebagaimana dimaksud pada ayat (1) berupa pemberian saran, pertimbangan, pendapat, tanggapan, masukan terhadap pengembangan kepariwisataan, dan berperan aktif dalam pengelolaan objek wisata serta pengawasan penyelenggaraan kepariwisataan Aceh."
+            },
+            {
+              "nomor": 3,
+              "teks": "Saran, pertimbangan, pendapat, tanggapan, dan masukan sebagaimana dimaksud dalam ayat (2) disampaikan secara tertulis kepada Pemerintah Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "70",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat dapat membentuk kelompok-kelompok masyarakat pariwisata yang disebut dengan kelompok sadar wisata pada kawasan objek wisata."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kelompok masyarakat wisata dibina oleh Instansi yang menangani bidang kepariwisataan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kelompok masyarakat pariwisata yang dibentuk secara resmi, dapat melaksanakan segala kegiatan pariwisata di daerahnya sesuai dengan syariat Islam."
+            },
+            {
+              "nomor": 4,
+              "teks": "Kelompok masyarakat pariwisata berperanserta dalam memberikan saran, pertimbangan, pendapat, tanggapan dan masukan terhadap arah kebijakan pengembangan pariwisata Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "71",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memberikan pembinaan dan penyuluhan kepada masyarakat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "melaksanakan pengembangan teknis ketenagakerjaan dan standarisasi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menerbitkan lisensi dan sertifikasi tenaga kerja pariwisata; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "melaksanakan pengembangan dan pemantapan kelembagaan pariwisata."
+                }
+              ],
+              "teks": "Tugas Pemerintah Aceh dalam upaya pengembangan masyarakat berupa:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Tugas pembinaan tenaga kerja pada sektor pariwisata termasuk pendataan, dan pengembangan SDM bidang pariwisata."
+            },
+            {
+              "nomor": 3,
+              "teks": "perlindungan tenaga kerja sesuai dengan standar dan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pemerintah Aceh berkewajiban untuk meningkatkan kualitas dan kuantitas tenaga kerja di bidang pariwisata termasuk melaksakan pendidikan, pelatihan serta menghimbau usaha pariwisata untuk dapat mempekerjakan tenaga kerja lokal."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "72",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh berkewajiban mendidik, memberdayakan dan mengeluarkan lisensi pramuwisata serta memantau keberadaannya dalam melaksanakan tugasnya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh berkewajiban membina asosiasi dan lembaga pariwisata di Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "73",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Tugas Pemerintah Aceh dalam upaya pengembangan masyarakat berupa memberikan penyuluhan kepada masyarakat, pengembangan teknis ketenagakerjaan dan standarisasi lisensi tenaga kerja pariwisata Aceh serta pengembangan lembaga pariwisata Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "74",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan lebih lanjut tentang tata cara pelaksanaan pengembangan dan peranserta masyarakat diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "BADAN PROMOSI PARIWISATA ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "75",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat memfasilitasi pembentukan Badan Promosi Pariwisata Aceh/Kabupaten/Kota yang berkedudukan di ibu kota Aceh dan kabupaten/kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Badan Promosi Pariwisata Aceh/Kabupaten/Kota sebagaimana dimaksud pada ayat (1) merupakan lembaga swasta dan bersifat mandiri."
+            },
+            {
+              "nomor": 3,
+              "teks": "Badan Promosi Pariwisata Aceh dalam melaksanakan kegiatannya wajib berkoordinasi dengan Badan Promosi Pariwisata Indonesia."
+            },
+            {
+              "nomor": 4,
+              "teks": "Badan Promosi Pariwisata Kabupaten/Kota dalam melaksanakan kegiatannya wajib berkoordinasi dengan Badan Promosi Pariwisata Aceh."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pembentukan Badan Promosi Pariwisata Aceh/Kabupaten/Kota sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Gubernur/Bupati/Wali Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "76",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Struktur organisasi Badan Promosi Pariwisata Kabupaten/Kota terdiri atas 2 (dua) unsur, yaitu unsur penentu kebijakan dan unsur pelaksana."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "77",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "wakil asosiasi kepariwisataan 4 (empat) orang;"
+                },
+                {
+                  "label": "b",
+                  "teks": "wakil asosiasi profesi 2 (dua) orang;"
+                },
+                {
+                  "label": "c",
+                  "teks": "wakil asosiasi penerbangan 1 (satu) orang; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "pakar/akademisi 2 (dua) orang."
+                }
+              ],
+              "teks": "Unsur penentu kebijakan Badan Promosi Pariwisata Aceh/Kabupaten/Kota sebagaimana dimaksud dalam Pasal 76 berjumlah 9 (sembilan) orang anggota terdiri atas:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Keanggotaan unsur penentu kebijakan Badan Promosi Pariwisata Aceh/Kabupaten/Kota ditetapkan dengan Keputusan Gubernur/Bupati/Walikota untuk masa tugas paling lama 4 (empat) tahun."
+            },
+            {
+              "nomor": 3,
+              "teks": "Unsur penentu kebijakan Badan Promosi Pariwisata Aceh/Kabupaten/Kota dipimpin oleh seorang ketua dan seorang wakil ketua yang dibantu oleh seorang sekretaris yang dipilih dari dan oleh anggota."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan lebih lanjut mengenai tata kerja, persyaratan, serta tata cara pengangkatan dan pemberhentian unsur penentu kebijakan sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur dalam Peraturan Gubernur/Bupati/ Wali Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "78",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Unsur penentu kebijakan sebagaimana dimaksud dalam Pasal 77 membentuk unsur pelaksana untuk menjalankan tugas operasional Badan Promosi Pariwisata Aceh/Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "79",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Unsur pelaksana Badan Promosi Pariwisata Aceh/Kabupaten/Kota dipimpin oleh seorang direktur eksekutif dengan dibantu oleh beberapa direktur sesuai dengan kebutuhan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Unsur pelaksana Badan Promosi Pariwisata Aceh/Kabupaten/Kota wajib menyusun tata kerja dan rencana kerja."
+            },
+            {
+              "nomor": 3,
+              "teks": "Masa kerja unsur pelaksana Badan Promosi Pariwisata Aceh/Kabupaten/Kota paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk 1 (satu) kali masa kerja berikutnya."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan lebih lanjut mengenai tata kerja, persyaratan, serta tata cara pengangkatan dan pemberhentian unsur pelaksana sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur dalam Peraturan Badan Promosi Pariwisata Aceh/Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "80",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "meningkatkan citra kepariwisataan Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meningkatkan kunjungan wisatawan mancanegara dan penerimaan devisa;"
+                },
+                {
+                  "label": "c",
+                  "teks": "meningkatkan kunjungan wisatawan nusantara dan pembelanjaan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "menggalang pendanaan dari sumber selain Anggaran Pendapatan dan Belanja Negara dan Anggaran Pendapatan dan Belanja Aceh/Kabupaten/Kota sesuai dengan ketentuan peraturan perundang-undangan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "melakukan riset dalam rangka pengembangan usaha dan bisnis pariwisata."
+                }
+              ],
+              "teks": "Badan Promosi Pariwisata Aceh/Kabupaten/Kota bertugas:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinator promosi pariwisata yang dilakukan dunia usaha di pusat dan daerah; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "mitra kerja Pemerintah dan Pemerintah Aceh/Kabupaten/Kota."
+                }
+              ],
+              "teks": "Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (1), Badan Promosi Pariwisata Aceh/Kabupaten/Kota berfungsi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "81",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemangku kepentingan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "sumber lainnya yang sah dan tidak mengikat sesuai dengan ketentuan Peraturan Perundang-undangan."
+                }
+              ],
+              "teks": "Sumber pembiayaan Badan Promosi Pariwisata Aceh/ Kabupaten/Kota berasal dari:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Bantuan dana yang bersumber dari Anggaran Pendapatan dan Belanja Negara dan Anggaran Pendapatan dan Belanja Aceh/Kabupaten/Kota bersifat hibah sesuai dengan ketentuan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengelolaan dana yang bersumber dari non-Anggaran Pendapatan dan Belanja Negara dan non-Anggaran Pendapatan dan Belanja Aceh/Kabupaten/Kota wajib diaudit oleh akuntan publik dan diumumkan kepada masyarakat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "LARANGAN DI TEMPAT-TEMPAT WISATA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "82",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "meminum minuman keras dan mengkonsumsi barang yang memabukkan lainnya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "melakukan perbuatan asusila;"
+                },
+                {
+                  "label": "c",
+                  "teks": "berjudi/maisir; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "merusak sebagian atau seluruh fisik objek dan daya tarik wisata."
+                }
+              ],
+              "teks": "Di tempat-tempat wisata setiap orang dilarang:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "83",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Bagi wisatawan nusantara dan wisatawan manca negara diwajibkan berbusana sopan di tempat-tempat wisata."
+            },
+            {
+              "nomor": 2,
+              "teks": "Bagi wisatawan muslim diwajibkan berbusana sesuai dengan syariat Islam."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemandian di tempat umum dipisahkan antara laki-laki dan perempuan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Bagi masyarakat yang menonton pertunjukan/hiburan, dipisahkan antara laki-laki dan perempuan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Bagi pengusaha, kelompok masyarakat atau aparatur pemerintah dan badan usaha dilarang memberikan fasilitas kemudahan dan/atau melindungi orang untuk melakukan mesum, khamar/mabuk-mabukan dan maisir/judi."
+            },
+            {
+              "nomor": 6,
+              "teks": "Setiap orang, baik sendiri maupun kelompok berkewajiban mencegah terjadinya perbuatan maksiat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "84",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pelanggaran terhadap ketentuan mengenai penyelenggaraan kepariwisataan Aceh yang meliputi kegiatan usaha jasa pariwisata, pengusahaan objek dan daya tarik wisata dan usaha sarana pariwisata sebagaimana diatur dalam qanun ini, dikenakan Sanksi sebagaimana dimaksud dalam Undang-Undang Nomor 10 tahun 2009 tentang Kepariwisataan dan peraturan perundang-undangan lainnya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelanggaran terhadap ketentuan mengenai penyelenggaraan kepariwisataan Aceh yang meliputi kegiatan usaha jasa pariwisata, pengusahaan objek dan daya tarik wisata, dan usaha sarana pariwisata sebagaimana diatur dalam qanun ini, yang sanksinya tidak diatur dalam Undang-Undang Nomor 10 tahun 2009 tentang Kepariwisataan, dipidana dengan pidana kurungan paling lama 6 (enam) bulan dan/atau denda paling banyak Rp 50.000.000,00 (lima puluh juta rupiah)."
+            },
+            {
+              "nomor": 3,
+              "teks": "Selain sanksi pidana sebagaimana dimaksud pada ayat (1) dan ayat (2), pelanggaran terhadap ketentuan mengenai penyelenggaraan kepariwisataan dapat dikenakan sanksi administrasi yang berupa pencabutan izin usaha yang didahului dengan peringatan tertulis."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "85",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Setiap orang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 82 diancam pidana dan/atau denda sesuai dengan Peraturan Perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "86",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Peraturan yang ada pada saat Qanun ini ditetapkan tetap berlaku sepanjang tidak bertentangan dengan Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "87",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam Qanun ini, sepanjang berkenaan dengan pelaksanaanya akan diatur lebih lanjut dalam Qanun tersendiri dan/atau Peraturan Gubernur sesuai dengan Peraturan Perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "88",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada saat diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Kekayaan potensi wisata yang terdiri dari Sumber Daya Manusia, Sumber Daya Alam Hayati, Sumber Daya Alam Non Hayati dan Sumber Daya Buatan merupakan anugerah Allah SWT yang harus dimanfaatkan bagi kemakmuran rakyat. Sumber daya alam dan buatan yang dapat dijadikan objek dan daya tarik wisata berupa keadaan alam flora dan fauna, hasil karya manusia, serta peninggalan sejarah dan budaya yang merupakan modal bagi pengembangan dan peningkatan kepariwisataan di Aceh.",
+    "Untuk mencapai keberhasilan penyelenggaraan kepariwisataan dimaksud diperlukan langkah-langkah yang sesuai antar semua pihak yang terkait yang terdiri dari Pemerintah Aceh, Pemerintah Kabupaten/Kota, Masyarakat dan Industri Pariwisata serta Dewan Perwakilan Rakyat Aceh (DPRA) dan Dewan Perwakilan Rakyat Kabupaten/Kota (DPRK), sehingga terwujud keterpaduan lintas sektoral.",
+    "Penyelenggaraan kepariwisataan dilaksanakan dengan tetap memelihara kelestarian dan mendorong upaya peningkatan mutu lingkungan hidup serta objek dan daya tarik wisata itu sendiri, nilai-nilai budaya bangsa yang menuju kearah kemajuan adab, mempertinggi derajat kemanusiaan, kesusilaan dan ketertiban umum guna memperkukuh jati diri bangsa dalam rangka perwujudan keutuhan bangsa. Oleh karena itu, pembangunan objek dan daya tarik wisata tetap harus dilakukan dengan memperhatikan :",
+    "a. Kemampuan untuk mendorong dan meningkatkan perkembangan kehidupan ekonomi dan sosial budaya.",
+    "b. Nilai-nilai agama, adat istiadat serta pandangan dan nilai-nilai yang hidup di masyarakat.",
+    "c. Kelestarian budaya dan mutu lingkungan hidup.",
+    "d. Kelangsungan usaha pariwisata itu sendiri.",
+    "Untuk mencapai maksud tersebut, Pemerintah Aceh melakukan pembinaan terhadap kegiatan-kegiatan kepariwisataan, yaitu dibentuk pengaturan, pemberian bimbingan dan pengawasan.",
+    "Pelaksanaan kegiatan-kegiatan kepariwisataan di Provinsi Aceh, senantiasa memperhatikan azas-azas yang berlaku dalam masyarakat Aceh dengan mengedepankan kepentingan masyarakat untuk meningkatkan perekonomian rakyat dan melibatkan masyarakat dalam pengelolaannya. Dalam menjalankan kegiatan usaha pariwisata harus menjunjung tinggi norma-norma yang berlaku dalam Masyarakat Aceh yang Islami, sehingga unsur-unsur syariat Islam yang berlaku tetap di hormati."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "13 Desember 2013 / 9 Shafar 1435",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "13 Desember 2013 / 9 Shafar 1434",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

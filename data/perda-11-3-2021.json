@@ -1,0 +1,2545 @@
+{
+  "id": "perda-11-3-2021",
+  "slug": "perda-11-3-2021",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2021,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 3 Tahun 2021",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+  "singkatan": "Qanun Aceh 3/2021 Perubahan Baitul Mal",
+  "lembaran_negara": "Lembaran Aceh Tahun 2021 Nomor 8, Tambahan Lembaran Aceh Nomor 129",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 3 Tahun 2021",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/ec3d8e82-5fd6-4101-b339-5f792bddc83c"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+      "oleh": "Pasal I",
+      "peraturan": "perda-11-10-2018"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 18 Januari 2022. Mengubah Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa Al-Qur'an dan Al-Hadits adalah dasar utama Agama Islam yang membawa rahmat bagi seluruh alam dan telah menjadi keyakinan serta pegangan hidup masyarakat Aceh;",
+      "bahwa dalam rangka pelaksanaan Syariat Islam dan mengoptimalkan pendayagunaan zakat, infak, wakaf, dan harta keagamaan lainnya sebagai potensi ekonomi umat Islam yang pengelolaannya belum dapat diselenggarakan secara baik, maka perlu dikelola secara optimal dan efektif oleh sebuah lembaga profesional yang bertanggungjawab;",
+      "bahwa berdasarkan ketentuan dalam Pasal 180 ayat (1) huruf d, Pasal 191 ayat (1) dan ayat (2) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, zakat sebagai Pendapatan Asli Daerah (PAD) dikelola oleh Baitul Mal dan ketentuan pelaksanaannya diatur dengan Qanun;",
+      "bahwa berdasarkan ketentuan dalam Pasal 213 ayat (4) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh dan Pemerintah Kabupaten/Kota wajib melakukan perlindungan hukum terhadap tanah wakaf, harta keagamaan dan keperluan suci lainnya;",
+      "bahwa berdasarkan ketentuan dalam Pasal 8 dan Pasal 11 Undang-Undang Nomor 48 Tahun 2007 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2007 tentang Penanggulangan Permasalahan Hukum dalam Rangka Pelaksanaan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat di Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara Menjadi Undang-Undang, tanah yang tidak ada pemiliknya atau ahli warisnya yang beragama Islam menjadi harta agama dan dikelola oleh Baitul Mal yang selanjutnya terhadap tugas, pokok, fungsi, hak, dan kewajiban Baitul Mal diatur dengan Qanun;",
+      "bahwa Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal, masih belum sepenuhnya menampung perkembangan kebutuhan masyarakat terhadap pengelolaan infak dan kedudukan tenaga profesional sehingga perlu diubah;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf f, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) dan Pasal 18B ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 159, Tambahan Lembaran Negara Republik Indonesia Nomor 4459);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 48 Tahun 2007 tentang Penetapan Peraturan Pemerintah Nomor 2 Tahun 2007 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2007 tentang Penanganan Permasalahan Hukum dalam Rangka Pelaksanaan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat di Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 168, Tambahan Lembaran Negara Republik Indonesia Nomor 4796);",
+      "Undang-Undang Nomor 23 Tahun 2011 tentang Pengelolaan Zakat (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 115, Tambahan Lembaran Negara Republik Indonesia Nomor 5255);",
+      "Undang-undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573);",
+      "Peraturan Pemerintah Nomor 12 Tahun 2019 tentang Pengelolaan Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 42, Tambahan Lembaran Negara Republik Indonesia Nomor 6322);",
+      "Peraturan Pemerintah Nomor 42 Tahun 2006 tentang Pelaksanaan Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 105, Tambahan Lembaran Negara Republik Indonesia Nomor 4668) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 25 Tahun 2018 tentang Perubahan Atas Peraturan Pemerintah Nomor 42 Tahun 2006 tentang Pelaksanaan Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 6217);",
+      "Peraturan Pemerintah Nomor 14 Tahun 2014 tentang Pelaksanaan Undang-Undang Nomor 23 Tahun 2011 tentang Pengelolaan Zakat (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 38, Tambahan Lembaran Negara Republik Indonesia Nomor 5508);",
+      "Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Organisasi Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 114, Tambahan Lembaran Negara Republik Indonesia Nomor 5887);",
+      "Qanun Aceh Nomor 8 Tahun 2014 tentang Pokok-Pokok Syariat Islam (Lembaran Aceh Tahun 2014 Nomor 9, Tambahan Lembaran Aceh Nomor 68);",
+      "Peraturan Menteri Dalam Negeri Nomor 95 Tahun 2016 tentang Perangkat Daerah Aceh (Berita Negara Republik Indonesia Tahun 2016 Nomor 1774);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 10 TAHUN 2018 TENTANG BAITUL MAL."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal (Lembaran Aceh Tahun 2018 Nomor 7, Tambahan Lembaran Aceh Nomor 110), diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 1 angka 20 dan angka 45 diubah sehingga Pasal 1 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "1",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "1",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Aceh adalah Daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi Aceh sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/Walikota."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Gampong atau nama lain adalah kesatuan masyarakat hukum yang berada di bawah Mukim dan dipimpin oleh Keuchik atau nama lain yang berhak menyelenggarakan urusan rumah tangga sendiri."
+                    },
+                    {
+                      "label": "5",
+                      "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan perangkat Aceh."
+                    },
+                    {
+                      "label": "6",
+                      "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan perangkat Kabupaten/Kota."
+                    },
+                    {
+                      "label": "7",
+                      "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "8",
+                      "teks": "Bupati/Walikota adalah Kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "9",
+                      "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Daerah Aceh yang anggotanya dipilih melalui Pemilihan Umum."
+                    },
+                    {
+                      "label": "10",
+                      "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui pemilihan umum."
+                    },
+                    {
+                      "label": "11",
+                      "teks": "Baitul Mal adalah lembaga keistimewaan dan kekhususan pada Pemerintah Aceh dan Pemerintah Kabupaten/Kota yang dalam melaksanakan tugasnya bersifat independen berwenang untuk menjaga, memelihara, mengelola dan mengembangkan zakat, infak, harta wakaf, dan harta keagamaan lainnya, dan pengawasan perwalian berdasarkan syariat Islam."
+                    },
+                    {
+                      "label": "12",
+                      "teks": "Baitul Mal Aceh yang selanjutnya disingkat BMA adalah Baitul Mal pada tingkat Aceh."
+                    },
+                    {
+                      "label": "13",
+                      "teks": "Baitul Mal Kabupaten/Kota yang selanjutnya disingkat BMK adalah Baitul Mal pada tingkat Kabupaten/Kota."
+                    },
+                    {
+                      "label": "14",
+                      "teks": "Baitul Mal Gampong atau nama lain yang selanjutnya disebut BMG adalah lembaga Gampong yang bertugas mengelola zakat, harta wakaf dan harta keagamaan lainnya sesuai dengan prinsip-prinsip syariat."
+                    },
+                    {
+                      "label": "15",
+                      "teks": "Dewan Pertimbangan Syariah Baitul Mal Aceh yang selanjutnya disebut DPS adalah unsur yang memberikan pertimbangan dan pengawasan syariah terhadap penyelenggaraan kebijakan dan penyelenggaraan pengelolan zakat, infak, harta wakaf, dan harta keagamaan lainnya, serta pengawasan perwalian oleh Badan BMA dan Sekretariat BMA."
+                    },
+                    {
+                      "label": "16",
+                      "teks": "Dewan Pengawas Baitul Mal Kabupaten/Kota yang selanjutnya disebut Dewan Pengawas adalah unsur yang memberikan pertimbangan dan pengawasan syariah terhadap penyelenggaraan kebijakan dan penyelenggaraan pengelolaan zakat, infak, harta wakaf, dan harta keagamaan lainnya, serta pengawasan perwalian oleh Badan BMK dan Sekretariat BMK."
+                    },
+                    {
+                      "label": "17",
+                      "teks": "Dewan Penasehat Baitul Mal Gampong yang selanjutnya disebut Dewan Penasehat adalah unsur yang memberikan pengawasan terhadap penyelenggaraan pengelolaan zakat, infak, harta wakaf, dan harta keagamaan lainnya, serta pengawasan perwalian oleh BMG."
+                    },
+                    {
+                      "label": "18",
+                      "teks": "Badan Baitul Mal Aceh yang selanjutnya disebut Badan BMA adalah unsur penyusun dan pembuat kebijakan pengelolaan zakat, infak, harta wakaf, harta keagamaan lainnya dan pengawasan perwalian pada tingkat provinsi di Aceh."
+                    },
+                    {
+                      "label": "19",
+                      "teks": "Badan Baitul Mal Kabupaten/Kota yang selanjutnya disebut Badan BMK adalah unsur penyusun dan pembuat kebijakan pengelolaan zakat, infak, harta wakaf, harta keagamaan lainnya dan pengawasan perwalian pada tingkat Kabupaten/Kota."
+                    },
+                    {
+                      "label": "20",
+                      "teks": "Tenaga Profesional adalah tenaga Non-ASN yang karena keahliannya diangkat untuk membantu pelaksanaan tugas, fungsi dan kewenangan BMA atau BMK yang secara administratif bertanggungjawab kepada Kepala Sekretariat dan secara fungsional bertanggungjawab kepada Ketua Badan BMA atau Ketua Badan BMK."
+                    },
+                    {
+                      "label": "21",
+                      "teks": "Sekretariat Baitul Mal Aceh yang selanjutnya disebut Sekretariat BMA adalah unsur penyelenggara pelayanan dan pengelolaan zakat, infak, harta wakaf dan harta keagamaan lainnya dan pengawasan perwalian pada tingkat provinsi Aceh."
+                    },
+                    {
+                      "label": "22",
+                      "teks": "Sekretariat Baitul Mal Kabupaten/Kota yang selanjutnya disebut Sekretariat BMK adalah unsur penyelenggara pelayanan dan pengelolaan zakat, infak, harta wakaf, harta keagamaan lainnya, dan pengawasan perwalian pada tingkat Kabupaten/Kota."
+                    },
+                    {
+                      "label": "23",
+                      "teks": "Unit Pengumpul Zakat yang selanjutnya disingkat UPZ adalah satuan organisasi yang dibentuk oleh Badan BMA atau Badan BMK dengan tugas mengumpulkan zakat dan/atau infak pada instansi pemerintah dan swasta."
+                    },
+                    {
+                      "label": "24",
+                      "teks": "Mahkamah Syariyah Aceh dan Mahkamah Syar'iyah Kabupaten/Kota adalah pengadilan selaku pelaksana kekuasaan kehakiman dalam lingkungan peradilan agama yang merupakan bagian dari sistem peradilan nasional."
+                    },
+                    {
+                      "label": "25",
+                      "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat SKPA adalah perangkat Pemerintah Aceh."
+                    },
+                    {
+                      "label": "26",
+                      "teks": "Satuan Kerja Perangkat Kabupaten/Kota yang selanjutnya disingkat SKPK perangkat Pemerintah Kabupaten/Kota."
+                    },
+                    {
+                      "label": "27",
+                      "teks": "Kepala Kantor Urusan Agama Kecamatan yang selanjutnya disebut Kepala KUA Kecamatan adalah Kepala Kantor Urusan Agama di kecamatan yang merupakan aparat paling bawah dari Kementerian Agama Republik Indonesia."
+                    },
+                    {
+                      "label": "28",
+                      "teks": "Majelis Permusyawaratan Ulama Aceh yang selanjutnya disebut MPU Aceh adalah majelis yang anggotanya terdiri atas ulama dan cendekiawan muslim yang merupakan mitra kerja Pemerintah Aceh dan DPRA."
+                    },
+                    {
+                      "label": "29",
+                      "teks": "Majelis Permusyawaratan Ulama Kabupaten/Kota yang selanjutnya disebut MPU Kabupaten/Kota adalah majelis yang anggotanya terdiri atas ulama dan cendekiawan muslim yang merupakan mitra kerja Pemerintah Kabupaten/Kota dan DPRK."
+                    },
+                    {
+                      "label": "30",
+                      "teks": "Syariat Islam adalah tuntunan ajaran Islam dalam semua aspek kehidupan."
+                    },
+                    {
+                      "label": "31",
+                      "teks": "Zakat adalah harta yang diserahkan oleh muzakki dan/atau dipungut oleh BMA atau BMK atau BMG sebagai kewajiban atas harta dan/atau penghasilan sesuai dengan ketentuan syariat untuk disalurkan kepada yang berhak menerimanya."
+                    },
+                    {
+                      "label": "32",
+                      "teks": "Infak adalah harta yang diserahkan atau dipungut dari orang Islam atau badan usaha oleh BMA atau BMK sesuai dengan ketentuan syariat yang jenis dan besarannya diatur dalam qanun."
+                    },
+                    {
+                      "label": "33",
+                      "teks": "Muzakki adalah orang atau badan yang wajib menunaikan Zakat."
+                    },
+                    {
+                      "label": "34",
+                      "teks": "Mustahik adalah orang atau badan yang berhak menerima Zakat."
+                    },
+                    {
+                      "label": "35",
+                      "teks": "Anggaran Pendapatan dan Belanja Aceh yang selanjutnya disingkat APBA adalah rencana keuangan tahunan Pemerintah Aceh yang dibahas dan disetujui bersama oleh Gubernur dan DPRA serta ditetapkan dengan Qanun Aceh."
+                    },
+                    {
+                      "label": "36",
+                      "teks": "Anggaran Pendapatan dan Belanja Kabupaten/Kota yang selanjutnya disingkat APBK adalah rencana keuangan tahunan Pemerintah Kabupaten/Kota yang dibahas dan disetujui bersama oleh Bupati/Walikota dan DPRK serta ditetapkan dengan Qanun Kabupaten/Kota."
+                    },
+                    {
+                      "label": "37",
+                      "teks": "Badan adalah badan usaha dan badan sosial."
+                    },
+                    {
+                      "label": "38",
+                      "teks": "Badan Usaha adalah setiap Badan yang tujuan utama pembentukannya mencari keuntungan dari kegiatan usaha yang meliputi perseroan terbatas, perseroan komanditer, perseroan lainnya, Badan Usaha milik negara atau daerah dengan nama dan dalam bentuk apapun, persekutuan, perkumpulan, firma, koperasi, yayasan atau organisasi yang sejenis, semua bentuk Badan Usaha tetap serta bentuk Badan Usaha lainnya."
+                    },
+                    {
+                      "label": "39",
+                      "teks": "Badan Sosial adalah Badan yang bergerak dalam aktifitas sosial seperti yayasan, organisasi sosial kemasyarakatan, organisasi sosial keagamaan, lembaga swadaya masyarakat termasuk semua badan amal yang berbentuk tetap atau sementara serta bentuk badan sosial lainnya."
+                    },
+                    {
+                      "label": "40",
+                      "teks": "Wakaf adalah perbuatan hukum (ikrar) wakif untuk memisahkan dan/atau menyerahkan sebagian harta benda miliknya untuk dimanfaatkan selamanya atau untuk jangka waktu tertentu sesuai dengan keinginan wakif guna keperluan ibadah, kemaslahatan mauquf alaih dan/atau kemaslahatan umum menurut syariat."
+                    },
+                    {
+                      "label": "41",
+                      "teks": "Harta Wakaf adalah harta benda yang memiliki daya tahan lama dan/atau manfaat jangka panjang serta mempunyai nilai ekonomi menurut syariat meliputi benda bergerak, uang, surat berharga, benda tidak bergerak, dan hak yang diwakafkan oleh wakif."
+                    },
+                    {
+                      "label": "42",
+                      "teks": "Wakif adalah orang atau Badan yang mewakafkan harta benda miliknya."
+                    },
+                    {
+                      "label": "43",
+                      "teks": "Maukuf Alaih adalah orang atau Badan yang ditunjuk oleh Wakif sebagai penerima manfaat dari Harta Wakaf."
+                    },
+                    {
+                      "label": "44",
+                      "teks": "Nazir adalah pihak yang menerima harta benda Wakaf dari Wakif untuk dikelola dan dikembangkan sesuai dengan peruntukannya."
+                    },
+                    {
+                      "label": "45",
+                      "teks": "Harta Keagamaan Lainnya adalah sejumlah harta yang bukan Zakat, Infak dan Wakaf yang diserahkan kepada Baitul Mal untuk dikelola, disalurkan, dimanfaatkan dan/atau dikembangkan sesuai dengan prinsip-prinsip syariah seperti hibah, sumbangan dan sebagainya atau harta yang berdasarkan hukum dikelola dan dikembangkan oleh Baitul Mal, seperti harta yang tidak ada pemiliknya, atau harta 'uqubat, atau harta yang dibeli oleh Baitul Mal untuk menjadi aset."
+                    },
+                    {
+                      "label": "46",
+                      "teks": "Perwalian adalah kewenangan yang diberikan kepada seseorang atau badan sosial sebagai wakil dari anak atau sebagai pengampu dari orang yang tidak cakap melakukan perbuatan hukum, untuk melakukan perbuatan hukum atas nama dan demi kepentingan anak atau orang yang tidak cakap melakukan perbuatan hukum, maupun untuk harta kekayaannya."
+                    },
+                    {
+                      "label": "47",
+                      "teks": "Wali adalah orang atau Badan Sosial yang menjalankan kekuasaan terhadap anak yang orang tuanya sudah wafat, atau anak yang orang tuanya tidak cakap melakukan perbuatan hukum, atau orang dewasa yang tidak cakap melakukan perbuatan hukum, baik untuk kepentingan pribadi anak atau orang dewasa yang tidak cakap melakukan perbuatan hukum, maupun untuk harta kekayaannya."
+                    },
+                    {
+                      "label": "48",
+                      "teks": "Pengawasan Perwalian adalah kewenangan untuk mengusulkan penetapan Wali kepada Mahkamah apabila keluarga dari anak yang seharusnya berada di bawah Perwalian atau keluarga dari orang yang seharusnya berada di bawah pengampuan tidak mengusulkan penetapan Wali, dan/atau mengawasi kinerja Wali, melakukan pembinaan dan mengusulkan pergantian Wali ketika Wali yang ada tidak menjalankan tugas secara hukum dan/atau menjadi Wali sementara ketika keluarga yang ada tidak bersedia menjadi Wali atau tidak memenuhi syarat untuk menjadi Wali."
+                    },
+                    {
+                      "label": "49",
+                      "teks": "Harta yang tidak diketahui pemiliknya adalah harta tidak bergerak, maupun harta bergerak, termasuk surat berharga, simpanan di bank, dan/atau klaim asuransi yang tidak diketahui lagi pemiliknya atau keberadaan pemiliknya dan/atau tidak diketahui lagi ahli warisnya dan/atau keberadaan ahli warisnya."
+                    },
+                    {
+                      "label": "50",
+                      "teks": "Harta yang tidak ada pemiliknya adalah harta peninggalan dari seseorang yang tidak mempunyai ahli waris."
+                    },
+                    {
+                      "label": "51",
+                      "teks": "Pelayanan adalah semua kegiatan yang berhubungan dengan penyediaan tenaga administrasi dan pembiayaan Baitul Mal yang bersumber dari APBA dan/atau APBK."
+                    },
+                    {
+                      "label": "52",
+                      "teks": "Pengelolaan adalah semua kegiatan yang berhubungan dengan perencanaan, pendataan, pengumpulan, penyimpanan, penyaluran, pengadminitrasian dan pengawasan terhadap Zakat, Infak, Harta Wakaf, Harta Keagamaan lainnya dan Pengawasan Perwalian."
+                    },
+                    {
+                      "label": "53",
+                      "teks": "Pengembangan adalah semua kegiatan dalam upaya memperoleh nilai tambah atas Zakat, Infak, Harta Wakaf dan Harta Keagamaan lainnya."
+                    },
+                    {
+                      "label": "54",
+                      "teks": "Pejabat Pengelola Keuangan Aceh yang selanjutnya disingkat PPKA adalah kepala satuan kerja pengelola keuangan Aceh yang mempunyai tugas melaksanakan pengelolaan APBA dan bertindak sebagai bendahara umum Aceh."
+                    },
+                    {
+                      "label": "55",
+                      "teks": "Pejabat Pengelola Keuangan Kabupaten/Kota yang selanjutnya disingkat PPKK adalah kepala satuan kerja pengelola keuangan Kabupaten/Kota yang mempunyai tugas melaksanakan pengelolaan APBK dan bertindak sebagai bendahara umum Kabupaten/Kota."
+                    },
+                    {
+                      "label": "56",
+                      "teks": "Bendahara Umum Aceh yang selanjutnya disingkat BUA adalah PPKA yang bertindak dalam kapasitas sebagai Bendahara Umum Aceh."
+                    },
+                    {
+                      "label": "57",
+                      "teks": "Bendahara Umum Daerah Kabupaten/Kota yang selanjutnya disebut BUD Kabupaten/Kota adalah PPKD yang bertindak dalam kapasitas sebagai Bendahara Umum Daerah."
+                    },
+                    {
+                      "label": "58",
+                      "teks": "Surat Perintah Pencairan Dana yang selanjutnya disingkat SP2D adalah dokumen yang digunakan sebagai dasar pencairan dana yang diterbitkan oleh Kuasa BUA berdasarkan Surat Perintah Membayar (SPM)."
+                    },
+                    {
+                      "label": "59",
+                      "teks": "'Uqubat adalah ketentuan atau ancaman hukuman terhadap pelaku jarimah ta'zir termasuk yang berkenaan dengan Zakat, Infak, Harta Wakaf, Harta Keagamaan lainnya dan Perwalian."
+                    },
+                    {
+                      "label": "60",
+                      "teks": "Pendapatan Asli Aceh Khusus yang selanjutnya disebut PAA Khusus adalah penerimaan asli Aceh berupa Zakat dan/atau Infak yang pemungutan dan penyalurannya berdasarkan Syariat Islam yang dibukukan dalam kas umum Aceh dan dikelola oleh BMA berdasarkan Syariat Islam."
+                    },
+                    {
+                      "label": "61",
+                      "teks": "Pendapatan Asli Daerah Kabupaten/Kota Khusus yang selanjutnya disebut PAD Kabupaten/kota Khusus adalah penerimaan asli Kabupaten/Kota berupa Zakat dan/atau Infak yang pemungutan dan penyalurannya berdasarkan Syariat Islam yang dibukukan dalam kas umum Kabupaten/Kota dan dikelola oleh BMK berdasarkan Syariat Islam."
+                    }
+                  ],
+                  "teks": "Dalam Qanun ini yang dimaksud dengan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 4 ayat (3) dihapus sehingga Pasal 4 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "4",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "4",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "BMA; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "BMK."
+                    }
+                  ],
+                  "teks": "Baitul Mal, terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembentukan BMK sebagaimana dimaksud pada ayat (1) huruf b pada Kabupaten/Kota berpedoman pada Qanun ini."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 5 ayat (2), ayat (6), ayat (7), dan Lampiran I pada ayat (8) diubah, serta setelah ayat (8) ditambahkan 1 (satu) ayat, yakni ayat (9) sehingga Pasal 5 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "5",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "5",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "DPS;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "BMA; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Sekretariat BMA."
+                    }
+                  ],
+                  "teks": "Susunan Organisasi BMA, terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "1 (satu) orang Ketua, merangkap anggota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "1 (satu) orang sekretaris merangkap anggota; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "3 (tiga) orang anggota."
+                    }
+                  ],
+                  "teks": "DPS sebagaimana dimaksud pada ayat (1) huruf a, mempunyai keanggotaan berjumlah 5 (lima) orang, terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ulama;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "akademisi; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "praktisi."
+                    }
+                  ],
+                  "teks": "Keanggotaan DPS sebagaimana dimaksud pada ayat (2) berasal dari unsur:"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "1 (satu) orang Ketua, merangkap anggota; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "4 (empat) orang Anggota."
+                    }
+                  ],
+                  "teks": "Keanggotaan Badan BMA sebagaimana dimaksud pada ayat (1) huruf b, berjumlah 5 (lima) orang, terdiri dari:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Keanggotaan Badan BMA sebagaimana dimaksud pada ayat (4) berasal dari unsur profesional."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pada Badan BMA dapat diangkat Tenaga Profesional paling banyak 15 (lima belas) orang berdasarkan kebutuhan dan beban kerja."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Sekretariat BMA sebagaimana dimaksud pada ayat (1) huruf c, merupakan SKPA yang menyelenggarakan pelayanan terhadap BMA."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Bagan susunan organisasi BMA sebagaimana tercantum dalam Lampiran I merupakan bagian yang tidak terpisahkan dari Qanun ini."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, tugas, fungsi dan tata kerja Badan BMA serta kebutuhan dan beban kerja sebagaimana dimaksud pada ayat (6) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1): Cukup jelas.",
+            "Ayat (2): Cukup jelas.",
+            "Ayat (3)",
+            "Huruf a: yang dimaksud dengan “ulama” adalah ulama yang mempunyai pengetahuan tentang Zakat, Infaq, Wakaf Harta Keagamaan lainnya dan Pengawasan Perwalian dan Pengelolaan serta berorientasi ke masa depan.",
+            "Huruf b: Yang dimaksud dengan “akademisi” adalah para akademisi yang mempunyai pengetahuan tentang ekonomi Islam dan manajemen serta berorientasi ke masa depan.",
+            "Huruf c: Yang dimaksud dengan “praktisi” adalah para praktisi yang mempunyai pengetahuan tentang peraturan dan pengelolaan keuangan pemerintah atau pernah terlibat dalam pengelolaan keuangan pemerintah.",
+            "Ayat (4): Cukup jelas.",
+            "Ayat (5): Cukup jelas.",
+            "Ayat (6): Cukup jelas.",
+            "Ayat (7): Cukup jelas.",
+            "Ayat (8): Cukup jelas.",
+            "Ayat (9): Cukup jelas."
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 8 ayat (3) diubah sehingga Pasal 8 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "8",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "8",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sekretariat BMA sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf c merupakan unsur Pelayanan dan penyelenggara Pengelolaan dan Pengembangan di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sekretariat BMA sebagaimana dimaksud pada ayat (1) dipimpin oleh seorang Kepala Sekretariat yang secara teknis fungsional berada di bawah dan bertanggungjawab kepada Badan BMA dan secara teknis administratif berada di bawah dan bertanggung jawab kepada Gubernur melalui Sekretaris Daerah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam melakukan pengangkatan dan pemberhentian Kepala Sekretariat BMA, Gubernur dapat meminta masukan dan saran Ketua BMA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, tugas, fungsi dan tata kerja Sekretariat BMA diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 8 dan Pasal 9 disisipkan 1 (satu) Pasal yakni Pasal 8A sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "8A",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "8A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Tenaga Profesional merupakan tenaga non-ASN yang karena keahliannya diangkat untuk membantu pelaksanaan tugas, fungsi dan kewenangan BMA yang secara administratif bertanggungjawab kepada Kepala Sekretariat dan secara fungsional bertanggungjawab kepada Ketua Badan BMA."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengidentifikasi dan merumuskan isu-isu strategis dalam pengelolaan dan pengembangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyusun rekomendasi terhadap isu-isu strategis dalam pengelolaan dan pengembangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mempelajari, menganalisis, serta memberikan penilaian terhadap program dan kegiatan yang akan dan telah dilaksanakan BMA;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyusun perencanaan, program, kegiatan, serta petunjuk teknis pelaksanaannya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membantu Badan BMA dalam perumusan kebijakan dan penyusunan Peraturan Badan BMA;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "berkoordinasi dengan Badan BMA dalam rangka pelaksanaan tugas Tenaga Profesional;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melaporkan hasil pelaksanaan tugas kepada Badan BMA sebagai bahan evaluasi dan pertanggung jawaban; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menerima tugas lainnya dari Badan BMA."
+                    }
+                  ],
+                  "teks": "Tenaga Profesional sebagaimana yang dimaksud pada ayat (1) mempunyai tugas:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai Tenaga Profesional BMA diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 9 ayat (2), ayat (7), dan Lampiran II pada ayat (8) diubah serta setelah ayat (8) ditambahkan 1 (satu) ayat, yakni ayat (9) sehingga Pasal 9 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "9",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "9",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Dewan Pengawas;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Badan BMK;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Sekretariat BMK; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "BMG."
+                    }
+                  ],
+                  "teks": "Susunan Organisasi BMK, terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "1 (satu) orang Ketua, merangkap anggota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "1 (satu) orang sekretaris merangkap anggota; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "1 (satu) orang anggota."
+                    }
+                  ],
+                  "teks": "Dewan Pengawas sebagaimana dimaksud pada ayat (1) huruf a, mempunyai keanggotaan berjumlah 3 (tiga) orang, terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ulama;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "akademisi; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "praktisi."
+                    }
+                  ],
+                  "teks": "Keanggotaan Dewan Pengawas sebagaimana dimaksud pada ayat (2) berasal dari unsur :"
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "1 (satu) orang Ketua, merangkap anggota; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "4 (empat) orang Anggota."
+                    }
+                  ],
+                  "teks": "Keanggotaan Badan BMK sebagaimana dimaksud pada ayat (1) huruf b berjumlah 5 (lima) orang, terdiri dari:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Keanggotaan Badan BMK sebagaimana dimaksud pada ayat (4) berasal dari unsur profesional."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pada Badan BMK dapat diangkat Tenaga Profesional paling banyak 15 (lima belas) orang berdasarkan kebutuhan dan beban kerja."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Sekretariat BMK sebagaimana dimaksud pada ayat (1) huruf c, merupakan SKPK yang menyelenggarakan pelayanan terhadap BMK."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Bagan susunan organisasi BMK sebagaimana tercantum dalam Lampiran II merupakan bagian yang tidak terpisahkan dari Qanun ini."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, tugas, fungsi dan tata kerja Badan BMK serta kebutuhan dan beban kerja sebagaimana dimaksud pada ayat (6) diatur dengan Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 7,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 12 ayat (3) dihapus sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "12",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "12",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Sekretariat BMK sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf c, merupakan unsur Pelayanan dan Penyelenggara Pengelolaan dan Pengembangan di Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sekretariat BMK sebagaimana dimaksud pada ayat (1) dipimpin oleh seorang Kepala Sekretariat yang secara teknis fungsional berada di bawah dan bertanggungjawab kepada Badan BMK dan secara teknis administratif berada di bawah dan bertanggung jawab kepada Bupati/Walikota melalui Sekretaris Daerah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, tugas, fungsi dan tata kerja Sekretariat BMK diatur dengan Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 8,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 12 dan Pasal 13 disisipkan 1 (satu) Pasal, yakni Pasal 12A sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "12A",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "12A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Tenaga Profesional merupakan tenaga non-ASN yang karena keahliannya diangkat untuk membantu pelaksanaan tugas, fungsi dan kewenangan BMK yang secara administratif bertanggungjawab kepada Kepala Sekretariat dan secara fungsional bertanggungjawab kepada Ketua Badan BMK."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengidentifikasi dan merumuskan isu-isu strategis dalam pengelolaan dan pengembangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyusun rekomendasi terhadap isu-isu strategis dalam pengelolaan dan pengembangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mempelajari, menganalisis, serta memberikan penilaian terhadap program dan kegiatan yang akan dan telah dilaksanakan BMK;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menyusun perencanaan, program, kegiatan, serta petunjuk teknis pelaksanaannya;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "membantu Badan BMK dalam perumusan kebijakan dan penyusunan peraturan Badan BMK;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "berkoordinasi dengan Badan BMK dalam rangka pelaksanaan tugas Tenaga Profesional;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melaporkan hasil pelaksanaan tugas kepada Badan BMK sebagai bahan evaluasi dan pertanggung jawaban; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menerima tugas lainnya dari Badan BMK."
+                    }
+                  ],
+                  "teks": "Tenaga Profesional sebagaimana yang dimaksud pada ayat (1) mempunyai tugas:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai Tenaga Profesional BMK diatur dengan Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 18 ditambahkan 3 (tiga) huruf, yakni huruf m, huruf n, dan huruf o sehingga Pasal 18 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "18",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "18",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pembuatan serta penyusunan kebijakan berkaitan dengan perencanaan, pengelolaan, pengembangan, evaluasi, monitoring, pelaporan, verifikasi, pengendalian, sosialisasi dan Pengawasan Perwalian serta sertifikasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengajuan perencanaan kebijakan umum penyelenggaraan BMA kepada DPS untuk disahkan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengajuan rencana pengumpulan dan penyaluran Zakat dan/atau Infak kepada DPS untuk disahkan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelaksanaan pengawasan terhadap Pengelolaan dan Pengembangan serta sertifikasi oleh Sekretariat BMA;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penetapan jumlah Zakat dan/atau Infak yang harus disalurkan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pembentukan dan pengukuhan UPZ pada SKPA dan Badan Usaha Milik Aceh;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "fasilitasi pembentukan dan pengukuhan UPZ pada instansi Pemerintah, Badan Usaha Milik Negara, Badan Usaha Swasta, dan Koperasi yang ada di Aceh;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pembinaan terhadap pengelolaan Harta Wakaf dan Nazir;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pembinaan administrasi kelembagaan BMK;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "persetujuan pembiayaan sertifikasi dan/atau penyelamatan Harta Wakaf;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "permintaan kepada Nazir dan/atau Badan BMK untuk menyerahkan fotokopi dokumen terkait Harta Wakaf untuk didokumentasikan/arsip;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "permintaan dan dorongan kepada Nazir untuk mengurus sertifikat Harta Wakaf;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "pelaksanaan pengawasan harta perwalian;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pengembangan sumber daya Zakat dan Harta Keagamaan lainnya; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "pembinaan pengelolaan Harta Keagamaan Lainnya."
+                    }
+                  ],
+                  "teks": "Badan BMA dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 17, menyelenggarakan fungsi dan kewenangan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 19 huruf a diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "19",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "19",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemberian penilaian dan evaluasi kinerja Tenaga Profesional;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembentukan lembaga keuangan mikro syariah untuk menyalurkan Zakat, Infak, hasil Wakaf produktif, dan Harta Keagamaan Lainnya sebagai dana pinjaman dan/atau bergulir;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "investasi dana BMA sesuai dengan prinsip-prinsip Pengelolaan dan Pengembangan dana Baitul Mal;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pembentukan Badan Kenaziran Aceh; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pembuatan perjanjian kerja sama dengan pihak ketiga untuk meningkatkan pemberdayaan ekonomi, pendidikan, kesehatan, dan sosial umat berdasarkan prinsip syariah dan praktik bisnis yang sehat untuk meningkatkan potensi Zakat, Infak, Harta Wakaf dan Harta Keagamaan Lainnya."
+                    }
+                  ],
+                  "teks": "Selain menyelenggarakan fungsi dan kewenangan sebagaimana dimaksud dalam Pasal 18, Badan BMA juga menyelenggarakan fungsi dan kewenangan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 21 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "21",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "21",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pelayanan Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pelayanan pendistribusian Zakat dan Infak;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelayanan pendampingan terhadap Muzakki dan Mustahik dalam Pengelolaan Zakat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sosialisasi Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "peningkatan kualitas sumber daya manusia pengelola dan pengembang Zakat, Infak, Wakaf, Harta Keagamaan Lainnya dan Pengawasan Perwalian;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penyelenggaraan kepatuhan, pengendalian, hukum, advokasi, dalam Pengelolaan dan Pengembangan dan sertifikasi;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pembinaan administrasi kelembagaan BMK;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "koordinasi dengan instansi dan/atau lembaga terkait lainnya dalam Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "sertifikasi Badan BMK dan pengurus BMG;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "penyelenggaraan pelaksanaan dan pemilihan seleksi Tenaga Profesional;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "fasilitasi proses sertifikasi tanah Wakaf;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "penerbitan sertifikat Harta Wakaf yang tidak diatur dalam peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "advokasi dan pengawasan penyelenggaraan Perwalian; dan"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "penyimpanan dan pemanfaatan harta 'uqubat denda, dan pembayaran kompensasi."
+                    }
+                  ],
+                  "teks": "Sekretariat BMA dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 20, menyelenggarakan fungsi dan kewenangan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 22 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "22",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "22",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pembuatan dan penyusunan kebijakan Pengelolaan dan Pengembangan oleh Badan BMK; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyelenggaraan Pengelolaan dan Pengembangan oleh Sekretariat BMK."
+                    }
+                  ],
+                  "teks": "Dewan Pengawas mempunyai tugas memberikan pengawasan syariah terhadap:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 13,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 23 huruf e diubah dan huruf c dihapus sehingga Pasal 23 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "23",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "23",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengesahan/persetujuan tertulis atas rancangan peruntukan alokasi dan penyaluran Zakat dan/atau Infak yang diajukan oleh Badan BMK;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengawasan syariah terhadap kebijakan Pengelolaan dan Pengembangan oleh Badan BMK;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "dihapus;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penyampaian pengawasan syariah terhadap penyelenggaraan Pengelolaan dan Pengembangan oleh Sekretariat BMK;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "menerima konsultasi dari Badan BMK; Sekretariat BMK dan BMG;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "fasilitasi pengawasan syariah terhadap kebijakan Pengelolaan dan Pengembangan terhadap BMG;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pengawasan syariah terhadap penyelenggaraan Pengelolaan dan Pengembangan oleh Sekretariat BMK;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pengendalian dan pembinaan terhadap hasil pemeriksaan audit dan/atau rekomendasi auditor;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "permintaan laporan Pengelolaan dan Pengembangan kepada Badan BMK paling sedikit 2 (dua) kali dalam setahun;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "permintaan kepada institusi/lembaga pengawas untuk melakukan pengawasan terhadap Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "perumusan opini syariah sebagai hasil atas pengawasan kinerja Badan BMK untuk disampaikan kepada Bupati/Walikota;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "penyampaian rekomendasi kepada Bupati/Walikota dalam hal terjadi penyimpangan syariah oleh Badan BMK;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "permintaan pertimbangan kepada DPS mengenai Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pembinaan terhadap Badan BMK dan Sekretariat BMK dalam Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "pelaksanaan koordinasi dengan lembaga/instansi terkait lainnya;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "pelaksanaan monitoring, evaluasi dan pelaporan; dan"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "pelaksanaan fungsi lain yang diberikan oleh Bupati/Walikota dalam hubungan dengan tugas dan fungsi BMK."
+                    }
+                  ],
+                  "teks": "Dewan Pengawas dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 22, menyelenggarakan fungsi dan kewenangan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 25 diubah, sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "25",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "25",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pembuatan serta penyusunan kebijakan berkaitan dengan perencanaan, Pengelolaan, Pengembangan, evaluasi, monitoring, pelaporan, verifikasi, pengendalian, sosialisasi dan pengawasan Perwalian serta sertifikasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengajuan perencanaan kebijakan umum penyelenggaraan BMK kepada Dewan Pengawas untuk disahkan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengajuan rencana pengumpulan dan penyaluran Zakat dan/atau Infak kepada Dewan Pengawas untuk disahkan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelaksanaan pengawasan terhadap pengelolaan dan pengembangan serta sertifikasi oleh Sekretariat BMK;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penetapan jumlah Zakat dan/atau Infak yang harus disalurkan;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pembentukan dan pengukuhan UPZ pada SKPK dan Badan Usaha Milik Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "fasilitasi pembentukan dan pengukuhan UPZ pada instansi Pemerintah, Badan Usaha Milik Negara, Badan Usaha Swasta, dan Koperasi yang ada di Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pembinaan terhadap pengelolaan Harta Wakaf dan Nazir;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "persetujuan pembiayaan sertifikasi dan/atau penyelamatan Harta Wakaf;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "permintaan dan dorongan kepada Nazir untuk mengurus sertifikat Harta Wakaf."
+                    },
+                    {
+                      "label": "k",
+                      "teks": "permintaan kepada Nazir dan/atau BMG untuk menyerahkan fotokopi dokumen terkait Harta Wakaf untuk didokumentasikan/arsip;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "pelaksanaan pengawasan harta perwalian;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "pengembangan sumber daya Zakat, infak dan Harta Keagamaan lainnya;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "pembinaan administrasi kelembagaan BMG; dan"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "pembinaan pengelolaan Harta Keagamaan Lainnya."
+                    }
+                  ],
+                  "teks": "Badan BMK dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 24, menyelenggarakan fungsi dan kewenangan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 15,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 26 huruf a diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "26",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "26",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemberian penilaian dan evaluasi kinerja Tenaga Profesional;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembentukan lembaga keuangan syariah untuk menyalurkan Zakat, Infak, Wakaf, dan Harta Keagamaan Lainnya sebagai dana pinjaman dan/atau bergulir; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "investasi dana BMK sesuai dengan prinsip-prinsip Pengelolaan dan Pengembangan dana Baitul Mal."
+                    }
+                  ],
+                  "teks": "Selain menyelenggarakan fungsi dan kewenangan sebagaimana dimaksud dalam Pasal 25, Badan BMK juga berfungsi dan berwenang:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 16,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 28 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "28",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "28",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pelayanan Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pelayanan pendistribusian Zakat dan Infak;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelayanan pendampingan terhadap Muzakki dan Mustahik dalam pengelolaan Zakat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sosialiasi Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "peningkatan kualitas sumber daya manusia Pengelola Zakat, Infak, Wakaf, Harta Keagamaan Lainnya dan Pengawasan Perwalian;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "penyelenggaraan kepatuhan, pengendalian, hukum, advokasi, dalam Pengelolaan dan Pengembangan dan sertifikasi;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pembinaan administrasi kelembagaan BMG;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "koordinasi dengan instansi dan/atau lembaga terkait lainnya dalam Pengelolaan dan Pengembangan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "pengembangan sumber daya Zakat dan Harta Keagamaan Lainnya;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "penyelenggaraan pelaksanaan dan pemilihan seleksi Tenaga Profesional;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "optimalisasi pendayagunaan Zakat, Infak, Harta Wakaf, Harta Keagamaan Lainnya;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "fasilitasi proses sertifikasi tanah Wakaf;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "pengajuan permohonan penetapan Wali dan penggantian Wali kepada Mahkamah Syar'iyah; dan"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "advokasi dan pengawasan penyelenggaraan Perwalian."
+                    }
+                  ],
+                  "teks": "Sekretariat BMK dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 27, menyelenggarakan fungsi dan kewenangan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 17,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 32 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "32",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "32",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPS diangkat dan diberhentikan oleh Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengangkatan DPS sebagaimana dimaksud pada ayat (1) kompetensi sesuai keahliannya."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 18,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 33 ayat (2) huruf d dan huruf g diubah dan huruf f dihapus, sehingga Pasal 33 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "33",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "33",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk dipilih sebagai calon keanggotaan DPS, sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a, harus memenuhi persyaratan umum dan persyaratan khusus."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bertaqwa dan taat kepada Allah SWT;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "amanah, jujur dan bertanggungjawab;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sehat jasmani dan rohani;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mempunyai integritas dan berakhlak mulia;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "dihapus;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "berusia paling rendah 40 (empat puluh) tahun;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "tidak menjadi anggota partai politik;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "berpendidikan paling kurang strata satu (S-1); dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "tidak pernah dijatuhi hukuman pidana penjara karena melakukan kejahatan dan/atau 'Uqubat karena melakukan jarimah berdasarkan putusan pengadilan/Mahkamah Syar'iyah yang telah mempunyai kekuatan hukum tetap."
+                    }
+                  ],
+                  "teks": "Persyaratan umum sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "berpendidikan paling kurang strata dua (S-2) untuk calon dari unsur akademisi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mempunyai kompetensi terhadap tugas dan fungsi BMA; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki komitmen yang kuat untuk mengembangkan BMA."
+                    }
+                  ],
+                  "teks": "Persyaratan khusus sebagaimana dimaksud pada ayat (1) meliputi :"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 19,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 41 huruf h diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "41",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "41",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia yang berdomisili di Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "beragama Islam;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "bertaqwa dan taat kepada Allah SWT;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "amanah, jujur dan bertanggungjawab;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mempunyai integritas dan berakhlak mulia;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mampu membaca Al-Quran dengan baik dan benar;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "sehat jasmani, rohani dan bebas dari zat narkotika yang dibuktikan dengan surat keterangan dari lembaga yang berwenang;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "berusia paling rendah 35 (tiga puluh lima) tahun dan paling tinggi 60 (enam puluh) tahun pada saat seleksi dilakukan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "tidak menjadi anggota partai politik;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "berpendidikan paling kurang strata satu (S-1);"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "tidak sedang merangkap jabatan pimpinan tinggi, jabatan administrator dan jabatan pengawas pada lingkungan Pemerintah, Pemerintah Aceh atau Pemerintah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "mempunyai kompetensi terhadap tugas dan fungsi BMA;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "memiliki komitmen yang kuat untuk mengembangkan BMA; dan"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "tidak pernah dijatuhi hukuman pidana penjara karena melakukan kejahatan dan/atau 'Uqubat karena melakukan jarimah berdasarkan putusan pengadilan/Mahkamah Syar'iyah yang telah mempunyai kekuatan hukum tetap."
+                    }
+                  ],
+                  "teks": "Untuk dipilih sebagai calon keanggotaan Badan BMA sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b, harus memenuhi persyaratan sebagai berikut:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas.",
+            "Huruf f: Cukup jelas.",
+            "Huruf g: Cukup jelas.",
+            "Huruf h: Cukup jelas.",
+            "Huruf i: Cukup jelas.",
+            "Huruf j: Cukup jelas.",
+            "Huruf k: Yang dimaksud “tidak sedang merangkap jabatan” adalah tidak menduduki jabatan struktural untuk dapat dicalonkan sebagai Badan BMA.",
+            "Huruf l: Cukup jelas.",
+            "Huruf m: Cukup jelas.",
+            "Huruf n: Cukup jelas."
+          ]
+        },
+        {
+          "no": 20,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 45 ayat (1) huruf c dihapus sehingga Pasal 45 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "45",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "45",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meninggal dunia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "habis masa jabatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "dihapus;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengundurkan diri;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak dapat melaksanakan tugas selama 3 (tiga) bulan secara terus menerus; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak memenuhi syarat lagi sebagai anggota Badan BMA."
+                    }
+                  ],
+                  "teks": "Keanggotaan Badan BMA diberhentikan apabila:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemberhentian keanggotaan Badan BMA sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 21,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 46 ayat (1) diubah dan ditambahkan 2 (dua) ayat baru yakni ayat (3) dan ayat (4) sehingga Pasal 46 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "46",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "46",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Masa jabatan keanggotaan Badan BMA selama 5 (lima) Tahun dan dapat diperpanjang hanya untuk 1 (satu) kali periode berikutnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perpanjangan sebagaimana yang dimaksud pada ayat (1) dilakukan melalui seleksi."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masa jabatan Tenaga Profesional selama 5 (lima) Tahun dan dapat diperpanjang hanya untuk 1 (satu) kali periode berikutnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Perpanjangan sebagaimana yang dimaksud pada ayat (3) dilakukan melalui seleksi."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 22,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 48 ayat (2) dan ayat (3) dihapus sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "48",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "48",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kepala Sekretariat, pejabat administrator dan pejabat pengawas pada Sekretariat BMA, diangkat dan diberhentikan oleh Gubernur dengan mempertimbangkan kompetensi teknis, manajerial dan sosiokultural pejabat yang melaksanakan tugas dan fungsi BMA sesuai dengan ketentuan manajemen pegawai negeri sipil."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 23,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 49 diubah, sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "49",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "49",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dewan Pengawas diangkat dan diberhentikan oleh Bupati/Walikota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengangkatan Dewan Pengawas sebagaimana dimaksud pada ayat (1) kompetensi sesuai keahliannya."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 24,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 50 ayat (2) huruf g diubah sehingga Pasal 50 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "50",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "50",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk dipilih sebagai Calon Keanggotaan Dewan Pengawas, sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a, harus memenuhi persyaratan umum dan persyaratan khusus."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bertaqwa dan taat kepada Allah SWT;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "amanah, jujur dan bertanggungjawab;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sehat jasmani dan rohani yang dibuktikan dengan surat keterangan kesehatan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mempunyai integritas dan berakhlak mulia;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mampu membaca Al-Qur'an dengan baik dan benar;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "berusia paling rendah 40 (empat puluh) tahun;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "tidak menjadi anggota partai politik;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "telah menjadi penduduk Kabupaten/Kota setempat selama 2 (dua) tahun terakhir;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "mempunyai pengetahuan tentang tugas dan fungsi BMK; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "tidak pernah dijatuhi hukuman pidana penjara karena melakukan kejahatan dan/atau 'Uqubat karena melakukan jarimah berdasarkan putusan pengadilan/Mahkamah Syar'iyah yang telah mempunyai kekuatan hukum tetap."
+                    }
+                  ],
+                  "teks": "Persyaratan umum sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "berpendidikan paling kurang strata dua (S-2) untuk calon dari unsur akademisi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "berpendidikan paling kurang strata satu (S-1) untuk calon dari unsur praktisi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mempunyai kompetensi terhadap tugas dan fungsi BMK; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki komitmen yang kuat untuk mengembangkan BMK."
+                    }
+                  ],
+                  "teks": "Persyaratan khusus sebagaimana dimaksud pada ayat (1) meliputi:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 25,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 52 ayat (1) huruf c dihapus sehingga Pasal 52 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "52",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "52",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meninggal dunia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "habis masa jabatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "dihapus;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengundurkan diri;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak dapat melaksanakan tugas selama 3 (tiga) bulan secara terus menerus; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak memenuhi syarat lagi sebagai anggota."
+                    }
+                  ],
+                  "teks": "Keanggotaan Dewan Pengawas diberhentikan apabila:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemberhentian keanggotaan Dewan Pengawas sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 26,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 57 huruf h diubah sehingga Pasal 57 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "57",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "57",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "warga negara Indonesia yang berdomisili di kabupaten/kota yang bersangkutan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "beragama Islam;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "bertaqwa dan taat kepada Allah SWT;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "amanah, jujur dan bertanggung jawab;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mempunyai integritas dan berakhlak mulia;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "mampu membaca Al-Qur'an dengan baik dan benar;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "sehat jasmani, rohani dan bebas dari zat narkotika yang dibuktikan dengan surat keterangan dari lembaga yang berwenang;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "berusia minimal 35 (tiga puluh lima) tahun dan paling tinggi 60 (enam puluh) tahun pada saat seleksi dilakukan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "tidak menjadi anggota partai politik;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "berpendidikan paling rendah Sekolah Menengah Tingkat Atas atau sederajat;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "tidak sedang merangkap jabatan struktural pada lingkungan Pemerintah, Pemerintah Aceh atau Pemerintah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "memiliki kompetensi di bidang Pengelolaan Zakat, Infak dan Wakaf; dan"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "tidak pernah dijatuhi hukuman pidana penjara karena melakukan kejahatan dan/atau 'Uqubat karena melakukan jarimah berdasarkan putusan pengadilan/Mahkamah Syar'iyah yang telah mempunyai kekuatan hukum tetap."
+                    }
+                  ],
+                  "teks": "Untuk dipilih sebagai calon keanggotaan Badan BMK sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf b, harus memenuhi persyaratan sebagai berikut:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Huruf a: Cukup jelas.",
+            "Huruf b: Cukup jelas.",
+            "Huruf c: Cukup jelas.",
+            "Huruf d: Cukup jelas.",
+            "Huruf e: Cukup jelas.",
+            "Huruf f: Cukup jelas.",
+            "Huruf g: Cukup jelas.",
+            "Huruf h: Cukup jelas.",
+            "Huruf i: Cukup jelas.",
+            "Huruf j: Cukup jelas.",
+            "Huruf k: Yang dimaksud “tidak sedang merangkap jabatan” adalah tidak menduduki jabatan struktural untuk dapat dicalonkan sebagai Badan BMA.",
+            "Huruf l: Cukup jelas.",
+            "Huruf m: Cukup jelas."
+          ]
+        },
+        {
+          "no": 27,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 62 ayat (1) diubah dan ditambahkan 2 (dua) ayat baru, yakni ayat (3) dan ayat (4) sehingga Pasal 62 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "62",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "62",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Masa jabatan keanggotaan Badan pada BMK selama 5 (lima) tahun dan dapat diperpanjang untuk 1 (satu) kali periode berikutnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perpanjangan sebagaimana yang dimaksud pada ayat (1) dilakukan melalui seleksi."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Masa jabatan Tenaga Profesional selama 5 (lima) tahun dan dapat diperpanjang untuk 1 (satu) kali periode berikutnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Perpanjangan sebagaimana yang dimaksud pada ayat (3) dilakukan melalui seleksi."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 28,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 64 ayat (2) dan ayat (3) dihapus sehingga Pasal 64 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "64",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "64",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kepala Sekretariat, pejabat administrator dan pejabat pengawas pada Sekretariat BMK, diangkat dan diberhentikan oleh Bupati/Walikota dengan mempertimbangkan kompetensi teknis, manajerial dan sosiokultural pejabat yang melaksanakan tugas dan fungsi BMK sesuai dengan ketentuan manajemen pegawai negeri sipil."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dihapus."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 29,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 65 ayat (2) huruf c diubah sehingga Pasal 65 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "65",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "65",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengangkatan dan pemberhentian Dewan Penasehat ditetapkan dengan Keputusan Keuchik atau nama lain."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "meninggal dunia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "habis masa jabatan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mencapai umur 65 (enam puluh lima) tahun;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengundurkan diri;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tidak dapat melaksanakan tugas selama 3 (tiga) bulan secara terus menerus; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "tidak memenuhi syarat lagi sebagai anggota."
+                    }
+                  ],
+                  "teks": "Keanggotaan Dewan Penasehat diberhentikan apabila:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pengangkatan dan pemberhentian keanggotaan Dewan Penasehat sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan Dewan Pengawas."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 30,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 86 ayat (2) dan ayat (3) diubah sehingga Pasal 86 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "86",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "86",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "DPS dan Badan BMA diberi honorarium dan insentif bersumber dari APBA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "DPS, Badan BMA dan Tenaga Profesional menerima gaji, insentif, biaya perjalanan dinas dan pendapatan lainnya yang sah bersumber dari APBA."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Badan BMA dan Tenaga Profesional sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat diberikan pesangon ketika mengakhiri masa tugas sebagai Amil Baitul Mal sesuai dengan ketersediaan anggaran APBA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Relawan, tenaga teknis tidak tetap atau pendamping tidak tetap yang diperkerjakan pada BMA dapat diberikan insentif sesuai dengan ketersediaan anggaran atau dana dari senif amil/Infak selama pelaksanaan kegiatan dimaksud."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai satuan, besaran dan tata cara pembayaran honorarium dan insentif sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3) dan ayat (4) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 31,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 87 ayat (2) dan ayat (3) diubah sehingga Pasal 87 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "87",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "87",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dewan Pengawas dan Badan BMK diberi honorarium dan insentif bersumber dari APBK."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dewan Pengawas, Badan BMK dan Tenaga Profesional menerima gaji, insentif, biaya perjalanan dinas dan pendapatan lainnya yang sah bersumber dari APBK."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Badan BMK dan Tenaga Profesional sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat diberikan pesangon ketika mengakhiri masa tugas sebagai Amil Baitul Mal sesuai dengan ketersediaan anggaran APBK."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Relawan, tenaga teknis tidak tetap atau pendamping tidak tetap yang dipekerjakan pada BMK dapat diberikan insentif sesuai dengan ketersediaan anggaran atau dana dari senif amil/Infak selama pelaksanaan kegiatan dimaksud."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai satuan, besaran dan tata cara pembayaran honorarium dan insentif sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3), dan ayat (4) diatur dalam Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 32,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 106 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "106",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "106",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "rekanan/penyedia barang dan jasa yang mendapat pekerjaan dari Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pemegang hak atas tanah dan/atau benda-benda lain di atasnya yang terkena pengadaan tanah oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pegawai negeri sipil, non pegawai negeri sipil dan karyawan swasta yang gajinya belum mencapai Nisab Zakat."
+                    }
+                  ],
+                  "teks": "Infak dikenakan kepada:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Besaran Infak sebagaimana dimaksud pada ayat (1) huruf a, 0,5% (nol koma lima persen) dari nilai pekerjaan dengan nilai transaksi mulai dari Rp50.000.000,00 (lima puluh juta Rupiah)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Besaran Infak sebagaimana dimaksud pada ayat (1) huruf b 0,5% (nol koma lima persen) dari harga jual tanah dan/atau benda-benda lain di atasnya, dengan nilai transaksi di atas Rp150.000.000,00 (seratus lima puluh juta Rupiah)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Besaran Infak bagi pegawai negeri sipil, non pegawai negeri sipil dan karyawan swasta sebagaimana dimaksudkan pada ayat (1) huruf c, 1% (satu persen) dari gaji/penghasilan bulanan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Ayat (1)",
+            "Huruf a: Infak atas pekerjaan yang diperoleh dari Pemerintah Aceh dipungut oleh BMA.",
+            "Infak atas pekerjaan yang diperoleh dari Pemerintah Kabupaten/Kota dipungut oleh BMK.",
+            "Huruf b: Infak atas harga penjualan tanah dan/atau bangunan dipungut oleh BMK dan tidak diberlakukan apabila penjualan dilakukan karena pemegang hak dalam keadaan pailit atau untuk membayar utang.",
+            "Huruf c: Cukup jelas.",
+            "Ayat (2): Cukup jelas.",
+            "Ayat (3): Cukup jelas.",
+            "Ayat (4): Cukup jelas."
+          ]
+        },
+        {
+          "no": 33,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 118 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "118",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "118",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Zakat dan/atau Infak yang sudah dicairkan dan tidak habis disalurkan oleh Sekretariat BMA harus disetor kembali ke rekening penerimaan Zakat dan/atau Infak pada Kas Umum Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal terdapat sisa lebih perhitungan anggaran Zakat dan/atau Infaq yang belum dianggarkan dalam Qanun Aceh tentang APBA Tahun Anggaran berikutnya, tetap dapat disalurkan pada tahun anggaran berikutnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyaluran sebagaimana dimaksud pada ayat (1) dilakukan setelah perubahan Peraturan Gubernur Aceh tentang Penjabaran APBA Tahun Anggaran berkenaan dan dilaporkan kepada Pimpinan DPRA."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyaluran Zakat dan/atau Infaq sebagaimana dimaksud pada ayat (2) untuk selanjutnya dianggarkan dalam Qanun Aceh tentang Perubahan APBA Tahun Anggaran berkenaan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal tidak dilakukan perubahan APBA maka penyaluran Zakat dan/atau Infaq ditampung dalam laporan realisasi anggaran."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Zakat dan/atau Infak hasil penyetoran kembali sebagaimana dimaksud pada ayat (1) dan Zakat dan/atau Infak yang belum digunakan oleh BMA dapat didepositokan oleh BUA/kuasa BUA pada Bank Syariah."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Bagi hasil dari jasa giro dan deposito Zakat dan/atau Infak dicatat sebagai pendapatan Zakat dan/atau Infak."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 34,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 119 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "119",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "119",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Zakat dan/atau Infak yang sudah dicairkan dan tidak habis disalurkan oleh Sekretariat BMK harus disetor kembali ke rekening penerimaan Zakat dan/atau Infak pada Kas Umum Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam hal terdapat sisa lebih perhitungan anggaran Zakat dan/atau Infaq yang belum dianggarkan dalam Qanun Kabupaten/Kota tentang APBK Tahun Anggaran berikutnya, tetap dapat disalurkan pada tahun anggaran berikutnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyaluran sebagaimana dimaksud pada ayat (2) dilakukan setelah perubahan Peraturan Bupati/Walikota tentang Penjabaran APBK Tahun Anggaran berkenaan dan dilaporkan kepada Pimpinan DPRK."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyaluran Zakat dan/atau Infaq sebagaimana dimaksud pada ayat (3) untuk selanjutnya dianggarkan dalam Qanun Kabupaten/Kota tentang Perubahan APBK Tahun Anggaran berkenaan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal tidak dilakukan perubahan APBK maka penyaluran Zakat dan/atau Infaq ditampung dalam laporan realisasi anggaran."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Zakat dan/atau Infak hasil penyetoran kembali sebagaimana dimaksud pada ayat (1) dan Zakat dan/atau Infak yang belum digunakan oleh BMK dapat didepositokan oleh BUA/kuasa BUA pada Bank Syariah"
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Bagi hasil dari jasa giro dan deposito Zakat dan/atau Infak dicatat sebagai pendapatan Zakat dan/atau Infak."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 35,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 126 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "126",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "126",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemberdayaan ekonomi masyarakat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "diinvestasikan sebagai tabungan dana umat untuk pemberdayaan ekonomi dan/atau kesejahteraan umat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penyertaan modal; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kemaslahatan umat."
+                    }
+                  ],
+                  "teks": "Penyaluran Infak dilaksanakan oleh Sekretariat BMA dalam bentuk:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyaluran Infak sebagaimana dimaksud pada ayat (1) dilakukan secara proporsional."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyaluran Infak dalam bentuk pemberdayaan ekonomi masyarakat sebagaimana dimaksud pada ayat (1) huruf a, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi pemberdayaan, pendampingan dan pengembangan ekonomi masyarakat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyaluran Infak dalam bentuk diinvestasikan sebagai tabungan dana umat sebagaimana dimaksud pada ayat (1) huruf b, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi saham, sukuk, pemberdayaan wakaf, usaha ekonomi, kesehatan, deposito syariah dan pendidikan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penyaluran Infak dalam bentuk penyertaan modal sebagaimana dimaksud pada ayat (1) huruf c, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi penempatan dana infaq pada lembaga keuangan syariah, badan kenaziran, dan badan usaha lainnya sesuai dengan prinsip syariah."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Penyaluran Infak dalam bentuk kemaslahatan umat sebagaimana dimaksud pada ayat (1) huruf d, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi pembangunan/perbaikan rumah fakir miskin (dhuafa), bantuan tanggap darurat untuk masyarakat terdampak bencana alam dan bencana kemanusiaan, pendampingan mustahiq, dan penelitian serta pengkajian dalam bidang syariat Islam, mitigasi perlindungan bagi petani miskin, subsidi jaringan pengamanan sosial bagi ibu-ibu hamil, anak-anak balita penyandang disabilitas, serta pendampingan dan perlindungan bagi ibu dan anak korban kekerasan fisik dan psikis."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Ketentuan lebih lanjut mengenai penyaluran Infak sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 36,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 127 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "127",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "127",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemberdayaan ekonomi masyarakat;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "diinvestasikan sebagai tabungan dana umat untuk pemberdayaan ekonomi dan/atau kesejahteraan umat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penyertaan modal; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kemaslahatan umat."
+                    }
+                  ],
+                  "teks": "Penyaluran Infak dilaksanakan oleh Sekretariat BMK dalam bentuk:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyaluran Infak sebagaimana dimaksud pada ayat (1) dilakukan secara proporsional."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyaluran Infak dalam bentuk pemberdayaan ekonomi masyarakat sebagaimana dimaksud pada ayat (1) huruf a, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi pemberdayaan, pendampingan dan pengembangan ekonomi masyarakat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyaluran Infak dalam bentuk diinvestasikan sebagai tabungan dana umat sebagaimana dimaksud pada ayat (1) huruf b, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi saham, sukuk, pemberdayaan wakaf, usaha ekonomi, kesehatan, deposito syariah dan pendidikan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penyaluran Infak dalam bentuk penyertaan modal sebagaimana dimaksud pada ayat (1) huruf c, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi penempatan dana infaq pada lembaga keuangan syariah, badan kenaziran, dan badan usaha lainnya sesuai dengan prinsip syariah."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Penyaluran Infak dalam bentuk kemaslahatan umat sebagaimana dimaksud pada ayat (1) huruf d, yaitu untuk membiayai program dan kegiatan yang sasarannya meliputi pembangunan/perbaikan rumah fakir miskin (dhuafa), bantuan tanggap darurat untuk masyarakat terdampak bencana alam dan bencana kemanusiaan, pendampingan mustahiq, dan penelitian serta pengkajian dalam bidang syariat Islam, mitigasi perlindungan bagi petani miskin, subsidi jaringan pengamanan sosial bagi ibu-ibu hamil, anak-anak balita penyandang disabilitas, serta pendampingan dan perlindungan bagi ibu dan anak korban kekerasan fisik dan psikis."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Ketentuan lebih lanjut mengenai penyaluran Infak sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dalam Peraturan Bupati/Walikota."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 37,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 137 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal",
+            "pasal": "137",
+            "peraturan": "perda-11-10-2018"
+          },
+          "pasal": [
+            {
+              "nomor": "137",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Ketentuan lebih Lanjut mengenai pencatatan, pengelolaan, penyaluran, dan/atau pemanfaatan Harta Keagamaan lainnya oleh Sekretariat Baitul Mal diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        }
+      ],
+      "penjelasan": [],
+      "riwayat": []
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [
+        "Cukup jelas."
+      ],
+      "riwayat": []
+    }
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran I: Bagan Susunan Organisasi Baitul Mal Aceh",
+      "isi": "Lampiran I memuat diagram Bagan Susunan Organisasi Baitul Mal Aceh (halaman 37 pada PDF resmi). Silakan unduh berkas resmi dari tautan JDIH Pemerintah Aceh.",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/ec3d8e82-5fd6-4101-b339-5f792bddc83c"
+    },
+    {
+      "judul": "Lampiran II: Bagan Susunan Organisasi Baitul Mal Kabupaten/Kota",
+      "isi": "Lampiran II memuat diagram Bagan Susunan Organisasi Baitul Mal Kabupaten/Kota (halaman 38 pada PDF resmi). Silakan unduh berkas resmi dari tautan JDIH Pemerintah Aceh.",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/ec3d8e82-5fd6-4101-b339-5f792bddc83c"
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Pemberlakuan Syariat Islam di Aceh berdasarkan Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Provinsi Daerah Istimewa Aceh telah mendorong Pemerintah Aceh untuk membentuk lembaga-lembaga yang didasarkan pada ketentuan hukum Islam yang sesuai dengan kebutuhan masyarakat Aceh. Salah satu lembaga tersebut adalah Baitul Mal. Lembaga ini sangat strategis dan penting keberadaannya dalam rangka mengoptimalkan pendayagunaan Zakat, Infak, Wakaf dan Harta Keagamaan lainnya sebagai potensi ekonomi umat Islam yang perlu dikelola secara efektif oleh sebuah lembaga profesional yang bertanggung jawab.",
+    "Setelah lahirnya Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, secara normatif pembentukan lembaga Baitul Mal menjadi lebih kuat. Dasar utama pengaturan Baitul Mal adalah Pasal 180 ayat (1) huruf d, Pasal 191, dan Pasal 192 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh. Ada tiga hal penting yang diatur, yakni: a. Zakat sebagai sumber Pendapatan Asli Daerah Aceh dan Pendapatan Asli Daerah Kabupaten/Kota; b. adanya amanah agar posisi BMA dan BMK sebagai pengelola Zakat, Harta Wakaf, dan Harta Agama, lebih lanjut diatur dengan Qanun; dan c. terkait pajak, bahwa Zakat yang dibayar menjadi faktor pengurang terhadap jumlah pajak penghasilan terutang wajib pajak.",
+    "Berdasarkan hal tersebut telah diundangkan Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal pada tanggal 4 Januari 2019, namun Qanun Aceh Nomor 10 Tahun 2018 tentang Baitul Mal, masih belum sepenuhnya menampung perkembangan kebutuhan masyarakat terhadap pengelolaan Infak dan Kedudukan Tenaga Profesional sehingga perlu diubah."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2021 M / 27 Jumadil Awal 1443 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "18 Januari 2022 M / 15 Jumadil Akhir 1443 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "TAQWALLAH"
+    }
+  }
+}

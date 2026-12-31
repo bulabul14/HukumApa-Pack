@@ -1,0 +1,1026 @@
+{
+  "id": "perda-11-9-2017",
+  "slug": "perda-11-9-2017",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "9",
+  "tahun": 2017,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 9 Tahun 2017",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+  "singkatan": "Qanun Aceh 9/2017 Perubahan Perkebunan",
+  "lembaran_negara": "Lembaran Aceh Tahun 2017 Nomor 9, Tambahan Lembaran Aceh Nomor 93",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 9 Tahun 2017",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/91503153-b0ca-42b3-a52a-2aadab3284d5"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+      "oleh": "Pasal I",
+      "peraturan": "perda-11-6-2012"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Desember 2017. Mengubah Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa perkebunan merupakan bagian dari kekayaan alam yang dikaruniakan oleh Allah SWT, sehingga perkebunan harus diselenggarakan berdasarkan atas asas manfaat dan berkelanjutan, keterpaduan, kebersamaan, keterbukaan, keadilan dan bertanggung jawab, karena perkebunan mempunyai peranan penting dan strategis dalam pertumbuhan pembangunan, terutama dalam meningkatkan kemakmuran dan kesejahteraan rakyat;",
+      "bahwa perkebunan dilaksanakan berdasarkan kultur teknis perkebunan dalam kerangka pengelolaan yang mempunyai manfaat ekonomi terhadap sumber daya alam yang berkesinambungan dengan memberi manfaat peningkatan kemakmuran dan kesejahteraan rakyat secara optimal, melalui kesempatan yang sama untuk mendapatkan akses terhadap sumberdaya alam, modal, informasi, teknologi, dan manajemen;",
+      "bahwa untuk adanya kepastian hukum bagi subjek hukum dalam penyelenggaraan perkebunan di Aceh, perlu adanya suatu pengaturan;",
+      "bahwa Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan, belum sepenuhya mengikuti perkembangan penyelenggaraan pembangunan perkebunan pada saat ini dan peraturan perundang-undangan mengenai perkebunan terbaru sehingga perlu dilakukan beberapa perubahan;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf e perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1960 tentang Pokok-Pokok Agraria (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 2013);",
+      "Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3419);",
+      "Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman (Lembaran Negara Republik Indonesia Tahun 1992, Nomor 46, Tambahan Lembaran Negara Republik Indonesia Nomor 3478);",
+      "Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2004 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun Tahun 2004 tentang Perubahan atas Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 4401);",
+      "Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Republik Indonesia Nomor 4043);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633 );",
+      "Undang-Undang Nomor 26 tahun 2007 tentang Penataan Ruang (Lembaran Negara RI Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059);",
+      "Undang-Undang Nomor 41 Tahun 2009 tentang Perlindungan Lahan Pertanian Pangan Berkelanjutan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 149, Tambahan Lembaran Negara Republik Indonesia Nomor 5068);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 2 Tahun 2014 tentang Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Undang-Undang Nomor 39 Tahun 2014 tentang Perkebunan (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 308, Tambahan Lembaran Negara Republik Indonesia Nomor 5613);",
+      "Peraturan Pemerintah Nomor 17 Tahun 1986 tentang Wewenang Pengaturan, Pembinaan dan Pengembangan Industri (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 23, Tambahan Lembaran Negara Republik Indonesia Nomor 3330);",
+      "Peraturan Pemerintah Nomor 40 Tahun 1996 tentang Hak Guna Usaha, dan Hak Guna Pakai Atas Tanah (Lembaran “ Negara Republik Indonesia Tahun 1996 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 3643);",
+      "Peraturan Pemerintah Nomor 44 Tahun 1997 tentang Kemitraan (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 91, Tambahan Lembaran Negara Republik Indonesia Nomor 3718);",
+      "Peraturan Pemerintah Nomor 4 Tahun 2001 tentang Pengendalian Kerusakan dan atau Pencemaran Lingkungan Hidup yang Berkaitan dengan Kebakaran hutan dan atau Lahan (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 10, Tambahan Lembaran Negara Republik Indonesia Nomor 4076);",
+      "Peraturan Pemerintah Nomor 3 Tahun 2015 tentang Kewenangan Pemerintah Yang Bersifat Nasional di Aceh (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 28, Tambahan Lembaran Negara Republik Indonesia Nomor 5659);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 6 TAHUN 2012 TENTANG PERKEBUNAN."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa Ketentuan dalam Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan (Lembaran Aceh Tahun 2012 Nomor 6, Tambahan Lembaran Aceh Nomor 43) diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: 4",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "1",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "1",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Aceh adalah daerah” Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip , Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur;"
+                    },
+                    {
+                      "label": "2",
+                      "teks": "“Kabupaten/Kota adalah bagian dari daerah Provinsi “ sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan Perundang-Undangan dalam sistem dan prinsip negara kesatuan Republik Indonesia berdasarkan UUD 1945 yang dipimpin oleh seorang Bupati/ Walikota."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Daerah Kabupaten/Kota."
+                    },
+                    {
+                      "label": "5",
+                      "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "6",
+                      "teks": "Bupati/ Walikota adalah Kepala Pemerintah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "7",
+                      "teks": "Kepala Dinas adalah Kepala Dinas yang membidangi Perkebunan di lingkungan Pemerintah Aceh atau Pemerintah Kabupaten/Kota."
+                    },
+                    {
+                      "label": "8",
+                      "teks": "Perkebunan adalah segala kegiatan yang mengusahakan tanaman perkebunan tertentu pada tanah atau media tumbuh lainnya dalam ekosistem yang sesuai, mengolah dan memasarkan barang dan jasa hasil tanaman tersebut dengan bantuan ilmu pengetahuan dan teknologi, permodalan serta manajemen untuk mewujudkan kesejahteraan bagi pelaku usaha perkebunan dan masyarakat."
+                    },
+                    {
+                      "label": "9",
+                      "teks": "Penyelenggaraan Perkebunan adalah upaya terpadu yang meliputi kebijakan penataan, pemanfaatan, pengembangan, pemeliharaan, pemulihan, pengawasan dan pengendalian perkebunan."
+                    },
+                    {
+                      "label": "10",
+                      "teks": "Usaha Perkebunan adalah usaha yang menghasilkan barang dan/atau jasa perkebunan."
+                    },
+                    {
+                      "label": "11",
+                      "teks": "Hasil Perkebunan adalah semua barang dan jasa yang berasal dari perkebunan yang terdiri dari produk utama, produk turunan, produk sampingan, produk ikutan, dan produk lainnya."
+                    },
+                    {
+                      "label": "12",
+                      "teks": "Pelaku Usaha Perkebunan adalah pekebun dan perusahaan perkebunan yang mengelola usaha perkebunan."
+                    },
+                    {
+                      "label": "13",
+                      "teks": "Pekebun adalah perorangan warga Negara Indonesia yang melakukan usaha perkebunan di wilayah Aceh dengan skala usaha tidak mencapai skala tertentu."
+                    },
+                    {
+                      "label": "14",
+                      "teks": "IZin Usaha Perkebunan yang selanjutnya disingkat IUP » adalah Izin tertulis dari Pejabat yang berwenang dan wajib dimiliki perusahaan yang melakukan Usaha budidaya Perkebunan dan terintegrasi dengan usaha industri pengolahan hasil perkebunan."
+                    },
+                    {
+                      "label": "15",
+                      "teks": "Izin Usaha Perkebunan untuk Budidaya yang selanjutnya disingkat IUP-B adalah izin tertulis dari Pejabat yang berwenang dan wajib dimiliki oleh perusahaan perkebunan yang melakukan usaha budidaya perkebunan."
+                    },
+                    {
+                      "label": "16",
+                      "teks": "Perusahaan Perkebunan adalah badan usaha yang berbadan hukum, didirikan menurut hukum Indonesia dan berkedudukan di wilayah Indonesia, yang mengelola Usaha Perkebunan dengan skala tertentu."
+                    },
+                    {
+                      "label": "17",
+                      "teks": "Sengketa Perkebunan adalah perselisihan antara dua pihak atau lebih yang ditimbulkan oleh adanya usaha perkebunan."
+                    },
+                    {
+                      "label": "18",
+                      "teks": "Lahan adalah sebidang tanah yang dimanfaatkan untuk usaha perkebunan."
+                    },
+                    {
+                      "label": "19",
+                      "teks": "Masyarakat adalah sekelompok orang yang bertempat tinggal di suatu wilayah tertentu."
+                    },
+                    {
+                      "label": "20",
+                      "teks": "Masyarakat Hukum Adat adalah kelompok masyarakat yang memiliki asal usul leluhur secara turun-temurun di wilayah geografis tertentu serta memiliki pemimpin, sumber daya alam, sistem nilai, dan pranata-pranata adat."
+                    },
+                    {
+                      "label": "21",
+                      "teks": "Hak Adat adalah hak yang dipunyai oleh masyarakat hukum adat atas wilayah tertentu yang merupakan lingkungan hidup para warganya untuk mengambil manfaat dari sumber daya alam untuk kelangsungan hidup dan kehidupan masyarakat di wilayah tersebut."
+                    },
+                    {
+                      "label": "22",
+                      "teks": "Benih Tanaman adalah tanaman atau bagiannya yang digunakan untuk memperbanyak dan/atau mengembangkan tanaman. 1"
+                    },
+                    {
+                      "label": "23",
+                      "teks": "Benih Bina adalah Benih dan verietas unggul yang telah dilepas oleh Menteri Pertanian."
+                    },
+                    {
+                      "label": "24",
+                      "teks": "Varietas Tanaman adalah sekelompok tanaman dari suatu jenis atau spesies yang ditandai oleh bentuk tanaman, pertumbuhan tanaman, daun, bunga, buah, biji dan ekspresi karakteristik genotip atau kombinasi genotype yang dapat membedaan dari jenis atau spesies yang sama oleh sekurang - kurangnya satu sifat yang menetukan dan apabila diperbanyak tidak mengalami perobahan."
+                    },
+                    {
+                      "label": "25",
+                      "teks": "Varietas Unggul, Tanaman Perkebunan adalah varietas tanaman perkebunan yang telah dilepas oleh Menteri Pertanian."
+                    },
+                    {
+                      "label": "26",
+                      "teks": "Varietas Lokal Tanaman Perkebunan adalah varietas tanaman perkebunan yang telah berkembang dan beradaptasi baik pada lokasi tertentu."
+                    },
+                    {
+                      "label": "27",
+                      "teks": "Varietas Unggul Lokal Tanaman Perkebunan adalah » varietas tanaman perkebunan yang diperoleh dari hasil seleksi populasi varietas lokal tanaman perkebunan dan diluncurkan oleh Direktur Jenderal Perkebunan atas nama Menteri Pertanian."
+                    },
+                    {
+                      "label": "28",
+                      "teks": "Sertifikasi adalah rangkaian kegiatan yang dilakukan oleh Lembaga yang mempunyai tugas dan fungsi Sertifikasi dan Pengawasan benih Tanaman Perkebunan melalui pemeriksaan administrasi , teknis lapangan dan pengujian laboratorium."
+                    },
+                    {
+                      "label": "29",
+                      "teks": "Label adalah keterangan tertulis, tercetak atau bergambar tentang benih yang ditempatkan atau disertakan secara jelas pada sejumlah benih dalam suatu wadah/kemasan/ batang."
+                    },
+                    {
+                      "label": "30",
+                      "teks": "Izin Usaha Produksi Benih adalah pemberian kewenangan oleh gubernur atau pejabat yang ditunjuk kepada perorangan, badan hokum atau instansi pemerintah untuk melakukan kegiatan memproduksi benih unggul/ unggul lokal."
+                    },
+                    {
+                      "label": "31",
+                      "teks": "Pengawasan adalah segala kegiatan pemeriksaan yang berkala dan sewaktu-waktu diperlukan terhadap dokumen dan/atau benih yang akan diedarkan atau beredar, untuk mengetahui kesesuaian mutu dan data lainnya dengan label dan standar mutu benih yang ditetapkan."
+                    },
+                    {
+                      "label": "32",
+                      "teks": "Industri Pengolahan Hasil Perkebunan adalah industri yang melakukan usaha pengolahan hasil perkebunan untuk meningkatkan nilai tambah dengan menerapkan prinsip-prinsip agribisnis dan teknologi pengolahan hasil yang aman buat kepentingan manusia, hemat energi, dan ramah lingkungan."
+                    },
+                    {
+                      "label": "33",
+                      "teks": "Benih Tanaman Perkebunan yang selanjutnya disebut benih adalah tanaman perkebunan ataupun bagian darinya yang digunakan untuk tujuan memperbanyak dan atau mengembangbiakkan tanaman perkebunan."
+                    },
+                    {
+                      "label": "34",
+                      "teks": "Perlindungan Tanaman adalah segala, upaya untuk mencegah kerugian pada budidaya tanaman yang diakibatkan oleh organisme pengganggu tumbuhan."
+                    },
+                    {
+                      "label": "35",
+                      "teks": "Organisme Pengganggu Tumbuhan yang selanjutnya disingkat OPT adalah semua organisme yang dapat merusak, mengganggu kehidupan, atau menyebkan kematian tumbuhan. — “"
+                    },
+                    {
+                      "label": "36",
+                      "teks": "Eradikasi adalah tindakan pemusnahan terhadap tanaman, OPT, dan benda lain yang menyebabkan tersebarnya OPT di lokasi tertentu."
+                    },
+                    {
+                      "label": "37",
+                      "teks": "Lingkungan Hidup adalah kesatuan ruang dengan semua benda, daya, keadaan, dan makhluk hidup, termasuk manusia dan perilakunya, yang mempengaruhi alam itu sendiri, kelangsungan perikehidupan, dan kesejahteraan manusia serta makhluk hidup lain."
+                    },
+                    {
+                      "label": "38",
+                      "teks": "“Pestisida adalah zat atau senyawa kimia, zat “ pengatur tumbuh dan perangsang tumbuh, bahan lain serta organisme renik atau virus yang digunakan untuk melakukan perlindungan tanaman."
+                    }
+                  ],
+                  "teks": "Dalam Qanun ini yang dimaksud dengan:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 8 ayat (1) ditambah 1 (satu) huruf, yakni huruf d, dan ditambah 1 (satu) ayat, yakni ayat (5) sehingga Pasal 8 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "8",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "8",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "usaha budidaya tanaman perkebunan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "usaha industri pengolahan hasil perkebunan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "usaha pemasaran hasil perkebunan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "usaha jasa perkebunan."
+                    }
+                  ],
+                  "teks": "Jenis Usaha perkebunan terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Usaha budidaya tanaman sebagaimana dimaksud pada ayat (1) huruf a, merupakan serangkaian kegiatan pratanam, penanaman, pemeliharaan tanaman, pemanenan dan/atau sortasi hasil panen."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Usaha industri pengolahan hasil perkebunan sebagaimana dimaksud pada ayat (1) huruf b merupakan serangkaian kegiatan pengolahan hasil perkebunan untuk memperoleh nilai tambah baik dilakukan dalam skala industri kecil, menengah, dan besar."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Usaha pemasaran hasil perkebunan sebagaimana dimaksud pada ayat (1) huruf c merupakan serangkaian kegiatan pemasaran hasil perkebunan untuk dipasarkan di tingkat lokal, regional, nasional, dan internasional."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Usaha jasa perkebunan sebagaimana dimaksud pada ayat (1) huruf d, merupakan kegiatan untuk mendukung usaha budidaya tanaman dan/atau usaha pengolahan hasil perkebunan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 3,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 16 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "16",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "16",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kepemilikan saham kemitraan dapat dilakukan dengan mengkonversi nilai hak atas lahan milik perorangan, karyawan perusahaan perkebunan, dan/atau hak adat masyarakat hukum adat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perusahaan Perkebunan yang mengembangkan budidaya Perkebunan wajib menfasilitasi pembangunan kebun masyarakat sekitar yang layak sesuai dengan standar prosedur paling kurang 20 (dua puluh) persen dari luas areal yang diusahakan oleh Perusahaan Perkebunan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pembangunan kebun masyarakat sebagaimana dimaksud pada ayat (2) dilakukan pada perkebunan masyarakat di luar areal IUP atau IUP-B."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal tidak terpenuhinya lahan masyarakat sebagaimana dimaksud pada ayat (3), Perusahaan Perkebunan dapat memberikan lahan perkebunan di dalam IUP atau IUP-B dan/atau memberikan saham kepada masyarakat sekitar untuk memenuhi kewajiban sebagaimana dimaksud pada ayat (2)."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Kabupaten/Kota menyediakan dan menetapkan lahan untuk pembangunan kebun masyarakat di luar dan/atau di dalam areal IUP atau IUP-B serta menetapkan masyarakat Pekebun sebagai penerima manfaat."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pembangunan kebun untuk masyarakat sebagaimana dimaksud pada ayat (2) dilaksanakan bersamaan dengan pembangunan kebun perusahaan."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Ketentuan lebih lanjut mengenai fasilitasi pembangunan kebun masyarakat atau pemberian saham kepada masyarakat sekitar sebagaimana dimaksud pada ayat (2) sampai dengan ayat (7) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 4,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 16 dan Pasal 17 disisip 1 (satu) pasal, yakni Pasal 16A yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "16A",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "16A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perusahaan Perkebunan yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 16 dikenai sanksi administratif."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "denda;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pemberhentian sementara dari kegiatan Usaha Perkebunan, dan/ atau"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pencabutan IUP dan/atau IUP-B."
+                    }
+                  ],
+                  "teks": "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai jenis, besaran denda, dan tata cara pengenaan sanksi sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 5,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 18 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "18",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "18",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memelihara dan menjaga fungsi lingkungan hidup secara baik dan lestari;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mencegah kerusakan lingkungan hidup; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menanggulangi kerusakan lingkungan hidup."
+                    }
+                  ],
+                  "teks": "Setiap Pelaku usaha perkebunan wajib:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 6,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 19 ayat (1), ayat (3) dan ayat (5) diubah serta ditambah 3 (tiga) ayat, yakni ayat (6), ayat (7), dan ayat (8) sehingga Pasal 19 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "19",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "19",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "membuat analisis mengenai dampak lingkungan hidup atau upaya pengelolaan lingkungan hidup dan upaya pemantauan lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki analisis dan manajemen risiko bagi yang menggunakan hasil rekayasa genetic;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membuat pernyataan kesanggupan untuk menyediakan sarana, prasarana dan sistem tanggap darurat yang memadai untuk menanggulangi terjadinya kebakaran dalam pembukaan dan/atau pengelolaan lahan."
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mencegah dan membatasi kerusakan hutan yang disebabkan oleh kebakaran dilakukan kegiatan pengendalian, yang , meliputi: pencegahan, pemadaman dan penanganan pasca kebakaran."
+                    }
+                  ],
+                  "teks": "Untuk mencegah kerusakan fungsi lingkungan hidup sebagaimana dimaksud dalam Pasal 18 huruf b, Perusahaan Perkebunan wajib:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap usaha perkebunan yang wajib memiliki AMDAL atau UKL-UPL wajib memiliki izin lingkungan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Setelah memperoleh IUP dan/atau IUP-B, perusahaan perkebunan wajib menerapkan usaha pencegahan kerusakan fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Setiap Pelaku usaha perkebunan yang membuka lahan perkebunan harus sesuai “elevasi” yang ditentukan dengan memperhatikan tekstur dan potensi kerusakan tanah yang dapat menyebabkan erosi tanah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Setiap perusahaan yang telah memperoleh IUP dan/atau IUP-B, tetapi tidak menerapkan usaha pencegahan kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) dicabut izin usahanya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Perusahaan Perkebunan yang mengembangkan budidaya perkebunan paling kurang 100 (seratus) Ha, harus membuat skema serapan air."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Perusahaan harus memiliki Sistem Opersional Prosedur (SOP) dan peralatan penanggulangan konflik satwa liar yang dilindungi."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Perusahaan Perkebunan dilarang menggunakan alat dan bahan yang membahayakan kehidupan manusia dan satwa liar dalam mengelola areal konsensi"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 9,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 20 diubah sehingga berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "20",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "20",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menerapkan analisis mengenai dampak lingkungan hidup;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menerapkan upaya pengelolaan lingkungan hidup;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menerapkan pemantauan lingkungan hidup;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menerapkan analisis dan manajemen resiko lingkungan hidup, serta"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "melaksanakan pemantau penerapan kewajiban sebagaimana dimaksud pada huruf a sampai dengan huruf d."
+                    }
+                  ],
+                  "teks": "Untuk menanggulangi kerusakan fungsi lingkungan hidup sebagaimana dimaksud dalam Pasal 18 huruf c, Setiap Pelaku usaha perkebunan wajib:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 10,
+          "aksi": "ubah",
+          "instruksi": "Judul Bagian Kesatu diubah dan Pasal 21 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "21",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "21",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya wajib melindungi, memperkaya, memanfaatkan, mengembangkan dan melestarikan sumber daya genetic Tanaman Perkebunan sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 11,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 21 dan Pasal 22 disisip 1 (satu) pasal, yakni Pasal 21A, yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "21A",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "21A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya melakukan inventarisasi, pendaftaran, pendokumentasian, dan pemeliharaan terhadap sumber daya genetik Tanaman Perkebunan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sebagaimana ayat (1) dapat bekerjasama dengan pelaku usaha perkebunan dan/atau masyarakat."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Data dokumentasi sumber daya genetik Tanaman Perkebunan terbuka bagi Pelaku Usaha Perkebunan dan/atau masyarakat untuk dimanfaatkan dan dikembangkan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Keterbukaan data dokumentasi sebagaimana dimaksud pada ayat (3) tidak termasuk yang dikecualikan berdasarkan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemanfaatan sumber daya genetik yang terancam punah dilakukan dengan izin Menteri."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Setiap orang dilarang mengeluarkan sumber daya genetik tanaman perkebunan yang terancam punah dan/atau merugikan kepentingan Daerah."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Ketentuan lebih lanjut mengenai tatacara melindungi, memperkaya, memanfaatkan, pengembangkan dan melestarikan sumber daya genetik sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 12,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 22 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "22",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "22",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota atau pelaku usaha Perkebunan dapat melakukan kegiatan pemuliaan tanaman untuk menemukan Varietas unggul."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Varietas unggul yang telah dilepas atau diluncurkan dapat diproduksi dan diedarkan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 13,
+          "aksi": "sisip",
+          "instruksi": "Diantara Pasal 22 dan Pasal 23 disisip 2 (dua) pasal, yakni Pasal 22A dan Pasal 22B, yang berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "22A",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Benih tanaman perkebunan dapat berasal dari benih varietas unggul dan/atau unggul local."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Untuk menjamin ketersediaan benih secara berkelanjutan dilakukan produksi benih melalui perbanyakan secara generative dan/atau vegetative."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengembangan tanaman perkebunan dapat memanfaatkan varietas unggul lokal yang tersedia disekitar lokasi pengembangan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Apabila varietas unggul sulit disediakan, dan/atau varietas unggul yang tersedia tidak sesuai dengan daerah pengembangan, maka dapat diambil dari daerah luar pengembangan sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai memanfaatkan varietas unggul lokal yang tersedia disekitar lokasi pengembangan ayat (2) akan diatur dengan peraturan gubernur."
+                }
+              ]
+            },
+            {
+              "nomor": "22B",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memiliki unit produksi benih yang dilengkapi dengan sarana dan prasarana yang memadai sesuai jenis tanaman;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memiliki dan/atau menguasai benih sumber; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki tenaga ahli dan/atau terampil dibidang perbenihan."
+                    }
+                  ],
+                  "teks": "Usaha Produksi benih unggul/unggul lokal Tanaman Perkebunan dapat dilakukan oleh perseorangan, badan hukum atau instansi pemerintah dengan kriteria :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Perseorangan dan badan hukum, apabila melakukan usaha produksi benih wajib memiliki Izin Usaha Produksi Benih."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai Izin Usaha Produksi Benih sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 14,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 23 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "23",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "23",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Benih Tanaman Perkebunan dari varietas unggul dan/atau unggul lokal apabila diedarkan wajib disertifikasi dan diberi label."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Proses sertifikasi diselenggarakan oleh Unit Pelaksana Teknis Dinas Provinsi yang mempunyai Tugas dan Fungsi pengawasan dan sertifikasi benih tanaman perkebunan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Biaya sertifikasi benih tanaman perkebunan dibebankan kepada pemohon yang besarnya ditetapkan sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pembuatan dan pemasangan Label dilakukan oleh Produsen Benih berdasarkan sertifikat yang dikeluarkan oleh Unit Pelaksana Teknis Dinas Provinsi yang mempunyai Tugas dan Fungsi pengawasan dan sertifikasi benih tanaman perkebunan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 15,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 24 diubah sehingga berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "24",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "24",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengawasan dilakukan terhadap setiap benih unggul dan/atau unggul lokal tanaman perkebunan yang diedarkan dalam dan antar Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawasan peredaran benih unggul atau unggul lokal Tanaman Perkebunan dilaksanakan oleh Unit Pelaksana Teknis Dinas Provinsi yang mempunyai tugas dan fungsi pengawasan dan sertifikasi tanaman Perkebunan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 16,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 36 ayat (1) huruf b diubah dan ditambah 1 (satu) huruf, yakni huruf c sehingga Pasal 36 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "36",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "36",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "aparatur;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pelaku Usaha Perkebunan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "masyarakat perkebunan."
+                    }
+                  ],
+                  "teks": "Sumber daya manusia dibidang perkebunan meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengembangan sumber daya manusia dibidang perkebunan bertujuan untuk meningkatkan dan mengembangkan kualitas, profesionalisme, kemandirian dan dedikasi sumber daya manusia melalui pendidikan, pelatihan, penyuluhan, dan/atau metode pengembangan lainnya, secara terencana, terpadu, efesien, efektif dan berkelanjutan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyelenggaraan peningkatan sumber daya manusia bidang perkebunan dilaksanakan oleh Pemerintah, Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota, pelaku usaha perkebunan dan/atau pihak lainnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Peningkatan sumber daya manusia di bidang perkebunan dilaksanakan berpedoman dan memakai standar berdasarkan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 17,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 42 diubah.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "42",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "42",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengerjakan, menggunakan, menduduki, dan/atau menguasai Lahan Perkebunan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengerjakan, menggunakan, menduduki, dan/atau menguasai Tanah masyarakat atau Tanah Hak Ulayat Masyarakat Hukum Adat dengan maksud untuk Usaha Perkebunan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melakukan penebangan tanaman dalam kawasan Perkebunan; atau"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memanen dan/atau memungut Hasil Perkebunan."
+                    }
+                  ],
+                  "teks": "Setiap Orang secara tidak sah dilarang:"
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 18,
+          "aksi": "hapus",
+          "instruksi": "Ketentuan Pasal 49 dan Pasal 50 dihapus.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "49",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dihapus."
+                }
+              ]
+            },
+            {
+              "nomor": "50",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dihapus."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 19,
+          "aksi": "sisip",
+          "instruksi": "Di antara Pasal 53 dan 54 disisipkan satu pasal yakni pasal 53A yang berbunyi sebagai berikut :",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "53A",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "53A",
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Ketentuan kewajiban memfasilitasi pembangunan kebun masyarakat sekitar oleh Perusahaan Perkebunan, tidak berlaku untuk Perusahaan Perkebunan yang memiliki IUP dan/atau IUP-B sebelum tanggal 28 Februari 2007."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        },
+        {
+          "no": 20,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 54 diubah.",
+          "target": {
+            "judul": "Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan",
+            "pasal": "54",
+            "peraturan": "perda-11-6-2012"
+          },
+          "pasal": [
+            {
+              "nomor": "54",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pada saat Qanun ini mulai berlaku, semua Peraturan Gubernur yang merupakan pelaksanaan dari Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan (Lembaran Aceh Tahun 2012 Nomor 6, Tambahan Lembaran Aceh Nomor 43) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Qanun ini."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pada saat Qanun ini mulai berlaku, semua Qanun yang bertentangan dengan Qanun ini dinyatakan tidak berlaku."
+                }
+              ]
+            }
+          ],
+          "penjelasan": [
+            "Cukup jelas."
+          ]
+        }
+      ],
+      "penjelasan": [],
+      "riwayat": []
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ],
+      "penjelasan": [
+        "Cukup jelas."
+      ],
+      "riwayat": []
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Indonesia sebagai negara agraris memiliki sumber daya alam melimpah, terdiri dari bumi, air, dan kekayaan alam yang terkandung di dalamnya. Potensi tersebut merupakan karunia dan amanat Tuhan Yang Maha Esa, yang harus dipergunakan untuk mewujudkan kesejahteraan umum dan kemakmuran rakyat, sebagaimana amanat Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Potensi sumber daya alam dimaksud, sangat penting digunakan untuk pengembangan Perkebunan di Indonesia.",
+    "Salah satu tanggung jawab penting dari negara sebagaimana digariskan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah melindungi dan memajukan kesejahteraan umum. Salah satu wujudnya adalah penguatan masalah perkebunan yang berperan penting dan memiliki potensi besar dalam pembangunan perekonomian nasional dalam rangka mewujudkan kemakmuran dan kesejahteraan rakyat secara berkeadilan. Filosofi bernegara dalam konteks pertanian, diderivikasi dalam sejumlah pasal terkait UUD NRI Tahun 1945, yakni Pasal 28A, pasal 28C dan Pasal 33 ayat (3). Secara lebih konkret, apa yang ditentukan dalam UUD NRI Tahun 1945, kemudian dijabarkan ke dalam sejumlah undang-undang yang terkait dengan perkebunan.",
+    "Dalam Pasal 58 Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman (Lembaran Negara Tahun 1992 Nomor 46, Tambahan Lembaran Negara Nomor 3478), disebutkan bahwa Pemerintah dapat menyerahkan sebagian urusan di bidang budidaya tanaman kepada Pemerintah Daerah sesuai dengan peraturan perundang-undangan yang berlaku. Di samping itu, pemerintah dapat menugaskan kepada pemerintah daerah untuk melaksanakan tugas perbantuan di bidang budidaya tanaman, yang seterusnya diatur peraturan pemerintah.",
+    "Selanjutnya dalam Pasal 3 Undang-Undang Nomor 39 Tahun 2014 tentang Perkebunan (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 308, Tambahan Lembaran Negara Republik Indonesia Nomor 5613), disebutkan bahwa penyelenggaraan perkebunan bertujuan untuk: (a) meningkatkan kesejahteraan dan kemakmuran rakyat, (b) meningkatkan sumber devisa negara, (c) menyediakan lapangan kerja dan kesempatan usaha, (d) meningkatkan produksi, produktivitas, kualitas, nilai tambah, daya saing, dan pangsa pasar, (e) meningkatkan dan memenuhi kebutuhan konsumsi serta bahan baku industri dalam negeri, (f) memberikan pelindungan kepada Pelaku Usaha Perkebunan dan masyarakat, (g) mengelola dan mengembangkan sumber daya Perkebunan secara optimal, bertanggung jawab, dan lestari, dan (h) meningkatkan pemanfaatan jasa Perkebunan.",
+    "Penyelenggaraan perkebunan memiliki ruang lingkup yang meliputi: (a) perencanaan, (b) penggunaan lahan, (c) perbenihan, (d) budi daya Tanaman Perkebunan, (e) Usaha Perkebunan, (f) pengolahan dan pemasaran Hasil Perkebunan, (g) penelitian dan pengembangan, (h) sistem data dan informasi, (i) pengembangan sumber daya manusia, (j) pembiayaan Usaha Perkebunan, (k) penanaman modal, (l) pembinaan dan pengawasan, dan (m) peran serta masyarakat.",
+    "Konsep demikian tidak mungkin dilepaskan dari pembangunan nasional yang merupakan pencerminan kehendak seluruh rakyat untuk terus-menerus meningkatkan kemakmuran dan kesejahteraannya secara adil dan merata dalam segala aspek kehidupan yang dilakukan secara terpadu, terarah, dan berkelanjutan dalam rangka mewujudkan suatu masyarakat yang adil dan makmur, baik material maupun spiritual berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+    "Dalam rangka pengembangan Perkebunan, telah dibentuk Undang-Undang Nomor 18 Tahun 2004 tentang Perkebunan. Pengaturan tersebut meliputi perencanaan Perkebunan, penggunaan Tanah untuk Usaha Perkebunan, pemberdayaan dan pengelolaan Usaha Perkebunan, pengolahan dan pemasaran Hasil Perkebunan, penelitian dan pengembangan Perkebunan, pengembangan sumber daya manusia Perkebunan, pembiayaan Usaha Perkebunan, serta pembinaan dan pengawasan Usaha Perkebunan.",
+    "Namun dalam perkembangannya, Undang-Undang Nomor 18 Tahun 2004 tentang Perkebunan sudah tidak sesuai dengan dinamika dan kebutuhan hukum masyarakat, belum mampu memberikan hasil yang optimal, serta belum mampu meningkatkan nilai tambah Usaha Perkebunan nasional dan telah dicabut dan dinyatakan tidak berlaku lagi dengan Undang-Undang Nomor 39 Tahun 2014 tentang Perkebunan.",
+    "Penyesuaian-penyesuaian terhadap Undang-undang Nomor 12 Tahun 1992, Undang-undang Nomor 39 Tahun 2014, Peraturan Pemerintah Nomor 44 Tahun 1995 dan Peraturan Menteri Pertanian Nomor 50 Tahun 2015 perlu dilakukan untuk mengatasi sulitnya mengimplementasikan kemitraan usaha perkebunan dan juga aturan-aturan tentang perbenihan.",
+    "Mengingat pentingnya tujuan undang-undang tersebut, dan menindaklanjuti Keputusan Menteri Dalam Negeri Republik Indonesia Nomor 188.34-4654 Tahun 2016 Tentang Pembatalan beberapa Ketentuan Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan, maka secara kontekstual Pemerintah Aceh perlu menindaklanjuti hal ini dalam sebuah Qanun yang mengatur mengenai perubahan atas Qanun Aceh Nomor 6 Tahun 2012 tentang Perkebunan."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Desember 2017 M / 15 Rabiul Awal 1439 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Desember 2017 M / 15 Rabiul Awal 1439 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

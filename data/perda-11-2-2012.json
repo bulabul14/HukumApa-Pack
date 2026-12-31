@@ -1,0 +1,2413 @@
+{
+  "id": "perda-11-2-2012",
+  "slug": "perda-11-2-2012",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "2",
+  "tahun": 2012,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 2 Tahun 2012",
+  "judul": "Pajak Aceh",
+  "singkatan": "Qanun Aceh 2/2012 Pajak Aceh",
+  "lembaran_negara": "Lembaran Aceh Nomor 2 Tahun 2012",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 2 Tahun 2012",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/00b7d8ae-8396-40f4-8b9b-52ba565fff45"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut dan digantikan oleh Qanun Aceh Nomor 4 Tahun 2024 tentang Pajak Aceh dan Retribusi Aceh (sebelumnya pernah diubah dengan Qanun Aceh Nomor 11 Tahun 2017). Salinan PDF JDIH (30 hlm.) tidak menyertakan Penjelasan.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 4 Tahun 2024",
+        "slug": "perda-11-4-2024",
+        "tanggal": "2024-06-27",
+        "catatan": "Menggantikan dan mencabut Qanun Aceh Nomor 2 Tahun 2012 jo. Qanun Aceh Nomor 11 Tahun 2017."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement), Helsinki 15 Agustus 2005, Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa Pajak Aceh merupakan salah satu sumber Pendapatan Aceh guna membiayai penyelenggaraan pemerintahan dan pembangunan Aceh;",
+      "bahwa berdasarkan ketentuan dalam Pasal 180 ayat (1) huruf a Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan Pasal 2 ayat (1) Undang-Undang Nomor 28 Tahun 2009 tentang Pajak Daerah dan Retribusi Daerah, Pemerintah Aceh berwenang untuk memungut Pajak Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c perlu membentuk Qanun Aceh tentang Pajak Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 11 Tahun 1995 tentang Cukai (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3613) sebagaimana telah diubah dengan Undang-Undang Nomor 39 Tahun 2007 tentang Perubahan Atas Undang-Undang Nomor 11 Tahun 1995 tentang Cukai (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 105, Tambahan Lembaran Negara Republik Indonesia Nomor 4755);",
+      "Undang-Undang Nomor 22 Tahun 2001 tentang Minyak dan Gas Bumi (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 136, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);",
+      "Undang-Undang Nomor 14 Tahun 2002 tentang Pengadilan Pajak (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 27, Tambahan Lembaran Negara Republik Indonesia Nomor 4189);",
+      "Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);",
+      "Undang-Undang Nomor 7 Tahun 2004 tentang Sumber Daya Air (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 32 Tambahan Lembaran Negara Republik Indonesia Nomor 4377);",
+      "Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan, Pengelolaan dan Tanggung Jawab Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 66, Tambahan Lembaran Negara Republik Indonesia Nomor 4400);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Nomor 4437) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 126, Tambahan Lembaran Negara Republik Indonesia Nomor 4438);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 96, Tambahan Lembaran Negara Republik Indonesia Nomor 5025);",
+      "Undang-Undang Nomor 28 Tahun 2009 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 130, Tambahan Lembaran Negara Republik, Indonesia Nomor 5049);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik, Indonesia Nomor 5059);",
+      "Peraturan Pemerintah Nomor 36 Tahun 2004 tentang Kegiatan Usaha Hilir Minyak dan Gas Bumi (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 124, Tambahan Lembaran Negara Nomor 4436);",
+      "Peraturan Pemerintah Nomor 58 Tahun 2005 tentang Pengelolaan Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 4578);",
+      "Peraturan Pemerintah Nomor 39 Tahun 2007 tentang Pengelolaan Uang Negara/Daerah (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 83, Tambahan Lembaran Negara Republik Indonesia Nomor 4738);",
+      "Peraturan Pemerintah Nomor 69 Tahun 2010 tentang Tata Cara Pemberian Dan Pemanfaatan Insentif Pemungutan Pajak Daerah Dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2010 Nomor119, Tambahan Lembaran Negara Republik Indonesia Nomor 5161);",
+      "Peraturan Pemerintah Nomor 91 Tahun 2010 tentang Jenis Pajak Darah Yang Dipungut Berdasarkan Penetapan Kepala Daerah Atau Dibayar Sendiri Oleh Wajib Pajak (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 153 Tambahan Lembaran Negara Republik Indonesia Nomor 5179);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PAJAK ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah Daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan Pemerintah dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan RI berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan Pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintah Aceh yang terdiri atas Kepala Pemerintah Aceh dan Perangkat Aceh."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah kabupaten/kota adalah unsur penyelenggara pemerintahan kabupaten/kota yang terdiri atas bupati/walikota dan perangkat kabupaten/kota."
+                },
+                {
+                  "label": "6",
+                  "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Pejabat adalah pegawai yang diberi tugas tertentu di bidang perpajakan Aceh sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "label": "8",
+                  "teks": "Pajak Aceh adalah kontribusi wajib kepada Pemerintah Aceh yang terutang oleh orang pribadi atau badan yang bersifat memaksa berdasarkan peraturan perundang-undangan, dengan tidak mendapatkan imbalan secara langsung dan digunakan untuk keperluan Aceh bagi sebesar-besarnya kemakmuran rakyat."
+                },
+                {
+                  "label": "9",
+                  "teks": "Kendaraan bermotor adalah semua kendaraan beroda beserta gandengannya yang digunakan di semua jenis jalan darat dan digerakkan oleh peralatan teknik berupa motor atau peralatan lainnya yang berfungsi untuk mengubah suatu sumber daya energi tertentu menjadi tenaga gerak kendaraan bermotor yang bersangkutan termasuk alat-alat berat dan alat-alat besar yang bergerak yang dalam operasionalnya menggunakan roda dan motor dan tidak melekat secara permanen serta kendaraan bermotor yang dioperasionalkan di air."
+                },
+                {
+                  "label": "10",
+                  "teks": "Kendaraan umum adalah setiap kendaraan bermotor yang dipergunakan untuk mengangkut orang atau barang dengan dipungut bayaran menggunakan Tanda Nomor Kendaraan Bermotor (TNKB) dengan dasar plat kuning huruf hitam."
+                },
+                {
+                  "label": "11",
+                  "teks": "Pajak Kendaraan Bermotor, adalah pajak atas kepemilikan dan/atau penguasaan kendaraan bermotor."
+                },
+                {
+                  "label": "12",
+                  "teks": "Bea Balik Nama Kendaraan Bermotor, adalah Pajak atas penyerahan hak milik kendaraan bermotor sebagai akibat perjanjian dua pihak atau perbuatan sepihak atau keadaan yang terjadi karena jual beli, tukar menukar, hiibah, warisan atau pemasukan kedalam badan usaha."
+                },
+                {
+                  "label": "13",
+                  "teks": "Pajak Bahan Bakar Kendaraan Bermotor, adalah Pajak atas penggunaan bahan bakar kendaraan bermotor."
+                },
+                {
+                  "label": "14",
+                  "teks": "Bahan Bakar Kendaraan Bermotor adalah semua jenis bahan bakar cair atau gas yang digunakan untuk kendaraan bermotor."
+                },
+                {
+                  "label": "15",
+                  "teks": "Pajak Air Permukaan, adalah Pajak atas pengambilan dan pemanfaatan air permukaan."
+                },
+                {
+                  "label": "16",
+                  "teks": "Air Permukaan adalah semua jenis air yang terdapat pada permukaan tanah tidak termasuk air laut baik yang berada di laut maupun di darat."
+                },
+                {
+                  "label": "17",
+                  "teks": "Surat Pemberitahuan Pajak Daerah, yang dapat disingkat SPTPD, adalah surat yang oleh wajib pajak digunakan untuk melaporkan penghitungan dan/atau pembayaran pajak, objek pajak dan/atau bukan objek pajak, dan/atau harta dan kewajiban, sesuai dengan ketentuan peraturan Perundangan-undangan perpajakan."
+                },
+                {
+                  "label": "18",
+                  "teks": "Pajak Rokok adalah pungutan atas cukai rokok dipungut oleh Pemerintah meliputi cigaret, cerutu, dan rokok daun."
+                },
+                {
+                  "label": "19",
+                  "teks": "Surat Setoran Pajak Daerah, yang dapat disingkat SSPD, adalah surat yang oleh wajib pajak digunakan untuk melakukan pembayaran atau penyetoran pajak yang terutang ke BUD atau ke tempat pembayaran lain yang ditujukan oleh gubernur."
+                },
+                {
+                  "label": "20",
+                  "teks": "Surat Ketetapan Pajak Daerah, yang dapat disingkat SKPD, adalah surat ketetapan pajak yang menentukan besarnya jumlah pokok pajak yang terutang."
+                },
+                {
+                  "label": "21",
+                  "teks": "Surat Ketetapan Pajak Daerah Kurang Bayar, yang selanjutnya disingkat SKPDKB, adalah surat ketetapan pajak yang menentukan besarnya jumlah pokok pajak, jumlah kredit pajak, jumlah kekurangan pembayaran pokok pajak, besarnya sanksi administrasi, dan jumlah yang masih harus dibayar."
+                },
+                {
+                  "label": "22",
+                  "teks": "Surat Ketetapan Pajak Daerah Kurang Bayar Tambahan, yang selanjutnya disingkat SKPDKBT, adalah surat ketetapan pajak yang menentukan tambahan atas jumlah pajak yang telah ditetapkan."
+                },
+                {
+                  "label": "23",
+                  "teks": "Surat Ketetapan Pajak Daerah Lebih Bayar yang selanjutnya disingkat SKPDLB, adalah surat ketetapan pajak yang menentukan jumlah kelebihan Ketetapan Pajak Daerah Lebih Bayar, yang dapat pembayaran pajak karena jumlah kredit pajak lebih besar dari pada pajak yang terhutang atau tidak seharusnya terhutang."
+                },
+                {
+                  "label": "24",
+                  "teks": "Surat Ketetapan Pajak Daerah Nihil yang selanjutnya disingkat SKPDN, adalah surat ketetapan pajak yang menentukan jumlah pokok pajak sama besarnya dengan jumlah kredit pajak atau pajak tidak terhutang dan tidak ada kredit pajak."
+                },
+                {
+                  "label": "25",
+                  "teks": "Surat Tagihan Pajak Daerah yang selanjutnya disingkat STPD, adalah surat untuk melakukan tagihan pajak dan/atau sanksi administrasi berupa bunga dan/atau denda."
+                },
+                {
+                  "label": "26",
+                  "teks": "Surat Keputusan Pembetulan adalah surat keputusan yang membetulkan kesalahan tulis, kesalahan hitung dan atau kekeliruan dalam penerapan ketentuan tertentu dalam peraturan perundang-undangan perpajakan yang terdapat dalam Surat Pemberitahuan Pajak Terutang, Surat Ketetapan Pajak Daerah, Surat Ketetapan Pajak Daerah Kurang Bayar, Surat Ketetapan Pajak Daerah Kurang Bayar Tambahan, Surat Ketetapan Pajak Daerah Lebih Bayar, Surat Ketetapan Pajak Daerah Nihil atau Surat Tagihan Pajak Daerah dan Surat Keputusan Pembetulan atau Surat Keputusan Keberatan."
+                },
+                {
+                  "label": "27",
+                  "teks": "Surat Keputusan Keberatan adalah surat keputusan atas keberatan terhadap Surat Pemberitahuan Pajak Terutang, Surat Ketetapan Pajak Daerah, Surat Ketetapan Pajak Daerah Kurang Bayar, Surat Ketetapan Pajak Daerah Kurang Bayar Tambahan, Surat Ketetapan Pajak Daerah Lebih Bayar, atau terhadap pemotongan atau pungutan oleh Pihak Ketiga yang diajukan oleh Wajib Pajak."
+                },
+                {
+                  "label": "28",
+                  "teks": "Badan adalah sekumpulan orang dan/atau modal yang merupakan kesatuan baik yang melakukan usaha maupun yang tidak melakukan usaha yang meliputi perseroan terbatas, perseroan komanditer, perseroan lainnya, badan usaha milik negara atau daerah dengan nama dan dalam bentuk pajak air permukaan, firma, kongsi, koperasi, dana pensiun, persekutuan, perkumpulan, yayasan, organisasi massa, organisasi sosial politik, atau organisasi yang sejenis, lembaga, bentuk usaha tetap, dan bentuk badan lainnya."
+                },
+                {
+                  "label": "29",
+                  "teks": "Penyidikan tindak pidana di bidang perpajakan daerah adalah serangkaian tindakan yang dilakukan oleh Penyidik untuk mencari serta mengumpulkan bukti, yang dengan bukti itu membuat terang tindak pidana di bidang perpajakan daerah yang terjadi serta menemukan tersangkanya."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "JENIS PAJAK",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Pajak Kendaraan Bermotor;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Bea Balik Nama Kendaraan Bermotor;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Pajak Bahan Bakar Kendaraan Bermotor;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Pajak Air Permukaan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "Pajak Rokok."
+                }
+              ],
+              "teks": "Jenis pajak terdiri dari :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PAJAK KENDARAAN BERMOTOR",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Nama, Objek dan Subjek Pajak Kendaraan Bermotor",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "3",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dengan nama Pajak Kendaraan Bermotor dipungut pajak atas kepemilikan dan/atau penguasaan kendaraan bermotor."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "4",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Objek Pajak Kendaraan Bermotor adalah kepemilikan dan/atau penguasaan kendaraan bermotor."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Termasuk dalam pengertian kendaraan bermotor sebagaimana dimaksud pada ayat (1) adalah kendaraan bermotor beroda beserta gandengannya, yang dioperasikan di semua jenis jalan darat dan kendaraan bermotor yang dioperasikan di air dengan ukuran isi kotor GT 5 (lima Gross Tonage) sampai dengan GT 7 (tujuh Gross Tonage)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kereta api;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kendaraan bermotor yang semata-mata digunakan untuk keperluan pertahanan dan keamanan negara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kendaraan bermotor yang dimiliki dan/atau dikuasai kedutaan, konsulat, perwakilan negara asing dengan asas timbal balik dan lembaga-lembaga internasional yang memperoleh fasilitas pembebasan pajak dari Pemerintah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pabrikan atau importir yang semata-mata tersedia untuk dipamerkan atau dijual; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kendaraan bermotor yang disegel atau disita oleh negara."
+                    }
+                  ],
+                  "teks": "Dikecualikan dari objek Pajak Kendaraan Bermotor adalah:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tata cara pemungutan Pajak Kendaraan Bermotor yang dioperasikan di air sebagaimana dimaksud dalam Pasal 4 ayat (2) diatur lebih lanjut dengan Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Subjek Pajak Kendaraan Bermotor adalah orang pribadi atau badan yang memiliki dan/atau menguasai kendaraan bermotor."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wajib Pajak Kendaraan Bermotor adalah orang pribadi atau badan yang memiliki kendaraan bermotor."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "untuk orang pribadi adalah orang yang bersangkutan, kuasanya atau ahli warisnya; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "untuk badan adalah pengurus atau kuasanya."
+                    }
+                  ],
+                  "teks": "Yang bertanggung jawab atas pembayaran pajak kendaraan bermotor adalah :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal wajib pajak perorangan atau badan menerima penyerahan kendaraan bermotor yang jumlah pajaknya baik sebagian maupun seluruhnya belum dilunasi, maka pihak yang menerima penyerahan bertanggung jawab renteng atas pelunasan pajak tersebut."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dasar Pengenaan, Tarif dan Cara Penghitungan Pajak Kendaraan Bermotor",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "nilai jual kendaraan bermotor; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bobot yang mencerminkan secara relatif tingkat kerusakan jalan dan/atau pencemaran lingkungan akibat penggunaan kendaraan bermotor."
+                    }
+                  ],
+                  "teks": "Dasar pengenaan Pajak Kendaraan Bermotor adalah hasil perkalian dari 2 (dua) unsur pokok:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Khusus untuk kendaraan bermotor yang digunakan di luar jalan umum, termasuk alat-alat berat dan alat-alat besar serta kendaraan di air, dasar pengenaan pajak kendaraan bermotor adalah nilai jual kendaraan bermotor."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "koefisien sama dengan 1 (satu) berarti kerusakan jalan dan/atau pencemaran lingkungan oleh penggunaan kendaraan bermotor tersebut dianggap masih dalam batas toleransi; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "koefisien lebih besar dari 1 (satu) berarti penggunaan kendaraan bermotor tersebut dianggap melewati batas toleransi."
+                    }
+                  ],
+                  "teks": "Bobot sebagaimana dimaksud pada ayat (1) huruf b dinyatakan dalam koefisien yang nilainya 1 (satu) atau lebih besar dari 1 (satu), dengan pengertian sebagai berikut:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Nilai jual kendaraan bermotor ditentukan berdasarkan harga pasaran umum atas suatu kendaraan bermotor."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Harga pasaran umum sebagaimana dimaksud pada ayat (4) adalah harga rata-rata yang diperoleh dari berbagai sumber data yang akurat."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Nilai jual kendaraan bermotor sebagaimana dimaksud pada ayat (4) ditetapkan berdasarkan harga pasaran umum pada minggu pertama bulan Desember tahun pajak sebelumnya."
+                },
+                {
+                  "nomor": 7,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "harga kendaraan bermotor dengan isi silinder dan/atau satuan tenaga yang sama;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penggunaan kendaraan bermotor untuk umum atau pribadi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "harga kendaraan bermotor dengan merek kendaraan bermotor sama;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "harga kendaraan bermotor dengan tahun pembuatan kendaraan bermotor sama;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "harga kendaraan bermotor dengan pembuatan kendaraan bermotor;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "harga kendaraan bermotor dengan kendaraan bermotor sejenis; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "harga kendaraan bermotor berdasarkan dokumen Pemberitahuan Impor Barang (PIB)."
+                    }
+                  ],
+                  "teks": "Dalam hal harga pasaran umum suatu kendaraan bermotor tidak diketahui, nilai jual kendaraan bermotor dapat ditentukan berdasarkan sebagian atau seluruh faktor-faktor :"
+                },
+                {
+                  "nomor": 8,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "tekanan gandar, yang dibedakan atas dasar jumlah sumbu/as, roda, dan berat kendaraan bermotor;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jenis bahan bakar kendaraan bermotor yang dibedakan menurut solar, bensin, gas, listrik, tenaga surya, atau jenis bahan bakar lainnya; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jenis, penggunaan, tahun pembuatan, dan ciri-ciri mesin kendaraan bermotor yang dibedakan berdasarkan jenis mesin 2 (dua) tak atau 4 (empat) tak, dan isi silinder."
+                    }
+                  ],
+                  "teks": "Bobot sebagaimana dimaksud pada ayat (1) huruf b dihitung berdasarkan faktor-faktor :"
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Perhitungan dasar pengenaan Pajak Kendaraan Bermotor sebagaimana dimaksud pada ayat (1) sampai dengan ayat (8) dinyatakan dalam suatu tabel yang ditetapkan dengan Peraturan Menteri Dalam Negeri setelah mendapat pertimbangan dari Menteri Keuangan."
+                },
+                {
+                  "nomor": 10,
+                  "teks": "Penghitungan dasar pengenaan pajak kendaraan bermotor sebagaimana dimaksud pada ayat (9) ditinjau kembali setiap tahun."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal dasar pengenaan pajak kendaraan bermotor yang belum tercantum dalam tabel yang ditetapkan oleh Menteri Dalam Negeri, Gubernur menetapkan dasar pengenaannya dengan Keputusan Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penetapan dasar pengenaan pajak sebagaimana dimaksud pada ayat (1) dilimpahkan kewenangannya kepada Kepala Dinas Pengelolaan Keuangan dan Kekayaan Aceh, dilaporkan kepada Menteri Dalam Negeri dan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "1,5% (satu koma lima persen) untuk kepemilikan pertama;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "2% (dua persen) untuk kepemilikan kedua;"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "2,5% (dua koma lima persen) untuk kepemilikan ketiga;"
+                        },
+                        {
+                          "label": "4",
+                          "teks": "3% (tiga persen) untuk kepemilikan keempat;"
+                        },
+                        {
+                          "label": "5",
+                          "teks": "3,5% (tiga koma lima persen) untuk kepemilikan kelima;"
+                        },
+                        {
+                          "label": "6",
+                          "teks": "4% (empat persen) untuk kepemilikan keenam;"
+                        },
+                        {
+                          "label": "7",
+                          "teks": "4,5% (empat koma lima persen) untuk kepemilikan ketujuh;"
+                        },
+                        {
+                          "label": "8",
+                          "teks": "5% (lima persen) untuk kepemilikan kedelapan;"
+                        },
+                        {
+                          "label": "9",
+                          "teks": "dan seterusnya dengan kenaikan 0,5% (nol koma lima persen) untuk setiap kepemilikan sampai dengan 10% (sepuluh persen)."
+                        }
+                      ],
+                      "teks": "tarif Pajak Kendaraan Bermotor pribadi sebesar :"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kepemilikan kendaraan bermotor didasarkan atas nama dan/atau alamat yang sama;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penghitungan terhadap kepemilikan kendaraan bermotor yaitu kepemilikan lebih dari 1 (satu) kendaraan bermotor untuk jenis yang sama."
+                    },
+                    {
+                      "label": "d",
+                      "teks": "tarif pajak kendaraan bermotor angkutan umum, ambulance, pemadam kebakaran, sosial keagamaan, Pemerintah/TNI/POLRI, Pemerintah Daerah dan kendaraan lain ditetapkan sebesar 0,75% (nol koma tujuh puluh lima persen)."
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tarif pajak kendaraan bermotor alat-alat berat dan alat-alat besar ditetapkan sebesar 0,2% (nol koma dua persen)."
+                    }
+                  ],
+                  "teks": "Tarif Pajak Kendaraan Bermotor ditetapkan sebagai berikut :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Besaran pokok Pajak Kendaraan Bermotor yang terutang dihitung dengan cara mengalikan tarif sebagaimana dimaksud dalam Pasal 8 dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 6 dan Pasal 7."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "BEA BALIK NAMA KENDARAAN BERMOTOR",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Nama, Objek dan Subjek Bea Balik Nama Kendaraan Bermotor",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dengan nama Bea Balik Nama Kendaraan Bermotor dipungut pajak penyerahan kepemilikan kendaraan bermotor."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Objek Bea Balik Nama Kendaraan Bermotor adalah penyerahan kepemilikan kendaraan bermotor."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Termasuk dalam pengertian kendaraan bermotor sebagaimana dimaksud pada ayat (1) adalah kendaraan bermotor beroda beserta gandengannya, yang dioperasikan di semua jenis jalan darat dan kendaraan bermotor yang dioperasikan di air dengan ukuran isi kotor GT 5 (lima Gross Tonage) sampai dengan GT 7 (tujuh Gross Tonage)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tata cara bea balik nama kendaraan bermotor yang dioperasikan di air sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kereta api;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kendaraan bermotor yang semata-mata digunakan untuk keperluan pertahanan dan keamanan negara;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kendaraan bermotor yang dimiliki dan/atau dikuasai kedutaan, konsulat, perwakilan negara asing dengan asas timbal balik dan lembaga-lembaga internasional yang memperoleh fasilitas pembebasan pajak dari Pemerintah;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pabrikan atau importir yang semata-mata tersedia untuk dipamerkan atau dijual; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kendaraan bermotor yang disegel atau disita oleh negara."
+                    }
+                  ],
+                  "teks": "Dikecualikan dari objek bea balik nama kendaraan bermotor adalah :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Subjek pajak bea balik nama kendaraan bermotor adalah orang pribadi atau badan yang menerima penyerahan kendaraan bermotor."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wajib pajak bea balik nama kendaraan bermotor adalah orang pribadi atau badan yang menerima penyerahan kendaraan bermotor."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "untuk orang pribadi adalah orang yang bersangkutan, kuasanya atau ahli warisnya; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "untuk badan adalah pengurus atau kuasanya."
+                    }
+                  ],
+                  "teks": "Yang bertanggung jawab atas pembayaran bea balik nama kendaraan bermotor adalah :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penguasaan kendaraan bermotor melebihi 12 (Dua Belas) bulan dapat dianggap sebagai penyerahan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penguasaan kendaraan bermotor sebagaimana dimaksud pada ayat (1) terhitung sejak saat kendaraan bermotor mulai beroperasi dalam wilayah Aceh."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penguasaan kendaraan bermotor sebagaimana dimaksud pada ayat (1) tidak termasuk penguasaan kendaraan bermotor karena perjanjian sewa beli."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemilik kendaraan bermotor yang menggunakan nomor polisi non BL yang beroperasi di wilayah Aceh, wajib melaporkan kendaraannya kepada Pemerintah Aceh melalui Kantor Samsat terdekat dalam waktu 90 (sembilan puluh) hari."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemilik kendaraan bermotor sebagaimana dimaksud pada ayat (4) yang telah mengoperasionalkan kendaraannya di wilayah Aceh selama 12 (dua belas) bulan, wajib memutasikan kendaraannya."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "untuk dipakai sendiri oleh orang pribadi yang bersangkutan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "untuk diperdagangkan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "untuk dikeluarkan kembali dari wilayah pabean Indonesia; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "digunakan untuk pameran, penelitian, contoh, dan kegiatan oleh raga bertaraf internasional; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pengecualian sebagaimana dimaksud pada ayat (3) huruf c tidak berlaku apabila selama 3 (tiga) tahun berturut-turut tidak dikeluarkan kembali dari wilayah pabean Indonesia."
+                    }
+                  ],
+                  "teks": "Termasuk penyerahan kendaraan bermotor sebagaimana dimaksud dalam Pasal 13 ayat (1) adalah pemasukan kendaraan bermotor dari luar negeri untuk dipakai secara tetap di Indonesia, kecuali:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dasar Pengenaan, Tarif dan Cara Penghitungan Bea Balik Nama Kendaraan Bermotor",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dasar pengenaan Bea Balik Nama Kendaraan Bermotor adalah nilai jual kendaraan bermotor."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Nilai jual kendaraan bermotor dinyatakan dalam suatu tabel yang ditetapkan dengan Peraturan Menteri Dalam Negeri setelah mendapatkan pertimbangan dari Menteri Keuangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penghitungaan dasar pengenaan bea balik nama kendaraan bermotor sebagaimana dimaksud pada ayat (2) ditinjau kembali setiap tahun."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal dasar pengenaan bea balik nama kendaraan bermotor belum tercantum dalam tabel yang ditetapkan oleh Menteri Dalam Negeri, Gubernur menetapkan dasar pengenaannya dengan Keputusan Gubernur."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penetapan dasar pengenaan pajak sebagai mana dimaksud pada ayat (1) dilimpahkan kewenangannya kepada Kepala Dinas Pengelolaan Keuangan dan Kekayaan Aceh, dilaporkan kepada Menteri Dalam Negeri dan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penyerahan pertama sebesar 13 % (tiga belas persen); dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyerahan kedua dan seterusnya sebesar 1% (satu persen)."
+                    }
+                  ],
+                  "teks": "Tarif Bea Balik Nama Kendaraan Bermotor ditetapkan masing-masing sebagai berikut :"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penyerahan pertama sebesar 0,75% (nol koma tujuh puluh lima); dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyerahan kedua dan seterusnya sebesar 0,075% (nol koma nol tujuh puluh lima persen)."
+                    }
+                  ],
+                  "teks": "Khusus untuk kendaraan bermotor alat-alat berat dan alat-alat besar yang tidak menggunakan jalan umum tarif pajak ditetapkan masing-masing sebagai berikut :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Besaran pokok Bea Balik Nama Kendaraan Bermotor yang terutang dihitung dengan cara mengalikan tarif sebagaimana dimaksud dalam Pasal 17 dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 15 dan Pasal 16."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PAJAK BAHAN BAKAR KENDARAAN BERMOTOR",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Nama, Objek dan Subjek Pajak Bahan Bakar Kendaraan Bermotor",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dengan nama Pajak Bahan Bakar Kendaraan Bermotor dipungut pajak atas bahan bakar kendaraan bermotor yang disediakan atau dianggap digunakan untuk kendaraan bermotor, termasuk bahan bakar yang digunakan untuk kendaraan di air."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Objek Pajak Bahan Bakar Kendaraan Bermotor adalah bahan bakar kendaraan bermotor yang disediakan atau dianggap digunakan untuk kendaraan bermotor, termasuk bahan bakar yang digunakan untuk kendaraan di air."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Subjek Pajak Bahan Bakar Kendaraan Bermotor adalah konsumen bahan bakar kendaraan bermotor."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wajib Pajak Bahan Bakar Kendaraan Bermotor adalah orang pribadi atau badan yang menggunakan bahan bakar kendaraan bermotor."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dasar Pengenaan, Tarif dan Cara Penghitungan Pajak Bahan Bakar Kendaraan Bermotor",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dasar pengenaan Pajak Bahan Bakar Kendaraan Bermotor adalah nilai jual bahan bakar kendaraan bermotor sebelum dikenakan pajak pertambahan nilai."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Nilai jual bahan bakar kendaraan bermotor sebagaimana dimaksud pada ayat (1) disesuaikan dengan ketentuan yang ditetapkan oleh Pemerintah."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tarif pajak bahan bakar kendaraan bermotor ditetapkan sebesar 5% (lima persen)."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Besaran pajak bahan bakar kendaraan bermotor yang terutang dihitung dengan cara mengalikan tarif sebagaimana dimaksud dalam Pasal 23 dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 22."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PAJAK AIR PERMUKAAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Nama, Objek dan Subjek Pajak Air Permukaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dengan nama pajak air permukaan dipungut pajak atas pengambilan dan/atau pemanfaatan air permukaan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Objek pajak air permukaan adalah pengambilan dan/atau pemanfaatan air permukaan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengambilan dan/atau pemanfaatan air permukaan untuk keperluan dasar rumah tangga, pengairan pertanian dan perikanan rakyat, dengan tetap memperhatikan kelestarian lingkungan sesuai peraturan perundang-undangan; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengambilan dan/atau pemanfaatan air permukaan untuk penelitian, kepentingan sosial dan rumah ibadah."
+                    }
+                  ],
+                  "teks": "Dikecualikan dari objek pajak air permukaan adalah :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Subjek pajak air permukaan adalah orang pribadi atau badan yang dapat melakukan pengambilan dan/atau pemanfaatan air permukaan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wajib pajak air permukaan adalah orang pribadi atau badan yang melakukan pengambilan dan/atau pemanfaatan air permukaan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dasar Pengenaan, Tarif dan Cara Penghitungan Pajak Air Permukaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dasar pengenaan pajak air permukaan adalah nilai perolehan air permukaan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jenis sumber air;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "lokasi sumber air;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "tujuan pengambilan dan/atau pemanfaatan air;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "volume air diambil dan/atau dimanfaatkan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kualitas air;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "luas areal tempat pengambilan dan/atau pemanfaatan air; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "tingkat kerusakan lingkungan yang diakibatkan oleh pengambilan dan/atau pemanfaatan air."
+                    }
+                  ],
+                  "teks": "Nilai perolehan air permukaan sebagaimana dimaksud pada ayat (1) dinyatakan dalam rupiah yang dihitung dengan mempertimbangkan sebagian atau seluruh faktor-faktor berikut:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Besarnya nilai perolehan air permukaan sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tarif pajak air permukaan ditetapkan sebesar 10% (sepuluh persen)."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "30",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Besaran pokok pajak air permukaan yang terutang dihitung dengan cara mengalikan tarif sebagaimana dimaksud dalam Pasal 29 dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 28."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PAJAK ROKOK",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Nama, Objek dan Subjek Pajak Rokok",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dengan nama Pajak Rokok dipungut pajak atas setiap konsumsi rokok."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Objek Pajak Rokok adalah konsumsi rokok."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Rokok sebagaimana dimaksud pada ayat (1) meliputi sigaret, kretek, cerutu dan rokok daun."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dikecualikan dari objek pajak rokok sebagaimana dimaksud pada ayat (1) adalah rokok yang tidak dikenai cukai berdasarkan peraturan perundang-undangan di bidang cukai."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "33",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Subjek Pajak Rokok adalah konsumen rokok."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Wajib Pajak Rokok adalah pengusaha pabrik rokok/produsen dan importir rokok yang memiliki izin berupa Nomor Pokok Pengusaha Barang Kena Cukai."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pajak Rokok dipungut oleh instansi Pemerintah yang berwenang memungut cukai bersamaan dengan pemungutan cukai rokok."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pajak Rokok yang dipungut oleh instansi Pemerintah sebagaimana dimaksud pada ayat (3) disetor ke rekening kas umum Aceh secara proporsional berdasarkan jumlah penduduk."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dasar Pengenaan, Tarif dan Cara Penghitungan Pajak Rokok",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dasar pengenaan Pajak Rokok adalah cukai yang ditetapkan oleh Pemerintah terhadap rokok."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara pemungutan dan penyetoran Pajak Rokok diatur dengan Peraturan Menteri Keuangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tarif Pajak Rokok ditetapkan sebesar 10% (sepuluh persen) dari cukai rokok."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Besaran pokok Pajak Rokok yang terutang dihitung dengan cara mengalikan tarif pajak sebagaimana dimaksud dalam Pasal 35 dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 34."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "MASA, DAN SAAT PAJAK TERUTANG",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "37",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masa pajak adalah jangka waktu tertentu yang lamanya sama dengan satu bulan takwim sebagai dasar untuk menghitung besarnya pajak yang terutang."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tahun pajak adalah jangka waktu yang lamanya satu tahun takwim kecuali bila wajib pajak menggunakan tahun buku yang tidak sama dengan tahun takwim."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "38",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masa Pajak Kendaraan Bermotor adalah 12 (dua belas) bulan berturut-turut terhitung dimulai saat pendaftaran kendaraan bermotor."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pajak Kendaraan Bermotor dibayar sekaligus di muka."
+            },
+            {
+              "nomor": 3,
+              "teks": "Kewajiban pajak yang berakhir sebelum 12 (dua belas) bulan karena sesuatu hal besarnya pajak yang terutang dihitung berdasarkan jumlah bulan berjalan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Bagian dari bulan yang melebihi 15 (lima belas) hari dihitung satu bulan penuh."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pajak kendaraan bermotor yang karena keadaan kahar (force majeure) masa pajaknya tidak sampai 12 (dua belas) bulan, dapat dilakukan restitusi atas pajak yang sudah dibayar untuk porsi masa pajak yang belum dilalui."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "39",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masa Pajak Bahan Bakar-Kendaraan Bermotor dihitung setiap bulan dari tahun anggaran berjalan yang digunakan sebagai dasar untuk menghitung jumlah pajak yang terhutang."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pajak terhutang dalam masa pajak terjadi pada saat pengambilan bahan bakar kendaraan bermotor dari penyedia."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "40",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masa Pajak Air Permukaan dihitung setiap bulan dari tahun anggaran berjalan yang digunakan sebagai dasar untuk menghitung jumlah pajak yang terutang."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pajak terutang dalam masa pajak terjadi pada saat pengambilan air permukaan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "WILAYAH PEMUNGUTAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "41",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pajak terutang dipungut di wilayah Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "TATA CARA PEMUNGUTAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "42",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan pajak dilarang diborongkan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Setiap Wajib Pajak wajib membayar pajak yang terutang berdasarkan surat ketetapan pajak atau dibayar sendiri oleh wajib pajak berdasarkan Peraturan Perundang-undangan perpajakan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Jenis Pajak yang memenuhi kewajiban perpajakan berdasarkan Penetapan Gubernur adalah Pajak Kendaraan Bermotor, Bea Balik Nama Kendaraan Bermotor, dan Pajak Air Permukaan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Jenis pajak yang memenuhi kewajiban perpajakan sendiri oleh wajib Pajak adalah Pajak Bahan Bakar Kendaraan Bermotor dan Pajak rokok."
+            },
+            {
+              "nomor": 5,
+              "teks": "Wajib Pajak yang memenuhi kewajiban perpajakan sendiri dibayar dengan menggunakan SPTPD, SKPDKB, dan/atau SKPDKBT."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "43",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Wajib Pajak yang memenuhi perpajakan berdasarkan penetapan Gubernur dibayar berdasarkan SKPD atau dokumen lain yang dipersamakan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Dokumen lain yang dipersamakan sebagaimana dimaksud pada ayat (1) berupa karcis nota perhitungan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Wajib pajak yang memenuhi kewajiban perpajakan sendiri dibayar berdasarkan SPTPD, SKPDKB, dan/atau SKPDKBT."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan Pajak Kendaraan Bermotor dilakukan bersamaan dengan penerbitan Surat Tanda Nomor Kendaraan Bermotor."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemungutan pajak tahun berikutnya dilakukan di kas umum Aceh atau bank yang ditunjuk oleh Gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Apabila terjadi pemindahan kendaraan bermotor dari dan/atau keluar Aceh, maka Wajib Pajak yang bersangkutan harus memperlihatkan bukti pelunasan pajak dari daerah asal berupa surat keterangan fiskal antar daerah."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pemungutan pajak tahun berikutnya sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan Bea Balik Nama Kendaraan Bermotor dilakukan pada saat pendaftaran."
+            },
+            {
+              "nomor": 2,
+              "teks": "Setiap kendaraan bermotor yang mengalami perubahan bentuk atau penggantian mesin wajib melaporkan dengan mengisi SPTPD dalam jangka waktu 30 (tiga puluh) hari setelah selesai perubahan bentuk atau ganti mesin."
+            },
+            {
+              "nomor": 3,
+              "teks": "Wajib pajak bea balik nama kendaraan bermotor wajib mendaftarkan penyerahan kendaraan bermotor dalam jangka waktu paling lambat 30 (tiga puluh) hari kerja sejak saat penyerahan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Perubahan bentuk suatu kendaraan yang mengakibatkan kenaikan nilai jual kendaraan bermotor yang bersangkutan, dipungut tambahan sebesar 10% (sepuluh persen) dari selisih nilai jual sebelum dan setelah perubahan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Penggantian mesin dipungut tambahan bea balik nama kendaraan bermotor sebesar 10% (sepuluh persen) dari harga mesin pengganti."
+            },
+            {
+              "nomor": 6,
+              "teks": "Wajib pajak bea balik nama kendaraan bermotor wajib mendaftarkan penyerahan kendaraan bermotor dalam jangka waktu paling lambat 30 (tiga puluh) hari kerja sejak saat penyerahan."
+            },
+            {
+              "nomor": 7,
+              "teks": "Orang pribadi atau badan yang menyerahkan kendaraan bermotor melaporkan secara tertulis penyerahan tersebut kepada Gubernur atau pejabat yang ditunjuk dalam jangka waktu 30 (tiga puluh) hari kerja sejak saat penyerahan."
+            },
+            {
+              "nomor": 8,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "nama dan alamat orang pribadi atau badan yang menerima penyerahan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "tanggal, bulan, dan tahun penyerahan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "nomor polisi kendaraan bermotor; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "lampiran fotocopy Surat Tanda Nomor Kendaraan Bermotor."
+                }
+              ],
+              "teks": "Laporan tertulis sebagaimana dimaksud pada ayat (7) paling sedikit berisi :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan Pajak Bahan Bakar Kendaraan Bermotor dilakukan oleh penyedia bahan bakar kendaraan bermotor."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penyedia bahan bakar kendaraan bermotor sebagaimana dimaksud pada ayat (1) adalah produsen dan/atau importir bahan bakar kendaraan bermotor, baik untuk dijual maupun untuk digunakan sendiri."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "SURAT PEMBERITAHUAN PAJAK",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap wajib pajak yang memenuhi kewajiban pajak sendiri wajib mengisi SPTPD."
+            },
+            {
+              "nomor": 2,
+              "teks": "SPTPD sebagaimana sebagaimana dimaksud pada ayat (1) disampaikan kepada Dinas Pengelolaan Keuangan dan Kekayaan Aceh paling lama 5 (lima) hari kerja sejak tanggal penyetoran."
+            },
+            {
+              "nomor": 3,
+              "teks": "SPTPD sebagaimana dimaksud pada ayat (1) harus diisi dengan jelas, benar dan lengkap ditandatangani oleh Wajib Pajak atau orang yang diberi kuasa olehnya."
+            },
+            {
+              "nomor": 4,
+              "teks": "Bentuk, isi dan tata cara penyampaian SPTPD sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "49",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "angka": [
+                    {
+                      "label": "1",
+                      "teks": "apabila berdasarkan hasil pemeriksaan atau keterangan lain, pajak yang terutang tidak atau kurang bayar;"
+                    },
+                    {
+                      "label": "2",
+                      "teks": "apabila SPTPD tidak disampaikan kepada Gubernur dalam jangka waktu tertentu dan setelah ditegur secara tertulis;"
+                    },
+                    {
+                      "label": "3",
+                      "teks": "apabila kewajiban mengisi SPTPD tidak dipenuhi, maka pajak yang terutang dihitung secara jabatan."
+                    }
+                  ],
+                  "teks": "SKPDKB dalam hal :"
+                },
+                {
+                  "label": "b",
+                  "teks": "SKPDKBT apabila ditemukan data baru yang menyebabkan penambahan jumlah pajak yang terutang;"
+                },
+                {
+                  "label": "c",
+                  "teks": "SKPDN apabila jumlah pajak yang terutang sama besarnya dengan jumlah kredit pajak atau pajak tidak terutang dan tidak ada kredit pajak."
+                }
+              ],
+              "teks": "Dalam jangka waktu 5 (lima) tahun sesudah saat terutangnya pajak, Gubernur dapat menerbitkan :"
+            },
+            {
+              "nomor": 2,
+              "teks": "Jumlah kekurangan pajak yang terutang dalam SKPDKB sebagaimana dimaksud pada ayat (1) huruf a angka 1 dan angka 2 dikenakan sanksi administrasi berupa bunga sebesar 2% (dua persen) sebulan dihitung dari pajak yang kurang atau terlambat dibayar untuk jangka waktu paling lama 24 (dua puluh empat) bulan dihitung sejak saat terutangnya pajak."
+            },
+            {
+              "nomor": 3,
+              "teks": "Jumlah kekurangan pajak yang terutang dalam SKPDKB sebagaimana dimaksud pada ayat (1) huruf b dikenakan sanksi administrasi berupa kenaikan 100% (seratus persen) dari jumlah kekurangan pajak tersebut."
+            },
+            {
+              "nomor": 4,
+              "teks": "Kenaikan sebagaimana dimaksud pada ayat (3) tidak dikenakan apabila wajib pajak melaporkan sendiri sebelum dilakukan tindakan pemeriksaan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Jumlah pajak yang terutang dalam SKPDKB sebagaimana dimaksud pada ayat (1) huruf a angka 3 dikenakan sanksi administrasi berupa kenaikan sebesar 25% (dua puluh lima persen) dari pokok pajak ditambah sanksi administrasi berupa bunga sebesar 2% (dua persen) sebulan dihitung dari pajak yang kurang atau terlambat dibayar untuk jangka waktu paling lama 24 (dua puluh empat) bulan dihitung sejak saat terutangnya pajak."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "KETETAPAN PEMBAYARAN DAN PENAGIHAN PAJAK",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Ketetapan Pembayaran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "50",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara penerbitan SKPD atau dokumen lain yang dipersamakan sebagaimana dimaksud dalam Pasal 43 diatur dengan Peraturan Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pengisian dan penyampaian SPTPD, serta penerbitan SKPDKB, SKPDKBT, dan SKPDN sebagaimana dimaksud dalam Pasal 44 diatur dengan Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "51",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pajak dalam tahun berjalan tidak atau kurang dibayar;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "dari hasil penelitian SPTPD terdapat kekurangan pembayaran sebagai akibat salah tulis atau salah hitung; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "wajib pajak dikenakan sanksi administrasi berupa bunga dan atau denda."
+                    }
+                  ],
+                  "teks": "Gubernur dapat menerbitkan STPD apabila :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Jumlah kekurangan pajak yang terutang dalam STPD sebagaimana dimaksud pada ayat (1) huruf a dan huruf b ditambah dengan sanksi administrasi berupa bunga sebesar 2% (dua persen) setiap bulan untuk paling lama 15 (lima belas) bulan sejak saat terutangnya pajak."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "SKPD yang tidak atau kurang bayar setelah jatuh tempo pembayaran dikenakan sanksi administrasi berupa bunga 2% (dua persen) sebulan, ditagih melalui STPD."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Bentuk, isi, kualitas, ukuran dan tata cara penyampaian STPD ditetapkan oleh Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "52",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pajak Kendaraan Bermotor harus dilunasi sekaligus dimuka untuk masa 12 (dua belas) bulan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bea Balik Nama Kendaraan Bermotor harus dilunasi sekaligus pada saat pendaftaran."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pajak Bahan Bakar Kendaraan Bermotor dan Pajak Air Permukaan dilunasi setiap bulan dan disetor paling lambat tanggal 20 bulan berikutnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Gubernur menentukan tanggal jatuh tempo pembayaran dan penyetoran pajak yang terutang paling lama 30 (tiga puluh) hari kerja setelah saat terutangnya pajak dan paling lama 6 (enam) bulan sejak tanggal diterimanya SPPT oleh wajib pajak."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "SKPD, SKPDKB, SKPDKBT, STPD, Surat Keputusan Pembetulan, Surat Keputusan Keberatan dan Putusan Banding, yang menyebabkan jumlah pajak yang harus dibayar bertambah merupakan dasar penagihan pajak dan harus dilunasi dalam jangka waktu paling lama 1 (satu) bulan sejak tanggal diterbitkan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Gubernur atas permohonan wajib pajak setelah memenuhi persyaratan yang ditentukan dapat memberikan persetujuan kepada wajib pajak untuk mengangsur atau menunda pembayaran pajak, dengan dikenakan bunga sebesar 2% (dua persen) sebulan."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Pembayaran dilakukan di Kas Umum Aceh atau tempat lain yang ditetapkan oleh Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penagihan Pajak",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "53",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pajak yang terutang berdasarkan SKPD, SKPDKB, SKPDKBT, STPD, Surat Keputusan Pembetulan, Surat Keputusan Keberatan dan Putusan banding yang tidak atau kurang dibayar oleh wajib pajak tepat pada waktunya, dapat ditagih dengan surat paksa."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penagihan pajak dengan surat paksa dilaksanakan berdasarkan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "KEBERATAN DAN BANDING",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Keberatan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "54",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "SPPT;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "SKPD;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "SKPDKB;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "SKPDKBT;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "SKPDLB;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "SKPDN; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan perundang-undangan perpajakan daerah."
+                    }
+                  ],
+                  "teks": "Wajib Pajak dapat mengajukan keberatan hanya kepada Gubernur atau Pejabat yang ditunjuk atas suatu :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Keberatan diajukan secara tertulis dalam bahasa Indonesia dengan disertai alasan-alasan yang jelas."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal wajib pajak mengajukan keberatan atas ketetapan pajak secara jabatan, wajib pajak harus dapat membuktikan ketidak benaran ketetapan pajak tersebut."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Keberatan harus diajukan dalam jangka waktu paling lama 3 (tiga) bulan sejak tanggal surat sebagaimana dimaksud dalam ayat (1) kecuali apabila wajib pajak dapat menunjukkan bahwa jangka waktu itu tidak dapat dipenuhi karena di luar kekuasaannya."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Keberatan dapat diajukan apabila wajib pajak telah membayar paling sedikit sejumlah yang telah disetujui wajib pajak."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Tanda penerimaan surat keberatan yang diberikan oleh Gubernur atau Pejabat yang ditunjuk atau tanda pengiriman surat keberatan melaui surat pos tercatat sebagai tanda bukti penerimaan surat keberatan."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Keberatan yang tidak memenuhi persyaratan sebagaimana dimaksud pada ayat (2) dan ayat (3) tidak dianggap sebagaimana surat keberatan, sehingga tidak dipertimbangkan."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Pengajuan keberatan tidak menunda kewajiban membayar pajak dan pelaksanaan penagihan pajak dan pelaksanaan penagihan pajak sesuai dengan ketentuan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "55",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Gubernur dalam jangka waktu paling lama 12 (dua belas) bulan sejak tanggal surat permohonan keberatan diterima, sudah harus memberi keputusannya atas keberatan yang diajukan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Keputusan Gubernur atas keberatan dapat berupa menerima seluruhnya atau sebahagian, menolak, atau menambah besarnya pajak yang terutang."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Apabila jangka waktu sebagaimana dimaksud pada ayat (1) telah lewat dan Gubernur tidak memberi suatu keputusan, maka keberatan yang diajukan tersebut dianggap dikabulkan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Banding",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "56",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Wajib Pajak dapat mengajukan permohonan banding hanya kepada Pengadilan Pajak terhadap keputusan mengenai keberatannya yang ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Permohonan sebagaimana dimaksud pada ayat (1) diajukan secara tertulis dalam bahasa Indonesia dengan alasan yang jelas dalam jangka waktu 3 (tiga) bulan sejak keputusan diterima, dilampiri salinan dari surat keputusan tersebut."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengajuan permohonan banding menangguhkan kewajiban membayar pajak sampai dengan 1 (satu) bulan sejak tanggal penerbitan Putusan Banding."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "57",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Apabila pengajuan keberatan atau permohonan banding dikabulkan sebagian atau seluruhnya, kelebihan pembayaran pajak dikembalikan dengan tambahan imbalan bunga 2% (dua persen) sebulan untuk jangka waktu paling lama 24 (dua puluh empat) bulan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Imbalan bunga sebagaimana dimaksud pada ayat (1) dihitung sejak bulan pelunasan sampai dengan diterbitkannya SKPDLB."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Dalam hal keberatan wajib pajak ditolak atau dikabulkan sebagian, wajib pajak dikenai sanksi administratif berupa denda sebesar 50% (lima puluh persen) dari jumlah pajak berdasarkan keputusan keberatan dikurangi dengan pajak yang telah dibayar sebelum mengajukan keberatan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal wajib pajak mengajukan permohonan banding, sanksi administratif berupa denda sebesar 50% (lima puluh persen) sebagaimana dimaksud pada ayat (3) tidak dikenakan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal permohonan banding ditolak atau dikabulkan sebagian, wajib pajak dikenai sanksi administratif berupa denda sebesar 100% (seratus persen) dari jumlah pajak berdasarkan Putusan Banding dikurangi dengan pembayaran pajak yang telah dibayar sebelum mengajukan keberatan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "PEMBETULAN, PEMBATALAN, PENGURANGAN KETETAPAN DAN PENGHAPUSAN ATAU PENGURANGAN SANKSI ADMINISTRATIF",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "58",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur karena jabatan atau atas permohonan Wajib Pajak dapat membetulkan SPPT, SKPD, SKPDKB, SKPDKBT atau STPD yang dalam penerbitannya terdapat kesalahan tulis dan/atau kesalahan hitung dan /atau kekeliruan penerapan ketentuan tertentu dalam peraturan perundang-undangan perpajakan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengurangkan atau menghapuskan sanksi administratif berupa bunga, denda, dan kenaikan pajak yang terutang menurut peraturan perundang-undangan perpajakan, dalam hal sanksi tersebut dikenakan karena kekhilafan wajib pajak atau bukan karena kesalahannya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengurangkan atau membatalkan SPPT, SKPD, SKPDKB, SKPDKBT atau STPD, SKPDN atau SKPDLB yang tidak benar;"
+                },
+                {
+                  "label": "c",
+                  "teks": "membatalkan hasil pemeriksaan atau ketetapan pajak yang dilaksanakan atau diterbitkan tidak sesuai dengan tata cara yang ditentukan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "mengurangkan ketetapan pajak terutang berdasarkan pertimbangan kemampuan membayar wajib pajak atau kondisi tertentu objek pajak."
+                }
+              ],
+              "teks": "Selain ketentuan sebagaimana dimaksud pada ayat (1) Gubernur dapat :"
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai tata cara pengurangan atau penghapusan sanksi administratif dan pengurangan atau pembatalan ketetapan pajak sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "59",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kendaraan bermotor yang menurut pertimbangan tertentu dapat diberikan pembebasan dan/atau keringanan Pajak Kendaraan Bermotor."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tata cara pemberian pembebasan dan/atau keringanan pajak sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "PENGEMBALIAN KELEBIHAN PEMBAYARAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "60",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "nama dan alamat wajib pajak;"
+                },
+                {
+                  "label": "b",
+                  "teks": "masa pajak;"
+                },
+                {
+                  "label": "c",
+                  "teks": "besarnya kelebihan pembayaran pajak; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "alasan yang jelas dengan melampirkan bukti-bukti yang diperlukan."
+                }
+              ],
+              "teks": "Wajib Pajak dapat mengajukan permohonan pengembalian kelebihan pembayaran pajak kepada Gubernur atau pejabat secara tertulis dengan menyebutkan paling sedikit:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Gubernur dalam jangka waktu paling lama 12 (dua belas) bulan sejak diterimanya permohonan pengembalian kelebihan pembayaran pajak sebagaimana dimaksud pada ayat (1) harus memberikan keputusan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) dilampaui Gubernur atau Pejabat tidak memberikan keputusan, permohonan pengembalian kelebihan pembayaran pajak dianggap dikabulkan dan SKPDLB harus diterbitkan dalam waktu paling lama 1 (satu) bulan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Apabila wajib pajak mempunyai hutang pajak lainnya kelebihan pembayaran pajak sebagaimana dimaksud pada ayat (2) langsung diperhitungkan untuk melunasi terlebih dahulu hutang pajak dimaksud."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pengembalian kelebihan pembayaran pajak dilakukan dalam waktu paling lama 2 (dua) bulan sejak diterbitkannya SKPDLB dengan menerbitkan SPMKP."
+            },
+            {
+              "nomor": 6,
+              "teks": "Apabila pengembalian kelebihan pembayaran pajak dilakukan setelah lewat waktu 2 (dua) bulan sejak diterbitkannya SKPDLB, Gubernur atau Pejabat memberikan imbalan bunga sebesar 2% (dua persen) sebulan atas keterlambatan pembayaran kelebihan pajak."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "61",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Apabila kelebihan pembayaran pajak diperhitungkan dengan utang pajak lainnya sebagaimana dimaksud dalam Pasal 59 ayat (4), maka pembayarannya dilakukan dengan cara pemindahbukuan, dan bukti pemindahbukuan juga berlaku sebagai bukti pembayaran."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "KEDALUWARSA PENAGIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "62",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Hak untuk melakukan penagihan pajak, kedaluwarsa setelah melampaui jangka waktu 5 (lima) tahun terhitung sejak saat terutangnya pajak, kecuali apabila wajib pajak melakukan tindak pidana di bidang perpajakan daerah."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "diterbitkannya Surat Teguran dan Surat Paksa; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "ada pengakuan utang pajak dari wajib pajak baik langsung maupun tidak langsung."
+                }
+              ],
+              "teks": "Kedaluwarsa penagihan pajak sebagaimana dimaksud pada ayat (1) tertangguh apabila :"
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam hal diterbitkan Surat Teguran dan Surat Paksa sebagaimana dimaksud pada ayat (2) huruf a kedaluwarsa penagihan dihitung sejak tanggal penyampaian Surat Paksa tersebut."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pengakuan utang Pajak secara langsung sebagaimana dimaksud pada ayat (2) huruf b adalah Wajib Pajak dengan kesadarannya menyatakan masih mempunyai utang Pajak dan belum melunasinya kepada Pemerintah Aceh."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pengakuan utang secara tidak langsung sebagaimana dimaksud pada ayat (2) huruf b dapat diketahui dari pengajuan permohonan angsuran atau penundaan pembayaran dan permohonan keberatan oleh Wajib Pajak."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "63",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Piutang pajak yang tidak mungkin ditagih lagi karena hak untuk melakukan penagihan sudah kedaluwarsa dapat dihapuskan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Gubernur menetapkan Keputusan Penghapusan Piutang Pajak yang sudah kedaluwarsa sebagaimana dimaksud pada ayat (1)."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tata cara penghapusan piutang pajak yang sudah kedaluwarsa diatur dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "KETENTUAN KHUSUS",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "64",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap pejabat dilarang memberitahukan kepada pihak lain segala sesuatu yang diketahui atau diberitahukan kepadanya oleh wajib pajak dalam rangka jabatan atau pekerjaannya untuk menjalankan ketentuan peraturan perundang-undangan perpajakan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Larangan sebagaimana dimaksud pada ayat (1) berlaku juga terhadap tenaga ahli yang ditunjuk oleh Gubernur untuk membantu dalam pelaksanaan ketentuan peraturan perundang-undangan perpajakan."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Pejabat dan tenaga ahli yang bertindak sebagai saksi atau saksi ahli dalam sidang pengadilan."
+                },
+                {
+                  "label": "b",
+                  "teks": "Pejabat dan/atau tenaga ahli yang ditetapkan oleh Gubernur untuk memberikan keterangan kepada pejabat lembaga negara atau instansi Pemerintah yang berwenang melakukan pemeriksanaan dalam bidang keuangan daerah."
+                }
+              ],
+              "teks": "Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) adalah :"
+            },
+            {
+              "nomor": 4,
+              "teks": "Untuk kepentingan Aceh, Gubernur berwenang memberikan izin tertulis kepada pejabat sebagaimana dimaksud pada ayat (1) dan tenaga ahli sebagaimana dimaksud pada ayat (2), agar memberikan keterangan, memperlihatkan bukti tertulis dari atau tentang Wajib Pajak kepada pihak yang ditunjuk."
+            },
+            {
+              "nomor": 5,
+              "teks": "Untuk kepentingan pemeriksaan di pengadilan dalam perkara pidana atau perdata, atas permintaan hakim sesuai dengan Hukum Acara Pidana dan Hukum Acara Perdata, Gubernur dapat memberi izin tertulis kepada pejabat sebagaimana dimaksud pada ayat (2), untuk memberikan dan memperlihatkan bukti tertulis dan keterangan wajib pajak yang ada padanya."
+            },
+            {
+              "nomor": 6,
+              "teks": "Permintaan hakim sebagaimana dimaksud pada ayat (5) harus menyebut nama tersangka atau nama tergugat, keterangan yang diminta, serta kaitan antara perkara pidana atau perdata yang bersangkutan dengan keterangan yang diminta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVIII",
+      "judul": "PENYIDIKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "65",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain penyidik Polisi Republik Indonesia (POLRI), Pejabat Pegawai Negeri Sipil tertentu di lingkungan Pemerintah Aceh diberi wewenang khusus sebagai Penyidik untuk melakukan penyidikan tindak pidana di bidang perpajakan daerah sebagaimana dimaksud dalam Kitab Undang-Undang Hukum Acara Pidana."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penyidik sebagaimana dimaksud pada ayat (1) adalah pejabat pegawai negeri sipil tertentu di lingkungan Pemerintah Aceh yang diangkat oleh pejabat yang berwenang sesuai dengan ketentuan paraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menerima, mencari, mengumpulkan, dan meneliti keterangan atau laporan berkenaan dengan tindak pidana di bidang perpajakan daerah agar keterangan atau laporan tersebut menjadi lengkap dan jelas;"
+                },
+                {
+                  "label": "b",
+                  "teks": "meneliti, mencari dan mengumpulkan keterangan mengenai orang pribadi atau badan tentang kebenaran perbuatan yang dilakukan sehubungan dengan tindak pidana perpajakan daerah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "meminta keterangan dan alat bukti dari orang pribadi atau badan sehubungan dengan tindak pidana di bidang perpajakan daerah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "memeriksa buku-buku, catatan-catatan dan dokumen-dokumen lain berkenaan dengan tindak pidana di bidang perpajakan daerah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "melakukan penggeledahan untuk mendapatkan alat bukti pembukuan, pencatatan, dan dokumen-dokumen lain serta melakukan penyitaan terhadap alat bukti tersebut;"
+                },
+                {
+                  "label": "f",
+                  "teks": "meminta bantuan tenaga ahli dalam rangka pelaksanaan tugas penyidikan tindak pidana di bidang perpajakan daerah;"
+                },
+                {
+                  "label": "g",
+                  "teks": "menyuruh berhenti dan/atau melarang seseorang meninggalkan ruangan atau tempat pada saat pemeriksaan sedang berlangsung dan memeriksa indentitas orang dan/atau dokumen yang dibawa sebagaimana dimaksud pada huruf e;"
+                },
+                {
+                  "label": "h",
+                  "teks": "memotret seseorang yang berkaitan dengan tindak pidana perpajakan daerah;"
+                },
+                {
+                  "label": "i",
+                  "teks": "memanggil orang untuk di dengar keterangannya dan diperiksa sebagai tersangka atau saksi;"
+                },
+                {
+                  "label": "j",
+                  "teks": "menghentikan penyidikan; dan/atau"
+                },
+                {
+                  "label": "k",
+                  "teks": "melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindakan pidana di bidang perpajakan daerah sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Wewenang Penyidik sebagaimana dimaksud pada ayat (1) adalah:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Penyidik sebagaimana dimaksud pada ayat (1) memberitahukan dimulainya penyidikan dan menyampaikan hasil penyidikannya kepada Penuntut Umum, melalui penyidik Pejabat Polisi Negara Republik Indonesia, sesuai dengan ketentuan yang diatur dalam Kitab Undang-Undang Hukum Acara Pidana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIX",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "66",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Wajib pajak yang karena kealpaannya tidak menyampaikan SPTPD atau mengisi dengan tidak benar atau tidak lengkap atau melampirkan keterangan yang tidak benar sehingga merugikan keuangan Aceh dapat dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau pidana denda paling banyak 2 (dua) kali jumlah pajak terutang yang tidak atau kurang dibayar."
+            },
+            {
+              "nomor": 2,
+              "teks": "Wajib pajak yang dengan sengaja tidak menyampaikan SPTPD atau mengisi dengan tidak benar atau tidak lengakap atau melampirkan keterangan yang tidak benar sehingga merugikan keuangan Daerah dapat dipidana paling banyak 4 (empat) kali jumlah pajak terutang yang tidak atau kurang dibayar."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "67",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Tindak pidana di bidang perpajakan Aceh yang disebabkan oleh kedaluwarsa sebagaimana dimaksud dalam Pasal 61 Ayat (1) tidak dituntut setelah melampaui jangka waktu 5 (lima) tahun sejak saat terutangnya pajak atau berakhirnya masa pajak atau berakhirnya bagian tahun pajak atau berakhirnya tahun pajak yang bersangkutan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "68",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pejabat atau tenaga ahli yang ditunjuk oleh Gubernur yang karena kealpaannya tidak memenuhi kewajiban merahasiakan hal sebagaimana dimaksud dalam Pasal 63 ayat (1) dan ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan pidana denda paling banyak Rp4.000.000,00 (empat juta rupiah)."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pejabat atau tenaga ahli yang ditunjuk oleh Gubernur yang dengan sengaja tidak memenuhi kewajibannya atau seseorang yang menyebabkan tidak terpenuhinya kewajiban pejabat sebagaimana dimaksud dalam Pasal 63 ayat (1) dan ayat (2) dipidana dengan pidana kurungan paling lama 2 (dua) tahun dan pidana denda paling banyak Rp10.000.000,00 (sepuluh juta rupiah)."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penuntutan terhadap tindak pidana sebagaimana dimaksud pada ayat (1) dan ayat (2) hanya dilakukan atas pengaduan orang yang kerahasiaannya dilanggar."
+            },
+            {
+              "nomor": 4,
+              "teks": "Tuntutan pidana sebagaimana dimaksud pada ayat (1) dan ayat (2) sesuai dengan sifatnya adalah menyangkut kepentingan pribadi seseorang atau badan selaku wajib pajak atau wajib retribusi, karena itu dijadikan tindak pidana pengaduan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "69",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Denda sebagaimana dimaksud dalam Pasal 66 dan Pasal 68 ayat (1) dan ayat (2) merupakan penerimaan negara."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XX",
+      "judul": "PEMANFAATAN, BAGI HASIL PAJAK DAN INSENTIF",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pemanfaatan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "70",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Paling sedikit 10% (sepuluh persen) dari hasil penerimaan Pajak Kendaraan Bermotor, termasuk yang dibagihasilkan kepada kabupaten/kota, dialokasikan untuk pembangunan dan/atau pemeliharaan jalan serta peningkatan moda dan sarana transportasi umum."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Paling sedikit 50% (lima puluh persen) penerimaan pajak rokok, baik bagian Pemerintah Aceh maupun bagian pemerintah kabupaten/kota, dialokasikan untuk mendanai pelayanan kesehatan masyarakat dan penegakaan hukum oleh aparat yang berwenang."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Bagi Hasil Pajak",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "71",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Hasil penerimaan Pajak Kendaraan Bermotor dan Bea Balik Nama Kendaraan Bermotor diserahkan kepada kabupaten/kota dalam wilayah Aceh sebesar 30% (tiga puluh persen)."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hasil penerimaan pajak bahan bakar kendaraan bermotor dan pajak rokok diserahkan kepada kabupaten/kota dalam wilayah Aceh sebesar 70% (tujuh puluh persen)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Hasil penerimaan Pajak Air Permukaandiserahkan kepada kabupaten/kota dalam wilayah Aceh sebesar 50% (lima puluh persen)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Khusus untuk penerimaan Pajak Air Permukaan dari sumber yang berada hanya pada 1 (satu) wilayah kabupaten/kota, hasil penerimaan Pajak Air Permukaan dimaksud diserahkan kepada kabupaten/kota yang bersangkutan sebesar 80% (delapan puluh persen)."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Bagian kabupaten/kota sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) ditetapkan dengan memperhatikan aspek pemerataan dan/atau potensi antar kabupaten/kota."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan lebih lanjut mengenai bagi hasil penerimaan pajak Aceh yang diperuntukkan bagi kabupaten/kota sebagaimana dimaksud ayat (1) sampai dengan ayat (4) ditetapkan dengan Qanun Aceh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Insentif",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "72",
+              "penjelasan": [],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Kepada instansi yang melaksanakan pemungutan pajak diberikan insentif atas dasar pencapaian kinerja tertentu sebesar 3% (tiga persen) dari realisasi penerimaan Pajak Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara pemberian insentif Pajak Aceh ditetapkan dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XXI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "73",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Peraturan Daerah Propinsi Daerah Istimewa Aceh Nomor 44 Tahun 2001 tentang Pajak Pengambilan dan Pemanfaatan Air Bawah Tanah dan Air Permukaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Qanun Propinsi Nanggroe Aceh Darussalam Nomor 6 Tahun 2003 tentang Pajak Kendaraan Bermotor dalam Provinsi Nanggroe Aceh Darussalam;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Qanun Propinsi Nanggroe Aceh Darussalam Nomor 7 Tahun 2003 tentang Bea Balik Nama Kendaraan Bermotor dalam Provinsi Nanggroe Aceh Darussalam; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "Qanun Propinsi Nanggroe Aceh Darussalam Nomor 8 Tahun 2003 tentang Pajak Bahan Bakar Kendaraan Bermotor dalam Provinsi Nanggroe Aceh Darussalam, dicabut dan dinyatakan tidak berlaku."
+                }
+              ],
+              "teks": "Dengan berlakunya Qanun ini, maka:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "73",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam Qanun ini sepanjang mengenai ketentuan pelaksanaannya ditetapkan dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "74",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan mengenai Pajak Rokok sebagaimana diatur dalam Qanun ini mulai berlaku pada tanggal 1 Januari 2014."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "75",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal 1 Maret 2012."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahui, memerintahkan pengundangan Qanun ini dengan menempatkannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "6 Februari 2012 / 13 Rabiul Awal 1433",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "6 Februari 2012 / 13 Rabiul Awal 1433",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

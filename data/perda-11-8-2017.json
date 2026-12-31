@@ -1,0 +1,1522 @@
+{
+  "id": "perda-11-8-2017",
+  "slug": "perda-11-8-2017",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "8",
+  "tahun": 2017,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 8 Tahun 2017",
+  "judul": "Bantuan Hukum Fakir Miskin",
+  "singkatan": "Qanun Aceh 8/2017 Bantuan Hukum Fakir Miskin",
+  "lembaran_negara": "Lembaran Aceh Tahun 2017 Nomor 8, Tambahan Lembaran Aceh Nomor 92",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 8 Tahun 2017",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/2c18f52c-cc11-44f8-afcd-4f0cfc536fc0"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Desember 2017.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya serta setiap orang berhak atas perlindungan dan perlakukan yang sama dihadapan hukum;",
+      "bahwa ketidakberdayaan masyarakat miskin dalam menghadapi permasalahan hukum perlu mendapat bantuan hukum untuk memberikan pengakuan, jaminan, dan kepastian hukum kepada masyarakat miskin yang menghadapi permasalahan hukum;",
+      "bahwa bantuan hukum secara cuma-cuma (pro bono) sebagaimana telah diatur selama ini dalam peraturan perundang-undangan belum dapat memenuhi dan memberikan akses yang seluas-luasnya kepada kebutuhan masyarakat miskin dalam memperoleh bantuan hukum;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c serta untuk melaksanakan hak pemberi bantuan hukum sesuai Pasal 19 Undang-Undang Nomor 16 Tahun 2011 tentang Bantuan Hukum, perlu membentuk Qanun Aceh tentang Bantuan Hukum Fakir Miskin;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 18 Tahun 2003 tentang Advokat (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 4288);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);",
+      "Undang-Undang Nomor 16 Tahun 2011 tentang Bantuan Hukum (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 5246);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-undang Nomor 2 Tahun 2014 tentang Undang-undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 42 Tahun 2013 tentang Syarat dan Tata Cara Pemberian Bantuan Hukum Dan Penyaluran Dana Bantuan Hukum (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 5421);",
+      "Qanun Aceh Nomor 7 Tahun 2013 tentang Hukum Acara Jinayat (Lembaran Aceh Tahun 2014 Nomor 7, Tambahan Lembaran Aceh Nomor S1);",
+      "Qanun Aceh Nomor 6 Tahun 2014 tentang Hukum Jinayat (Lembaran Aceh Tahun 2014 Nomor 7, Tambahan Lembaran Aceh Nomor 66);",
+      "Peraturan Menteri Hukum dan HAM Nomor 3 Tahun 2013 tentang Tata Cara Verifikasi dan Akreditasi Lembaga Bantuan Hukum atau Organisasi Kemasyarakatan;",
+      "Peraturan Menteri Hukum dan HAM Nomor 22 Tahun 2013 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 42 Tahun 2013 tentang Syarat dan Tata Cara Pemberian Bantuan Hukum dan Penyaluran Dana Bantuan Hukum (Berita Negara Republik Indonesia Tahun 2013 Nomor 870);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG BANTUANHUKUM FAKIR MISKIN."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah propinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "3",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "4",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui Pemilihan Umum."
+                },
+                {
+                  "label": "5",
+                  "teks": "Advokat adalah orang yang berprofesi memberi jasa hukum, baik di dalam maupun di luar pengadilan yang memenuhi persyaratan berdasarkan ketentuan Undang-undang Advokat."
+                },
+                {
+                  "label": "6",
+                  "teks": "Anggaran Pendapatan dan Belanja Daerah yang selanjutnya disebut Anggaran Pendapatan dan Belanja Aceh yang disingkat APBA merupakan rencana keuangan tahunan Pemerintah Aceh yang dibahas dan disetujui bersama oleh Gubernur dan DPRA serta ditetapkan dengan Qanun Aceh."
+                },
+                {
+                  "label": "7",
+                  "teks": "Bantuan Hukum adalah jasa hukum yang diberikan oleh Pemberi bantuan hukum secara cuma-cuma kepada Penerima bantuan hukum."
+                },
+                {
+                  "label": "8",
+                  "teks": "Penerima Bantuan Hukum adalah orang perseorangan atau sekelompok orang yang sedang menghadapi masalah hukum dan tidak mampu secara sosial ekonomi menanggung biaya operasional beracara."
+                },
+                {
+                  "label": "9",
+                  "teks": "Pemberi Bantuan Hukum adalah Lembaga Bantuan Hukum atau Organisasi Kemasyarakatan yang memberi layanan bantuan hukum yang telah memenuhi ketentuan perundang-undangan."
+                },
+                {
+                  "label": "10",
+                  "teks": "Jasa Hukum adalah jasa yang diberikan oleh Pemberi bantuan hukum berupa memberikan konsultasi hukum, bantuan hukum, menjalankan kuasa, mewakili, mendampingi, membela, dan melakukan tindakan hukum lain untuk kepentingan hukum klien."
+                },
+                {
+                  "label": "11",
+                  "teks": "Litigasi adalah upaya penyelesaian masalah hukum melalui proses peradilan."
+                },
+                {
+                  "label": "12",
+                  "teks": "Non Litigasi adalah cara penyelesaian masalah hukum di luar proses peradilan."
+                },
+                {
+                  "label": "13",
+                  "teks": "Dana Bantuan Hukum adalah biaya yang disediakan tiap tahun oleh Pemerintah Aceh untuk membiayai pelaksanaan bantuan hukum."
+                },
+                {
+                  "label": "14",
+                  "teks": "Fakir Miskin adalah orang yang sama sekali tidak mempunyai sumber mata pencaharian dan/atau mempunyai sumber mata pencaharaian tetapi tidak mempunyai kemampuan memenuhi kebutuhan dasar yang layak bagi kehidupan dirinya dan keluarganya."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keadilan” adalah menempatkan hak dan kewajiban setiap orang secara proporsional, patut, benar, baik, dan tertib."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas persamaan kedudukan dalam hukum” adalah bahwa setiap orang mempunyai hak dan perlakuan yang sama di depan hukum serta kewajiban menjunjung tinggi hukum."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas perlindungan terhadap hak asasi manusia” adalah bahwa setiap orang diakui sebagai manusia pribadi yang berhak mendapatkan bantuan dan perlindungan yang sama serta tidak memihak sesuai dengan martabat kemanusiannya di depan hukum."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keterbukaan” adalah memberikan akses kepada masyarakat untuk memperoleh informasi secara lengkap, benar, jujur, dan tidak memihak dalam mendapatkan jaminan keadilan atas dasar hak secara konstitusional."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas efisiensi” adalah memaksimalkan pemberian Bantuan Hukum melalui penggunaan sumber anggaran yang ada."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas efektivitas” adalah menentukan pencapaian tujuan pemberian Bantuan Hukum secara tepat."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas akuntabilitas” adalah bahwa setiap kegiatan dan hasil akhir dari kegiatan penyelenggaraan Bantuan Hukum harus dapat dipertanggungjawabkan kepada masyarakat."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "persamaan kedudukan dalam hukum;"
+                },
+                {
+                  "label": "c",
+                  "teks": "perlindungan terhadap hak asasi manusia;"
+                },
+                {
+                  "label": "d",
+                  "teks": "keterbukaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "efisiensi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "efektifitas; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "akuntabilitas."
+                }
+              ],
+              "teks": "Bantuan Hukum Fakir Miskin dilaksanakan berdasarkan asas:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelenggaraan Bantuan Hukum Fakir Miskin dimaksudkan untuk memfasilitasi pemberian perlindungan dan pemenuhan hak asasi bagi Fakir Miskin di Aceh, Fakir Miskin asal Aceh atau yang memiliki garis keturunan Aceh yang berada di luar Aceh dan di luar negeri dalam menghadapi permasalahan hukum."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mewujudkan hak konstitusional warga negara sesuai prinsip persamaan kedudukan di dalam hukum."
+                },
+                {
+                  "label": "b",
+                  "teks": "menjamin pemenuhan hak Penerima Bantuan Hukum untuk memperoleh keadilan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menjamin bahwa bantuan hukum dapat dimanfaatkan secara merata oleh seluruh masyarakat; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "menjamin perlindungan terhadap hak asasi manusia."
+                }
+              ],
+              "teks": "Penyelenggaraan Bantuan Hukum Fakir Miskin bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Penyelenggara Bantuan Hukum;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemberi Bantuan Hukum"
+                },
+                {
+                  "label": "c",
+                  "teks": "Penerima Bantuan Hukum;"
+                },
+                {
+                  "label": "d",
+                  "teks": "bentuk Bantuan Hukum;"
+                },
+                {
+                  "label": "e",
+                  "teks": "hak dan kewajiban;"
+                },
+                {
+                  "label": "f",
+                  "teks": "syarat, tata cara pengajuan permohonan, dan tata kerja;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pendanaan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "koordinasi;"
+                },
+                {
+                  "label": "i",
+                  "teks": "kerjasama; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "larangan."
+                }
+              ],
+              "teks": "Lingkup pengaturan penyelenggaraan Bantuan Hukum Fakir Miskin meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PENYELENGGARA BANTUAN HUKUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur menyelenggarakan Bantuan Hukum Fakir Miskin dalam bentuk fasilitasi anggaran Bantuan Hukum kepada Pemberi Bantuan Hukum yang telah melaksanakan pemberian Bantuan Hukum Litigasi dan Non Litigasi kepada Penerima Bantuan Hukum."
+            },
+            {
+              "nomor": 2,
+              "teks": "Fasilitasi anggaran Bantuan Hukum dialokasikan dalam APBA sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penyelenggaraan Bantuan Hukum Fakir Miskin dilakukan oleh Perangkat Aceh/ Unit Kerja yang memembidangi urusan hukum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PEMBERI BANTUAN HUKUM",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pemberi Bantuan Hukum Fakir Miskin, yakni Lembaga Bantuan Hukum atau Organisasi Kemasyarakatan yang memenuhi persyaratan sesuai dengan ketentuan peraturan perundang-undangan dan Qanun ini."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Persyaratan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "berbadan hukum;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "terakreditasi sesuai ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "memiliki kantor atau sekretariat yang tetap;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memiliki pengurus; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memiliki program Bantuan Hukum."
+                    }
+                  ],
+                  "teks": "Pemberi Bantuan Hukum sebagaimana dimaksud dalam Pasal 8, harus memenuhi persyaratan sebagai berikut:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PENERIMA BANTUAN HUKUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penerima Bantuan Hukum Fakir Miskin, yakni masyarakat miskin meliputi orang perseorangan atau kelompok Fakir Miskin."
+            },
+            {
+              "nomor": 2,
+              "teks": "Fakir Miskin sebagaimana tersebut pada ayat (1), yakni mereka yang tidak memiliki hak dasar secara layak dan mandiri meliputi hak atas sandang, pangan dan papan sesuai dengan data terpadu Kementerian Sosial dan data base Gampong."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keperdataan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pidana;"
+                },
+                {
+                  "label": "c",
+                  "teks": "tata usaha negara;"
+                },
+                {
+                  "label": "d",
+                  "teks": "jinayah;"
+                },
+                {
+                  "label": "e",
+                  "teks": "muamalah; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "munaqahah."
+                }
+              ],
+              "teks": "Penerima Bantuan Hukum Fakir Miskin, yakni Orang Aceh yang berdomisili di wilayah Aceh, di luar Aceh maupun di luar negeri yang menghadapi masalah hukum:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Bantuan Hukum sebagaimana dimaksud pada ayat (1), meliputi menjalankan kuasa, mendampingi, mewakili, membela dan/atau melakukan tindakan hukum lain untuk kepentingan hukum Penerima Bantuan Hukum oleh Pemberi Bantuan Hukum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "BENTUK BANTUAN HUKUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Bantuan Hukum secara Litigasi; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "Bantuan Hukum secara Non Litigasi."
+                }
+              ],
+              "teks": "Pemberian Bantuan Hukum Fakir Miskin meliputi:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pendampingan dan/atau menjalankan kuasa yang dimulai dari tingkat penyidikan, penuntutan dan persidangan perkara pidana; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "pendampingan dan/atau menjalankan kuasa dalam proses pemeriksaan di persidangan perkara perdata atau perkara tata usaha negara."
+                }
+              ],
+              "teks": "Bantuan Hukum secara Litigasi sebagaimana dimaksud pada ayat (1) huruf a, diberikan dalam bentuk:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mediasi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "negosiasi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penyuluhan hukum;"
+                },
+                {
+                  "label": "d",
+                  "teks": "konsultasi hukum;"
+                },
+                {
+                  "label": "e",
+                  "teks": "investigasi kasus, baik secara elektronik dan maupun non elektronik;"
+                },
+                {
+                  "label": "f",
+                  "teks": "penelitian hukum;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pemberdayaan masyarakat;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pendampingan di luar pengadilan; dan/atau"
+                },
+                {
+                  "label": "i",
+                  "teks": "drafting dokumen hukum."
+                }
+              ],
+              "teks": "Bantuan Hukum secara Non Litigasi sebagaimana dimaksud pada ayat (1) huruf b, diberikan dalam bentuk:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemberian Bantuan Hukum secara Litigasi oleh Pemberi Bantuan Hukum kepada Penerima Bantuan Hukum sebagaimana dimaksud dalam Pasal 11 ayat (2), diberikan untuk perkara yang dilakukan melalui proses hukum Litigasi sampai dengan mempunyai kekuatan hukum tetap, selama Penerima Bantuan Hukum tersebut tidak mencabut Surat Kuasa Khusus."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemberian Bantuan Hukum secara Litigasi dilaksanakan oleh Pemberi Bantuan Hukum berdasarkan permohonan dari Penerima Bantuan Hukum."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemberian Bantuan Hukum secara Non Litigasi sebagaimana dimaksud dalam Pasal 11 ayat (3), dilaksanakan oleh Pemberi Bantuan Hukum berdasarkan permohonan dari Penerima Bantuan Hukum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "HAK DAN KEWAJIBAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pemberi Bantuan Hukum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Bantuan pendanaan dimaksud hanya berasal dari Pemerintah Aceh."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf d",
+                  "isi": [
+                    {
+                      "teks": "Agar terjamin perlindungan kepada pemberi bantuan hukum."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mendapatkan bantuan pendanaan dalam menjalankan tugasnya memberi bantuan hukum kepada Penerima Bantuan Hukum;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "bebas mengeluarkan pernyataan dan/atau menyampaikan pendapat dalam pelaksanaan tugasnya memberi Bantuan Hukum kepada Penerima Bantuan Hukum, dengan tetap berpedoman pada kode etik dan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mencari dan mendapatkan informasi, data dan dokumen lainnya baik dari instansi pemerintah maupun pihak lainnya yang berhubungan dengan tugasnya; dan"
+                    },
+                    {
+                      "label": "d",
+                      "angka": [
+                        {
+                          "label": "1",
+                          "teks": "kemungkinan pemeriksaan dan/atau penyitaan terhadap dokumen yang diperoleh dan/atau dimilikinya sehubungan dengan tugasnya;"
+                        },
+                        {
+                          "label": "2",
+                          "teks": "kerahasiaan hubungannya dengan Penerima Bantuan Hukum; dan"
+                        },
+                        {
+                          "label": "3",
+                          "teks": "keselamatan diri dan/atau keluarganya karena melaksanakan tugasnya."
+                        }
+                      ],
+                      "teks": "mendapatkan perlindungan terhadap:"
+                    }
+                  ],
+                  "teks": "Dalam memberikan Bantuan Hukum Fakir Miskin, Pemberi Bantuan Hukum berhak:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan Bantuan Hukum kepada Penerima Bantuan Hukum sehingga permasalahannya selesai atau telah ada putusan yang berkekuatan hukum tetap terhadap perkaranya;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menjaga kerahasiaan data, informasi, dan/atau keterangan yang diperoleh dari Penerima Bantuan Hukum berkaitan dengan perkara yang sedang ditangani, kecuali ditentukan lain berdasarkan ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "melayani Penerima Bantuan Hukum sesuai dengan prinsip-prinsip pelayanan publik;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "melaporkan kepada Gubernur melalui Biro Hukum Sekretariat Daerah Aceh atas pelaksanaan kegiatan Bantuan Hukum Fakir Miskin;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "memberikan perlakuan yang sama kepada penerima bantuan hukum, tanpa membedakan jenis kelamin, agama, kepercayaan, suku, dan pekerjaan serta latar belakang politik penerima bantuan hukum dan bersikap independen;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melaporkan setiap penggunaan anggaran yang digunakan untuk pemberian Bantuan Hukum Fakir Miskin sesuai ketentuan peraturan perundang-undangan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "memberikan informasi kepada Pemohon Bantuan Hukum fakir miskin terkait program Bantuan Hukum bagi masyarakat miskin;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "memberikan Bantuan Hukum kepada Penerima Bantuan Hukum berdasarkan syarat dan tata cara yang ditentukan dalam peraturan perundang-undangan sampai perkaranya selesai dan/atau telah memiliki kekuatan hukum tetap, kecuali ada alasan yang sah secara hukum; dan"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "menjalankan kewajiban lain sesuai ketentuan peraturan perundang-undangan."
+                    }
+                  ],
+                  "teks": "Dalam memberikan Bantuan Hukum Fakir Miskin, Pemberi Bantuan Hukum wajib:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberi Bantuan Hukum yang melanggar ketentuan sebagaimana dimaksud huruf a, huruf c, dan huruf e diberikan sanksi administrasi."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "teguran tertulis; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pemberi bantuan hukum harus mengembalikan semua bantuan dana yang telah diterima."
+                    }
+                  ],
+                  "teks": "Sanksi administrasi sebagaimana dimaksud pada ayat (1) berupa:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara pemberian sanksi administrasi sebagaimana dimaksud pada ayat (2) dan ayat (3) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penerima Bantuan Hukum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mendapatkan informasi dan dokumen terkait fasilitasi Bantuan Hukum Fakir Miskin;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mendapatkan Bantuan Hukum secara cuma-cuma sampai dengan masalah hukumnya selesai dan/atau perkaranya telah mempunyai kekuatan hukum tetap, selama Penerima Bantuan Hukum yang bersangkutan tidak mencabut surat kuasa;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mendapatkan Bantuan Hukum sesuai dengan Standar Bantuan Hukum dan/atau Kode Etik Advokat;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mendapatkan informasi dan dokumen yang berkaitan dengan pelaksanaan pemberian Bantuan Hukum sesuai ketentuan peraturan perundang-undangan; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mendapatkan layanan yang sesuai dengan prinsip-prinsip pelayanan publik."
+                    }
+                  ],
+                  "teks": "Dalam menerima Bantuan Hukum Fakir Miskin, Penerima Bantuan Hukum berhak:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "mengajukan permohonan kepada Pemberi Bantuan Hukum untuk mendapatkan Bantuan Hukum;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "menyampaikan bukti, informasi, dan/atau keterangan perkara secara benar kepada Pemberi Bantuan Hukum; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membantu kelancaran pemberian Bantuan Hukum."
+                    }
+                  ],
+                  "teks": "Dalam menerima Bantuan Hukum Fakir Miskin, Penerima Bantuan Hukum wajib:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "SYARAT, TATA CARA PENGAJUAN PERMOHONAN, DAN TATA KERJA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Syarat Permohonan Bantuan Hukum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Legalisir cukup dilakukan oleh Gampong dimana pemohon bantuan hukum bertempat tinggal."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Uraian dan Penjelasan dapat dibuat oleh pemberi bantuan hukum."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Untuk mendapatkan Bantuan Hukum dari Lembaga Bantuan Hukum, calon Penerima Bantuan Hukum harus mengajukan permohonan Bantuan Hukum secara tertulis atau lisan kepada Lembaga Bantuan Hukum atau organisasi kemasyarakatan yang melakukan tugas sebagai Pemberi Bantuan Hukum."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "foto copy identitas diri yang sah dan masih berlaku serta telah dilegalisir oleh Keuchik atau nama lain;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kartu keluarga miskin atau surat keterangan miskin dari Keuchik atau nama lain dimana pemohon Bantuan Hukum bertempat tinggal;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "uraian atau penjelasan yang sebenar-benarnya tentang masalah hukum yang sedang dihadapi."
+                    }
+                  ],
+                  "teks": "Pemohon Penerima Bantuan Hukum dalam mengajukan permohonan bantuan hukum sebagaimana dimaksud dalam ayat (1) harus melampirkan:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Tata Cara Pengajuan Permohonan Bantuan Hukum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Apabila permohonan bantuan hukum diwakili oleh keluarga, maka harus dengan surat kuasa insedentil ."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Oleh karena para pihak yang berperkara bisa melibatkan sekelompok orang."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Permohonan Bantuan Hukum kepada Lembaga Pemberi Bantuan Hukum atau Organisasi Kemasyarakatan sebagaimana dimaksud dalam Pasal 11 ayat (1) dapat diajukan sendiri oleh calon Penerima Bantuan Hukum atau diwakili oleh keluarganya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Permohonan Bantuan Hukum dapat diajukan sendiri-sendiri atau secara bersama-sama."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Agar ada kepastian bagi Pemberi Bantuan Hukum untuk menilai bahwa Pemohon Bantuan Hukum tidak meneruskan permohonannya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam hal persyaratan yang diajukan oleh Pemohon Bantuan Hukum belum lengkap, Pemberi Bantuan Hukum dapat meminta Pemohon Bantuan Hukum untuk melengkapi persyaratan permohonan sebagaimana dimaksud dalam Pasal 18 ayat (2)."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dalam jangka waktu paling lama Sllima) hari kerja, Pemohon Bantuan Hukum wajib melengkapi persyaratan sebagaimana dimaksud pada ayat (1)."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemberi Bantuan Hukum harus membantu pemohon untuk melengkapi persyaratan apabila pemohon menghendakinya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Tata Kerja",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “jawaban” adalah pernyataan pemberi bantuan hukum untuk memberikan bantuan hukum dan permohonan penerima bantuan hukum segera ditindaklanjuti."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Dalam hal permohonan Bantuan Hukum sebagaimana dimaksud dalam Pasal 18 dinyatakan lengkap, maka dalam jangka waktu paling lama 3 (tiga) hari kerja Pemberi Bantuan Hukum harus menyampaikan jawaban kepada pemohon."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Diperlukannya kesepakatan karena pada hakekatnya rencana kerja tersebut merupakan perikatan yang didalamnya memuat hak dan kewajiban masing-masing pihak"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dalam jangka waktu paling lama 5 (lima) hari kerja setelah jawaban Pemberi Bantuan Hukum sebagaimana dimaksud dalam Pasal 21, Pemberi Bantuan Hukum wajib melakukan koordinasi dengan Penerima Bantuan Hukum tentang rencana kerja pelaksanaan pemberian Bantuan Hukum."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Rencana kerja sebagaimana dimaksud pada ayat (1) dibuat dalam bentuk kesepakatan bersama."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Bentuk dan format Kesepakatan Bersama diatur di dalam Peraturan Gubernur Aceh ."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Diperlukannya tembusan kepada DPRA, untuk pelaksanaan fungsi pengawasan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemberi Bantuan Hukum wajib melaporkan pelaksanaan tugasnya pada Gubernur Aceh melalui Biro Hukum Sekretariat Daerah Aceh dengan tembusan kepada DPRA."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tata cara pelaporan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENDANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Pada prinsipnya Bantuan Hukum kepada Fakir Miskin dilakukan secara Cuma-Cuma."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dana Bantuan Hukum yang diperlukan untuk penyelenggaraan Bantuan Hukum dibebankan kepada APBA sesuai dengan kemampuan keuangan Pemerintah Aceh dan tersedianya dana dalam APBA."
+            },
+            {
+              "nomor": 2,
+              "teks": "Besaran dana Bantuan Hukum sebagaimana dimaksud pada ayat (1) ditetapkan oleh Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemberi Bantuan Hukum mengajukan permohonan bantuan dana kepada Gubernur."
+            },
+            {
+              "nomor": 2,
+              "teks": "Permohonan bantuan dana sebagaimana dimaksud pada ayat (1) dituangkan dalam bentuk proposal yang dilampiri permohonan dari penerima Bantuan Hukum."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dana pelaksanaan bantuan hukum sebagaimana dimaksud pada ayat (1) diberikan oleh Pemerintah Aceh kepada Pemberi Bantuan Hukum melalui mekanisme sesuai peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KOORDINASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelenggaran Bantuan Hukum sebagaimana dimaksud dalam Pasal 3, Gubernur berkoordinasi dengan Pemerintah Pusat, Pemerintah Provinsi lain, dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Koordinasi sebagaimana dimaksud pada ayat (1), dilakukan oleh Perangkat Aceh/Unit Kerja yang membidangi urusan hukum sesuai kewenangan berdasarkan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KERJA SAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dalam menyelenggarakan Bantuan Hukum Fakir Miskin dapat mengembangkan pola kerja sama sesuai ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemerintah provinsi lain;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemerintah kabupaten/kota; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "organisasi bantuan hukum yang telah terakreditasi sesuai peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Kerja sama sebagaimana dimaksud pada ayat (1) dilakukan dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "LARANGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemberi Bantuan Hukum dilarang menerima atau meminta suatu apapun kepada Penerima Bantuan Hukum dan/atau pihak lain yang terkait dengan perkara yang sedang diwakilinya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemberi Bantuan Hukum dilarang mengajukan perkara yang sudah dibiayai oleh Lembaga atau Intansi lainnya untuk dibiayai oleh Pemerintah Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemberi Bantuan Hukum yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 28 dikenakan sanksi pidana sesuai peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Peraturan pelaksana dari Qanun ini ditetapkan paling lambat 6 (enam) bulan terhitung sejak Qanun Aceh ini diundangkan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun Aceh ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar tiap orang mengetahuinya, memerintahkan pengundangan Qanun Aceh ini dengan menempatkannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Berdasarkan data Badan Pusat Statistik Provinsi Aceh Tahun 2016, Jumlah penduduk miskin di Aceh pada September 2016 mencapai 841,31 ribu orang (16,43 persen). Jika dibandingkan dengan persentase penduduk miskin pada Maret 2016, maka selama periode tersebut terjadi pengurangan jumlah penduduk miskin sebanyak 7,13 ribu orang. Sementara bila dibandingkan dengan September tahun sebelumnya penurunan jumlah penduduk miskin yaitu sebanyak 18,1 ribu orang. Berdasarkan daerah tempat tinggal, pada periode Maret 2016 - September 2016 persentase penduduk miskin mengalami penurunan di daerah perkotaan sebesar 0,03 persen dan di daerah perdesaan juga mengalami penurunan sebesar 0,31 persen.",
+    "Selama periode tahun 2014 sampai dengan 2016 jumlah penduduk miskin di aceh berfluktuasi. Pada Maret 2014 jumlah penduduk miskin mencapai 881,25 ribu orang (18,05%) kemudian menurun menjadi 851,59 ribu orang (17,08%) pada Maret 2015 dan naik kembali pada September 2015 yaitu sebanyak 859,41 ribu orang (17,11%) selanjutnya pada bulan Maret 2016 jumlah itu menurun menjadi 848,44 ribu orang (16,73%) dan 841,31 ribu orang (16,43 %) September 2016.",
+    "Penyebaran Penduduk miskin terbesar tahun 2015 di Aceh terdapat di Kabupaten Aceh Utara yaitu sebanyak 11,44 ribu jiwa atau bisa dikatakan 19,20 persen dari penduduk Aceh Utara termasuk dalam garis kemiskinan. Sedangkan di posisi kedua ditempati Kabupaten Pidie dengan persentase penduduk Miskin sebesar 21,18 persen dan pada posisi ketiga ditempati Bireuen dengan Persentase 16,94 persen.",
+    "Pasal 1 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menegaskan bahwa “Negara Indonesia adalah negara hukum”. Dalam negara hukum, negara mengakui dan melindungi hak asasi manusia bagi setiap individu termasuk hak atas Bantuan Hukum.",
+    "Penyelenggaraan pemberian Bantuan Hukum kepada warga negara, khususnya fakir miskin, merupakan upaya untuk memenuhi dan sekaligus sebagai implementasi negara hukum yang mengakui dan melindungi serta menjamin hak asasi warga negara akan kebutuhan akses terhadap keadilan (access to justice) dan kesamaan di hadapan hukum (eguality before the lau).",
+    "Hingga saat ini, di Aceh belum ada Qanun Aceh yang secara khusus menjamin terlaksananya hak konstitusional warga negara tersebut, sehingga dengan dibentuknya Qanun Aceh tentang Bantuan Hukum Fakir Miskin ini akan menjadi dasar bagi Pemerintah Aceh untuk melaksanakan hak konstitusional warga negara di bidang Bantuan Hukum, khususnya bagi orang atau fakir miskin.",
+    "Selama ini, pemberian Bantuan Hukum yang dilakukan belum banyak menyentuh orang atau kelompok fakir miskin, sehingga mereka kesulitan untuk mengakses keadilan karena terhambat oleh ketidakmampuan mereka untuk mewujudkan hak-hak konstitusional mereka. Pengaturan mengenai pemberian Bantuan Hukum Fakir Miskin dalam Qanun Aceh ini merupakan jaminan terhadap hak-hak konstitusional orang atau kelompok orang miskin di Aceh."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Desember 2017 M / 15 Rabiul Awal 1439 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Desember 2017 M / 15 Rabiul Awal 1439 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

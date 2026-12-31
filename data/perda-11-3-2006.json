@@ -1,0 +1,745 @@
+{
+  "id": "perda-11-3-2006",
+  "slug": "perda-11-3-2006",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2006,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Propinsi Nanggroe Aceh Darussalam Nomor 3 Tahun 2006",
+  "judul": "Susunan Organisasi dan Tata Kerja Majelis Pendidikan Daerah Propinsi Nanggroe Aceh Darussalam",
+  "singkatan": "Qanun NAD 3/2006 SOTK Majelis Pendidikan Daerah",
+  "lembaran_negara": "Lembaran Daerah Propinsi Nanggroe Aceh Darussalam Tahun 2006 Nomor 3 (tercetak 'LEMBAGA DAERAH' pada salinan PDF resmi)",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Propinsi NAD Nomor 3 Tahun 2006",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/bb71820a-50f0-4394-8357-1297dcd5ed53"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut oleh Qanun Aceh Nomor 7 Tahun 2022 tentang Majelis Pendidikan Aceh (berlaku 4 Januari 2023). Sebelumnya berlaku sejak 20 Juni 2006.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 7 Tahun 2022 tentang Majelis Pendidikan Aceh",
+        "slug": "perda-11-7-2022",
+        "tanggal": "2023-01-04",
+        "catatan": "Dicabut dan dinyatakan tidak berlaku (Pasal 48)."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR PROPINSI NANGGROE ACEH DARUSSALAM,"
+    ],
+    "menimbang": [
+      "",
+      "bahwa untuk melaksanakan Ketentuan Pasal 8 Undang-undang nomor 44 tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh dan Undang-undang Nomor 18 Tahun 2001 tentang ekonomi Khusus bagi Propinsi Daerah Istimewa Aceh sebagai Propinsi Nanggroe Aceh Darussalam, maka dipandang, perlu menetapkan susunan organisasi dan tata kerja Majelis Pendidikan daerah.",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu membentuk suatu Qanun Provinsi Nanggroe Aceh Darussalam tentang Susunan Organisasi dan Tata Kerja Majelis Pendidikan Daerah Provinsi Nanggroe Darussalam."
+    ],
+    "mengingat": [
+      "",
+      "Undang-undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Aceh dan perubahan Peraturan Pembentukan Propinsi Sumatra Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, tambahan Lembaran Negara Nornor 1103);",
+      "Undang-undang Nomor 44 Tahun 1999 tentang Penyelenggaraan keistimewaan Propinsi Daerah, Istimewa Aceh (Lembaran Negara Tahun 1999 Nomor 172, tambahan Lembaran Negara Nomor 3893));",
+      "Undang-undang Nomor 18 Tahun 2001 tentang Otonomi Khusus bagi Propinsi Daerah Istimewa Aceh sebagai Provinsi Nanggroe Aceh Darussalam (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 114, Tambahan Lembaran Negara Republik Indonesia Nomor 4134)",
+      "Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nornor 6, Tambahan Negara Republik Indonesia Nomor 3390);",
+      "Undang-undang Nomor 10 Tahun 2004 tentang Pembentukan Peraturan Perundang-Undangan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 53, Tambahan Lembaran Negara Nomor 4389);",
+      "undang-undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (lembaga Daerah Republik Indonesia Tahun 2004 Nomor 125 tambahan Lembaran Negara Nomor 4437) sebagaimana telah diubah dengan undang-undang Nomor 8 Tahun 2005 tentang Penetapan peraturan pemerintah pengganti Undang-Undang Nomor 3 Tahun 2005 Nomor 32 Tentang Pemerintah Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108 Tambahan Lembaran Negara Nomor 4548);",
+      "Qanun Provinsi Nanggroe Aceh Darussalam Nomor 23 Tahun 2002 tentang Penyelenggaraan Pendidikan (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2002 Nomor 66 Seri E Nomor 13, Tambahan Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Nomor 17);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT DAERAH PROPINSI NANGGROE ACEH DARUSSALAM",
+      "Dan",
+      "GUBERNUR PROPINSI NANGGROE ACEH DARUSSALAM"
+    ],
+    "memutuskan": "QANUN TENTANG SUSUNAN ORGANISASI DAN TATA KERJA MAJELIS PENDIDIKAN DAERAH PROPINSI NANGGROE ACEH DARUSSALAM"
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "angka 1 s/d 5 cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "pemerintah propinsi adalah Gubernur kepala Daerah dan perangkat Daerah Propinsi."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/kota adalah Kabupaten/Kota dalam Provinsi Nanggroe Aceh Darussalam."
+                },
+                {
+                  "label": "3",
+                  "teks": "Gubernur adalah gubernur Provinsi Nanggroe Aceh Darussalam."
+                },
+                {
+                  "label": "4",
+                  "teks": "Bupati/Walikota adalah Bupati/Walikota dalam Provinsi Nanggroe Aceh Darussalam."
+                },
+                {
+                  "label": "5",
+                  "teks": "Majelis Pendidikan Daerah selanjutnya disebut MPD maksudnya adalah Majelis Pendidikan Daerah Provinsi atau disebut MPD Provinsi dan Majelis Pendidikan Daerah Kabupaten/Kota atau disebut MPD Kabupaten /kota."
+                },
+                {
+                  "label": "6",
+                  "teks": "Badan Majelis adalah badan nonstruktural yang memberikan pertimbangan dan dukungan kepada pemerintah daerah menyangkut kebijakan pemerintah di Bidang pendidikan."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "ORGANISASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "MPD adalah badan berbasis masyarakat dan bersifat independen yang dibentuk untuk memberikan pertimbangan kepada pemerintah dalam menentukan kebijakan di bidang Pendidikan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pada tingkat Propinsi, MPD dibentuk oleh Gubernur bersama DPRD yang di tetapkan dengan Qanun."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pada tingkat Kabupaten/Kota, MPD dibentuk oleh Bupati/Walikota bersama DPRD Kabupaten/Kota yang ditetapkan dengan Qanun."
+            }
+          ],
+          "judul": "Kedudukan dan Pembentukan"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "dengan Keputusan Mendinas, sebuah badan dengan tugas dan fungsi yang sama Dengan MPD yang di sebut dewan Pendidikan, telah dibentuk di seluruh Indonesia sampai ke tingkat kabupaten/kota. Di propinsi nangroe Aceh Darussalam yang dimaksud dengan Dewan pendidikan adalah majelis pendidikan daerah (MPD). Dengan demikian di propinsi NAD hanya ada organisasi MPD, dan tidak ada Dewan Pendidikan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dewan pendidikan yang dibentuk di seluruh Indonesia berdasarkan Kepmenknas, No.044/2/2002, adalah badan yang memiliki fungsi yang sama dengan MPD. Di Provinsi Nanggroe Aceh Darussalam nama Dewan Pendidikan disebut Pendidikan Daerah (MPD)."
+            }
+          ],
+          "judul": "MPD dan Dewan Pendidikan"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "sebagai badan pemikir mengenai pembangunan pendidikan."
+                },
+                {
+                  "label": "b",
+                  "teks": "sebagai badan pemberi pertimbangan kepada Pemerintah Provinsi dan Pemerintah Kabupaten/Kota mengenai pendidikan."
+                },
+                {
+                  "label": "c",
+                  "teks": "sebagai badan penggerak partisipasi masyarakat dalam pendidikan, serta pendorong pendidik dan pengelola pendidikan untuk berinovasi dan berprestasi"
+                },
+                {
+                  "label": "d",
+                  "teks": "sebagai badan pengontrol dan penilai pelaksanaan kebijakan dan program-program pendidikan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "sebagai badan mediator antara masyarakat dan pemerintah, serta antara sekolah, keluarga dan masyarakat."
+                }
+              ],
+              "teks": "MPD memiliki fungsi:"
+            }
+          ],
+          "judul": "Fungsi"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengawasi dan menilai penyelenggaraan pendidikan pada semua jalur, jenis dan jenjang pendidikan, baik negeri maupun luar swasta."
+                },
+                {
+                  "label": "b",
+                  "teks": "Memberikan pendapat dan pertimbangan dalam menyusun rancangan anggaran pendidikan Propinsi Nanggroe Aceh Darussalam"
+                },
+                {
+                  "label": "c",
+                  "teks": "Menjaga standar mutu pendidikan."
+                },
+                {
+                  "label": "d",
+                  "teks": "Mengembangkan sistem pendidikan islami di Provinsi Nanggroe Aceh Darussalam."
+                }
+              ],
+              "teks": "MPD mempunyai tugas:"
+            }
+          ],
+          "judul": "wewenang"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Ayat (2) huruf a Sistem pendidikan islami adalah sistem pendidikan nasional yang diselenggarakan sesuai dengan tuntutan ajaran islam. Pendidikan islami dilaksanakan pada semua jalur, jenis dan jenjang pendidikan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memberikan pertimbangan kepada Pemerintah Provinsi dalam menyelenggarakan pemerintahan di bidang pendidikan."
+                },
+                {
+                  "label": "b",
+                  "teks": "menyusun konsep pendidikan Islam dan pedoman implementasinya di sekolah, Madrasah dan perguruan tinggi, dalam keluarga dan Masyarakat."
+                },
+                {
+                  "label": "c",
+                  "teks": "mengembangkan kurikulum sekolah/madrasah yang Islam;"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan mutu dan menjaga standar mutu pendidikan di Provinsi Nanggroe Aceh Darussalam."
+                },
+                {
+                  "label": "e",
+                  "teks": "menyusun konsep pendidikan dan pelatihan guru, serta rekrutmen guru dan kemampuan sekolah kemampuan profesional."
+                },
+                {
+                  "label": "f",
+                  "teks": "Mengadakan penelitian dan pengembangan pendidikan."
+                },
+                {
+                  "label": "g",
+                  "teks": "menyusun konsep pembinaan dan pengembangan pendidikan dayah/pesantren."
+                },
+                {
+                  "label": "h",
+                  "teks": "Mengontrol dan menilai pelaksanaan kebijakan dan program-program pendidikan."
+                },
+                {
+                  "label": "i",
+                  "teks": "Mengontrol penyelenggaraan pendidikan di sekolah dan perguruan tinggi swasta."
+                },
+                {
+                  "label": "j",
+                  "teks": "Menampung aspirasi dan hasil kreatif serta mendorong partisipasi masyarakat dalam penyelenggaraan dan peningkatan mutu pendidikan."
+                },
+                {
+                  "label": "k",
+                  "teks": "Mengoptimalkan fungsi dan peran komite sekolah/madrasah."
+                },
+                {
+                  "label": "l",
+                  "teks": "Meningkatkan motivasi pendidikan dan tenaga kependidikan untuk berprestasi,berinovasi dan berkemampuan profesional."
+                },
+                {
+                  "label": "m",
+                  "teks": "Menyusun perencanaan, pengadaan pengelolaan dan pengawasan beasiswa."
+                },
+                {
+                  "label": "n",
+                  "teks": "Mendorong terwujudnya kondisi transparansi dan akuntabilitas dalam pelayanan pendidikan."
+                },
+                {
+                  "label": "o",
+                  "teks": "Hasil pelaksanaan tugas-tugas MPD sebagai tercantum dalam huruf a sampai dengan huruf o sesuai dengan Kewenangannya di laporkan kepada pemerintah propinsi."
+                }
+              ],
+              "teks": "MPD mempunyai tugas:"
+            }
+          ],
+          "judul": "Tugas"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Ayat (2) huruf a Yang dimaksud dengan pendidikan menengah termasuk sekolah menengah atas/ madrasah aliah dan sekolah menengah kejuruan"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "1 (satu) orang ketua;"
+                },
+                {
+                  "label": "b",
+                  "teks": "2 (dua) orang wakil ketua;"
+                },
+                {
+                  "label": "c",
+                  "teks": "1 (situ) orang sekretaris;"
+                },
+                {
+                  "label": "d",
+                  "teks": "1 (satu)) orang wakil sekretaris;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Beberapa orang anggota komisi sesuai dengan kebutuhan."
+                }
+              ],
+              "teks": "Pengurus MPD propinsi NAD terdiri atas:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Komisi Pendidikan Dasar dan Menengah;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Komisi Pendidikan Tinggi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Komisi Pendidikan Dayah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Komisi Pembinaan dan Peningkatan Kualitas Guru;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Komisi Pembinaan dan Peningkatan Kualitas Guru;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Komisi litbang dan penjamin buku;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Komisi Beasiswa;"
+                }
+              ],
+              "teks": "Komisi-komisi MPD Provinsi NAD sebanyak-banyaknya 7 (tujuh) komisi meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Jumlah keseluruhan pengurus MPD provinsi NAD minimal 15 orang dan maksimal 19 orang."
+            }
+          ],
+          "judul": "Pengurus"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Mekanisme pergantian pengurus MPD Provinsi NAD dilakukan melalui musyawarah MPD yang diselenggarakan setiap 5 (lima) tahun sekali."
+            },
+            {
+              "nomor": 2,
+              "teks": "Musyawarah MPD sebagaimana dimaksud pada ayat ! dilaksanakan selambat-lambatnya 3 (tiga) bulan sebelum bebas masa jabatan pengurus."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Memilih pengurus MPD provinsi untuk masa bakti 5 (lima) tahun."
+                },
+                {
+                  "label": "b",
+                  "teks": "Menyusun rencana kerja MPD untuk masa bakti 5 (lima) tahun."
+                }
+              ],
+              "teks": "tugas Musyawarah MPD adalah:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Nama-nama pengurus MPD hasil musyawarah sebagaimana dimaksud dalam pada ayat (3) huruf a dianjurkan kepada Gubernur Propinsi Nanggroe Aceh Darussalam untuk di tetapkan sebagai pengurus MPD setelah mendapat pertimbangan dari DPRD propinsi."
+            },
+            {
+              "nomor": 5,
+              "teks": "Anggota pengurus yang berhalangan tetap atau mengundurkan diri dapat diusulkan pergantiannya oleh pimpinan MPD kepada Gubernur Propinsi NAD untuk ditetapkan dengan surat Keputusan."
+            }
+          ],
+          "judul": "Pergantian Pengurus"
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Kepala Sekretaris;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Kepala Sub Bagian Umum;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Kepala Sub Bagian Keuangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Kepala Sub Bagian Perlengkapan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Kepala Sub bagian Dokumentasi, publikasi dan perpustakaan;"
+                }
+              ],
+              "teks": "Untuk kelancaran tugas MPD dilengkapi tugas sekretariat MPD yang terdiri dari:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Hal-hal yang berkenaan dengan fungsi dan tugas sekretariat diatur lebih lanjut oleh MPD dan ditetapkan dengan Keputusan MPD."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tenaga sekretariat MPD adalah tenaga Eselonering PNS yang diperbantukan dari sekretariat Daerah."
+            }
+          ],
+          "judul": "Sekretariat"
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "TATA KERJA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam melaksanakan tugasnya Ketua, Wakil Ketua, Ketua Komisi dan kepala Sekretaris wajib menerapkan prinsip koordinasi, integritas, sinkronisasi dan simplikasi sesuai dengan tugas pokoknya masing-masing."
+            },
+            {
+              "nomor": 2,
+              "teks": "Ketua dalam melaksanakan tugasnya melakukan koordinasi vertikal dan horizontal dengan instansi terkait."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tentang hubungan dan tata kerja intern MPD diatur lebih lanjut oleh MPD."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Hubungan MPD dengan badan eksekutif dan legislatif bersifat fungsional dan konsultatif."
+            },
+            {
+              "nomor": 2,
+              "teks": "Hubungan antara MPD propinsi dan MPD kabupaten/kota adalah bersifat fungsional dan koordinatif."
+            },
+            {
+              "nomor": 3,
+              "teks": "Badan eksekutif dan legislatif dalam menjalankan kebijakan daerah perlu memosisikan MPD sebagai badan Independen dan mitra kerja terutama yang berkaitan dengan pendidikan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Badan Eksekutif dan legislatif perlu meminta masukan, pertimbangan dan saran-saran dari MPD dalam menjalankan kebijakan daerah yang berkaitan dengan pendidikan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PEMBIYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "APBD Provinsi Nanggroe Aceh Darussalam untuk MPD Provinsi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "APBD kabupaten/kota untuk MPD Kabupaten/Kota;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Bantuan pemerintah pusat;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Bantuan pihak ketiga yang tidak mengikat;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Usaha-usaha lain yang sah."
+                }
+              ],
+              "teks": "Pembiayaan untuk kegiatan MPD bersumber dari:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KFTENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat berlakunya Qanun ini, maka segala ketentuan yang ada dinyatakan masih berlaku sepanjang tidak bertentangan dengan Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "HAL YANG BELUM DI ATUR DALAM Qanun ini, akan ditetapkan lebih lanjut dengan peraturan Gubernur sepanjang mengenai peraturan pelaksanaannya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Surat Keputusan perdana menteri republik Indonesia nomor 1/misi/1959 yang mulai berlaku sejak tanggal 26 Mei 1959 telah menetapkan daerah Aceh sebagai daerah yang memiliki keistimewaan dalam bidang keagamaan, peradatan dan pendidikan dalam rangka mengisi keistimewaan daerah Aceh dalam bidang pendidikan, maka pada tahun 1990 dibentuklah Majelis pendidikan Daerah (MPD) dengan surat Keputusan gubernur propinsi daerah istimewa Aceh nomor 420/235/1990 tanggal 31 agustus1990 tentang pembentukan Majelis pendidikan daerah propinsi daerah istimewa Aceh, dengan tugas menangani keistimewaan dalam bidang pendidikan.",
+    "Kemudian Undang-undang nomor 18 tahun 2001 menetapkan bahwa propinsi daerah Istimewa Aceh diberikan status otonomi khusus dengan nama propinsi Nanggroe Aceh Darussalam berdasarkan undang-undang tersebut maka disusun Qanun Propinsi Nangroe Aceh Darussalam nomor 23 tahun 2002 tentang penyelenggaraan pendidikan, di mana di dalam Qanun tersebut diatur mengenai pembentukan dan tugas-tugas Majelis Pendidikan Daerah (MPD).",
+    "Di samping itu pada tahun 2003 ditetapkan undang-undang nomor 20 tahun 2003 tentang sistem pendidikan Nasional yang mengharuskan adanya Dewan Pendidikan. Dalam Qanun ini yang dimaksud dengan majelis pendidikan daerah adalah dewan Pendidikan. Dengan tugas, fungsi dan pewenangan yang sesuai dengan kondisi daerah dan ketentuan undang-undang nomor 44 tahun 1999 dan undang-undang nomor 18 tahun 2001."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam lembaran Daerah Propinsi Nangroe Aceh Darussalam.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "19 Juni 2006 / 22 Jumadil Awal 1427",
+      "jabatan": "Pj. GUBERNUR PROPINSI NANGGROE ACEH DARUSSALAM",
+      "nama": "MUSTAFA ABUBAKAR"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "20 Juni 2006 / 23 Jumadil Awal 1427",
+      "jabatan": "SEKRETARIS DAERAH PROPINSI NANGGROE ACEH DARUSSALAM",
+      "nama": "HUSNI BAHRI TOB"
+    }
+  }
+}

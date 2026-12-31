@@ -1,0 +1,364 @@
+{
+  "id": "perda-11-14-2012",
+  "slug": "perda-11-14-2012",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "14",
+  "tahun": 2012,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 14 Tahun 2012",
+  "judul": "Perubahan Atas Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam",
+  "singkatan": "Qanun Aceh 14/2012 Perubahan SOTK Setda & Setwan DPRA",
+  "lembaran_negara": "Lembaran Aceh Tahun 2012 Nomor 14",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 14 Tahun 2012",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/f06dc675-d445-44f1-b0cd-0c09496a4986"
+    }
+  ],
+  "label_mengubah": "Qanun ini mengubah:",
+  "mengubah": [
+    {
+      "judul": "Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam",
+      "oleh": "Pasal I"
+    }
+  ],
+  "status": {
+    "berlaku": false,
+    "catatan": "Dicabut dan dinyatakan tidak berlaku bersama Qanun induk (Qanun Aceh Nomor 4 Tahun 2007) oleh Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 13 Tahun 2016",
+        "slug": "perda-11-13-2016",
+        "tanggal": "2016-12-30",
+        "catatan": "Mencabut Qanun Aceh Nomor 4 Tahun 2007 jo. Qanun Aceh Nomor 14 Tahun 2012."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia And The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa dengan semakin meningkatnya perkembangan penyelenggaraan pemerintahan dan pembangunan daerah, perlu lebih mendayagunakan pelaksanaan dan pelayanan umum pemerintahan dan pembangunan daerah yang luas, nyata dan bertanggungjawab, sehingga perlu dilakukan Perubahan Atas Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b, perlu membentuk Qanun Aceh tentang Perubahan Atas Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 tentang Perubahan atas (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan atas Undang-Undang Nomor 32 Tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 4548);",
+      "Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintah Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 26, Tambahan Lembaran Negara Republik Indonesia Nomor 4438);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Peraturan Pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 89, Tambahan Lembaran Negara Republik Indonesia Nomor 4741);",
+      "Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 04, Tambahan Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Nomor 04)",
+      "Qanun Aceh Nomor 5 Tahun 2011 tentang Tata Cara Pembentukan Qanun (Lembaran Aceh Tahun 2011 Nomor 10, Tambahan Lembaran Aceh Nomor 38);"
+    ],
+    "persetujuan": [
+      "Dengan persetujuan bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PERUBAHAN ATAS QANUN ACEH NOMOR 4 TAHUN 2007 TENTANG SUSUNAN ORGANISASI DAN TATA KERJA SEKRETARIAT DAERAH DAN SEKRETARIAT DEWAN PERWAKILAN RAKYAT ACEH PROVINSI NANGGROE ACEH DARUSSALAM."
+  },
+  "isi": [
+    {
+      "jenis": "pasal",
+      "nomor": "I",
+      "pembuka": "Beberapa ketentuan dalam Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 04, Tambahan Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Nomor 04) diubah sebagai berikut:",
+      "ayat": [],
+      "perubahan": [
+        {
+          "no": 1,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 3 ayat (1) diubah, ayat (3) angka 2 diubah dan diantara angka 2 dan angka 3 disisip 1 (satu) angka yakni angka 2a dan angka 7 diubah, sehingga Pasal 3 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam",
+            "pasal": "3"
+          },
+          "pasal": [
+            {
+              "nomor": "3",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Susunan Organisasi SETDA terdiri-dari 3 (tiga) Asisten dan 8 (delapan) Biro;"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Asisten Pemerintahan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Asisten Keistimewaan Aceh, Pembangunan dan Ekonomi; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Asisten Administrasi Umum."
+                    }
+                  ],
+                  "teks": "Asisten sebagaimana dimaksud pada Pasal 3, ayat (1), adalah:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Biro Tata Pemerintahan;"
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Biro Hukum; 2a. Biro Hubungan Masyarakat;"
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Biro Administrasi Pembangunan;"
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Biro Perekonomian;"
+                    },
+                    {
+                      "label": "5",
+                      "teks": "Biro Keistimewaan dan Kesejahteraan Rakyat;"
+                    },
+                    {
+                      "label": "6",
+                      "teks": "Biro Organisasi; dan"
+                    },
+                    {
+                      "label": "7",
+                      "teks": "Biro Umum."
+                    }
+                  ],
+                  "teks": "Biro sebagaimana dimaksud pada Pasal 3, ayat (1) adalah:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Kelompok Jabatan Fungsional."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Asisten sebagaimana dimaksud pada Pasal 3, ayat (2), berada dibawah dan bertanggung jawab kepada SEKDA."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Biro-biro sebagaimana dimaksud pada Pasal 3, ayat (3), masing-masing dipimpin oleh seorang Kepala Biro yang berada dibawah dan bertanggung jawab kepada SEKDA melalui Asisten yang membidangi sesuai dengan bidang tugasnya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "no": 2,
+          "aksi": "ubah",
+          "instruksi": "Ketentuan Pasal 4 ayat (1) huruf B diubah dan ayat (3) huruf B diubah dan ditambah 1 (satu) huruf yakni huruf C, sehingga Pasal 4 berbunyi sebagai berikut:",
+          "target": {
+            "judul": "Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam",
+            "pasal": "4"
+          },
+          "pasal": [
+            {
+              "nomor": "4",
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Bagian Pemerintahan Umum dan Kependudukan, terdiri dari: a) Sub Bagian Tata Usaha Biro; b) Sub Bagian Ketentraman, Ketertiban dan Pertanahan; dan c) Sub Bagian Administrasi Kependudukan."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Otonomi Daerah, terdiri dari: a) Sub Bagian Pengembangan Otonomi Daerah; b) Sub Bagian Dekonsentrasi dan Tugas Pembantuan; dan c) Sub Bagian Pengendalian dan Evaluasi."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Pemerintahan Mukim dan Gampong, terdiri dari: a) Sub Bagian Pembinaan Perangkat Mukim dan Gampong; b) Sub Bagian Penataan Wilayah Mukim dan Gampong; dan c) Sub Bagian Pembinaan Keuangan Mukim dan Gampong."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Penataan, Pengembangan Perangkat Pemerintahan, terdiri dari: a) Sub Bagian Tata Batas dan Pengembangan Daerah; b) Sub Bagian Perangkat Pemerintahan; dan c) Sub Bagian Pemilu dan Pilkada. B. Biro Hukum, membawahi;"
+                    },
+                    {
+                      "label": "1",
+                      "teks": "Bagian Peraturan Perundang-Undangan, terdiri dari: a) Sub Bagian Qanun Aceh; b) Sub Bagian Peraturan Gubernur dan Kajian Peraturan Perundang-Undangan; dan c) Sub Bagian Keputusan Gubernur."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Pembinaan Hukum Kabupaten/Kota, terdiri dari: a) Sub Bagian Fasilitasi dan Konsultasi Hukum Kabupaten/Kota; b) Sub Bagian Evaluasi Produk Hukum Kabupaten/ Kota; dan c) Sub Bagian Klarifikasi Produk Hukum Kabupaten/ Kota."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Bantuan Hukum dan Kerjasama, terdiri dari: a) Sub Bagian Bantuan Hukum; b) Sub Bagian Penyelesaian Sengketa Hukum; dan c) Sub Bagian Naskah Kerjasama."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Sosialisasi dan Dokumentasi Hukum, terdiri dari: a) Sub Bagian Sosialisasi Produk Hukum; b) Sub Bagian Jaringan Dokumentasi dan Informasi Hukum; dan c) Sub Bagian Tata Usaha."
+                    }
+                  ],
+                  "teks": "Asisten Pemerintahan, terdiri-dari: A. Biro Tata Pemerintahan, membawahi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Bagian Agama dan Peran Ulama, terdiri dari: a) Sub Bagian Urusan Haji; b) Sub Bagian Kerjasama Ulama dan Umara; dan c) Sub Bagian Lembaga dan Pengkajian Keagamaan."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Pendidikan dan Kebudayaan, terdiri dari: a) Sub Bagian Administrasi Sarana dan Prasarana Kelembagaan; b) Sub Bagian Pembinaan Pendidikan Formal dan Informal; dan c) Sub Bagian Pembinaan Kebudayaan dan Adat Istiadat."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Kesejahteraan, terdiri dari: a) Sub Bagian Tata Usaha Biro; b) Sub Bagian Kesejahteraan Sosial; dan c) Sub Bagian Kesehatan."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Pembinaan Sosial, terdiri dari: a) Sub Bagian Pembinaan Pemberdayaan Perempuan; b) Sub Bagian Pembinaan Pemuda dan Olahraga; dan c) Sub Bagian Pembinaan Masyarakat. B. Biro Administrasi Pembangunan, membawahi;"
+                    },
+                    {
+                      "label": "1",
+                      "teks": "Bagian Pembinaan Administrasi Pembangunan, terdiri dari: a) Sub Bagian Tata Usaha Biro; b) Sub Bagian Administrasi Pembangunan Provinsi; dan c) Sub Bagian Administrasi Pembangunan Pembantuan dan Dekonsentrasi."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Administrasi Pembangunan Permukiman dan Infrastruktur, terdiri dari: a) Sub Bagian Pembangunan Perumahan dan Permukiman; b) Sub Bagian Pembangunan Sarana dan Prasarana; dan c) Sub Bagian Pembangunan Pengairan."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Pembinaan Pembangunan Lintas Kabupaten/Kota, terdiri dari: a) Sub Bagian Administrasi Pembangunan Kab/Kota; b) Sub Bagian Pengendalian Pembangunan Lintas Kab/Kota; dan c) Sub Bagian Evaluasi dan Pelaporan Pembangunan Kab/Kota."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Administrasi Tata Ruang, terdiri dari: a) Sub Bagian Tata Ruang Provinsi; b) Sub Bagian Tata Ruang Lintas Kab/Kota; dan c) Sub Bagian Kawasan Tertentu. C. Biro Perekonomian, membawahi;"
+                    },
+                    {
+                      "label": "1",
+                      "teks": "Bagian Administrasi Sarana Perekonomian, terdiri dari: a) Sub Bagian Tata Usaha Biro; b) Sub Bagian Perusahaan dan Transportasi; dan c) Sub Bagian Pengembangan Usaha, Koperasi dan UKM."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Pembinaan Sumber Daya dan Potensi Daerah, terdiri dari: a) Sub Bagian Pertanian dan Peternakan; b) Sub Bagian Kehutanan dan Perkebunan; dan c) Sub Bagian Perikanan dan Kelautan."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Pembinaan Industri, Perdagangan, Pertambangan dan Lingkungan Hidup, terdiri dari: a) Sub Bagian Industri dan Perdagangan; b) Sub Bagian Pertambangan dan Energi; dan c) Sub Bagian Lingkungan Hidup."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Pembinaan Kerjasama, terdiri dari: a) Sub Bagian Investasi; b) Sub Bagian Kerjasama Antar Daerah dan Negara; dan c) Sub Bagian Kerjasama Lembaga Non Pemerintahan."
+                    }
+                  ],
+                  "teks": "Asisten Keistimewaan Aceh, Pembangunan dan Ekonomi, terdiri dari: A. Biro Keistimewaan dan Kesejahteraan Rakyat, membawahi:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "1",
+                      "teks": "Bagian Kelembagaan, terdiri dari: a) Sub Bagian Tata Usaha Biro; b) Sub Bagian Kelembagaan Perangkat Daerah; dan c) Sub Bagian Perpustakaan."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Ketatalaksanaan, terdiri dari: a) Sub Bagian Tata Laksana Pemerintahan; b) Sub Bagian Tata Laksana Pembangunan; dan c) Sub Bagian Analisa dan Formasi Jabatan."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Akuntabilitas Kinerja, terdiri dari: a) Sub Bagian Perencanaan Strategis; b) Sub Bagian Perencanaan Kinerja; dan c) Sub Bagian Evaluasi dan Pelaporan Akuntabilitas Kinerja."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Kepegawaian, terdiri dari: a) Sub Bagian Pembinaan dan Pengembangan Pegawai; b) Sub Bagian Kesejahteraan Pegawai; dan c) Sub Bagian Umum dan Mutasi Pegawai. B. Biro Umum, membawahi;"
+                    },
+                    {
+                      "label": "1",
+                      "teks": "Bagian Tata Usaha, terdiri dari: a) Sub Bagian Tata Usaha Biro dan Persandian; b) Sub Bagian Pengelolaan Naskah Dinas; dan c) Sub Bagian Tata Usaha Pimpinan."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Rumah Tangga, terdiri dari: a) Sub Bagian Rumah Tangga Pimpinan; b) Sub Bagian Rumah Tangga Sekretariat; dan c) Sub Bagian Administrasi Aset Daerah."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Tata Usaha Keuangan Sekretariat, terdiri dari: a) Sub Bagian Belanja Langsung dan Belanja Tidak Langsung; b) Sub Bagian Keuangan Pimpinan; dan c) Sub Bagian Administrasi Keuangan."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Protokol, terdiri dari: a) Sub Bagian Tamu; b) Sub Bagian Keprotokolan; dan c) Sub Bagian Administrasi Perjalanan. C. Biro Hubungan Masyarakat, membawahi;"
+                    },
+                    {
+                      "label": "1",
+                      "teks": "Bagian Naskah dan Makalah Pimpinan, terdiri dari: a) Sub Bagian Naskah, Makalah dan Risalah; dan b) Sub Bagian Tata Usaha Biro."
+                    },
+                    {
+                      "label": "2",
+                      "teks": "Bagian Hubungan Media Masa dan Penyiaran, terdiri dari: a) Sub Bagian Hubungan Media Masa dan Penyiaran; dan b) Sub Bagian Peliputan."
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Bagian Analisis Berita, Publikasi dan Pelayanan Aspirasi Masyarakat, terdiri dari: a) Sub Bagian Pengolahan dan Analisis Berita; dan b) Sub Bagian Penerbitan, Publikasi dan Pelayanan Aspirasi Masyarakat."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Bagian Pengelolaan Informasi dan Dokumentasi, terdiri dari: a) Sub Bagian Pengendalian Informasi dan Dokumentasi; dan b) Sub Bagian Pengolahan Data dan Sistem Informasi Manajemen."
+                    }
+                  ],
+                  "teks": "Asisten Administrasi Umum, terdiri dari: A. Biro Organisasi, membawahi:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "pasal",
+      "nomor": "II",
+      "ayat": [
+        {
+          "nomor": null,
+          "teks": "Pada saat Qanun ini mulai berlaku, maka ketentuan yang mengatur Biro Hukum dan Hubungan Masyarakat, dan Biro Umum dan Protokol sebagaimana diatur dalam Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 04, Tambahan Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 04) dicabut dan dinyatakan tidak berlaku. Qanun ini mulai berlaku pada tanggal diundangkan."
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [],
+  "lampiran": [
+    {
+      "judul": "Lampiran — Bagan Susunan Organisasi dan Tata Kerja Sekretariat Daerah Aceh, Biro Umum, Biro Hukum, dan Biro Hubungan Masyarakat (hlm. 8–11)",
+      "isi": [
+        "Bagan Struktur Organisasi Sekretariat Daerah Aceh (hlm. 8), Biro Umum (hlm. 9), Biro Hukum (hlm. 10), dan Biro Hubungan Masyarakat (hlm. 11) terdapat pada salinan resmi PDF."
+      ],
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/f06dc675-d445-44f1-b0cd-0c09496a4986"
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "20 Desember 2012 / 6 Shafar 1434",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "20 Desember 2012 / 6 Shafar 1434",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

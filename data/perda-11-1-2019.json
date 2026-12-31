@@ -1,0 +1,387 @@
+{
+  "id": "perda-11-1-2019",
+  "slug": "perda-11-1-2019",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "1",
+  "tahun": 2019,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 1 Tahun 2019",
+  "judul": "Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022",
+  "singkatan": "Qanun Aceh 1/2019 RPJM Aceh 2017-2022",
+  "lembaran_negara": "Lembaran Aceh Tahun 2019 Nomor 9",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 1 Tahun 2019",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/d1ee198b-c53c-4abe-85c9-eaa088d29a57"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 April 2019. Lampiran dokumen RPJM Aceh Tahun 2017-2022 (hlm. 9-437) tersedia pada berkas PDF resmi.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding Between The Government of Republic of Indonesia and The Free Aceh Movement Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa untuk mencapai tujuan yang digariskan dalam Rencana Pembangunan Jangka Panjang Aceh Tahun 2012-2032, dipandang perlu untuk menyusun Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022 sebagai perwujudan Rencana Pembangunan Jangka Panjang Aceh Tahun 2012-2032 selama 5 (lima) tahun kedepan dan kelanjutan dari Rencana Pembangunan Jangka Menengah Aceh Tahun 2012-2017;",
+      "bahwa berdasarkan ketentuan Pasal 141 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, perencanaan pembangunan Aceh disusun secara komprehensif sebagai bagian dari sistem perencanaan pembangunan nasional dalam kerangka Negara Kesatuan Republik Indonesia dengan memperhatikan nilai-nilai Islam, sosial budaya, berkelanjutan dan berwawasan lingkungan, keadilan dan pemerataan serta kebutuhan;",
+      "bahwa berdasarkan ketentuan Pasal 264 ayat (1) Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, dan Pasal 15 ayat (4) Peraturan Pemerintah Nomor 8 Tahun 2008 tentang Tahapan, Tata Cara Penyusunan, Pengendalian dan Evaluasi Pelaksanaan Rencana Pembangunan Daerah, Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022 ditetapkan dengan Qanun;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a sampai dengan huruf d, perlu membentuk Qanun Aceh tentang Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) dan Pasal 18B Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 ;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional (lembaran Negara Republik Indonesia tahun 2004 Nomor 104, Tambahan lembaran Negara Republik Indonesia Nomor 4421);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 17 Tahun 2007 tentang Rencana Pembangunan Jangka Panjang Nasional Tahun 2005 - 2025 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 33, Tambahan Lembaran Negara Nomor 4700);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725)",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Presiden Nomor 2 Tahun 2015 tentang Rencana Pembangunan Jangka Menengah Nasional Tahun 2015-2019 (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 3);",
+      "Peraturan Menteri Dalam Negeri Nomor 86 Tahun 2016 tentang Tata Cara Perencanaan, Pengendalian dan Evaluasi Pembangunan Daerah, Tata Cara Evaluasi Rancangan Peraturan Daerah tentang Rencana Pembangunan Jangka Panjang Daerah dan Rencana Pembangunan Jangka Menengah Daerah, serta Tata Cara Perubahan Rencana Pembangunan Jangka Panjang Daerah, Rencana Pembangunan Jangka Menengah Daerah, dan Rencana Kerja Pemerintah Daerah (Berita Negara Republik Indonesia Tahun 2017 Nomor 1312);",
+      "Qanun Aceh Nomor 9 Tahun 2012 tentang Rencana Pembangunan Jangka Panjang Aceh Tahun 2012-2032 (Lembaran Aceh Tahun 2012 Nomor 9, Tambahan Lembaran Aceh Nomor 46);",
+      "Qanun Aceh Nomor 19 Tahun 2013 tentang Rencana Tata Ruang Wilayah Aceh Tahun 2013-2023 (Lembaran Aceh Tahun 2014 Nomor 1, Tambahan Lembaran Aceh Nomor 62);",
+      "Qanun Aceh Nomor 13 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Aceh (Lembaran Aceh Tahun 2016 Nomor 13, Tambahan Lembaran Aceh Nomor 87);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG RENCANA PEMBANGUNAN JANGKA MENENGAH ACEH TAHUN 2017-2022."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari wilayah Aceh sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip negara kesatuan Republik Indonesia berdasarkan UUD 1945 yang dipimpin oleh seorang Bupati /Walikota."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "4",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "5",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui Pemilihan Umum."
+                },
+                {
+                  "label": "6",
+                  "teks": "Wakil Gubernur adalah Wakil Gubernur Aceh."
+                },
+                {
+                  "label": "7",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat SKPA adalah Perangkat Pemerintah Aceh."
+                },
+                {
+                  "label": "8",
+                  "teks": "Visi adalah rumusan umum mengenai keadaan yang diinginkan pada akhir periode perencanaan."
+                },
+                {
+                  "label": "9",
+                  "teks": "Misi adalah rumusan umum mengenai upaya-upaya yang akan dilaksanakan untuk mewujudkan Visi."
+                },
+                {
+                  "label": "10",
+                  "teks": "Strategi adalah langkah-langkah berisikan program-program indikatif untuk mewujudkan Visi dan Misi."
+                },
+                {
+                  "label": "11",
+                  "teks": "Kebijakan adalah arah atau tindakan yang diambil oleh Pemerintah Aceh untuk mencapai tujuan."
+                },
+                {
+                  "label": "12",
+                  "teks": "Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022 yang selanjutnya disebut dengan RPJM Aceh adalah dokumen Perencanaan Pembangunan Aceh untuk periode 5 (lima) tahun terhitung sejak tahun 2017 sampai dengan tahun 2022."
+                },
+                {
+                  "label": "13",
+                  "teks": "Rencana Strategis SKPA Tahun 2017-2022 yang selanjutnya disebut Renstra-SKPA adalah Dokumen Perencanaan SKPA untuk periode 5 (lima) tahun, terhitung sejak tahun 2017 sampai dengan tahun 2022 yang berpedoman kepada RPJM Aceh."
+                },
+                {
+                  "label": "14",
+                  "teks": "Rencana Kerja Pemerintah Aceh yang selanjutnya disingkat RKPA adalah dokumen perencanaan Aceh untuk periode 1 (satu) tahun."
+                },
+                {
+                  "label": "15",
+                  "teks": "Rencana Pembangunan Jangka Menengah Kabupaten/Kota yang selanjutnya disebut dengan RPJM Kabupaten/Kota adalah dokumen perencanaan pembangunan Kabupaten/Kota untuk periode 5 (lima) tahun yang merupakan penjabaran Visi Misi dan program Bupati dan Wakil Bupati serta Walikota dan Wakil Walikota hasil pemilihan tahun 2017 dan tahun 2018."
+                },
+                {
+                  "label": "16",
+                  "teks": "Badan Perencanaan Pembangunan Daerah Aceh yang selanjutnya disebut Bappeda Aceh adalah SKPA sebagai unsur penunjang urusan pemerintahan bidang perencanaan, serta penelitian dan pengembangan."
+                },
+                {
+                  "label": "17",
+                  "teks": "Kepala Bappeda Aceh adalah Kepala SKPA yang bertanggungjawab terhadap pelaksanaan tugas dan fungsi perencanaan, serta penelitian dan pengembangan di Aceh."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "RENCANA PEMBANGUNAN JANGKA MENENGAH ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "RPJM Aceh merupakan penjabaran visi, misi dan program Gubernur Aceh hasil pemilihan Gubernur dan Wakil Gubernur pada tahun 2017."
+            },
+            {
+              "nomor": 2,
+              "teks": "RPJM Aceh sebagaimana dimaksud pada ayat (1) memuat tujuan, sasaran, strategi, arah kebijakan Pembangunan Aceh dan keuangan Aceh serta program SKPA dan lintas SKPA yang disertai dengan kerangka pendanaan bersifat indikatif untuk jangka 5 (lima) tahun."
+            },
+            {
+              "nomor": 3,
+              "teks": "RPJM Aceh sebagaimana dimaksud pada ayat (2) disusun dengan berpedoman pada Rencana Pembangunan Jangka Panjang Aceh, Rencana Tata Ruang Wilayah Aceh dan Rencana Pembangunan Jangka Menengah Nasional."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Sistematika RPJM Aceh sebagaimana dimaksud dalam Pasal 2 disusun sebagai berikut: SISTEMATIKA_PLACEHOLDER"
+            },
+            {
+              "nomor": 2,
+              "teks": "RPJM Aceh sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "SKPA dalam menyusun Renstra-SKPA dan seluruh pemangku kepentingan di Aceh dalam melaksanakan kegiatan pembangunan selama kurun waktu 2017-2022;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemerintah Kabupaten/Kota dalam menyusun RPJM Kabupaten/Kota."
+                },
+                {
+                  "label": "c",
+                  "teks": "Pemerintah Aceh dalam penyusunan RKPA setiap tahunnya."
+                }
+              ],
+              "teks": "RPJM Aceh sebagaimana dimaksud dalam Pasal 3 ayat (2) menjadi pedoman:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "RPJM Aceh dilaksanakan oleh Gubernur dan SKPA dalam rangka penyelenggaraan pembangunan di Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENGENDALIAN DAN EVALUASI PERENCANAAN PEMBANGUNAN ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur melakukan pengendalian dan evaluasi terhadap perencanaan pembangunan Aceh lingkup Aceh dan antar Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kebijakan perencanaan pembangunan Aceh; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelaksanaan rencana pembangunan Aceh."
+                }
+              ],
+              "teks": "Pengendalian dan evaluasi sebagaimana dimaksud pada ayat (1) meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai tata cara pengendalian dan evaluasi sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PERUBAHAN RENCANA PEMBANGUNAN JANGKA MENENGAH ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "hasil pengendalian dan evaluasi menunjukkan bahwa proses perumusan tidak sesuai dengan tahapan dan tata cara penyusunan rencana pembangunan daerah sebagaimana diatur dalam peraturan perundang-undangan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "hasil pengendalian dan evaluasi menunjukan bahwa substansi yang dirumuskan, tidak sesuai dengan peraturan perundang-undangan; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "terjadi perubahan yang mendasar."
+                }
+              ],
+              "teks": "Perubahan RPJM Aceh dapat dilakukan apabila:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Dalam rangka efektivitas, perubahan RPJM Aceh sebagaimana dimaksud pada ayat (1) huruf a dan huruf b tidak dapat dilakukan apabila sisa masa berlaku RPJM Aceh kurang dari 3 (tiga) tahun."
+            },
+            {
+              "nomor": 3,
+              "teks": "Perubahan yang mendasar sebagaimana dimaksud pada ayat (1) huruf c, mencakup antara lain terjadinya bencana alam, goncangan politik, krisis ekonomi, konflik sosial budaya, gangguan keamanan, pemekaran daerah, atau perubahan kebijakan nasional."
+            },
+            {
+              "nomor": 4,
+              "teks": "Perubahan RPJM Aceh sebagaimana dimaksud pada ayat (1) ditetapkan dengan Qanun Aceh."
+            },
+            {
+              "nomor": 5,
+              "teks": "Perubahan RPJM Aceh sebagaimana dimaksud pada ayat (1) menjadi pedoman RKPA dan perubahan Renstra-SKPA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada saat Qanun ini mulai berlaku, dokumen perencanaan pembangunan Aceh yang telah disusun dan ditetapkan, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Qanun Aceh ini."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pada saat Qanun Aceh ini mulai berlaku, maka RPJM Aceh menjadi pedoman penyusunan rencana pembangunan sampai tahun 2022 dan dapat dijadikan sebagai RPJM Aceh Transisi untuk dipedomani dalam penyusunan RKPA tahun 2023 sebelum ditetapkannya RPJM Aceh Tahun 2023-2028."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [],
+  "lampiran": [
+    {
+      "judul": "Lampiran: Rencana Pembangunan Jangka Menengah Aceh Tahun 2017-2022",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/d1ee198b-c53c-4abe-85c9-eaa088d29a57",
+      "isi": "Memuat dokumen lengkap RPJM Aceh Tahun 2017-2022 (hlm. 9 sampai 437 berkas PDF resmi)."
+    }
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 April 2019 M / 28 Rajab 1440 H",
+      "jabatan": "Plt. GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 April 2019 M / 28 Rajab 1440 H",
+      "jabatan": "Plt. SEKRETARIS DAERAH ACEH",
+      "nama": "HELVIZAR"
+    }
+  }
+}

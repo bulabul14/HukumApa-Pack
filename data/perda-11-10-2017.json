@@ -1,0 +1,3412 @@
+{
+  "id": "perda-11-10-2017",
+  "slug": "perda-11-10-2017",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "10",
+  "tahun": 2017,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 10 Tahun 2017",
+  "judul": "Tanaman Pangan dan Hortikultura",
+  "singkatan": "Qanun Aceh 10/2017 Tanaman Pangan & Hortikultura",
+  "lembaran_negara": "Lembaran Aceh Tahun 2017 Nomor 10, Tambahan Lembaran Aceh Nomor 94",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 10 Tahun 2017",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/24b8cfed-89c2-4e8d-9933-879bc6c2af9b"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Desember 2017.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota Kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of Understanding between The Government of Republic of Indonesia and the Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa tanaman pangan dan hortikulturamerupakan karunia Allah SWT yang perlu dikelola dan dimanfaatkan bagi sebesar-besar kemakmuran masyarakat Aceh;",
+      "bahwa tanaman pangan dan hortikultura sangat berkaitan dengan upaya pencapaian ketahanan dan kedaulatan pangan, dan sesuai arahan Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman dan Undang-Undang Nomor 13 Tahun 2010 tentang Hortikultura perlunya dilakukan pengaturan tanaman pangan dan hortikultura;",
+      "bahwa berdasarkan pertimbangan huruf a, huruf b, dan huruf c, perlu membentuk Qanun Aceh tentang TanamanPangan dan Hortikultura;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman (Lembaran Negara Tahun 1992 Nomor 46, Tambahan Lembaran Negara Nomor 3478);",
+      "Undang-Undang Nomor 29 Tahun 2000 tentang Perlindungan Varietas Tanaman (Lembaga Negara Republik Indonesia Tahun 2000 Nomor 241, Tambahan Lembaran Negara Nomor 4043);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 16 Tahun 2006 tentang Sistem Penyuluhan Pertanian, Perikanan, dan Kehutanan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 92, Tambahan Lembaran Negara Republik Indonesia Nomor 4660);",
+      "Undang-Undang Nomor 13 Tahun 2010 tentang Hortikultura (Lembaran Negara Tahun 2010 Nomor 132, Tambahan Lembaran Negara Nomor 5170);",
+      "Undang-Undang Nomor 18 Tahun 2012 tentang Pangan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 227, Tambahan Lembaran Negara Republik Indonesia Nomor 5360);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 2014 tentang Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 68 Tahun 2002 tentang Ketahanan Pangan (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 142, Tambahan Lembaran Negara Republik Indonesia Nomor 4254);",
+      "Peraturan Pemerintah Nomor 18 Tahun 2010 tentang Usaha Budidaya Tanaman (Lembaran Negara Tahun 2010 Nomor 24, Tambahan Lembaran Negara Nomor 5176);",
+      "Peraturan Pemerintah Nomor 3 Tahun 2015 tentang Kewenangan Pemerintah Yang Bersifat Nasional di Aceh (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 28, Tambahan Lembaran Negara Republik Indonesia Nomor 5659);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG TANAMAN PANGAN DAN HORTIKULTURA."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah Daerah Provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/ Walikota."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan perangkat daerah Aceh."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara Pemerintahan Daerah Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "5",
+                  "teks": "Gubernur adalah Kepala Pemerintahan Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "6",
+                  "teks": "Bupati/Walikota adalah Kepala Pemerintahan Daerah Kabupaten/Kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur dan adil."
+                },
+                {
+                  "label": "7",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "8",
+                  "teks": "Dewan Perwakilan Rakyat Kabupaten/Kota yang selanjutnya disingkat DPRK adalah unsur penyelenggara pemerintahan Kabupaten/Kota yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "9",
+                  "teks": "Tanaman Pangan adalah kelompok tanaman yang berfungsi sebagai sumber karbohidrat dan protein."
+                },
+                {
+                  "label": "10",
+                  "teks": "Hortikultura adalah segala hal yang berkaitan dengan buah, sayuran, bahan obat nabati, dan florikultura, termasuk di dalamnya jamur, lumut, dan tanaman air yang berfungsi sebagai sayuran, bahan obat nabati, dan/atau bahan estetika."
+                },
+                {
+                  "label": "11",
+                  "teks": "Tanaman Hortikultura adalah tanaman yang menghasilkan buah, sayuran, bahan obat nabati, florikultura, termasuk di dalamnya jamur, lumut, dan tanaman air yang berfungsi sebagai sayuran, bahan obat nabati, dan/atau bahan estetika."
+                },
+                {
+                  "label": "12",
+                  "teks": "Produk Hortikultura adalah semua hasil yang berasal dari tanaman hortikultura yang masih segar atau yang telah diolah."
+                },
+                {
+                  "label": "13",
+                  "teks": "Benih Tanaman Pangan dan Hortikultura yang selanjutnya disingkat Benih adalah tanaman pangan dan hortikultura atau bagiannya yang digunakan untuk memperbanyak dan/atau mengembangbiakkan tanaman pangan dan hortikultura."
+                },
+                {
+                  "label": "14",
+                  "teks": "Pemuliaan Tanaman Pangan dan Hortikultura yang selanjutnya disingkat Pemuliaan adalah rangkaian kegiatan untuk mempertahankan kemurnian jenis dan/atau varietas yang sudah ada atau menghasilkan jenis dan/atau varietas baru tanaman pangan dan hortikultura yang lebih baik."
+                },
+                {
+                  "label": "15",
+                  "teks": "Varietas Tanaman Pangan dan Hortikultura adalah bagian dari suatu jenis tanaman pangan dan hortikultura yang ditandai oleh bentuk tanaman, pertumbuhan, daun, bunga, buah, biji, dan sifat-sifat lain yang dapat dibedakan dalam jenis yang sama."
+                },
+                {
+                  "label": "16",
+                  "teks": "Usaha Tanaman Pangan dan Hortikultura adalah semua kegiatan untuk menghasilkan produk dan/atau menyelenggarakan jasa yang berkaitan dengan tanaman pangan dan hortikultura."
+                },
+                {
+                  "label": "17",
+                  "teks": "Jasa Tanaman Pangan dan Hortikultura adalah kegiatan berupa usaha dan pelayanan yang menyebabkan produk, fasilitas, atau kemanfaatan lainnya dari tanaman pangan dan hortikultura dapat dinikmati."
+                },
+                {
+                  "label": "18",
+                  "teks": "Unit Usaha Budidaya Tanaman Pangan dan Hortikultura adalah satuan lahan tempat terselenggaranya kegiatan membudidayakan tanaman pangan dan hortikultura pada tanah dan/atau media tanam lainnya dalam ekosistem yang sesuai dengan bantuan ilmu pengetahuan dan teknologi."
+                },
+                {
+                  "label": "19",
+                  "teks": "Organisme Pengganggu Tumbuhan yang selanjutnya disingkat OPT adalah semua organisme yang dapat merusak, mengganggu kehidupan, atau menyebabkan kematian tumbuhan."
+                },
+                {
+                  "label": "20",
+                  "teks": "Bahan Pengendali OPT adalah bahan kimia sintetik, bahan alami atau bukan sintetik, jasad hidup, dan bahan lainnya yang digunakan untuk mengendalikan OPT dalam usaha hortikultura."
+                },
+                {
+                  "label": "21",
+                  "teks": "Distribusi Tanaman Pangan dan Hortikultura yang selanjutnya disingkat Distribusi adalah kegiatan penyaluran, pembagian, dan pengiriman produk pertanian tanaman pangan dan hortikultura dari tempat produksi sampai di pasar dan/atau konsumen."
+                },
+                {
+                  "label": "22",
+                  "teks": "Pupuk adalah bahan kimia atau organisme yang berperan dalam penyediaan unsur hara bagi keperluan tanaman secara langsung atau tidak langsung."
+                },
+                {
+                  "label": "23",
+                  "teks": "Pestisida adalah zat atau senyawa kimia, zat pengatur dan perangsang tumbuh, bahan lain, serta organisme renik, atau virus yang digunakan untuk melakukan perlindungan tanaman."
+                },
+                {
+                  "label": "24",
+                  "teks": "Kearifan Lokal adalah nilai, cara, atau kebiasaan hidup yang dipelihara dan diwarisi secara turun temurun."
+                },
+                {
+                  "label": "25",
+                  "teks": "Pelaku Usaha adalah adalah setiap orang atau badan usaha, baik yang berbentuk badan hukum maupun bukan badan hukum yang didirikan dan berkedudukan atau melakukan kegiatan menyediakan bahan baku, proses pengolahan bahan baku, dan memasarkan produk dalam wilayah Aceh, baik sendiri maupun bersama-sama melalui perjanjian menyelenggarakan kegiatan usaha dalam berbagai bidang ekonomi."
+                },
+                {
+                  "label": "26",
+                  "teks": "Setiap Orang adalah orang perseorangan atau korporasi, baik yang berbadan hukum maupun yang tidak berbadan hukum."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksudkan dengan “keislaman” adalah penyelenggaraan tanaman pangan dan hortikultura sesuai dengan syariat Islam."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kemanfaatan” adalah penyelenggaraan tanaman pangan dan hortikultura untuk memberikan manfaat yang sebesar-besarnya bagi kesejahteraan dan mutu hidup rakyat, baik generasi kini maupun generasi masa depan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keadilan” adalah penyelenggaraan tanaman pangan dan hortikultura harus mencerminkan keadilan secara proporsional bagi setiap warga negara tanpa terkecuali."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “keterbukaan dan akuntabilitas” adalah tanaman pangan dan hortikultura yang diselenggarakan dengan memberikan akses yang seluas-luasnya kepada masyarakat untuk mendapatkan informasi yang berkaitan dengan penyelenggaraan tanaman pangan dan hortikultura."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kebersamaan dan gotong-royong” adalah penyelenggaraan tanaman pangan dan hortikultura yang diselenggarakan secara bersama-sama baik antara Pemerintah Aceh dan pemerintah Kabupaten/Kota, pemilik lahan, petani, kelompok tani, dan dunia usaha untuk meningkatkan kesejahteraan petani."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “partisipatif” adalah penyelenggaraan tanaman pangan dan hortikultura yang melibatkan masyarakat dalam perencanaan, pembiayaan, dan pengawasan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kelestarian lingkungan” adalah penyelenggaraan tanaman pangan dan hortikultura harus memperhatikan kelestarian lingkungan dan ekosistemnya dalam rangka mewujudkan pembangunan yang berkelanjutan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “kehati-hatian” adalah penyelenggaraan tanaman pangan dan hortikultura harus dilaksanakan dengan penuh kehati-hatian dari berbagai potensi yang mengancam lingkungan dan kesehatan masyarakat. Hurufi Yang dimaksud dengan “kearifan lokal” adalah penyelenggaraan tanaman pangan dan hortikulturaharus mempertimbangkan karakteristik sosial, ekonomi, dan budaya serta nilai-nilai luhur yang berlaku dalam tata kehidupan masyarakat setempat. Hurufj Yang dimaksud dengan “nilai ekonomi” adalah penyelenggaraan tanaman pangan dan hortikultura harus memberikan manfaat secara ekonomi bagi masyarakat."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "keterbukaan dan akuntabilitas;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kebersamaan dan gotong royong;"
+                },
+                {
+                  "label": "f",
+                  "teks": "partisipatif;"
+                },
+                {
+                  "label": "g",
+                  "teks": "kelestarian lingkungan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kehati-hatian;"
+                },
+                {
+                  "label": "i",
+                  "teks": "kearifan lokal:dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "nilai ekonomi."
+                }
+              ],
+              "teks": "Penyelenggaraan — Tanaman Pangan dan Hortikultura dilaksanakan berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mengelola dan mengembangkan sumber daya Tanaman Pangan dan Hortikultura secara optimal, bertanggung jawab, dan lestari;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memenuhi kebutuhan, keinginan, selera, estetika, dan budaya masyarakat terhadap produk dan jasa Tanaman Pangan dan Hortikultura;"
+                },
+                {
+                  "label": "c",
+                  "teks": "meningkatkan dan memperluas penganekaragaman produksi, produktivitas, kualitas, nilai tambah, daya saing, dan pangsa pasar;"
+                },
+                {
+                  "label": "d",
+                  "teks": "meningkatkan konsumsi produk dan pemanfaatan jasa Tanaman Pangan dan Hortikultura;"
+                },
+                {
+                  "label": "e",
+                  "teks": "menyediakan dan mendorong perluasan dan pemerataan lapangan kerja dan kesempatan usaha;"
+                },
+                {
+                  "label": "f",
+                  "teks": "memberikan perlindungan dan meningkatkan pendapatan serta taraf hidup petani Tanaman Pangan dan Hortikultura;"
+                },
+                {
+                  "label": "g",
+                  "teks": "memberikan perlindungan kepada Pelaku Usaha, dan konsumen Tanaman Pangan dan Hortikultura;"
+                },
+                {
+                  "label": "h",
+                  "teks": "meningkatkan sumber pendapatan daerah; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "meningkatkan kesehatan, kesejahteraan, dan kemakmuran rakyat."
+                }
+              ],
+              "teks": "Penyelenggaraan Tanaman Pangan dan Hortikultura bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengelolaan sumber daya;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengembangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "distribusi, perdagangan, pemasaran, dan konsumsi;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pembiayaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "sistem informasi;"
+                },
+                {
+                  "label": "g",
+                  "teks": "penelitian dan pengembangan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pemberdayaan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "kelembagaan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "pengawasan; dan"
+                },
+                {
+                  "label": "k",
+                  "teks": "peran serta masyarakat."
+                }
+              ],
+              "teks": "Lingkup pengaturan penyelenggaraan Tanaman Pangan dan Hortikultura meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PERENCANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota melakukan perencanaan Tanaman Pangan dan Hortikultura sebagai bagian integral dari perencanaan pembangunan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Perencanaan sebagaimana dimaksud pada ayat (1) diselenggarakan dengan melibatkan masyarakat."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyelenggaraan perencanaan sebagaimana dimaksud pada ayat (2) disusun di tingkat Aceh dan/atau Kabupaten/Kota."
+            },
+            {
+              "nomor": 4,
+              "teks": "Perencanaan Tanaman Pangan dan Hortikultura Aceh dilakukan dengan memperhatikan rencana pembangunan Aceh serta kebutuhan dan usulan Kabupaten/Kota."
+            },
+            {
+              "nomor": 5,
+              "teks": "Perencanaan Tanaman Pangan dan Hortikultura Kabupaten/Kota dilakukan dengan memperhatikan rencana pembangunan Kabupaten/Kota."
+            },
+            {
+              "nomor": 6,
+              "teks": "Perencanaan Tanaman Pangan dan Hortikultura ditetapkan dalam rencana pembangunan jangka panjang, rencana jangka menengah, dan rencana tahunan Aceh dan Kabupaten/Kota sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Perencanaan Tanaman Pangan dan Hortikultura diwujudkan dalam rencana Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "rencana tanaman pangan dan hortikultura Aceh; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "rencana tanaman pangan dan hortikultura Kabupaten/Kota."
+                }
+              ],
+              "teks": "Rencana Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) terdiri atas:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Rencana Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (2) disusun oleh Gubernur atau Bupati/Walikota sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Rencana Tanaman Pangan dan Hortikultura Aceh menjadi acuan dalam menyusun Rencana Tanaman Pangan dan Hortikultura Kabupaten/Kota."
+            },
+            {
+              "nomor": 5,
+              "teks": "Rencana Tanaman Pangan dan Hortikultura Aceh dan Kabupaten/Kota menjadi pedoman bagi Pelaku Usaha dalam pengembangan Tanaman Pangan dan Hortikultura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENGELOLAAN SUMBER DAYA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "sumber daya manusia;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "sumber daya alam; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "sumber daya buatan."
+                    }
+                  ],
+                  "teks": "Sumber daya Tanaman Pangan dan Hortikultura terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Sumber daya manusia sebagaimana dimaksud pada ayat (1) huruf a terdiri atas petani, Pelaku Usaha, penyuluh Tanaman Pangan dan Hortikultura, dan pihak lain yang terkait dalam kegiatan pelayanan dan usaha Tanaman Pangan dan Hortikultura."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "lahan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "iklim; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "sumber daya air."
+                    }
+                  ],
+                  "teks": "Sumber daya alam sebagaimana dimaksud pada ayat (1) huruf b berupa:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Sumber daya buatan sebagaimana dimaksud pada ayat (1) huruf c berupa prasarana dan sarana Tanaman Pangan dan Hortikultura."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Sumber Daya Manusia",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan dan Pemerintah Kabupaten/Kota berkewajiban meningkatkan keahlian dan keterampilan sumber daya manusia Tanaman Pangan dan Hortikultura untuk memenuhi standar kompetensi."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Standar kompetensi sebagaimana dimaksud pada ayat (1) dilakukan melalui pendidikan dan pelatihan secara berjenjang."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Selain Pemerintah Aceh dan Pemerintah Kabupaten/Kota, badan usaha yang terakreditasi dapat melakukan pendidikan dan pelatihan sebagaimana dimaksud pada ayat (2)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Untuk memenuhi standar kompetensi sebagaimana dimaksud pada ayat (1) dapat melalui sertifikasi kompetensi."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Sertifikasi kompetensi dilakukan oleh lembaga yang terakreditasi sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Ketentuan lebih lanjut mengenai standarisasi kompetensi Sumber Daya Manusia Tanaman Pangan Hortikultura Aceh ditetapkan dalam Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan dan Pemerintah Kabupaten/Kota berkewajiban menyelenggarakan penyuluhan Tanaman Pangan dan Hortikultura."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelaku Usaha dapat menyelenggarakan penyuluhan Tanaman Pangan dan Hortikultura."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyuluhan Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan oleh Penyuluh bersertifikat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota dalam penyelenggaraan penyuluhan Tanaman Pangan dan Hortikultura menyediakan paling sedikit satu orang penyuluh pegawai negeri sipil atau paling sedikit satu orang penyuluh swasta dan/atau swadaya di setiap gampong atau nama lain yang termasuk di dalam kawasan Tanaman Pangan dan Hortikultura."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penyelenggaraan penyuluhan Tanaman Pangan dan Hortikultura dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Sumber Daya Alam",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Lahan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "10",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3)",
+                      "isi": [
+                        {
+                          "teks": "Pengembangan penggunaan media tanam selain tanah, harus memastikan ramah lingkungan dan tidak menimbulkan implikasi negatif bagi manusia dan alam."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (4)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Lahan budidaya Tanaman Pangan dan Hortikultura terdiri atas lahan terbuka dan lahan tertutup yang menggunakan tanah dan/atau media tanam lainnya."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Lahan budidaya Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) wajib dilindungi, dipelihara, dipulihkan, serta ditingkatkan fungsinya oleh Pelaku Usaha."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Ketentuan lebih lanjut mengenai tata cara penyelenggaraan lahan budidaya Tanaman Pangan dan Hortikultura diatur dalam Peraturan Gubernur."
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "peringatan secara tertulis;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "denda administratif;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "penghentian sementara kegiatan;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "pencabutan izin; dan/atau"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "penutupan usaha."
+                        }
+                      ],
+                      "teks": "Pelaku Usaha yang melanggar ketentuan sebagaimana dimaksud pada ayat (2) dikenakan sanksi administratif berupa:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Iklim",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "11",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban memantau, mengevaluasi, memprakirakan, mendokumentasikan, dan memetakan pola iklim untuk pengembangan usaha Tanaman Pangan dan Hortikultura."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Hasil pemantauan, evaluasi, prakiraan, dokumentasi, dan pemetaan pola iklim sebagaimana dimaksud pada ayat (1) disosialisasikan secara terbuka kepada masyarakat."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Hasil pemantauan, evaluasi, prakiraan, dokumentasi, dan pemetaan pola iklim sebagaimana dimaksud pada ayat (1) menjadi acuan perencanaan dan pengembangan usaha Tanaman Pangan dan Hortikultura."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "12",
+                  "penjelasan": [],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Pemerintah Aceh dapat menyediakan bantuan kepada Pelaku Usaha mikro dan kecil yang mengalami gagal panen akibat bencana yang disebabkan oleh perubahan pola iklim sesuai dengan kemampuan keuangan Aceh."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Sumber Daya Air",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "13",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "memberikan jaminan ketersediaan air untuk usaha Tanaman Pangan dan Hortikultura;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "menetapkan rencana alokasi air untuk usaha Tanaman Pangan dan Hortikultura; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "melindungi daerah tangkapan air yang menjadi sumber pengairan bagi usaha Tanaman Pangan dan Hortikultura."
+                        }
+                      ],
+                      "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota bertanggung jawab:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Ketersediaan air sebagaimana dimaksud pada ayat (1) huruf a harus memenuhi persyaratan baku mutu air."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Alokasi air sebagaimana dimaksud pada ayat (1) huruf b dilakukan pemanfaatan secara bersama-sama dengan keperluan lainnya secara efisien oleh Pelaku Usaha dengan tetap mengutamakan kebutuhan pokok sehari-hari masyarakat."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Ketentuan lebih lanjut mengenai tata cara penyedian air sebagaimana dimaksud pada ayat (1), ayat (2) dan (3) diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Sumber Daya Buatan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jaringan irigasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pengolah limbah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jalan penghubung dari lokasi budidaya ke lokasi pasca panen sampai ke pasar;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelabuhan dan area transit;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tenaga listrik dan jaringannya sampai ke lokasi pascapanen;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "jaringan komunikasi sampai ke lokasi budidaya;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "gudang yang memenuhi persyaratan teknis;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "rumah atau penaung tanaman yang memenuhi persyaratan teknis;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "gudang berpendingin;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "bangsal penanganan pasca panen yang memenuhi persyaratan teknis; dan"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pasar."
+                    }
+                  ],
+                  "teks": "Prasarana Tanaman Pangan dan Hortikultura terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Prasarana Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) dibangun secara terintegrasi dan terencana."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "bernih bermutu dari varietas unggul;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pupuk yang tepat dan ramah lingkungan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "zat pengatur tumbuh yang tepat dan ramah lingkungan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "bahan pengendali OPT yang ramah lingkungan; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "alat dan mesin yang menunjang hortikultura."
+                    }
+                  ],
+                  "teks": "Sarana Tanaman Pangan dan Hortikultura terdiri atas:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penggunaan sarana Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) dikembangkan dengan teknologi yang memperhatikan kondisi iklim, kondisi lahan, dan ramah lingkungan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Sarana Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) yang diedarkan wajib memenuhi standar mutu dan terdaftar sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Produsen dan/atau distributor alat dan mesin Tanaman Pangan dan Hortikultura wajib melakukan sosialisasi mengenai tata cara penggunaan, keselamatan, pemeliharaan, perbaikan alat dan mesin."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Setiap Orang yang melakukan pengadaan, pengedaran, dan penggunaan sarana Tanaman Pangan dan Hortikultura wajib memperhatikan keselamatan dan sosial budaya masyarakat, sistem budidaya tanaman, sumber daya alam, kekayaan hayati lokal setempat dan/atau fungsi lingkungan."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "peringatan secara tertulis;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "denda administratif;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penghentian sementara kegiatan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penarikan produk dari peredaran; dan/atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pencabutan izin usaha."
+                    }
+                  ],
+                  "teks": "Pelaku Usaha dan/atau Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (3) dan ayat (5) dikenakan sanksi administratif berupa:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh memberikan insentif kepada Pelaku Usaha untuk memproduksi sarana Tanaman Pangan dan Hortikultura yang belum diproduksi di Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Insentif sebagaimana dimaksud pada ayat (1) berupa kemudahan perizinan, kemudahan fasilitas, dan/atau kemudahan akses pembiayaan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan lebih lanjut mengenai insentif kepada Pelaku Usaha diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PENGEMBANGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Tanaman Pangan dan Hortikultura dilaksanakan dalam wilayah tersendiri, bertumpang sari dengan tanaman lain, dan/atau berintegrasi dengan wilayah usaha lainnya."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penyelenggara Tanaman Pangan dan Hortikultura ditetapkan berdasarkan Rencana Tata ruang wilayah Aceh."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyelenggaraan Tanaman Pangan dan Hortikultura dilaksanakan di luar zona inti Kawasan Konservasi."
+            },
+            {
+              "nomor": 4,
+              "teks": "Penetapan tata ruang wilayah dalam kaitan dengan pengembangan Tanaman Pangan dan Hortikultura wajib menjamin terpeliharanya kelestarian sumber daya alam, fungsi lingkungan, dan keselamatan masyarakat, serta selaras dengan kepentingan kegiatan lain."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam hal terjadi perubahan tata ruang wilayah yang mengakibatkan alih fungsi kawasan Tanaman Pangan dan Hortikultura, Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota menyediakan terlebih dahulu kawasan pengganti yang setara."
+            },
+            {
+              "nomor": 6,
+              "teks": "Ketentuan lebih lanjutnya mengenai kawasan pengganti sebagaimana dimaksud pada ayat (5) diatur dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota memfasilitasi penyelenggaraan Tanaman Pangan dan Hortikultura yang berintegrasi dengan kegiatan lain."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kemudahan perizinan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemanfaatan lahan."
+                }
+              ],
+              "teks": "Fasilitasi sebagaimana dimaksud pada ayat (1) antara lain:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota menetapkan produk unggulan yang akan dikembangkan di dalam Kawasan Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 2,
+              "teks": "Produk unggulan sebagaimana dimaksud pada ayat (1) dapat diusulkan oleh Pelaku Usaha."
+            },
+            {
+              "nomor": 3,
+              "teks": "Produk unggulan sebagaimana dimaksud pada ayat (1)dan ayat (2) harus memiliki potensi daya saing dan memperhatikan kearifan lokal."
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memiliki peran dan kontribusi dalam perekonomian; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "dikembangkan dalam suatu kawasan pengembangan."
+                }
+              ],
+              "teks": "Produk Tanaman Pangan dan Hortikultura yang dapat ditetapkan sebagai produk unggulan, apabila memenuhi persyaratan sebagai berikut:"
+            },
+            {
+              "nomor": 5,
+              "teks": "Selain persyaratan sebagaimana dimaksud pada ayat (4), jenis komoditas dengan keunggulan spesifik dapat ditetapkan sebagai produk unggulan."
+            },
+            {
+              "nomor": 6,
+              "teks": "Produk unggulan spesifik sebagaimana dimaksud pada ayat (5) merupakan komoditas eksotik, unik, dan khas lokal."
+            },
+            {
+              "nomor": 7,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "prasarana dan sarana Tanaman Pangan dan Hortikultura yang dibutuhkan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "distribusi dan pemasaran di dalam negeri atau ke luar negeri;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pembiayaan; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "penelitian dan pengembangan teknologi."
+                }
+              ],
+              "teks": "Terhadap produk unggulan Tanaman Pangan dan Hortikultura yang telah ditetapkan, Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota wajib menjamin ketersediaan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Produk unggulan Tanaman Pangan dan Hortikultura terdiri atas produk unggulan Aceh dan produk unggulan Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mempunyai nilai Produk Domestik Regional Bruto, unit usaha, dan/atau tenaga kerja terbesar dari masing-masing kelompok komoditas Tanaman Pangan dan Hortikultura."
+                },
+                {
+                  "label": "b",
+                  "teks": "Telah dikembangkan dalam lintas wilayah Kabupaten/Kota untuk produk unggulan Aceh dan telah dikembangkan dalam satu atau lintas wilayah kecamatan untuk produk unggulan Kabupaten/Kota."
+                }
+              ],
+              "teks": "Produk unggulan Aceh dan Kabupaten/Kota memenuhi persyaratan:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Produk unggulan Aceh dan Kabupaten/Kota yang dikembangkan dengan memerhatikan Qanun Aceh tentang Rencana Tata Ruang Wilayah Aceh dan Qanun Kabupaten/Kota tentang Rencana Tata Ruang Wilayah Kabupaten/Kota serta Rencana Strategis Aceh dan Rencana Strategis Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "produk unggulan spesifik Aceh; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "produk unggulan spesifik Kabupaten/Kota."
+                }
+              ],
+              "teks": "Produk unggulan Tanaman Pangan dan Hortikultura spesifik sebagaimana dimaksud dalam Pasal 18 ayat (5) terdiri atas:"
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "rekomendasi hasil analisis komoditas spesifik dari Lembaga yang Kompeten;"
+                },
+                {
+                  "label": "b",
+                  "teks": "sesuai dengan agro ekosistem daerah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "memiliki potensi peningkatan Produk Domestik Regional Broto (PDRB);"
+                },
+                {
+                  "label": "d",
+                  "teks": "menyerap tenaga kerja;"
+                },
+                {
+                  "label": "e",
+                  "teks": "diminati pasar;"
+                },
+                {
+                  "label": "f",
+                  "teks": "sebagai substitusi impor; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "dapat dikembangkan menuju kemandirian berbasis sumber daya lokal."
+                }
+              ],
+              "teks": "Produk unggulan spesifik Aceh dan Produk unggulan spesifik Kabupaten/Kota sebagaimana dimaksud pada ayat (1) didasarkan pada:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Usulan produk unggulan Aceh atau produk unggulan Kabupaten/Kota disampaikan oleh Pelaku Usaha kepada Pemerintah Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Ketentuan lebih lanjut mengenai tata cara penyampaian produk unggulan diatur dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Penetapan produk unggulan Aceh dan Kabupaten/Kota dapat dilakukan setiap saat dan dievaluasi setiap 5 (lima) tahun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "USAHA, DISTRIBUSI, PERDAGANGAN, PEMASARAN, DAN KONSUMSI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Usaha",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Jenis-Jenis Usaha",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "24",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "usaha panen dan usaha pascapanen;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "usaha pengolahan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "usaha distribusi, perdagangan, dan pemasaran;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "usaha penelitian; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "usaha wisata agro."
+                        }
+                      ],
+                      "teks": "Usaha meliputi:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "25",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Usaha panen dan pascapanen dilakukan untuk mencapai hasil yang maksimal, memenuhi standar mutu produk, menekan kehilangan dan/atau kerusakan serta meningkatkan nilai tambah pada penanganan, pengolahan, dan transportasi produk Tanaman Pangan dan Hortikultura."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Usaha panen dan pascapanen sebagaimana dimaksud pada ayat (1) dilakukan melalui kegiatan panen dan pascapanen yang baik."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Kegiatan pascapanen sebagaimana dimaksud pada ayat (2) hanya dapat dilakukan di bangsal pascapanen atau di tempat yang memenuhi persyaratan sanitasi."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "26",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Usaha pengolahan produk Tanaman Pangan dan Hortikultura wajib memenuhi standar mutu sesuai dengan ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota berkewajiban melakukan pembinaan terhadap usaha pengolahan produk Hortikultura lokal yang belum memenuhi standar mutu dan keamanan pangan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Usaha pengolahan produk Tanaman Pangan dan Hortikultura besar wajib menyerap produk Tanaman Pangan dan Hortikultura lokal."
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "peringatan secara tertulis; dan/atau"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "denda administratif:"
+                        }
+                      ],
+                      "teks": "Pelaku Usaha dan/atau Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (3) dikenakan sanksi administratif berupa:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "27",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Usaha distribusi dilakukan untuk menyalurkan, membagi dan mengirim produk Tanaman Pangan dan Hortikultura dari unit usaha budidaya Tanaman Pangan dan Hortikultura sampai ke konsumen."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dalam hal penyaluran, pembagian, dan pengiriman produk sebagaimana dimaksud pada ayat (1), Pelaku Usaha distribusi wajib menggunakan sistem logistik untuk menjaga kesegaran, mutu, keamanan pangan, dan kesesuaian jumlah dan waktu pasokan produk Tanaman Pangan dan Hortikultura."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Usaha distribusi setidak-tidaknya didukung oleh fasilitas pengangkutan dan pergudangan, serta sistem transportasi, dan informasi."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pelaku Usaha distribusi wajib memenuhi standar pengelolaan fasilitas dan sistem sebagaimana dimaksud pada ayat (3)."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban melakukan pembinaan terhadap usaha distribusi produk Tanaman Pangan dan Hortikultura untuk dapat memenuhi standar sebagaimana dimaksud pada ayat (4)."
+                    },
+                    {
+                      "nomor": 6,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "peringatan secara tertulis;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "denda administratif;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "penghentian sementara kegiatan; dan/atau"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "pencabutan izin usaha,"
+                        }
+                      ],
+                      "teks": "Pelaku Usaha dan/atau Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (2) dan ayat (4) dikenakan sanksi administratif berupa:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "28",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Usaha perdagangan produk Tanaman Pangan dan Hortikultura mengatur proses jual beli antara pedagang dengan pedagang, dan pedagang dengan konsumen."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dalam hal proses jual beli sebagaimana dimaksud pada ayat (1), pelaku usaha perdagangan produk Tanaman Pangan dan Hortikultura pasar modern wajib memperdagangkan Produk Hortikultura dalam negeri."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Pelaku usaha perdagangan produk Tanaman Pangan dan Hortikultura harus menerapkan sistem pengkelasan produk berdasarkan standar mutu dan standar harga secara transparan."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "29",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Usaha pemasaran Tanaman Pangan dan Hortikultura dilakukan melalui promosi produk dan jasa serta penyebarluasan informasi pasar, di tingkat nasional dan/atau internasional."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pelaku usaha pemasaran Tanaman Pangan dan Hortikultura wajib mengutamakan pemasaran produk dan jasa Hortikultura dalam negeri."
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "peringatan secara tertulis;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "denda administratif; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "penarikan produk,"
+                        }
+                      ],
+                      "teks": "Pelaku Usaha dan/atau Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (2) dikenakan sanksi administratif berupa:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "30",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Usaha penelitian Tanaman Pangan dan Hortikultura dapat dilakukan pada usaha perbenihan, usaha budidaya, usaha panen dan pascapanen, usaha pengolahan, dan usaha distribusi, perdagangan, pemasaran, serta usaha wisata agro."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Usaha penelitian Tanaman Pangan dan Hortikultura sebagaimana dimaksud pada ayat (1) dilakukan untuk mendapatkan manfaat sebesar-besarnya bagi pengembangan Tanaman Pangan dan Hortikultura."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pelaku Usaha, yang memanfaatkan hasil penelitian sebagaimana dimaksud pada ayat (1) harus memberikan royalti dan/atau penghargaan kepada peneliti, pemilik, dan/atau yang berhak atas hasil penelitian."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "31",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Kawasan dan/atau unit usaha budidaya Tanaman Pangan dan Hortikultura dapat digunakan dan dikembangkan untuk usaha wisata agro."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pelaku Usaha yang menyelenggarakan usaha wisata agro wajib mengikutsertakan masyarakat setempat."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Usaha wisata agro wajib memperhatikan kelestarian fungsi lingkungan dan kearifan lokal."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota menetapkan kawasan dan/atau unit usaha budidaya Tanaman Pangan dan Hortikultura yang dijadikan usaha wisata agro."
+                    },
+                    {
+                      "nomor": 5,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "peringatan secara tertulis; dan/atau"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "denda administratif."
+                        }
+                      ],
+                      "teks": "Pelaku Usaha dan/atau Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (2) dan ayat (3) dikenakan sanksi administratif berupa:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Izin Usaha",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "32",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "izin usaha proses produksi;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "izin usaha penanganan pascapanen;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "izin usaha keterpaduan antara proses produksi dan penanganan pascapanen; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "izin usaha perbenihan tanaman."
+                        }
+                      ],
+                      "teks": "Izin Usaha Tanaman Pangan, terdiri atas:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Ketentuan lebih lanjut mengenai Izin Usaha Tanaman Pangan dilaksanakan sesuai ketentuan peraturan perundang-undangan."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "33",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "izin usaha budidaya hortikultura; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Izin usaha perbenihan hortikultura."
+                        }
+                      ],
+                      "teks": "Izin usaha Hortikultura, terdiri atas:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "34",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Bupati/Walikota, untuk usaha yang lokasi usahanya di dalam wilayah satu Kabupaten/Kota."
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Gubernur, untuk usaha yang lokasi usahanya lintas Kabupaten/Kota."
+                        }
+                      ],
+                      "teks": "Izin Usaha Tanaman Pangan dan Hortikultura, diberikan oleh:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pemohon harus mengajukan permohonan secara tertulis kepada Bupati/ Walikota atau Gubernur dengan melampirkan persyaratan sebagaimana dimaksud dalam Pasal 32 atau Pasal 33."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Ketentuan lebih lanjut mengenai Izin Usaha Tanaman Pangan dan Hortikultura diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Distribusi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Distribusi dilakukan untuk menjamin pengiriman produk Tanaman Pangan dan Hortikultura guna menjaga keamanan pangan serta ketepatan jumlah, mutu, dan waktu pasokan dari produsen sampai ke pasar dan/atau konsumen."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota menjamin kelancaran distribusi dengan mengutamakan pelayanan transportasi yang efektif dan efisien sesuai dengan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota memberikan prioritas untuk kelancaran bongkar muat produk Tanaman Pangan dan Hortikultura."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota berkewajiban memfasilitasi distribusi produk Tanaman Pangan dan Hortikultura agar terlaksana secara efektif dan efisien."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kemudahan perizinan tempat penampungan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kemudahan izin perjalanan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penyediaan informasi mengenai produk, harga, pasar, dan sebaran lokasi produksi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "penyediaan lapangan dan bangunan penampungan dan/atau gudang yang memadai, baik di pelabuhan, bandar udara, maupun terminal;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penertiban berbagai pungutan yang tidak sesuai dengan ketentuan peraturan perundang-undangan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "kemudahan tersedianya sarana angkutan dari sentra produksi sampai ke konsumen."
+                    }
+                  ],
+                  "teks": "Fasilitasi distribusi sebagaimana dimaksud pada ayat (1) berupa:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Perdagangan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Produk Tanaman Pangan dan Hortikultura dapat diperdagangkan di pasar atau tempat lain."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pasar sebagaimana dimaksud pada ayat (1) terdiri dari pasar tradisional dan pasar modern."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pasar sebagaimana dimaksud pada ayat (1) ditetapkan oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota untuk penggelaran produk tanaman pangan dan hortikultura."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pasar atau tempat lain sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan keamananpangan, sanitasi, dan ketertiban umum."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Produk Tanaman Pangan dan Hortikultura dapat diperdagangkan secara langsung kepada konsumen dengan cara lelang, penggelaran produk dan daring."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Produk melalui lelang sebagaimana dimaksud pada ayat (1), adalah penjualan dan pembelian komoditas tertentu di wilayah tertentu."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penggelaran produk sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan keamanan pangan, sanitasi, dan ketertiban umum."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Daring sebagaimana dimaksud pada ayat (1), adalah penjualan dan pembelian komoditas tertentu melalui situs online, aplikasi online dan/atau media sosial."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Selain perdagangan secara langsung sebagaimana dimaksud pada ayat (1), produk tanaman pangan dan hortikultura dapat diperdagangkan secara tidak langsung melalui bursa komoditi, kontrak budi daya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "39",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban mendorong dan memfasilitasi ekspor produk Tanaman Pangan dan Hortikultura."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ekspor produk Tanaman Pangan dan Hortikultura dilakukan dengan mempertimbangkan kebutuhan konsumsi nasional."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ekspor produk Tanaman Pangan dan Hortikultura harus memenuhi persyaratan dan standar mutu dan/atau keamanan pangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Pemasaran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "40",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud “lokasi strategis” adalah lokasi yang mudah diakses dan terletak di lokasi yang ramai masyarakatnya."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyelenggarakan dan memfasilitasi kegiatan pemasaran produk tanaman pangan dan hortikultura, di dalam ataupun ke luar negeri;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "membangun sistem pemasaran yang efektif dan efisien melalui penyelenggaraan pasar induk di kawasan tanaman pangan dan hortikultura, pasar berkala di lokasi strategis, dan pasar lelang; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "membantu penyediaan fasilitas pemasaran produk tanaman pangan dan hortikultura lokal di pasar tradisional."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota wajib:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "memberikan informasi produksi dan konsumsi yang akurat; atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mengendalikan impor dan ekspor."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota bersama pelaku usaha menjaga keseimbangan pasokan dan kebutuhan produk tanaman pangan dan hortikultura setiap saat sampai di tingkat lokal dengan:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "41",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggara pasar dan tempat lain untuk perdagangan produk Tanaman Pangan dan Hortikultura wajib mengutamakan penjualan produk lokal."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyelenggara pasar dan tempat lain sebagaimana dimaksud pada ayat (1), wajib menyediakan fasilitas pemasaran yang memadai."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "peringatan secara tertulis; dan/atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "denda administratif:"
+                    }
+                  ],
+                  "teks": "Pelaku Usaha dan/atau Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) dikenakan sanksi administratif berupa:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "42",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kepedulian masyarakat pada produk dan jasa Tanaman Pangan dan Hortikultura;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "konsumsi dan penggunaan produk Tanaman Pangan dan Hortikultura lokal;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "minat para investor;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pangsa pasar;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "perolehan devisa; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "wisata agro."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota bersama pelaku usaha melakukan promosi secara terus-menerus, di dalam dan di luar negeri untuk meningkatkan:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Konsumsi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "43",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penetapan dan sosialisasi Tanaman Pangan dan Hortikultura sebagai produk pangan pokok;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penetapan target pencapaian angka konsumsi Tanaman Pangan dan Hortikultura per kapita per tahun sesuai dengan standar kesehatan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pemuatan materi Tanaman Pangan dan Hortikultura ke dalam kurikulum pendidikan daerah."
+                    }
+                  ],
+                  "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota bertugas meningkatkan konsumsi Tanaman Pangan dan Hortikultura melalui:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KERJASAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam rangka penyelenggaraan Tanaman Pangan dan Hortikultura, Pemerintah Aceh dapat mengadakan kerja sama yang didasarkan pada pertimbangan efisiensi dan efektivitas pelayanan publik serta saling menguntungkan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "provinsi lain;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Pemerintah Kabupaten/Kota;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pihak ketiga; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "lembaga atau pemerintah daerah di luar negeri sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Kerja sama sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Pemerintah Aceh dengan:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Kerja sama dengan provinsi lain sebagaimana dimaksud pada ayat (2) huruf a dikategorikan menjadi kerja sama wajib dan kerja sama sukarela."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pembiayaan penyelenggaraan Tanaman Pangan dan Hortikultura yang dilakukan oleh Pemerintah Aceh bersumber dari Anggaran Pendapatan dan Belanja Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembiayaan penyelenggaraan Tanaman Pangan dan Hortikultura yang dilakukan oleh Pemerintah Kabupaten/Kota bersumber dari Anggaran Pendapatan dan Belanja Kabupaten/Kota."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pembiayaan usaha Tanaman Pangan dan Hortikultura yang dilakukan oleh pelaku usaha bersumber dari dana pelaku usaha, dana lembaga pembiayaan, dana masyarakat, dan dana lainnya yang sah."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pembiayaan penyelenggaraan Tanaman Pangan dan Hortikultura yang dilakukan oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota dapat bersumber dari Anggaran Pendapatan dan Belanja Negara serta pembiayaan lainnya yang sah dan tidak mengikat."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota dapat membantu pembiayaan pengembangan usaha tanaman pangan dan hortikultura yang dilakukan oleh pelaku usaha dan petani yang mendukung program Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menggunakan anggaran pembangunan untuk subsidi bunga dan/atau asuransi kredit;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menetapkan pagu alokasi anggaran pembangunan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "mendorong terbentuknya lembaga keuangan guna pembiayaan usaha tanaman pangan dan hortikultura sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Untuk pengembangan usaha sebagaimana dimaksud pada ayat (1), Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota sesuai dengan kewenangannya dapat:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota sesuai kewenangannya mendorong lembaga keuangan milik Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota, dan swasta untuk menyediakan pinjaman kepada pelaku usaha dan petani."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota memfasilitasi usaha mikro, kecil dan menengah tanaman pangan dan hortikultura untuk memperoleh fasilitas dan pinjaman tanpa agunan dari lembaga keuangan berdasarkan kelayakan usaha."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemberian jaminan untuk pinjaman; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "bimbingan teknis."
+                }
+              ],
+              "teks": "Fasilitas sebagaimana dimaksud pada ayat (2) berupa:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "SISTEM INFORMASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "48",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Sistem informasi Tanaman Pangan dan Hortikultura mencakup pengumpulan, pengolahan, penganalisisan, penyimpanan, penyajian, serta penyebaran data dan informasi Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemantauan dan evaluasi; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengelolaan pasokan dan permintaan produk tanaman pangan dan hortikultura."
+                }
+              ],
+              "teks": "Sistem informasi sebagaimana dimaksud pada ayat (1) paling sedikit digunakan untuk keperluan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "49",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf a",
+              "isi": [
+                {
+                  "teks": "Data benih dan varietas tanaman meliputi: benih, varietas tanaman yang terdaftar, varietas tanaman yang mendapat Perlindungan Varietas Tanaman (PVT)."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf b",
+              "isi": [
+                {
+                  "teks": "Data luas dan/atau populasi tanaman meliputi: luas tanam dan/atau populasi tanaman, luas panen, luas gagal panen, akibat Organisme Pengganggu Tumbuhan, iklim, dan lain-lain."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf d",
+              "isi": [
+                {
+                  "teks": "Data letak dan luas wilayah, kawasan dan unit usaha budidaya tanaman pangan dan hortikultura meliputi: lokasi dan potensi luas wilayah budidaya, tipologi lahan, kawasan provinsi/ Kabupaten/Kota, jumlah unit usaha budidaya."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf e",
+              "isi": [
+                {
+                  "teks": "Data permintaan pasar meliputi: konsumsi, pasar dalam negeri, ekspor, impor."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf f",
+              "isi": [
+                {
+                  "teks": "Data tata niaga meliputi: pola distribusi produk, pola perdagangan produk, pola pemasaran produk."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf g",
+              "isi": [
+                {
+                  "teks": "Data peluang dan tantangan pasar meliputi: peluang pasar, tantangan pasar, masalah pemasaran."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf h",
+              "isi": [
+                {
+                  "teks": "Data produksi dan perkiraan produksi meliputi: perkiraan produksi, produktifitas dan produksi, ketersediaan produk."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf i",
+              "isi": [
+                {
+                  "teks": "Cukup jelas. Hurufj Data perkiraan musim tanam dan musim panen meliputi: perkiraan musim tanam, jadwal tanam, perkiraan musim panen, jadwal panen."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf k",
+              "isi": [
+                {
+                  "teks": "Data prakiraan iklim meliputi: jumlah curah hujan dan hari hujan, prakiraan musim hujan dan musim kemarau, prakiraan cuaca, klasifikasi iklim wilayah, dampak perubahan iklim. Huruf 1 Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf m",
+              "isi": [
+                {
+                  "teks": "Data ketersediaan prasarana meliputi: jaringan irigasi, pengolahan limbah, jalan penghubung dari lokasi budidaya ke lokasi pascapanen sampai ke pasar, alat transportasi, pelabuhan dan area transit, tenaga listrik dan jaringannya sampai ke lokasi pascapanen, jaringan komunikasi sampai ke lokasi budidaya, gudang yang memenuhi persyaratan teknis, rumah atau penaung tanaman yang memenuhi persyaratan teknis, gudang berpendingin, bangsal penanganan pascapanen yang memenuhi persyaratan teknis, dan/atau pasar."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf n",
+              "isi": [
+                {
+                  "teks": "Data kebutuhan dan ketersediaan sarana meliputi: benih atas dasar jenis tanaman, pupuk, zat pengatur tumbuh, bahan pengendali Organisme Pengganggu Tumbuhan, dan/atau alat dan mesin."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf o",
+              "isi": [
+                {
+                  "teks": "Data Organisme Pengganggu Tumbuhan (OPT) meliputi: jenis dan luas serangan OPT, peramalan serangan OPT, luas dan penerapan pengendalian OPT, dampak serangan OPT."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3) huruf p",
+              "isi": [
+                {
+                  "teks": "Data kelembagaan meliputi: kelembagaan — usaha perbenihan, kelembagaan usaha budidaya, kelembagaan usaha panen dan pascapanen, kelembagaan usaha pengolahan, kelembagaan usaha distribusi, perdagangan, dan pemasaran, kelembagaan usaha penelitian, kelembagaan usaha wisata agro, kelembagaan usaha jasa, kelembagaan pakar dan akademisi, kelembagaan konsumen produk dan jasa."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh berkewajiban membangun, menyusun, dan mengembangkan sistem informasi Tanaman Pangan dan Hortikultura yang terintegrasi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kewajiban Pemerintah Aceh sebagaimana dimaksud pada ayat (2) dilaksanakan oleh pusat data dan informasi."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pusat data dan informasi sebagaimana dimaksud padaayat"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "benih dan varietas tanaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "luas dan/atau populasi tanaman;"
+                },
+                {
+                  "label": "c",
+                  "teks": "komposisi unsur hara tanah dan topografi tanah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "letak dan luas wilayah, kawasan dan unit usaha budidaya tanaman pangan dan hortikultura;"
+                },
+                {
+                  "label": "e",
+                  "teks": "permintaan pasar;"
+                },
+                {
+                  "label": "f",
+                  "teks": "tata niaga;"
+                },
+                {
+                  "label": "g",
+                  "teks": "peluang dan tantangan pasar;"
+                },
+                {
+                  "label": "h",
+                  "teks": "produksi dan perkiraan produksi;"
+                },
+                {
+                  "label": "i",
+                  "teks": "harga dan perkiraan harga;"
+                },
+                {
+                  "label": "j",
+                  "teks": "jumlah pasokan dan perkiraan pasokan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "perkiraan musim tanam dan musim panen;"
+                },
+                {
+                  "label": "l",
+                  "teks": "prakiraan iklim;"
+                },
+                {
+                  "label": "m",
+                  "teks": "ketersediaan prasarana tanaman pangan dan hortikultura;"
+                },
+                {
+                  "label": "n",
+                  "teks": "kebutuhan dan ketersediaan sarana tanaman pangan dan hortikultura;"
+                },
+                {
+                  "label": "o",
+                  "teks": "Organisme Pengganggu Tumbuhan (OPT);"
+                },
+                {
+                  "label": "p",
+                  "teks": "kelembagaan; dan"
+                },
+                {
+                  "label": "q",
+                  "teks": "hasil-hasil penelitian yang dapat diaplikasikan."
+                }
+              ],
+              "teks": "paling sedikit menyediakan data dan informasi mengenai:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "50",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Peraturan perundang-undangan yang dimaksud adalah Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota menjamin kerahasiaandata dan informasi usaha Tanaman Pangan dan Hortikultura yang berkaitan dengan data perusahaan atau orang perseorangan dalamproses perizinan dan/atau penelitian usaha Tanaman Pangan dan Hortikultura sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PENELITIAN DAN PENGEMBANGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "51",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penelitian dan pengembangan wajib dilakukan secara terus-menerus oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, secara mandiri atau dalam bentuk kerjasama dengan lembaga penelitian, lembaga pendidikan, pelaku usaha, dan/atau masyarakat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penelitian dan pengembangan dapat juga dilakukan oleh lembaga penelitian, lembaga pendidikan, pelaku usaha, dan/atau masyarakat secara mandiri atau dalam bentuk kerjasama."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penelitian dan pengembangan sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat dilakukan di dalam dan di luar negeri, dengan tidak membahayakan kesehatan manusia, merusak keanekaragaman hayati, dan kelestarian fungsi lingkungan hidup."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "52",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota berkewajiban memfasilitasi pemanfaatan dan publikasi hasil penelitian yang bermanfaat bagi pengembangan Tanaman Pangan dan Hortikultura."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "53",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menghasilkan varietas tanaman unggul;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menghasilkan produk baru yang memberikan nilai tambah; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "menemukan teknologi tepat guna yang bermanfaat besar bagi masyarakat."
+                }
+              ],
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota berkewajiban memberikan insentif bagi peneliti tanaman pangan dan hortikultura yang berprestasi dalam:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Insentif sebagaimana dimaksud pada ayat (1) diberikan kepada pelaku usaha, lembaga penelitian, dan/atau lembaga pendidikan di Aceh yang melakukan penelitian Tanaman Pangan dan Hortikultura melalui program penelitian unggulan daerah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PEMBERDAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "54",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota berkewajiban melakukan pemberdayaan usaha Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kewajiban pemberdayaan sebagaimana dimaksud pada ayat (1) termasuk memberdayakan usaha mikro, kecil dan menengah."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penguatan kelembagaan pelaku usaha dan peningkatan kualitas sumber daya manusia;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemberian bantuan teknik penerapan teknologi dan pengembangan usaha;"
+                },
+                {
+                  "label": "c",
+                  "teks": "fasilitasi akses kepada lembaga pembiayaan atau permodalan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "penyediaan data dan informasi;"
+                },
+                {
+                  "label": "e",
+                  "teks": "fasilitasi pelaksanaan promosi dan pemasaran;"
+                },
+                {
+                  "label": "f",
+                  "teks": "bantuan sarana dan prasarana;"
+                },
+                {
+                  "label": "g",
+                  "teks": "sertifikasi kompetensi bagi perseorangan yang memiliki keahlian usaha; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "pengembangan kemitraan."
+                }
+              ],
+              "teks": "Kewajiban pemberdayaan sebagaimana dimaksud pada ayat (1) meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KELEMBAGAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "55",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota memfasilitasi pembentukan lembaga pengembangan Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 2,
+              "teks": "Lembaga pengembangan sebagaimana dimaksud pada ayat (1) dapat dibentuk ditingkat provinsi dan/atau tingkat Kabupaten/Kota sesuai dengan kebutuhan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Lembaga pengembangan sebagaimanadimaksud pada ayat (1) merupakan lembaga yangbersifat mandiri, profesional, dan nirlaba."
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "tokoh masyarakat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelaku usaha dan asosiasi pelaku usaha;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pakar dan akademisi; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "konsumen produk dan jasa."
+                }
+              ],
+              "teks": "Lembaga pengembangan Tanaman Pangan dan hortikultura terdiri atasunsur:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "56",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Lembaga pengembangan Tanaman Pangan dan Hortikultura berfungsi sebagai mitra kerja Pemerintah Aceh dalam pengembangan Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menampung dan menyalurkan aspirasi pelaku usaha dan masyarakat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memberikan data, informasi, dan masukan kepada Pemerintah Aceh, Pemerintah Kabupaten/Kota dan/atau Pelaku Usaha; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "membantu melakukan mediasi antar asosiasi pelaku usaha."
+                }
+              ],
+              "teks": "Dalam melaksanakan fungsi sebagaimana dimaksud pada ayat (1), lembaga pengembangan bertugas:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai pembentukan Lembaga pengembangan Tanaman Pangan dan Hortikultura diatur dengan Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PEMBINAN DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "57",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pembinaan dan pengawasan dilakukan dalam rangka menjamin mutu sarana dan/atau produk Tanaman Pangan dan Hortikultura agar sesuai dengan standar mutu yang telah ditetapkan serta menanggulangi berbagai dampak negatif yang merugikan masyarakat luas."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembinaan dan pengawasan sebagaimana dimaksud pada ayat (1) dilaksanakan secara berjenjang oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya dengan melibatkan peran serta masyarakat."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pembinaan sebagaimana dimaksud pada ayat (2) dilakukan melalui pelaporan dari pelaku usaha dan masyarakat."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pengawasan sebagaimana dimaksud pada ayat (2) dilakukan melalui pemantauan dan evaluasi terhadap pelaksanaan dan hasil usaha tanaman pangan dan hortikultura."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pelaporan sebagaimana dimaksud pada ayat (3) merupakan informasi publik yang diumumkan dan dapat diakses secara terbuka oleh masyarakat sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 6,
+              "teks": "Pemantauan dan evaluasi sebagaimana dimaksud pada ayat (4) dilakukan dengan mengamati dan memeriksa kesesuaian laporan dengan pelaksanaan di lapangan."
+            },
+            {
+              "nomor": 7,
+              "teks": "Dalam keadaan tertentu pengawasan dapat dilakukan melalui pemeriksaan terhadap proses dan produk usaha tanaman pangan dan hortikultura."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "58",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dan Bupati/Walikota melakukan pembinaan berjenjang terhadap pengembangan produk unggulan yang sudah ditetapkan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan kepada pelaku usaha Produk Unggulan Tanaman Pangan dan Hortikultura pada Kawasan Tanaman Pangan dan Hortikultura."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan dalam rangka menjamin produk unggulan yang dikembangkan sehingga mampu memberikan kontribusi dan peran yang nyata pada perekonomian dan kesejahteraan petani."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "59",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dan Bupati/Walikota melakukan pengawasan berjenjang terhadap pengembangan produk unggulan yang sudah ditetapkan untuk menjamin mutu produk unggulan agar sesuai dengan standar mutu yang telah ditetapkan serta menanggulangi berbagai dampak negatif yang merugikan masyarakat luas."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pelaporan dari pelaku usaha; dan/atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemantauan dan evaluasi terhadap pelaksanaan hasil usaha tanaman pangan dan hortikultura."
+                }
+              ],
+              "teks": "Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan melalui:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam keadaan tertentu pengawasan dapat dilakukan melalui pemeriksaan terhadap proses penetapan produk unggulan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pelaporan sebagaimana dimaksud pada ayat (2) huruf a merupakan informasi publik yang diumumkan dan dapat diakses secara terbuka oleh masyarakat."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pemantauan dan evaluasi sebagaimana dimaksud pada ayat (2) huruf b dilakukan dengan mengamati dan memeriksa kesesuaian antara rencana dengan laporan maupun dengan hasil verifikasi pelaksanaan di lapangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PERAN SERTA MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "60",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelenggaraan tanaman pangan dan hortikultura dilakukan dengan melibatkan peran serta masyarakat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Setiap Orang atau Pelaku Usaha."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penyusunan perencanaan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pengembangan kawasan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penelitian;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembiayaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pemberdayaan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pengawasan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pembentukan asosiasi pelaku usaha;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pengembangan sistem informasi;"
+                },
+                {
+                  "label": "i",
+                  "teks": "pengembangan kelembagaan; dan/atau"
+                },
+                {
+                  "label": "j",
+                  "teks": "pembentukan pedoman tata cara usaha tanaman pangan dan hortikultura untuk kepentingan usahanya yang tidak bertentangan dengan kepentingan Aceh dan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (2) dilakukan dalam hal:"
+            },
+            {
+              "nomor": 4,
+              "teks": "Peran serta masyarakat sebagaimana dimaksud padaayat (3) dapat dilakukan dalam bentuk pemberian usulan, tanggapan, pengajuan keberatan, saran perbaikan, dan/atau bantuan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "PENYIDIKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "61",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pejabat Penyidik Pegawai Negeri Sipil (PPNS) di lingkungan Pemerintah Aceh dan/atau Pemerintah Kabupaten/Kota diberi wewenang untuk melakukan penyelidikan dan penyidikan terhadap pelanggaran ketentuan dalam Qanun ini."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kewenangan PPNS sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "62",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pelaku Usaha dan/atau Setiap Orang yang dengan sengaja melanggar ketentuan sebagaimana dimaksud dalam Pasal 10 ayat (2), Pasal 15 ayat (3) dan ayat (5), Pasal 26 ayat (1) dan ayat (3), Pasal 27 ayat (4), Pasal 29 ayat (2), Pasal 31 ayat (2) dan ayat (3) dan Pasal 41, dapat dikenakan sanksi pidana kurungan paling lama 6 (enam) bulan dan/atau denda paling banyak Rp. 50.000.000,- (lima puluh juta rupiah)."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tindak pidana sebagaimana dimaksud pada ayat (1) adalah pelanggaran."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "63",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Apabila pelanggaran sebagaimana dimaksud dalam Pasal 62 mengakibatkan kerugian pada Negara dikenakan sanksi pidana sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tindak pidana sebagaimana dimaksud pada ayat (1) adalah kejahatan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "KETENTUAN LAIN-LAIN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "64",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan mengenai penyelenggaraan Tanaman Pangan dan Hortikultura yang diatur dalam Qanun ini berlaku secara mutatis mutandis untuk Kabupaten/Kota sesuai dengan kewenangannya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "65",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini di berlakukan, maka segala ketentuan yang ada dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVIII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "66",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Salah satu tanggung jawab penting dari negara sebagaimana digariskan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah melindungi dan memajukan kesejahteraan umum. Salah satu wujudnya adalah penguatan masalah pertanian pangan dan hortikultura. Filosofi bernegara dalam konteks pertanian pangan dan hortikultura, diderivikasi dalam sejumlah pasal terkait Undang-Undang Negara Republik Indonesia Tahun 1945, yakni Pasal 28A dan Pasal 33 ayat (3). Secara lebih konkret, apa yang ditentukan dalam Undang-Undang Negara Republik Indonesia Tahun 1945, kemudian dijabarkan ke dalam sejumlah undang-undang yang terkait dengan pangan dan hortikultura.",
+    "Dalam Pasal 58 Undang-Undang Nomor 12 Tahun 1992 tentang Sistem Budidaya Tanaman (Lembaran Negara Tahun 1992 Nomor 46, Tambahan Lembaran Negara Nomor 3478), disebutkan bahwa Pemerintah dapat menyerahkan sebagian urusan di bidang budidaya tanaman kepada Pemerintah Daerah sesuai dengan peraturan perundang-undangan yang berlaku. Di samping itu, pemerintah dapat menugaskan kepada pemerintah daerah untuk melaksanakan tugas perbantuan di bidang budidaya tanaman, yang seterusnya diatur peraturan pemerintah.",
+    "Selanjutnya dalam Pasal 3 Undang-Undang Nomor 18 Tahun 2012 tentang Pangan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 227, Tambahan Lembaran Negara Republik Indonesia Nomor 5360), disebutkan bahwa penyelenggaraan pangan bertujuan untuk: (a) meningkatkan kemampuan memproduksi Pangan secara mandiri, (b) menyediakan Pangan yang beraneka ragam dan memenuhi persyaratan keamanan, mutu, dan Gizi bagi konsumsi masyarakat, (c) mewujudkan tingkat kecukupan Pangan, terutama Pangan Pokok dengan harga yang wajar dan terjangkau sesuai dengan kebutuhan masyarakat, (d) mempermudah atau meningkatkan akses Pangan bagi masyarakat, terutama masyarakat rawan Pangan dan Gizi, (e) meningkatkan nilai tambah dan daya saing komoditas Pangan di pasar dalam negeri dan luar negeri, (f) meningkatkan pengetahuan dan kesadaran masyarakat tentang Pangan yang aman, bermutu, dan bergizi bagi konsumsi masyarakat, (g) meningkatkan kesejahteraan bagi Petani, Nelayan, Pembudi Daya Ikan, dan Pelaku Usaha Pangan, dan (h) melindungi dan mengembangkan kekayaan sumber daya Pangan nasional.",
+    "Konsep demikian tidak mungkin dilepaskan dari pembangunan nasional yang merupakan pencerminan kehendak seluruh rakyat untuk terus-menerusmeningkatkan kemakmuran dan kesejahteraannya secara adil dan merata dalam segala aspek kehidupanyang dilakukan secara terpadu, terarah, dan berkelanjutan dalam rangka mewujudkan suatu masyarakatyang adil dan makmur, baik material maupun spiritual berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+    "Sementara itu, Undang-Undang Nomor 13 Tahun 2010 tentang Hortikultura (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 132, Tambahan Lembaran Negara Republik Indonesia Nomor 5170), menyebutkan dalam pertimbangannya bahwa tanaman hortikultura sebagai kekayaan hayati merupakan salah satu kekayaan sumber daya alam Indonesia yang sangat penting sebagai sumber pangan bergizi, bahan obat nabati, dan estetika, yang bermanfaat dan berperan besar dalam meningkatkan kualitas hidup masyarakat, yang perlu dikelola dan dikembangkan secara efisien dan berkelanjutan.",
+    "Tujuan pengelolaan hortikultura dalam Pasal 3 Undang-Undang Nomor 13 Tahun 2010 adalah: (a) mengelola dan mengembangkan sumber daya hortikultura secara optimal, bertanggung jawab, dan lestari, (b) memenuhi kebutuhan, keinginan, selera, estetika, dan budaya masyarakat terhadap produk dan jasa hortikultura, (c) meningkatkan produksi, produktivitas, kualitas, nilai tambah, daya saing, dan pangsa pasar, d. meningkatkan konsumsi produk dan pemanfaatan jasa hortikultura, (e) menyediakan lapangan kerja dan kesempatan usaha, (f) memberikan perlindungan kepada petani, pelaku usaha, dan konsumen hortikultura nasional, (g) meningkatkan sumber devisa negara, dan (h) meningkatkan kesehatan, kesejahteraan, dan kemakmuran rakyat.",
+    "Indonesia memiliki kekayaan alam dan kekayaan hayati yang sangat melimpah dan beragam yang harus dijaga, dilestarikan, dan dimanfaatkan. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 mengamanatkan pemanfaatan dan pengelolaan berbagai potensi tersebut untuk sebesar-besar kemakmuran dan kesejahteraan rakyat.",
+    "Keanekaragaman hayati yang berupa tanaman buah, tanaman sayuran, tanaman bahan obat, tanaman florikultura, termasuk di dalamnya jamur, lumut, dan tanaman air, yang mempunyai fungsi sayuran, bahan obat nabati, dan estetika dikenal sebagai tanaman hortikultura. Tanaman buah adalah suatu kelompok jenis tanaman hortikultura selain tanaman sayuran, tanaman bahan obat dan tanaman perkebunan yang keseluruhan atau bagian dari buahnya dapat dikonsumsi dalam keadaan segar maupun setelah diolah.",
+    "Berbagai karakteristik kelompok jenis tanaman hortikultura, menjadikannya memiliki fungsi yang beragam antara lain: (1) sebagai sumber karbohidrat, protein, lemak, dan serat, (2) sebagai sumber vitamin, mineral, enzim, hormon, anti oksidan, dan berbagai bahan aktif obat alami yang bermanfaat bagi kesehatan dan kebugaran, (3) memperbaiki dan melestarikan fungsi lingkungan, (4) sebagai komponen penting dalam berbagai kegiatan upacara, dan (5) sebagai bagian dari peningkatan nilai estetika.",
+    "Mengingat pentingnya tujuan undang-undang tersebut, maka secara kontekstual Pemerintah Aceh perlu menindaklanjuti hal ini dalam sebuah qanun yang mengatur mengenai pertanian tanaman pangan dan hortikultura.",
+    "Dalam rangka menjawab kebutuhan hukum tersebut, membentuk Qanun Aceh tentang Pertanian Tanaman Pangan dan Hortikultura sangat dibutuhkan Provinsi Aceh yang sebagian besar sumber dayanya berbasis pada pertanian."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Desember 2017 M / 15 Rabiul Awal 1439 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Desember 2017 M / 15 Rabiul Awal 1439 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

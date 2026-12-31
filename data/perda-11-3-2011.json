@@ -1,0 +1,2517 @@
+{
+  "id": "perda-11-3-2011",
+  "slug": "perda-11-3-2011",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2011,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 3 Tahun 2011",
+  "judul": "Retribusi Pelayanan Kesehatan Pada Rumah Sakit Ibu dan Anak",
+  "singkatan": "Qanun Aceh 3/2011 Retribusi RSIA",
+  "lembaran_negara": "Lembaran Daerah Aceh Tahun 2011 Nomor 08, Tambahan Lembaran Daerah Aceh Nomor 36",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 3 Tahun 2011",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/ed717a12-be66-4b70-98bf-d29cb4562254"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Mulai berlaku sejak 1 Januari 2012 (disahkan dan diundangkan 1 Desember 2011).",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa berdasarkan Pasal 18B Undang-Undang Dasar 1945 dan dalam rangka pelaksanaan Memorandum of Understanding (MoU) Helsinki 15 Agustus 2005 antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (GAM), serta implementasi poin 1.1.2 dan 1.4.2 MoU Helsinki, menegaskan komitmen untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintah Rakyat Aceh dapat mewujudkan melalui suatu proses yang demokratis dan adil dalam negara dan konstitusi Republik Indonesia;",
+      "bahwa berdasarkan Pasal 180 ayat (1) huruf b Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan ketentuan dalam Pasal 156 ayat (1) Undang-Undang Nomor 28 Tahun 2009 tentang Pajak Daerah dan Retribusi Daerah, salah satu sumber pendapatan asli daerah berasal dari retribusi daerah, retribusi tersebut ditetapkan dengan Peraturan Daerah;",
+      "bahwa dalam rangka meningkatkan mutu pelayanan kesehatan masyarakat perlu menyesuaikan tarif pelayanan berdasarkan perhitungan unit cost;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Qanun Aceh tentang Retribusi Pelayanan Kesehatan pada Rumah Sakit Ibu dan Anak;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172 Tambahan Lembaran Republik Indonesia Negara Nomor 3893);",
+      "Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);",
+      "Undang-Undang Nomor 29 Tahun 2004 tentang Praktik Kedokteran (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 4431);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah untuk kedua kali dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Nomor 4633);",
+      "Undang-Undang Nomor 28 Tahun 2009 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 130, Tambahan Lembaran Negara Nomor 5049);",
+      "Undang-Undang Nomor 36 Tahun 2009 tentang Kesehatan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 144, Tambahan Lembaran Negara Republik Indonesia Nomor 5063);",
+      "Undang-Undang Nomor 44 Tahun 2009 tentang Rumah Sakit (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 153, Tambahan Lembaran Negara Republik Indonesia Nomor 5072);",
+      "Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 36, Tambahan Lembaran Negara Republik Indonesia Nomor 3258);",
+      "Peraturan Pemerintah Nomor 32 Tahun 1996 tentang Tenaga Kesehatan (Lembaran Negara Republik Indonesia Tahun 1996 Nomor 49, Tambahan Lembaran Negara Nomor 3637);",
+      "Peraturan Pemerintah Nomor 23 Tahun 2005 tentang Pengelolaan Keuangan Badan Layanan Umum (Lembaran Negara Tahun 2005 Nomor 48 Tambahan Lembaran Negara Republik Indonesia Nomor 4502 );",
+      "Peraturan Pemerintah Nomor 41 Tahun 2007 tentang Organisasi Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 89, Tambahan Lembaran Negara Republik Indonesia Nomor 4741);",
+      "Qanun Aceh Nomor 5 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Dinas, Lembaga Teknis Daerah, dan Lembaga Daerah Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2007 Nomor 05, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 05);",
+      "Qanun Aceh Nomor 4 Tahun 2010 tentang Kesehatan (Lembaran Daerah Aceh Tahun 2011 Nomor 01, Tambahan Lembaran Daerah Aceh Nomor 30);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG RETRIBUSI PELAYANAN KESEHATAN PADA RUMAH SAKIT IBU DAN ANAK."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan perangkat daerah Aceh."
+                },
+                {
+                  "label": "3",
+                  "teks": "Gubernur adalah kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "4",
+                  "teks": "Retribusi Daerah, yang selanjutnya disebut Retribusi adalah pungutan Pemerintah Aceh sebagai pembayaran atas jasa atau pemberian izin tertentu yang khusus disediakan dan/atau diberikan oleh Pemerintah Aceh untuk kepentingan orang pribadi atau Badan."
+                },
+                {
+                  "label": "5",
+                  "teks": "Badan adalah sekumpulan orang dan/atau modal yang merupakan kesatuan, baik yang melakukan usaha maupun yang tidak melakukan usaha yang meliputi perseroan terbatas, perseroan komanditer, perseroan lainnya, Badan Usaha Milik Negara (BUMN), atau Badan Usaha Milik Daerah (BUMD) dengan nama dan dalam bentuk apa pun, firma, kongsi, koperasi, dana pensiun, persekutuan, perkumpulan, yayasan, organisasi massa, organisasi sosial politik, atau organisasi lainnya, lembaga dan bentuk badan lainnya termasuk kontrak investasi kolektif dan bentuk usaha tetap."
+                },
+                {
+                  "label": "6",
+                  "teks": "Pelayanan kesehatan adalah pelayanan kesehatan yang meliputi promotif, preventif, kuratif, dan rehabilitatif."
+                },
+                {
+                  "label": "7",
+                  "teks": "Rumah Sakit Ibu dan Anak yang selanjutnya disebut RSIA adalah Rumah Sakit Ibu dan Anak Pemerintah Aceh."
+                },
+                {
+                  "label": "8",
+                  "teks": "Pelayanan rawat jalan adalah bentuk pelayanan kesehatan perseorangan difasilitas pelayanan kesehatan terhadap pasien yang tidak memiliki indikasi pelayanan rawat inap"
+                },
+                {
+                  "label": "9",
+                  "teks": "Pelayanan rawat inap adalah pelayanan kesehatan perseorangan yang meliputi observasi, diagnosa, pengobatan keperawatan, rehabilitasi medik dengan menginap diruang rawat inap pada sarana kesehatan RSIA dan oleh karena penyakitnya penderita harus menginap."
+                },
+                {
+                  "label": "10",
+                  "teks": "Pelayanan rawat darurat adalah pelayanan kesehatan yang harus diberikan secepatnya untuk mencegah/menanggulangi risiko kematian atau cacat."
+                },
+                {
+                  "label": "11",
+                  "teks": "Direktur adalah direktur pada RSIA."
+                },
+                {
+                  "label": "12",
+                  "teks": "Pelayanan Ambulan (ambulance service) adalah pelayanan transportasi terhadap penderita gawat darurat evakuasi medis jenazah dan atau pelayanan rujukan pasien dari tempat tinggal pasien ke rumah sakit atau sebaliknya dan atau pelayanan pasien rujukan dari RSIA ke rumah sakit yang lebih mampu."
+                },
+                {
+                  "label": "13",
+                  "teks": "Tindakan medis adalah manuver/perasat/tindakan berupa pembedahan atau non pembedahan dengan menggunakan pembiusan atau tanpa pembiusan."
+                },
+                {
+                  "label": "14",
+                  "teks": "Pelayanan rehabilitasi medis adalah pelayanan yang diberikan oleh instalasi rehabilitasi medis dalam bentuk pelayanan fisioterapi, terapi okupasi, terapi wicara, ortotik/protetik dan lain-lain."
+                },
+                {
+                  "label": "15",
+                  "teks": "Pelayanan rehabilatasi mental adalah pelayanan yang diberikan oleh instalasi rehabilitasi mental dalam bentuk pelayanan psikotrapi, bimbingan sosial medis (konseling) dan jasa psikologik lainnya."
+                },
+                {
+                  "label": "16",
+                  "teks": "Pelayanan medis gigi dan mulut adalah pelayanan meliputi upaya penyembuhan dan pemulihan yang selaras dengan upaya pencegahan penyakit gigi/mulut serta meningkatkan kesehatan gigi dan mulut serta peningkatan kesehatan gigi dan mulut pasien."
+                },
+                {
+                  "label": "17",
+                  "teks": "Pelayanan Intensive Care Unit (ICU) standar adalah pelayanan untuk pasien-pasien berpenyakit kritis di ruangan yang mempunyai peralatan khusus dan tenaga khusus untuk melaksanakan pengawasan, perawatan, pengobatan, dan penanganan lainnya secara intensif."
+                },
+                {
+                  "label": "18",
+                  "teks": "Pelayanan ICU khusus adalah pelayanan ICU standar ditambah dengan pengunaan alat bantu pernafasan khusus (venitilator)."
+                },
+                {
+                  "label": "19",
+                  "teks": "Pelayanan Neonatal Intensive Care Unit (NICU) standar adalah pelayanan untuk pasien-pasien neonatus ktitis di ruangan yang mempunyai peralatan khusus dan tenaga khusus untuk melaksanakan pengawasan, perawatan, pengobatan dan penanganan lainnya secara instensif."
+                },
+                {
+                  "label": "20",
+                  "teks": "Pelayanan Perinatal Intensive Care Unit (PICU) standar adalah pelayanan untuk pasien-pasien pediatrik keritis di ruangan yang mempunyai peralatan khusus dan tenaga khusus untuk melaksanakan pengawasan, perawatan, pengobatan, dan penanganan lainnya secara instensif."
+                },
+                {
+                  "label": "21",
+                  "teks": "Pelayanan PICU/NICU khusus adalah pelayanan PICU/NICU standar ditambah dengan pengunaan alat bantu pernafasan khusus (ventilator)."
+                },
+                {
+                  "label": "22",
+                  "teks": "Konsultasi khusus dan atau tindakan khusus adalah pelayanan yang diberikan berupa konsultasi dan tindakan atas perjanjian."
+                },
+                {
+                  "label": "23",
+                  "teks": "Pelayanan medico-legal adalah pelayanan kesehatan yang diberikan yang berkaitan dengan kepentingan hukum."
+                },
+                {
+                  "label": "24",
+                  "teks": "Pelayanan penunjang diagnostik adalah pelayanan untuk penegakan diagnosis yang antara lain dapat berupa pelayanan patologi klinik, mikrobiologi diagnostik, elektro medis diagnostik, dan tindakan/ pemeriksaan penunjang diagnostik lainnya."
+                },
+                {
+                  "label": "25",
+                  "teks": "Pelayanan jenazah adalah pelayanan yang diberikan untuk menyimpan jenazah, konservasi (pengawetan) jenazah, bedah jenazah, dan pelayanan lainnya terhadap jenazah."
+                },
+                {
+                  "label": "26",
+                  "teks": "Tarif pelayanan kesehatan rumah sakit adalah pembayaran atas jasa pelayanan kesehatan di RSIA yang merupakan sebagian atau seluruh biaya penyelenggaraan kegiatan pelayanan kesehatan yang dibebankan kepada masyarakat sebagai imbalan atas jasa pelayanan yang diterimanya."
+                },
+                {
+                  "label": "27",
+                  "teks": "Pola tarif adalah pedoman dasar dalam pengaturan dan perhitungan besaran tarif pelayanan kesehatan."
+                },
+                {
+                  "label": "28",
+                  "teks": "Jasa sarana adalah imbalan yang diterima oleh RSIA atas pemakain sarana, fasilitas, alat kesehatan, bahan medis habis pakai, bahan non-medis habis pakai, dan bahan lainnya yang digunakan langsung maupun tak langsung dalam rangka observasi, diagnosis, pengobatan, dan rehabilitasi."
+                },
+                {
+                  "label": "29",
+                  "teks": "Jasa medis adalah imbalan atas pelayanan yang diberikan oleh tenaga dokter umum, dokter gigi, dokter spesialis dan dokter sub spesialis."
+                },
+                {
+                  "label": "30",
+                  "teks": "Jasa pelayanan adalah imbalan atas pelayanan yang diberikan oleh tenaga keperawatan, tenaga administrasi, dan tenaga penunjang."
+                },
+                {
+                  "label": "31",
+                  "teks": "Bahan medis habis pakai adalah bahan kimia, reagentsia, bahan laboratorium, bahan radiologi dan bahan habis pakai lainnya yang digunakan dalam rangka observasi, diagnosis, tindakan, rehabilitasi, dan pelayanan kesehatan lainnya."
+                },
+                {
+                  "label": "32",
+                  "teks": "Obat adalah bahan atau paduan bahan, termasuk produk biologi yang digunakan untuk mempengaruhi atau menyelidiki sistem fisiologi atau keadaan patologi dalam rangka penetapan diagnosis, pencegahan, penyembuhan, pemulihan, peningkatan kesehatan dan kontrasepsi, untuk manusia."
+                },
+                {
+                  "label": "33",
+                  "teks": "Akomodasi adalah fasilitas di ruang rawat inap termasuk jasa pelayanan dan pemberian tiga kali makanan utama dan dua kali makanan kecil dalam sehari."
+                },
+                {
+                  "label": "34",
+                  "teks": "Makanan pasien adalah makanan yang diberikan kepada pasien yang sesuai dengan kebutuhan dan standar gizi masing-masing yang disesuaikan dengan penyakit yang diderita."
+                },
+                {
+                  "label": "35",
+                  "teks": "Tempat tidur di Rumah Sakit Ibu dan Anak Pemerintah Aceh adalah tempat tidur yang tercatat dan tersedia di ruangan rawat inap."
+                },
+                {
+                  "label": "36",
+                  "teks": "Penjamin adalah orang atau badan hukum sebagai penanggung biaya pelayanan kesehatan dari seseorang yang menggunakan sarana dan jasa pelayanan kesehatan."
+                },
+                {
+                  "label": "37",
+                  "teks": "Pasien terlantar adalah pasien yang tidak memiliki sanak keluarga, tidak ada yang mengurus, tidak memiliki identitas, kesadarannya hilang dan tidak ada penjaminnya, atau kepadanya tidak dapat diidentifikasi untuk data administrasi."
+                },
+                {
+                  "label": "38",
+                  "teks": "Pasien miskin adalah pasien yang sama sekali tidak mempunyai kemampuan untuk membayar seluruh biaya pelayanan kesehatannya."
+                },
+                {
+                  "label": "39",
+                  "teks": "Unit cost adalah perhitungan biaya ril yang dikeluarkan untuk melaksanakan satu jenis pelayanan tertentu di RSIA yang terdiri dari biaya langsung maupun biaya tidak langsung."
+                },
+                {
+                  "label": "40",
+                  "teks": "Titik pulang pokok (break event point) adalah suatu titik impas dimana hasil penjualan (tarif) adalah sama dengan biaya (cost) yang dikeluarkan."
+                },
+                {
+                  "label": "41",
+                  "teks": "Penerimaan RSIA adalah penerimaan yang diperoleh sebagian imbalan atas pelayanan baik berupa barang maupun jasa yang diberikan oleh RSIA dalam menjalankan fungsi untuk melayani kepentingan masyarakat atau instansi pemerintah lainnya."
+                },
+                {
+                  "label": "42",
+                  "teks": "Subsidi adalah bantuan dana yang diterima dari Pemerintah dan Pemerintah Aceh kepada RSIA akibat dari selisih kekurangan biaya tarif rumah sakit dalam bentuk dana operasional, investasi, dan insentif bagi tenaga medis dan non medis."
+                },
+                {
+                  "label": "43",
+                  "teks": "Visum et Repertum (VeR) adalah keterangan yang dilihat dokter atas permintaan penyidik yang berwenang mengenai hasil pemeriksaan medis terhadap manusia, hidup maupun mati, ataupun bagian/diduga bagian tubuh manusia, berdasarkan keilmuannya dan dibawah sumpah, untuk kepentingan peradilan."
+                },
+                {
+                  "label": "44",
+                  "teks": "Surat Setoran Retribusi Daerah, yang selanjutnya disingkat SSRD, adalah bukti pembayaran atau penyetoran retribusi yang telah dilakukan dengan menggunakan formulir atau telah dilakukan dengan cara lain ke kas daerah melalui tempat pembayaran yang ditunjuk oleh Kepala Daerah."
+                },
+                {
+                  "label": "45",
+                  "teks": "Surat Ketetapan Retribusi Daerah, yang selanjutnya disingkat SKRD, adalah surat ketetapan retribusi yang menentukan besarnya jumlah pokok retribusi yang terutang."
+                },
+                {
+                  "label": "46",
+                  "teks": "Surat Ketetapan Retribusi Daerah Lebih Bayar, yang selanjutnya disingkat SKRDLB, adalah surat ketetapan retribusi yang menentukan jumlah kelebihan pembayaran retribusi karena jumlah kredit retribusi lebih besar daripada retribusi yang terutang atau seharusnya tidak terutang."
+                },
+                {
+                  "label": "47",
+                  "teks": "Surat Tagihan Retribusi Daerah, yang selanjutnya disingkat STRD, adalah surat untuk melakukan tagihan retribusi dan/atau sanksi administratif berupa bunga dan/atau denda."
+                },
+                {
+                  "label": "48",
+                  "teks": "Wajib retribusi adalah orang pribadi atau Badan yang menurut peraturan perundang-undangan retribusi diwajibkan untuk melakukan pembayaran retribusi, termasuk pemungut atau pemotong retribusi tertentu."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "NAMA, OBJEK, DAN SUBJEK RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dengan nama Retribusi Pelayanan Kesehatan dipungut retribusi sebagai pembayaran atas pelayanan kesehatan di RSIA."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Objek Retribusi Pelayanan Kesehatan RSIA adalah pelayanan kesehatan RSIA."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pelayanan informasi/pendaftaran; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "pelayanan kesehatan yang bersifat kegiatan bakti sosial yang dilaksanakan oleh RSIA."
+                }
+              ],
+              "teks": "Objek Retribusi Pelayanan sebagaimana dimaksud pada ayat (1) tidak termasuk :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Subjek retribusi pelayanan kesehatan adalah orang pribadi atau badan yang memperoleh pelayanan kesehatan di RSIA."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Retribusi Pelayanan Kesehatan di RSIA digolongkan sebagai retribusi jasa umum."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Tingkat penggunaan jasa dihitung berdasarkan jenis pelayanan, bahan/peralatan yang digunakan dan frekuensi pelayanan kesehatan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PRINSIP, SASARAN, DAN STRUKTUR DALAM PENETAPAN BESARAN TARIF RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Prinsip dan sasaran dalam penetapan tarif Retribusi Jasa Umum ditetapkan dengan memperhatikan biaya penyediaan jasa yang bersangkutan, kemampuan masyarakat, aspek keadilan, dan efektivitas pengendalian atas pelayanan tersebut."
+            },
+            {
+              "nomor": 2,
+              "teks": "Biaya sebagaimana dimaksud pada ayat (1) meliputi biaya operasi dan pemeliharaan, biaya bunga, dan biaya modal."
+            },
+            {
+              "nomor": 3,
+              "teks": "Biaya penyelenggaraan pelayanan kesehatan di RSIA ditanggung bersama oleh Pemerintah dan masyarakat dengan memperhatikan kemampuan keuangan negara dan keadaan sosial ekonomi masyarakat."
+            },
+            {
+              "nomor": 4,
+              "teks": "Struktur dan besaran tarif digolongkan berdasarkan jenis pelayanan kesehatan yang diberikan dan kelas (tempat) perawatan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Tarif retribusi ditetapkan berdasarkan unit cost masing-masing pelayanan/tindakan dengan memperhatikan kemampuan sosial ekonomi masyarakat dan tarif rumah sakit setempat lainnya serta kebijaksanaan subsidi Pemerintah."
+            },
+            {
+              "nomor": 6,
+              "teks": "Tarif pelayanan kesehatan yang dikenakan kepada pasien diperhitungkan berdasarkan jenis pelayanan yang diberikan, kelas (tempat) perawatan dimana pasien diberikan pelayanan serta kehadiran jenis dan kompetensi petugas medis."
+            },
+            {
+              "nomor": 7,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Kelas III : kamar dengan 4-5 tempat tidur, kamar mandi, dan kipas angin;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Kelas II : kamar dengan 2-4 tempat tidur, kamar mandi, dan kipas angin;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Kelas I : kamar dengan 2 tempat tidur, kamar mandi, AC dan kulkas;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Kelas utama : kamar dengan 1 tempat tidur, kamar mandi, AC, TV, Kulkas, dan ruangan tunggu; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "Non kelas : ICU, NICU, PICU, IGD, dan kamar bersalin."
+                }
+              ],
+              "teks": "Kelas perawatan sebagaimana dimaksud pada ayat (6) terdiri dari:"
+            },
+            {
+              "nomor": 8,
+              "teks": "Jumlah tempat tidur sebagaimana dimaksud pada ayat (7) dapat diubah sesuai dengan keadaan tertentu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "WILAYAH PEMUNGUTAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Retribusi dipungut di wilayah tempat pelayanan kesehatan yang diberikan oleh RSIA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "JENIS PELAYANAN YANG DIKENAKAN TARIF",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Jenis Tarif Pelayanan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf g",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf h",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf i",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf j",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf k",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf l",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf m",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf n",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf o",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf p",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan pelayanan lainya adalah pelayanan yang bersifat non operasional dari rumah sakit antara lain jasa sewa, dan jasa parkir, yang penetapan besaran tarifnya akan di tetapkan dengan keputusan gubernur."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Jenis Tarif Pelayanan Kesehatan pada RSIA dikelompokkan dalam a. Tarif Pelayanan Rawat Jalan; b. Tarif Pelayanan Rawat Darurat; c. Tarif Pelayanan Ambulan; d. Tarif Pelayanan Rawat Inap; e. Tarif Pelayanan Persalinan; f. Tarif Pelayanan Rehabilitasi Medis; g. Tarif Pelayanan Medis Gigi dan Mulut; h. Tarif Pelayanan Konsultasi dan Tindakan Khusus; i. Tarif Pelayanan Medico-Legal; j. Tarif Pelayanan Pemulasaran Jenazah; k. Tarif Pelayanan Penunjang Medis; l. Tarif Pelayanan Penunjang Logistik; m. Tarif Pelayanan Tindakan Medis Operatif; n. Tarif Pelayanan Medical Chek Up; o. Tarif Pelayanan pendidikan dan pelatihan;dan p. Tarif Pelayanan Lainnya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tarif pelayanan/tindakan kesehatan di RSIA sebagaimana dimaksud pada ayat (1) meliputi komponen jasa sarana, jasa pelayanan dan jasa medis sesuai kebutuhan masing-masing pelayanan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Tarif Pelayanan Rawat Jalan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Jenis pelayanan rawat jalan dibedakan antara rawat jalan para medis, rawat jalan medis umum, rawat jalan medis spesialis dan rawat jalan sub spesialis."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jasa Sarana (termasuk karcis);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa Pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Jasa Medis."
+                    }
+                  ],
+                  "teks": "Komponen tarif pemeriksaan/konsultasi rawat jalan tersebut meliputi :"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Komponen tarif pemeriksaan/konsultasi rawat jalan sebagaimana yang dimaksud pada ayat (2) tidak termasuk obat-obatan, tindakan medis, tindakan medis gigi, penunjang medis, pelayanan rehabilitasi medis dan jasa konsultasi antara spesialis."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tarif rawat jalan spesialis sore hari dan tarif rawat jalan khusus lainya dapat dibuat sebagai tarif paket dengan tetap memperhatikan kemampuan masyarakat berpenghasilan rendah."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Tarif Pelayanan Rawat Darurat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jasa Sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa Pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Jasa Medis."
+                    }
+                  ],
+                  "teks": "Komponen Tarif Pelayanan Rawat Darurat meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tarif pelayanan gawat darurat sebagaimana dimaksud pada ayat (1) tidak termasuk obat-obatan, tindakan medis, tindakan medis gigi dan mulut, penunjang medis, dan jasa konsultasi antar sepesialis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Tarif Pelayanan Ambulan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen jasa pelayanan ambulan meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan Ambulan sebagaimana dimaksud pada ayat (1) terdiri dari pelayanan ambulan non staf medis/jenazah, ambulan para medis, ambulan medis umum dan ambulan medis spesialis."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "transportasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "gawat darurat; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jenazah."
+                    }
+                  ],
+                  "teks": "Pelayanan Ambulan sebagaimana dimaksud pada ayat (2) terdiri dari :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Jenis pelayanan ambulan sebagaimana dimaksud pada ayat (2) terdiri dari a. pelayanan ambulan darat, b. pelayanan ambulan udara, dan c. pelayanan ambulan air"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Tarif Pelayanan Rawat Inap",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (7)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (8)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan rawat gabung adalah cara perawatan dimana ibu dan bayi yang baru dilahirkan tidak dipisahkan, ditempatkan dalam sebuah ruangan, kamar atau tempat bersama-sama."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Hari masuknya pasien ke RSIA dihitung 1 (satu) hari rawat inap; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Hari rawat di hitung sejak tanggal pasien masuk sampai dengan tanggal pasien keluar"
+                    }
+                  ],
+                  "teks": "Untuk perhitungan 1 (satu) hari rawat inap di RSIA ditetapkan sebagai berikut :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Semua penderita yang pulang, baik dengan izin dokter yang merawat atau atas permintaan sendiri, harus melunasi semua biaya pelayanan kesehatannya."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Jasa medis."
+                    }
+                  ],
+                  "teks": "Kelompok dan besaran Tarif Pelayanan Rawat Inap terdiri dari :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tarif Pelayanan Rawat Inap sebagaimana dimaksud pada ayat (1), tidak termasuk obat-obatan, pengunaan alat-alat kesehatan, tindakan keperawatan, penunjang medis, dan jasa konsultasi antar sepesialis."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Jasa medis kunjungan (visite) spesialis dalam jam kerja adalah sama dengan jasa pelayanan setiap kelas pelayanan untuk satu jenis spesialisasi."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Jasa medis kunjungan (visite) jam kerja yang dilakukan oleh dokter umum dan dokter gigi besarnya tetap dan maksimal visite yang dibayar hanya 2 (dua) kali/hari."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (5) tidak termasuk terhadap pasien dari institusi/lembaga yang telah melakukan kerjasama dengan RSIA."
+                },
+                {
+                  "nomor": 8,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Akomodasi dikenakan 50% (lima puluh persen) dari tarif akomodasi ibunya; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa visite sama dengan jasa visite kelas perawatan ibunya."
+                    }
+                  ],
+                  "teks": "Besaran tarif rawat gabung bagi bayi yang lahir di RSIA meliputi :"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Tarif Pelayanan Persalinan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Besaran tarif pelayanan persalinan/kebidanan ditentukan berdasarkan jenis pelayanan, kelas perawatan kategori penolong pesalinan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan persalinan meliputi pelayanan persalinan normal, persalinan abnormal dengan tindakan per-vaginal, dan persalinan abnormal dengan tindakan bedah (section caesaria)."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Jasa medis."
+                    }
+                  ],
+                  "teks": "Biaya dan besar tarif pelayanan persalinan meliputi :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Tarif pelayanan persalinan sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) tidak termasuk obat-obat pembiusan (narcose) dan obat-obat lain, biaya penunjang medis, jasa konsultasi antar spesialis."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Jasa medis sepesialis anastesis pada pelayanan persalinan apabila ada, besarnya ditentukan berdasarkan kondisi pasien yang diambil dari standar ASA (Anasthesio Sociaty Associatiaon) yaitu kategori ASA 1 dan ASA 2 dikenakan jasa spesialis anastesi sebesar 40% (empat puluh persen) sedangkan ASA 3 dan ASA 4 dikenakan 50% (lima puluh persen) dari jasa medis operator (spesialis)."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Jasa medis spesialis anak (pediatrik) yang menghadiri pembedahan, besarnya adalah 30% dari jasa medis operator (spesialis)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Tarif Pelayanan Rehabilitasi Medis",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen tarif pelayanan rehabilitasi medis meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Komponen tarif pelayanan rehabilitasi medis jika dilakukan di ruang perawatan maka besaran biaya ditambah 25% (dua puluh lima persen) dari tarif rawat jalan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedelapan",
+          "judul": "Tarif Pelayanan Medis Gigi dan Mulut",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen Tarif Pelayanan Medis Gigi dan Mulut meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tarif Pelayanan Medis Gigi dan Mulut sebagaimana dimaksud pada ayat (1) tidak temasuk obat-obatan, tindakan medis, penunjang medis, pelayanan rehabilitasi medis dan jasa konsultasi antar spesialis."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tarif tindakan Medis Gigi dan Mulut ditentukan sama dengan tarif tindakan medis berdasarkan kategori besar kecilnya tindakan dan kelas perawatan pasien."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesembilan",
+          "judul": "Tarif Konsultasi Khusus & Tindakan Khusus",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tarif pelayanan konsultasi khusus dan atau tindakan khusus merupakan pelayanan yang diberikan berupa konsultasi dan tindakan atas perjanjian"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesepuluh",
+          "judul": "Tarif Pelayanan Medico Legal",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen tarif pelayanan medico-legal terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan medico–legal meliputi pemeriksaan Visum et Repertum dan pemeriksaan untuk kepentingan hukum."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Visum et Repertum dari pasien yang hidup maupun meninggal hanya diberikan atas permintaan tetulis dari yang berwajib sesuai dengan peraturan perundang-undangan yang berlaku."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesebelas",
+          "judul": "Tarif Pelayanan Pemulasaran Jenazah",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis"
+                    }
+                  ],
+                  "teks": "Komponen tarif pemulasaran jenazah meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pelayanan perawatan jenazah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pembedahan jenazah;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pengawetan (konservasi) jenazah; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelayanan transportasi jenazah."
+                    }
+                  ],
+                  "teks": "Pemulasaran jenazah meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyimpanan jenazah atas permintaan penegak hukum dibebaskan dari biaya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua Belas",
+          "judul": "Tarif Pelayanan Penunjang Medis",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen biaya pemeriksaan penunjang diagnostik meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Jenis penunjang diagnostik meliputi pelayanan instalasi laboratorium, instalasi radiologi, instalasi hemodialisis dan lain-lain sesuai dengan kebutuhan medis."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Besaran tarif pelayanan penunjang diagnostik adalah untuk semua kelas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga Belas",
+          "judul": "Tarif Pelayanan Penunjang Logistik",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pelayanan Instalasi Farmasi; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pelayanan instalasi gizi."
+                    }
+                  ],
+                  "teks": "Pelayanan Penunjang Logistik terdiri dari :"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "harga obat."
+                    }
+                  ],
+                  "teks": "Komponen Tarif Pelayanan Instalasi Farmasi terdiri dari :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan Instalasi Farmasi mencakup pelayanan kesediaan farmasi dan alat kesehatan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Besarnya harga obat mengacu pada Harga Enceran Tertinggi (HET) sesuai keputusan Menteri Kesehatan Republik Indonesia."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup Jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen Tarif Pelayanan Instalasi Gizi terdiri dari :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Instalasi gizi bertugas menyediakan makanan dan minuman untuk pasien rawat inap sesuai kebutuhan gizinya serta menyediakan makanan ekstra untuk petugas RSIA."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelayanan instalasi gizi menangani kegiatan gizi untuk memenuhi kebutuhan gizi pasien baik rawat inap maupun rawat jalan."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kegiatan gizi rawat inap; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kegiatan penyuluhan/konsultasi dan rujukan gizi."
+                    }
+                  ],
+                  "teks": "Kegiatan pelayanan gizi RSIA terdiri dari:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat Belas",
+          "judul": "Tarif Pelayanan Tindakan Medis Operatif",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Huruf a. Yang dimaksud dengan jasa prasarana atau hospital cost adalah tarif yang dikenakan untuk membiayai pemeliharaan dan operasional gedung, air, telpon dan listrik. Huruf b. Yang dimaksud dengan jasa sarana adalah jasa alat dan bahan habis pakai yang digunakan untuk pelayanan. Huruf c. Yang dimaksud dengan jasa medis adalah jasa operator, jasa spesialis anestesi dan spesialis pendamping. Huruf d. Yang dimaksud dengan paramedis adalah jasa perawat kamar operasi, perawat anestesi, perawat pendamping. Huruf e. Yang dimaksud jasa umum adalah jasa petugas non medis yang menunjang terlaksananya pelayanan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (7)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (8)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa prasarana (hospital cost);"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "jasa paramedis; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "jasa umum."
+                    }
+                  ],
+                  "teks": "Komponen dan besaran Tarif Pelayanan Tindakan Medis Operatif meliputi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Tarif Tarif Pelayanan Tindakan Medis Operatif sebagaimana dimaksud pada ayat (1) tidak termasuk obat narkose dan obat lain, biaya penunjang medis, jasa konsultasi antar spesialis."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Tarif Pelayanan Tindakan Medis Operatif yang berlaku untuk pasien disesuaikan dengan ruang kelas rawatan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pasien-pasien dari Badan Usaha Milik Negara (BUMN) dan perusahaan swasta setelah operasi dirawat di kelas sesuai dengan perjanjian kerjasama."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pasien askes sosial, biaya pelayanan mengikuti tarif askes, untuk selisih biayanya maka ditanggung oleh pasien yang bersangkutan (cost sharing)."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Jasa medis spesialis anaestesi pada tindakan operatif besarnya ditentukan berdasarkan kondisi pasien yang diambil dari standar ASA (Anasthesiologist Society Assosiation), yaitu katagori ASA 1 dan ASA 2 dikenakan jasa sepesialis anastesi sebesar 40% sedangkan ASA 3 dan ASA 4 dikenakan 50% dari jasa medis operator (spesialis)."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Tarif tindakan medis untuk pasien kelas II & III dapat diberikan potongan sebesar 20% dan 30% bagi pasien yang tidak ada penjamin."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Macam dan tindakan medis serta tindakan medis khusus yang belum diatur dalam Qanun ini akan diatur dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima Belas",
+          "judul": "Tarif Pelayanan Medical Check Up",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen dan besaran Tarif Pelayanan Medical Chek Up meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pelayanan medical check up untuk calon pegawai sederhana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pelayanan medical check up untuk calon pegawai;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pelayanan medical check up dasar untuk laki-laki ;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelayanan medical check up dasar utuk perempuan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pelayanan medical check up standar untuk laki-laki;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "pelayanan medical check up standar untuk perempuan;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pelayanan medical check up kesehatan jantung; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "pelayanan medical check up pra nikah."
+                    }
+                  ],
+                  "teks": "Pelayanan Medical Check Up terdiri dari :"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam Belas",
+          "judul": "Tarif Pelayanan Penunjang Kesehatan Lainnya",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "jasa medis."
+                    }
+                  ],
+                  "teks": "Komponen Jasa Pelayanan Penunjang Kesehatan Lainnya terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pemeriksaan kesehatan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "surat tanda dirawat;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "surat tanda kelahiran;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "surat keterangan meninggal; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "surat keterangan cuti."
+                    }
+                  ],
+                  "teks": "Rincian Jasa Pelayanan Penunjang Kesehatan pelayanan kesehatan lainnya sebagaimana dimaksud pada ayat (1) meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh Belas",
+          "judul": "Tarif Pelayanan Pendidikan dan Pelatihan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "27",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pendidikan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pelatihan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penelitian;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kunjungan studi banding; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penggunaan sarana/prasarana."
+                    }
+                  ],
+                  "teks": "Retribusi pelayanan pendidikan dan pelatihan, merupakan pelayanan yang berkaitan dengan tugas pokok dan fungsi RSIA meliputi :"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelayanan sebagaimana dimaksud pada ayat (1) meliputi medis, non medis, keperawatan dan ilmu serta bidang kesehatan lainnya."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "jasa sarana; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "jasa pelayanan."
+                    }
+                  ],
+                  "teks": "Komponen jasa pelayan sebagaimana dimaksud pada ayat (1) terdiri dari:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "28",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rincian besaran tarif retribusi yang pungut sebagaimana dimaksud dalam Pasal 10 sampai dengan Pasal 27 sebagaimana tercantum dalam lampiran I, lampiran II dan lampiran III, merupakan bagian yang tidak terpisahkan dari qanun ini;"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ketentuan tarif retribusi sebagaimana dimaksud pada ayat (1) ditinjau kembali paling lama 3 (tiga) tahun dengan memperhatikan indeks harga dan perkembangan perekonomian;"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ketentuan tarif retribusi sebagaimana dimaksud pada ayat (2) ditetapkan dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedelapan Belas",
+          "judul": "Tarif Pelayanan Lainnya",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "29",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tarif Pelayanan Lainnya akan ditetapkan dengan Keputusan Gubenur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PENDAFTARAN RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Untuk mendapatkan pelayanan, wajib retribusi mendaftarkan diri pada loket RSIA yang sudah ditentukan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Wajib retribusi baik untuk rawat jalan maupun rawat inap harus memberikan identitas yang jelas dan benar pada lembaran rekam medik."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pasien rawat inap sebagaimana dimaksud pada ayat (2) harus menandatangani pernyataan dan perjanjian yang tersedia di dalam berkas rekam medik."
+            },
+            {
+              "nomor": 4,
+              "teks": "Wajib retribusi wajib membayar biaya retribusi sesuai dengan ketentuan yang berlaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "TATA CARA PEMUNGUTAN RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Retribusi dipungut berdasarkan SKRD atau dokumen lain yang dipersamakan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Dokumen lain yang dipersamakan sebagaimana dimaksud pada ayat (1) dapat berupa karcis, kupon, dan kartu langganan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tata cara pelaksanaan pemungutan Retribusi ditetapkan dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan retribusi dipungut berdasarkan pelayanan yang telah diberikan kepada masyarakat menurut pelayanan/tindakan yang dilayani pada unit-unit pelayanan berdasarkan tarif yang berlaku sesuai dengan Qanun ini."
+            },
+            {
+              "nomor": 2,
+              "teks": "Retribusi untuk peserta askes dipungut berdasarkan besarnya tanggungan yang dikenakan kepada peserta Askes."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tarif pelayanan yang menjadi tanggung jawab penjamin atau pihak ketiga dipungut berdasarkan besarnya tanggungan yang dikenakan kepada pihak yang menerima pelayanan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Seluruh tarif layanan yang dipungut sebagaimana dimaksud pada ayat (1) dan ayat (2) harus disetorkan kepada bendaharawan penerima RSIA pada setiap jam kerja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "SANKSI ADMINISTRASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam hal Wajib Retribusi tidak membayar tepat pada waktunya atau kurang membayar, dikenakan sanksi administratif berupa bunga sebesar 2% (dua persen) setiap bulan dari retribusi yang terutang yang tidak atau kurang dibayar dan ditagih dengan menggunakan STRD"
+            },
+            {
+              "nomor": 2,
+              "teks": "Apabila Wajib Retribusi layanan tidak juga melaksanakan kewajiban sebagaimana dimaksud pada ayat (1) dikenakan sanksi sesuai ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "TATACARA PENAGIHAN RETRIBUSI YANG TERUTANG",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "34",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Tarif layanan terhutang, berdasarkan jumlah tarif layanan yang harus dibayarkan bila pasien dibawa pulang oleh pihak penjamin tidak dapat dibayar lunas, maka kekurangan tersebut harus dibayar dengan membuat dan menandatangani surat perjanjian dengan jangka waktu yang dibuatnya sesuai dengan formulir yang disediakan oleh pihak RSIA."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tarif layanan yang terhutang karena pasien yang dirawat melarikan diri, maka surat penagihan tarif layanan yang harus dibayarkan dikirim ke pihak keluarga atau pihak ketiga sebagai penjamin yang bertanggungjawab, dan pihak yang bertanggung- jawab tersebut harus menyelesaikan tarif layanan terhutang tersebut."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tarif layanan yang terhutang sebagaimana dimaksud pada ayat (1) dan ayat (2) bila jangka waktu tarif layanan terhutang berakhir, dan pihak RSIA telah memberikan teguran, teguran I, teguran II dan teguran III tetapi belum juga dilunasi dalam masa 3 (tiga) bulan, maka pihak RSIA menyampaikan daftar tarif layanan yang terhutang tersebut kepada Panitia Urusan Piutang Negara (PUPN) untuk selanjutnya ditagih kepada pihak keluarga/penanggungjawab sebagai penjamin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PENGHAPUSAN PIUTANG RETRIBUSI YANG KEDALUWARSA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "35",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Hak untuk melakukan penagihan retribusi menjadi kedaluwarsa setelah melampaui waktu 3 (tiga) tahun terhitung sejak saat terutangnya retribusi, kecuali jika wajib retribusi melakukan tindak pidana di bidang retribusi."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "diterbitkan surat teguran; atau"
+                },
+                {
+                  "label": "b",
+                  "teks": "ada pengakuan utang retribusi dari wajib retribusi, baik langsung maupun tidak langsung."
+                }
+              ],
+              "teks": "Kedaluwarsa penagihan retribusi sebagaimana dimaksud pada ayat (1) tertangguh jika:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam hal diterbitkan Surat Teguran sebagaimana dimaksud pada ayat (2) huruf a, kedaluwarsa penagihan dihitung sejak tanggal diterimanya Surat Teguran tersebut."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pengakuan utang retribusi secara langsung sebagaimana dimaksud pada ayat (2) huruf b adalah wajib retribusi yang dengan kesadarannya menyatakan masih mempunyai utang retribusi dan belum melunasinya kepada Pemerintah Aceh."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pengakuan utang Retribusi secara tidak langsung sebagaimana dimaksud pada ayat (2) huruf b dapat diketahui dari pengajuan permohonan angsuran atau penundaan pembayaran dan permohonan keberatan oleh wajib retribusi."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "36",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Piutang Retribusi yang tidak mungkin ditagih lagi karena hak untuk melakukan penagihan sudah kedaluwarsa dapat dihapuskan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penghapusan piutang retribusi yang sudah kedaluwarsa sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Gubernur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Tata cara penghapusan piutang retribusi yang sudah kedaluwarsa sebagaimana dimaksud pada ayat (2) ditetapkan dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "37",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penagihan tidak ditagih lagi bila penanggung jawab atau penjamin tarif layanan yang terhutang tidak mempunyai kemampuan dengan menyatakan secara tertulis kepada RSIA atau telah meninggal dunia."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penagihan tidak ditagih lagi sebagaimana dimaksud pada ayat (1) dinyatakan tidak mempunyai kemampuan lagi dan menjadi tanggungan pihak RSIA serta harus mengajukan kepada Gubernur dengan data dan bukti-bukti tertulis secara lengkap untuk dihapuskan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "KEBERATAN WAJIB RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "38",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Wajib retribusi dapat mengajukan keberatan kepada Gubernur melalui direktur RSIA secara tertulis dengan mencantumkan identitas dan alasan yang jelas."
+            },
+            {
+              "nomor": 2,
+              "teks": "Keberatan yang diajukan tersebut harus diproses oleh pihak RSIA paling lama dalam 21 (dua puluh satu) hari, dan bilamana tidak selesai maka akan diproses ke tingkat lebih tinggi."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam hal wajib retribusi mengajukan keberatan atas ketetapan tarif layanan, wajib retribusi harus dapat membuktikan ketidakbenaran ketetapan tarif layanan tersebut dalam jangka waktu selambat-lambatnya 7 (tujuh) hari sejak menerima daftar tagihan retribusi."
+            },
+            {
+              "nomor": 4,
+              "teks": "Keberatan yang tidak memenuhi persyaratan sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) tidak dianggap sebagai surat keberatan, sehingga tidak dapat dipertimbangkan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pengajuan keberatan tidak menunda pembayaran tarif layanan dan pelaksanaan penagihan tarif layanan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "39",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dalam jangka waktu paling lama 3 (bulan) sejak tanggal surat keberatan diterima harus memberi keputusan atas keberatan yang diajukan;"
+            },
+            {
+              "nomor": 2,
+              "teks": "Keputusan Gubernur atas keberatan dapat berupa menerima seluruhnya atau sebagian, menolak, atau bahkan menambah besarnya tarif layanan yang terutang."
+            },
+            {
+              "nomor": 3,
+              "teks": "Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (1) telah lewat dan Gubernur tidak memberikan keputusan, keberatan yang diajukan tersebut dianggap dikabulkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PENGURANGAN, KERINGANAN, DAN PEMBEBASAN TARIF RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "40",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur dapat memberikan pengurangan, keringanan, dan pembebasan tarif layanan dan/atau melalui tim yang diberikan wewenang untuk itu sesuai dengan ketentuan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemberian pengurangan, keringanan, dan pembebasan tarif layanan sebagaimana yang dimaksud pada ayat (1) dengan memperhatikan kemampuan wajib retribusi antara lain untuk mengangsur."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengurangan, keringanan, dan pembebasan retribusi sebagaimana yang dimaksud pada ayat (1) antara lain diberikan kepada masyarakat yang tertimpa bencana alam, kerusuhan, pasien miskin, orang cacat dan anak yatim piatu; dan,"
+            },
+            {
+              "nomor": 4,
+              "teks": "Tata cara pengurangan, keringanan, dan pembebasan retribusi ditetapkan oleh gubernur dengan memperhatikan ketentuan yang berlaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PENATA USAHAAN PENERIMAAN RETRIBUSI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "41",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemungutan, pembukuan dan pelaporan hasil retribusi yang diterima di RSIA sebagai pendapatan daerah, dilaksanakan secara terpusat pada bendaharawan penerimaan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Seluruh penerimaan retribusi yang dipungut dari pelayanan yang dilakukan di RSIA seluruhnya disetor dan dilaporkan ke bendahara umum Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "SUBSIDI PELAYANAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "42",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dapat memberikan subsidi dana sebagai tambahan biaya dari selisih perhitungan unit cost dari tarif yang telah ditetapkan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Direktur dapat menggunakan subsidi dana tersebut untuk biaya operasional, biaya investasi, dan biaya subsidi bagi keluarga miskin atas kekurangan biaya pelayanan yang telah ditetapkan PT. Askes."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemerintah Aceh mempunyai kewajiban memberikan subsidi dalam bentuk insentif kepada tenaga medis dan non medis yang sifatnya langka untuk kepentingan pelayanan RSIA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "KETENTUAN LAIN-LAIN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "43",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            },
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penderita yang meninggal di RSIA dapat dibawa pulang oleh keluarga atau penjamin secepat-cepatnya 2 (dua) jam dan selambat-lambatnya 3x24 jam sejak tanggal pemberitahuan dinyatakan meninggal oleh petugas."
+            },
+            {
+              "nomor": 2,
+              "teks": "Apabila dalam jangka waktu 3x24 jam jenazah belum/tidak diambil/ diurus keluarganya, maka RSIA berhak melakukan penguburan dan segala biaya penguburan dibebankan kepada pihak keluarga/penjaminnya, kecuali untuk jenazah pasien terlantar."
+            },
+            {
+              "nomor": 3,
+              "teks": "Jenazah sebagimana dimaksud pada ayat (2) dapat diberikan kepada instalasi lain (Fakultas Kedokteran ) yang digunakan untuk penelitian."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "44",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Direktur dapat mengadakan kerja sama dengan tenaga ahli atau mendatangkan tenaga ahli dari luar RSIA untuk melaksanakan pelayanan kesehatan di RSIA dalam rangka meningkatkan mutu pelayanan dengan tarif yang sesuai dengan peraturan perundang-undangan yang berlaku."
+            },
+            {
+              "nomor": 2,
+              "teks": "Direktur dapat mengadakan kerja sama dengan pihak ketiga untuk melakukan upaya-upaya perbaikan mutu dan meningkatkan mutu pelayanan kesehatan kepada masyarakat, asal tidak bertentangan dengan peraturan serta perundang- undangan yang berlaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam qanun ini sepanjang mengenai pelaksanaannya diatur lebih lanjut dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal 1 Januari 2012"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Cita-cita bangsa Indonesia sebagaimana tercantum dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Kesehatan sebagai salah satu unsur kesejahteraan umum harus diwujudkan melalui berbagai upaya kesehatan dalam rangkaian pembangunan kesehatan secara menyeluruh dan terpadu yang didukung oleh suatu sistem kesehatan nasional.",
+    "Sejalan dengan amanat Pasal 28 H ayat (1) UUD Negara Republik Indonesia Tahun 1945 telah ditegaskan bahwa setiap orang berhak memperoleh pelayanan kesehatan, kemudian dalam Pasal 34 ayat (3) dinyatakan negara bertanggung jawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak. Rumah Sakit sebagai salah satu fasilitas pelayanan kesehatan merupakan bagian dari sumber daya kesehatan yang sangat diperlukan dalam mendukung penyelenggaraan upaya kesehatan. Penyelenggaran pelayanan kesehatan di Rumah Sakit mempunyai karakteristik dan organisasi yang sangat kompleks. Berbagai jenis tenaga kesehatan dengan perangkat keilmuannya masing-masing berinteraksi satu sama lain. Ilmu pengetahuan dan teknologi kedokteran yang berkembang sangat pesat yang harus diikuti oleh tenaga kesehatan dalam rangka pemberian pelayanan yang bermutu, membuat semakin kompleksnya permasalahan dalam Rumah Sakit.",
+    "Pada hakekatnya Rumah Sakit berfungsi sebagai tempat penyembuhan penyakit dan pemulihan kesehatan dan fungsi dimaksud memiliki makna tanggung jawab yang seyogyanya merupakan tanggung jawab pemerintah dalam meningkatkan taraf kesejahteraan masyarakat.",
+    "Dari aspek pembiayaan bahwa Rumah Sakit memerlukan biaya operasional dan investasi yang besar dalam pelaksanaan kegiatannya, sehingga perlu didukung dengan ketersediaan pendanaan yang cukup dan berkesinambungan. Antisipasi dampak globalisasi perlu didukung dengan Peraturan Perundang-undangan yang memadai.",
+    "Dalam rangka mendanai berbagai kegiatan di rumah sakit, maka diperlukan anggaran yang cukup memadai sehingga pelayanan yang diberikan kepada masyarakat diharapkan akan lebih maksimal.",
+    "Menurut ketentuan dalam Pasal 180 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, disebutkan bahwa Sumber Pendapatan Asli Daerah (PAD) Aceh dan PAD kabupaten/kota terdiri atas:",
+    "a. pajak daerah;",
+    "b. retribusi daerah;",
+    "c. hasil pengelolaan kekayaan daerah yang dipisahkan milik Aceh/kabupaten/kota dan hasil penyertaan modal Aceh/kabupaten/ kota;",
+    "d. zakat; dan",
+    "e. lain-lain pendapatan asli Aceh dan pendapatan asli kabupaten/kota yang sah.",
+    "Pengelolaan sumber PAD Aceh dan PAD kabupaten/kota dilakukan dengan berpedoman pada peraturan perundang-undangan.",
+    "Salah satu kewenangan Pemerintah Daerah berdasarkan Undang-Undang Nomor 28 Tahun 2009 tentang Pajak Daerah dan Retribusi Daerah dan Peraturan Pemerintah Nomor 66 Tahun 2001 tentang Retribusi Daerah adalah memungut retribusi atas pelayanan kesehatan di rumah sakit ibu dan anak. Oleh karena itu, Pemerintah Aceh berupaya untuk melaksanakan kewenangan tersebut dengan menyusun Qanun Aceh tentang Retribusi Pelayanan Kesehatan Rumah Sakit Ibu dan Anak."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Daerah Aceh.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "1 Desember 2011 / 5 Muharram 1433",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "1 Desember 2011 / 5 Muharram 1433",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "T. SETIA BUDI"
+    }
+  }
+}

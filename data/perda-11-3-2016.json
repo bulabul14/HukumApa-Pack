@@ -1,0 +1,1785 @@
+{
+  "id": "perda-11-3-2016",
+  "slug": "perda-11-3-2016",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "3",
+  "tahun": 2016,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 3 Tahun 2016",
+  "judul": "Pengendalian Sapi dan Kerbau Betina Produktif",
+  "singkatan": "Qanun Aceh 3/2016 Sapi & Kerbau Betina Produktif",
+  "lembaran_negara": "Lembaran Aceh Tahun 2016 Nomor 6, Tambahan Lembaran Aceh Nomor 79",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 3 Tahun 2016",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/f25345dc-09a5-44de-b362-c8c1335176cc"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 29 Juli 2016.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa ternak sapi dan kerbau di Aceh perlu dijaga keseimbangan dan kelestarian populasinya;",
+      "bahwa di Aceh tingkat pemotongan sapi dan kerbau betina produktif relatif tinggi sehingga perlu dilakukan pengendalian;",
+      "bahwa berdasarkan Lampiran Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, Provinsi berkewenangan melakukan pengelolaan wilayah sumber bibit ternak dan rumpun/galur ternak yang wilayahnya lebih dari 1 (satu) Daerah Kabupaten/Kota dalam 1 (satu) Daerah provinsi;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Qanun Aceh tentang Pengendalian Ternak Sapi dan Kerbau Betina Produktif;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 18 Tahun 2009 tentang Peternakan dan Kesehatan Hewan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 84, Tambahan Lembaran Negara Republik Indonesia Nomor 5015) sebagaimana telah diubah dengan Undang-Undang Nomor 41 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 18 Tahun 2009 tentang Peternakan dan Kesehatan Hewan (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 338, Tambahan Lembaran Negara Republik Indonesia Nomor 5619);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 2 Tahun 2014 tentang Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 48 Tahun 2011 tentang Sumber Daya Genetik Hewan dan Perbibitan Ternak (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 123, Tambahan Lembaran Negara Republik Indonesia Nomor 5260);",
+      "Peraturan Pemerintah Nomor 95 Tahun 2012 tentang Kesehatan Masyarakat Veteriner dan Kesejahteraan Hewan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 214, Tambahan Lembaran Negara Republik Indonesia Nomor 5356);",
+      "Peraturan Pemerintah Nomor 6 Tahun 2013 tentang Pemberdayaan Peternak (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5391);",
+      "Peraturan Presiden Nomor 48 Tahun 2013 tentang Budi Daya Hewan Peliharaan (Lembaran Negara Republik Indonesia Nomor 115);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENGENDALIAN SAPI DAN KERBAU BETINA PRODUKTIF."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah Provinsi yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Bupati/ Walikota."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintahan Aceh adalah Pemerintahan Daerah Provinsi dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Daerah Aceh dan Dewan Perwakilan Rakyat Daerah Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintahan Kabupaten/Kota adalah penyelenggaraan urusan pemerintahan yang dilaksanakan oleh Pemerintah Kabupaten/Kota dan Dewan Perwakilan Rakyat Daerah Kabupaten/Kota sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri atas Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "6",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara pemerintahan Kabupaten/Kota yang terdiri atas Bupati/Walikota dan Perangkat Daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "7",
+                  "teks": "Dinas Provinsi adalah Satuan Kerja Perangkat Aceh yang menyelenggarakan urusan pemerintahan bidang kesehatan hewan dan peternakan."
+                },
+                {
+                  "label": "8",
+                  "teks": "Dinas Kabupaten/Kota adalah Satuan Kerja Perangkat Kabupaten/Kota yang menyelenggarakan urusan pemerintahan bidang kesehatan hewan dan peternakan."
+                },
+                {
+                  "label": "9",
+                  "teks": "Unit Pelaksana Teknis Dinas yang selanjutnya disingkat UPTD adalah Unit Pelaksana Teknis pada Dinas Provinsi."
+                },
+                {
+                  "label": "10",
+                  "teks": "Kepala Dinas Provinsi adalah Kepala Satuan Kerja Perangkat Aceh yang menyelenggarakan urusan pemerintahan bidang kesehatan hewan dan peternakan."
+                },
+                {
+                  "label": "11",
+                  "teks": "Kepala Dinas Kabupaten/Kota adalah Kepala Satuan Kerja Perangkat Kabupaten/Kota yang menyelenggarakan urusan pemerintahan bidang kesehatan hewan dan peternakan."
+                },
+                {
+                  "label": "12",
+                  "teks": "Tenaga Kesehatan Hewan adalah Dokter Hewan atau petugas lain yang ditetapkan oleh Kepala Dinas Provinsi dan Kepala Dinas Kabupaten/Kota sesuai dengan kewenangannya."
+                },
+                {
+                  "label": "13",
+                  "teks": "Pengawas Bibit Ternak adalah pegawai negeri sipil yang diberi tugas, tanggung jawab, wewenang dan hak secara penuh oleh pejabat yang berwenang untuk melakukan pengawasan bibit ternak."
+                },
+                {
+                  "label": "14",
+                  "teks": "Pemilik Ternak adalah orang pribadi atau badan yang memiliki ternak dalam wilayah Aceh."
+                },
+                {
+                  "label": "15",
+                  "teks": "Ternak adalah hewan peliharaan yang produknya diperuntukkan sebagai penghasil pangan, bahan baku industri, jasa dan/atau ikutannya yang terkait dengan pertanian."
+                },
+                {
+                  "label": "16",
+                  "teks": "Hewan adalah binatang atau satwa yang seluruh atau sebagian dari siklus hidupnya berada di darat, air dan/atau udara, baik yang dipelihara maupun yang ada di habitatnya."
+                },
+                {
+                  "label": "17",
+                  "teks": "Pengendalian Ternak Sapi dan Kerbau Betina Produktif adalah serangkaian kegiatan untuk mengelola penggunaan ternak sapi dan kerbau betina produktif melalui identifikasi status reproduksi, seleksi, penjaringan dan pembibitan."
+                },
+                {
+                  "label": "18",
+                  "teks": "Sapi dan Kerbau Betina Produktif adalah sapi dan kerbau betina yang organ reproduksinya masih berfungsi secara normal dan dapat beranak."
+                },
+                {
+                  "label": "19",
+                  "teks": "Sertifikasi adalah suatu tahapan-tahapan kegiatan penerbitan sertifikat."
+                },
+                {
+                  "label": "20",
+                  "teks": "Sertifikat adalah jaminan tertulis untuk menyatakan bahwa produk, proses, atau sistem produksi telah memenuhi standar yang dipersyaratkan."
+                },
+                {
+                  "label": "21",
+                  "teks": "Rumpun Ternak yang selanjutnya disebut Rumpun adalah segolongan ternak dari suatu spesies yang mempunyai ciri-ciri terlihat (fenotipe) yang khas dan dapat diwariskan pada keturunannya."
+                },
+                {
+                  "label": "22",
+                  "teks": "Pembudidayaan adalah rangkaian kegiatan memelihara hewan agar dapat berkembansgbiak secara alami atau buatan."
+                },
+                {
+                  "label": "23",
+                  "teks": "Sumber Daya Genetik Ternak Sapi dan Kerbau adalah substansi yang terdapat dalam individu suatu populasi rumpun ternak sapi dan kerbau yang secara genetik, unik yang terbentuk dalam proses domestikasi dari masing-masing spesies, yang merupakan sumber sifat keturunan yang mempunyai nilai potensial maupun nyata serta dapat dimanfaatkan dan dikembangbiakan atau dirakit untuk menciptakan rumpun atau galur unggul baru."
+                },
+                {
+                  "label": "24",
+                  "teks": "Penyeleksian adalah serangkaian kegiatan memilih ternak sapi dan kerbau betina produktif dari populasi sesuai kriteria bibit."
+                },
+                {
+                  "label": "25",
+                  "teks": "Penjaringan adalah serangkaian kegiatan untuk memperoleh ternak sapi dan kerbau betina produktif yang akan dijadikan bibit ternak dari hasil seleksi."
+                },
+                {
+                  "label": "26",
+                  "teks": "Pembibitan adalah serangkaian kegiatan pembudidayaan untuk menghasilkan bibit sapi dan kerbau sesuai pedoman pembibitan ternak yang baik."
+                },
+                {
+                  "label": "27",
+                  "teks": "Bibit Ternak yang selanjutnya disebut Bibit adalah ternak yang mempunyai sifat unggul dan mewariskan serta memenuhi persyaratan tertentu untuk dikembangbiakkan."
+                },
+                {
+                  "label": "28",
+                  "teks": "Rumah Potong Hewan yang selanjutnya disingkat RPH adalah suatu bangunan atau kompleks bangunan dengan desain dan syarat tertentu yang digunakan sebagai tempat penyembelihan hewan secara syariat Islam untuk konsumsi masyarakat umum."
+                },
+                {
+                  "label": "29",
+                  "teks": "Kesejahteraan Hewan adalah segala urusan yang berhubungan dengan keadaan fisik dan mental hewan menurut ukuran perilaku alami hewan yang perlu diterapkan dan ditegakkan untuk melindungi hewan dari perlakuan yang tidak layak."
+                },
+                {
+                  "label": "30",
+                  "teks": "Penyidik Pegawai Negeri Sipil yang selanjutnya disingkat PPNS adalah Penyidik Pegawai Negeri Sipil tertentu yang diberi wewenang dan kewajiban untuk melakukan penyidikan terhadap penyelenggaraan Qanun dan peraturan perundang-undangan lainnya yang memuat ketentuan pidana."
+                },
+                {
+                  "label": "31",
+                  "teks": "Kartu Ternak adalah kartu yang dikeluarkan oleh Gubernur atau pejabat yang ditunjuk yang digunakan dalam pengaturan ternak untuk mencatat keterangan-keterangan yang perlu tentang seekor ternak dan status kepemiliknnya."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengendalian ternak sapi dan kerbau betina produktif dimaksudkan untuk memperkuat budidaya ternak melalui ketersediaan Bibit yang berkualitas secara mandiri, berkelanjutan dan meningkatkan kualitas sumberdaya lokal."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengendalian ternak sapi dan kerbau betina produktif bertujuan a. mempertahankan ketersediaan Bibit, b. mempertahankan dan meningkatkan populasi ternak sapi dan kerbau yang masih produktif sebagai sumber Bibit di Aceh c. meningkatkan kualitas Bibit dan sumber daya genetik sapi dan kerbau di Aceh, dan d. memantapkan koordinasi dan sinkronisasi dalam pelaksanaan pengendalian ternak sapi dan kerbau."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "identifikasi dan penetapan status reproduksi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penyeleksian, penjaringan dan pembibitan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "sertifikasi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kesejahteraan hewan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pengendalian penyembelihan"
+                },
+                {
+                  "label": "f",
+                  "teks": "pengendalian lalu lintas;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pembinaan dan pengawasan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "koordinasi dan kerjasama;"
+                },
+                {
+                  "label": "i",
+                  "teks": "peran serta masyarakat. dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "pembiayaan dan subsidi,"
+                }
+              ],
+              "teks": "Ruang lingkup yang diatur dalam Qanun ini meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "IDENTIFIKASI DAN PENETAPAN STATUS REPRODUKSI",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Identifikasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "4",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Waktu 15 (lima belas) hari tersebut adalah masa tunggu (waktu kritis) anak sapi terhadap munculnya penyakit (menular/bawaan) dari induk. Karena pada umumnya penyakit menular memiliki masa inkubasi pada kisaran 1 (satu) sampai dengan15 (Lima belas) hari."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (7)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap pemilik ternak sapi dan/atau kerbau wajib memiliki Kartu Ternak."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kartu Ternak sebagaimana dimaksud pada ayat (1) memuat, a. identitas kepemilikan ternak, b. identitas ternak, dan c. mutasi ternak."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Kartu Ternak sebagaimana dimaksud pada ayat (1) hanya berlaku untuk setiap ternak sapi atau kerbau."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Setiap pemilik ternak sapi dan kerbau wajib melaporkan ternaknya kepada petugas paling lama 90 (Sembilan puluh) hari setelah kelahiran untuk memperoleh Kartu Ternak."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Kartu Ternak sebagaimana dimaksud pada ayat (1) diberikan paling lama 15 (Lima belas) hari sejak ternak sapi dan/atau kerbau dilaporkan kelahirannya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Kartu Ternak sebagaimana dimaksud pada ayat (5) diterbitkan oleh Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Kententuan lebih lanjut mengenai Pedoman Pelaksanaan Penerapan Kartu Ternak Sapi dan Kerbau diatur dalam Peraturan Gubenur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penetapan Status Reproduksi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "5",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Identifikasi dilakukan untuk menetapkan ternak sapi dan kerbau betina produktif dari populasinya."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Identifikasi sebagaimana dimaksud pada ayat (1) dapat dilakukan di UPTD, lokasi peternakan, pasar hewan, RPH atau tempat budidaya dan tempat pembibitan ternak lainnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Identifikasi sebagaimana dimaksud pada ayat (1) dilakukan oleh Tenaga Kesehatan Hewan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "6",
+              "penjelasan": [
+                {
+                  "label": "Huruf a",
+                  "isi": [
+                    {
+                      "teks": "Dalam melakukan identifikasi ternak sapi dan kerbau betina produktif, kriterianya adalah ternak sapi dan kerbau betina yang melahirkan kurang dari 5 (lima) kali atau berumur di bawah 8 (delapan) tahun, atau sapi dan kerbau yang berdasarkan hasil pemeriksaan reproduksi yang dilakukan oleh dokter hewan atau petugas teknis yang ditunjuk di bawah pengawasan dokter hewan dinyatakan memiliki organ reproduksi normal serta masih dapat berfungsi optimal sebagai sapi dan kerbau induk (masih produktif) dan bebas dari penyakit menular."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf b",
+                  "isi": [
+                    {
+                      "teks": "Tidak cacat fisik, tidak termasuk cacat akibat penandaan."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Huruf d",
+                  "isi": [
+                    {
+                      "teks": "Memenuhi persyaratan kesehatan hewan adalah kreteria ternak sapi dan kerbau yang berdasarkan hasil pemeriksaan dokter hewan yang berwenang dinyatakan sehat sesuai persyaratan kesehatan hewan yang ditentukan oleh Otoritas Veteriner."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ternak sapi dan kerbau betina yang melahirkan kurang dari 5 (lima) kali atau berumur di bawah 8 (delapan) tahun dan atau sedang bunting;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "tidak cacat fisik;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "fungsi organ reproduksi normal dan dapat beranak; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "memenuhi persyaratan kesehatan hewan."
+                    }
+                  ],
+                  "teks": "Identifikasi ternak sapi dan kerbau betina produktif, harus memiliki kriteria sebagai berikut:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "7",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ternak sapi dan kerbau betina tidak produktif; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "ternak sapi dan kerbau betina produktif."
+                    }
+                  ],
+                  "teks": "Tujuan identifikasi sebagaimana dimaksud dalam Pasal 6 adalah untuk menetapkan:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Ternak sapi dan kerbau betina tidak produktif sebagaimana dimaksud pada ayat (1) huruf a dilakukan penggemukan dan atau dijadikan ternak potong."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ternak sapi dan kerbau betina produktif sebagaimana dimaksud pada ayat (1) huruf b dilakukan seleksi untuk dijadikan Bibit."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENYELEKSIAN, PENJARINGAN DAN PEMBIBITAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penyeleksian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "8",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyeleksian ternak sapi dan kerbau betina produktif dilakukan untuk mendapatkan ternak sapi dan kerbau betina produktif sesuai dengan kriteria Bibit."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kriteria bibit sebagaimana dimaksud pada ayat (1), sesuai dengan Standar Nasional Indonesia (SNI)."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "9",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyeleksian sebagaimana dimaksud dalam Pasal 8 ayat (1) dilaksanakan oleh Pengawas Bibit Ternak."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengawas Bibit Ternak sebagaimana dimaksud pada ayat (1) diangkat oleh Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai kewenangannya."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "10",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “ternak asli” adalah ternak yang kerabat liarnya berasal dari Aceh, dan proses domestikasinya terjadi di Aceh. Yang dimaksud dengan “ternak lokal” adalah ternak hasil persilangan atau introduksi dari luar negeri yang telah dikembangbiakkan di Indonesia sampai generasi kelima atau lebih yang telah beradaptasi pada lingkungan dan/atau manajemen setempat."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (1) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "ternak asli dan/atau ternak lokal;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "sehat dan bebas dari penyakit hewan menular dan/atau tidak menular yang dinyatakan dengan surat keterangan dokter hewan; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "performa memenuhi kriteria Bibit."
+                    }
+                  ],
+                  "teks": "Penyeleksian sebagaimana dimaksud dalam Pasal 9 harus memenuhi persyaratan sebagai berikut:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Persyaratan sebagaimana dimaksud pada ayat (1) huruf c didasarkan pada rumpun, umur dan kesuburan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penjaringan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "11",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban melakukan penjaringan terhadap ternak sapi dan kerbau betina produktif yang berpotensi menjadi Bibit."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "dokumen kepemilikan ternak yang dikeluarkan oleh Keuchik atau nama lain;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "surat keterangan kesehatan hewan dari dokter hewan yang berwenang; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "performa ternak sesuai dengan surat keterangan dari Pengawas Bibit Ternak."
+                    }
+                  ],
+                  "teks": "Penjaringan sebagaimana yang dimaksud pada ayat (1) dilakukan dengan cara pemeriksaan terhadap:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Ternak sapi dan kerbau betina produktif hasil penjaringan sebagaimana dimaksud pada ayat (1) diberikan penandaan dan ditampung untuk dilakukan pembibitan di UPTD dan/atau langsung didistribusikan kepada kelompok peternak (masyarakat) di kawasan peternakan melaui sentra pembibitan ternak pedesaan."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Kelompok budidaya ternak;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pemerintah Gampong atau nama lain;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Pedagang dan/atau Pedagang Perantara (Mugee);"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Petugas Pasar Hewan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Pengelola/penanggung jawab RPH;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Petugas Pusat Kesehatan Hewan (Puskeswan);"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "Pengawas Pembibitan Ternak (Wasbitnak)."
+                    }
+                  ],
+                  "teks": "Dalam pelaksanaan penjaringan sebagaimana dimaksud pada ayat (1), Pemerintah Aceh dan Pemerintah Kabupaten /Kota mengikutsertakan:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Ketentuan lebih lanjut mengenai tata cara penjaringan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4) diatur dalam Peraturan Gubenur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pembibitan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Pemuliaan” adalah rangkaian kegiatan untuk mengubah komposisi genetik pada sekelompok hewan dari suatu rumpun atau galur guna mencapai tujuan tertentu."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Kawasan Peternakan” adalah kawasan existing atau lokasi baru yang memiliki Sumber Daya Alam (SDA) sesuai agroekosistem, dan lokasinya dapat berupa hamparan dan atau luasan terpisah (spot partial) yang terhubung secara fungsional melalui aksesibilitas yang baik dalam satu kawasan, dilengkapi dengan prasarana dan sarana pengembangan ternak yang memadai. Kawasan peternakan harus memiliki lahan padang penggembalaan dan atau hijauan makanan ternak, serta dapat dikembangkan dengan pola integrasi ternak-perkebunan, ternak-tanaman pangan, ternak-hortikultura dan merupakan wilayah yang potensial secara ekonomis untuk peternakan sehingga dapat meningkatkan kesejahteraan masyarakat setempat secara berkelanjutan."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban melindungi usaha pembibitan dan budidaya ternak sapi dan kerbau betina produktif."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pembibitan sebagaimana dimaksud pada ayat (1) dilakukan melalui pemuliaan yang mengacu pada pedoman pembibitan ternak yang baik."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Untuk pembibitan dan budidaya sebagaimana dimaksud pada ayat (1), Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya membentuk dan menetapkan Kawasan Peternakan sesuai dengan Rencana Tata Ruang Wilayah Aceh dan Rencana Tata Ruang Kabupaten/Kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Ketentuan lebih lanjut mengenai Kawasan Peternakan sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Gubernur."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh melakukan inventarisasi dan dokumentasi atas sumber daya genetik ternak sapi dan kerbau hasil pembibitan untuk dijadikan sumber bibit."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Inventarisasi dan dokumentasi sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan sebaran asli geografis lintas Kabupaten/Kota dalam Wilayah Aceh."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Inventarisasi dan dokumentasi sumber daya genetik hewan sebagaimana dimaksud dalam Pasal 13, dilakukan atas kekayaan keanekaragaman sumber daya genetik hewan dan kearifan lokal."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "SERTIFIKASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Sertifikasi diperlukan dalam rangka pengamanan dan meningkatkan daya saing produk bibit yang dihasilkan oleh pembibit yang telah memenuhi persyaratan pembibitan ternak yang baik (Good Breeding Practice/GBP), dan untuk melindungi konsumen dari bibit yang tidak memenuhi standar atau persyaratan teknis minimal."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “sertifikat kelayakan menjadi bibit” adalah jaminan tertulis untuk menyatakan bahwa bibit yang diproduksi telah memenuhi standar yang dipersyaratkan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Sertifikasi dan penandaan dilakukan untuk menyatakan ternak sapi dan kerbau betina telah memenuhi standar yang dipersyaratkan sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penetapan jenis ternak dan klasifikasi ternak yang akan disertifikasi dilakukan setelah diinventarisir ternak sapi dan kerbau betina produktif yang layak menjadi Bibit."
+            },
+            {
+              "nomor": 3,
+              "teks": "Sertifikat kelayakan menjadi Bibit dikeluarkan oleh lembaga sertifikasi Bibit yang terakreditasi sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Dalam hal lembaga sertifikasi yang terakreditasi sebagaimana dimaksud pada ayat (3) belum terbentuk, Gubernur meminta kepada Menteri Pertanian Republik Indonesia untuk menunjuk lembaga atau instansi yang mempunyai kompetensi."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam hal ketentuan sebagaimana dimaksud pada ayat (4) belum terpenuhi, Dinas Provinsi dan Dinas Kabupaten/Kota berwenang mengeluarkan Surat Keterangan Layak Bibit (SKLB)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KESEJAHTERAAN HEWAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Aspek kesejahteraan hewan harus dipatuhi dan diterapkan pada setiap usaha pengendalian sapi dan kerbau betina produktif."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penangkapan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penanganan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penempatan dan pengandangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pemeliharaan dan perawatan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pengangkutan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "penyembelihan; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "perlakuan dan pengayoman yang wajar terhadap ternak."
+                }
+              ],
+              "teks": "Untuk kepentingan kesejahteraan hewan ternak sapi dan kerbau betina produktif sebagaimana dimaksud pada ayat (1) dilakukan tindakan yang berkaitan dengan:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penempatan dan pengandangan dilakukan dengan sebaik-baiknya sehingga memungkinkan ternak sapi dan kerbau dapat mengekspresikan perilaku alaminya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemeliharaan, pengamanan, perawatan, dan pengayoman ternak sapi dan kerbau dilakukan sebaik-baiknya sehingga ternak sapi dan kerbau tidak kekurangan air dan pakan, bebas dari rasa sakit, penganiayaan dan penyalahgunaan serta rasa takut dan stres."
+                },
+                {
+                  "label": "c",
+                  "teks": "pengangkutan ternak sapi dan kerbau dilakukan dengan sebaik-baiknya sehingga sapi dan kerbau bebas dari rasa takut dan stres serta bebas dari penganianyaan."
+                },
+                {
+                  "label": "d",
+                  "teks": "penggunaan dan pemanfaatan ternak sapi dan kerbau dengan sebaik-baiknya sehingga ternak sapi dan kerbau bebas dari kekerasan dan penyalahgunaan."
+                }
+              ],
+              "teks": "Ketentuan mengenai kesejahteraan ternak sapi dan kerbau sebagaimana dimaksud pada ayat (2) dilakukan secara patut yang meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PENGENDALIAN PENYEMBELIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "sosialisasi kepada peternak, petugas RPH, orang yang menyembelih dan pelaku usaha/pedagang/pedagang perantara (mugee) ternak;"
+                },
+                {
+                  "label": "b",
+                  "teks": "komunikasi, informasi dan pendidikan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "mewajibkan pemeriksaan identitas status reproduksi dan kesehatan ternak sapi dan kerbau betina yang akan disembelih."
+                }
+              ],
+              "teks": "Usaha pengendalian penyembelihan ternak sapi dan kerbau betina produktif dilakukan dengan cara:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Pemeriksaan ternak untuk pemotongan pada saat dan tempat tertentu merupakan pemeriksaan ternak pada waktu kegiatan penyembelihan/pemotongan sapi dan kerbau di hari besar Islam, khususnya pada hari Raya Ourban (Idul Adha). Pemeriksaan sapi dan kerbau dapat dilakukan di lokasi penyembelihan paling singkat 1 (satu) hari dan paling lama 3 (tiga) hari sebelum dipotong oleh petugas yang berwenang dengan memenuhi persyaratan Kesmavet, khususnya memiliki tempat penampungan kotoran (darah dan isi jeroan) dan daging yang dihasilkan memenuhi persyaratan Aman, Sehat, Utuh, dan Halal (ASUH)."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (5)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (6)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (7)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap ternak sapi dan kerbau yang akan disembelih, pemiliknya wajib melaporkan kepada petugas yang berwenang."
+            },
+            {
+              "nomor": 2,
+              "teks": "Sebelum ternak sapi dan kerbau disembelih wajib dilakukan pemeriksaan oleh petugas yang berwenang."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemeriksaan sebagaimana dimaksud pada ayat (2) dilakukan di kandang penampungan RPH dalam rentang waktu 1 sampai 3 hari sebelum disembelih."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan sebagaimana dimaksud pada ayat (3) dikecualikan terhadap penyembelihan ternak pada saat kejadian situasi/kondisi tertentu."
+            },
+            {
+              "nomor": 5,
+              "teks": "Surat keterangan hasil pemerikasaan sapi dan kerbau betina diserahkan oleh pihak yang berwenang kepada pemilik ternak sapi dan kerbau betina."
+            },
+            {
+              "nomor": 6,
+              "teks": "Ternak sapi dan kerbau betina yang masih produktif segera dikeluarkan dari RPH dan diselamatkan melalui program penyelamatan dan penjaringan ternak sapi dan kerbau betina produktif."
+            },
+            {
+              "nomor": 7,
+              "teks": "Pemilik ternak yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) dikenai sanksi administrasi berupa peringatan secara tertulis dan apabila pelanggaran tersebut diulangi kembali, maka pelanggar tidak berhak mendapatkan pelayanan dan subsidi dalam bidang pertanian dari Pemerintah Pusat, Pemerintah Aceh dan Pemerintah Kabupaten/Kota selama 1 (satu) tahun anggaran berkenaan."
+            },
+            {
+              "nomor": 8,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "peringatan secara tertulis;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penghentian sementara izin usaha penyembelihan."
+                },
+                {
+                  "label": "c",
+                  "teks": "pencabutan izin usaha penyembelihan."
+                }
+              ],
+              "teks": "Manajemen RPH yang melanggar ketentuan sebagaimana dimaksud pada ayat (3), dikenai sanksi administrasi berupa:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap orang dilarang menyembelih ternak sapi dan kerbau betina produktif, kecuali untuk keperluan penelitian, atau untuk pengendalian dan penanggulangan penyakit hewan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "ternak sejak lahir cacat, berdasarkan keterangan yang terdapat pada kartu ternak;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengalami kecelakaan berat;"
+                },
+                {
+                  "label": "c",
+                  "teks": "menderita penyakit hewan menular yang dibuktikan dengan surat keterangan dari dokter hewan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "membahayakan keselamatan manusia (zoonosis); dan/atau"
+                },
+                {
+                  "label": "e",
+                  "teks": "ternak sapi atau kerbau betina tidak memenuhi standar Bibit dan atau ketersediaan Bibit sudah mencukupi pada tingkat populasi yang aman."
+                }
+              ],
+              "teks": "Pengecualian untuk pengendalian dan penanggulangan penyakit hewan sebagaimana dimaksud pada ayat (1) dapat diizinkan untuk disembelih dengan syarat-syarat:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Apabila terjadi penyembelihan sebagaimana dimaksud pada ayat (2) harus diadakan pemeriksaan oleh petugas yang berwenang, serta wajib memberikan laporan kepada Kepala Dinas Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ternak sapi dan kerbau betina produktif dilarang dengan sengaja dibuat sakit atau cacat untuk tujuan menghindari dari larangan penyembelihan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Pemotongan hewan halal harus memenuhi persyaratan kesehatan masyarakat veteriner, kesejahteraan hewan, dan syari'at Islam. Titik kritis yang dapat menyebabkan daging sapi dan kerbau menjadi tidak halal adalah proses penyembelihan hewan yang tidak sesuai dengan syari'at Islam. Peran juru sembelih halal menjadi sangat penting dalam menentukan terpenuhinya persyaratan Aman, Sehat, Utuh, dan Halal (ASUH) dari daging yang dihasilkan. Berdasarkan Peraturan Menteri Pertanian Nomor 13 Tahun 2010 tentang Persyaratan Rumah Potong Hewan Ruminansia (RPH-R) dan Unit Penanganan Daging (Meat Cutting Plant), setiap RPH-R wajib memiliki seorang juru sembelih halal yang memiliki kompetensi tidak hanya dari aspek syari'at Islam, namun juga dari aspek teknis kesehatan masyarakat veteriner dan kesejahteraan hewan. Standar kopetensi juru sembelih hewan bersertifikat mengacu kepada surat Keputusan Menteri Tenaga Kerja dan Transmigrasi Republik Indonesia Nomor 196 Tahun 2014 tentang Penetapan Standar Kompetensi Kerja Nasional Indonesia Kategori Pertanian, Kehutanan dan Perikanan Golongan Pokok Jasa Penunjang Peternakan Bidang Penyembelihan Hewan Halal."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Tata cara pelaksanaan penyembelihan ternak sapi dan kerbau harus memenuhi kaedah Kesehatan Masyarakat Veteriner dan syariat Islam."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kaedah syariat Islam sebagaimana dimaksud pada ayat (1) adalah untuk memenuhi standar kehalalan dan kesejahteraan hewan guna menjamin terwujudnya keamanan pangan ketentraman batin masyarakat."
+            },
+            {
+              "nomor": 3,
+              "teks": "Untuk memenuhi standar kehalalan sebagaimana dimaksud pada ayat (2) penyembelihan harus dilakukan oleh juru sembelih yang bersertifikat."
+            },
+            {
+              "nomor": 4,
+              "teks": "Sertifikat sebagaimana dimaksud pada ayat (3) dikeluarkan oleh Pemerintah Kabupaten/Kota setempat."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam menerbitkan sertifikat juru sembelih, Pemerintah Kabupaten/Kota berkoordinasi dengan Majelis Permusyawaratan Ulama Kabupaten/Kota."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PENGENDALIAN LALU LINTAS",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Ternak sapi dan/atau kerbau betina produktif dilarang dikeluarkan dari Aceh, kecuali untuk dibudidayakan dan/atau penelitian."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengecualian untuk dibudidayakan dan/atau penelitian sebagaimana dimaksud pada ayat (1) berdasarkan rekomendasi Kepala Dinas Provinsi."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "ketersediaan bibit ternak sapi dan kerbau di Aceh dalam jumlah yang cukup;"
+                },
+                {
+                  "label": "b",
+                  "teks": "provinsi tujuan memiliki lokasi untuk pembibitan/budidaya ternak dan/atau untuk kegiatan penelitian; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "provinsi tujuan menjamin bahwa bibit ternak sapi dan kerbau betina produktif dari Aceh akan dibudidayakan dan/atau menjadi objek penelitian serta tidak akan disalahgunakan."
+                }
+              ],
+              "teks": "Rekomendasi sebagaimana yang dimaksud pada ayat (2) harus memenuhi persyaratan sebagai berikut :"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "peringatan secara tertulis;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penghentian sementara izin usaha penyembelihan atau penjualan hasil ternak; dan/atau"
+                },
+                {
+                  "label": "c",
+                  "teks": "pencabutan izin usaha penjualan hasil ternak."
+                }
+              ],
+              "teks": "Pelanggaran atas larangan sebagaimana yang dimaksud pada ayat (1) dikenai sanksi administratif berupa:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMBINAAN DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya melakukan pembinaan dan pengawasan dalam pelaksanaan pengendalian sapi dan kerbau betina produktif serta produk turunannya dengan mekanisme kerja yang terencana dan terukur."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengendalian penyembelihan sapi dan kerbau betina produktif;"
+                },
+                {
+                  "label": "b",
+                  "teks": "penetapan pedoman dan petunjuk penyembelihan sapi dan kerbau betina produktif; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "pelaporan oleh lembaga/organisasi yang membidangi peternakan dan kesehatan hewan."
+                }
+              ],
+              "teks": "Pembinaan dan pengawasan sebagaimana dimaksud pada ayat (1) dilakukan melalui:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam pelaksanan pengawasan terhadap pelarangan penyembelihan sapi dan kerbau betina produktif dilakukan secara koordinasi antara Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pelaporan terhadap pelaksanaan pengendalian penyembelihan sapi dan kerbau betina produktif sebagaimana dimaksud pada ayat (2) huruf c untuk tingkat provinsi disampaikan oleh Kepala Dinas Provinsi kepada Gubernur dengan tembusan kepada Direktur Jenderal Peternakan dan Kesehatan Hewan Kementerian Pertanian Republik Indonesia."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pelaporan terhadap pelaksanaan pengendalian penyembelihan sapi dan kerbau betina produktif sebagaimana dimaksud pada ayat (2) huruf c untuk tingkat Kabupaten/Kota disampaikan oleh Kepala Dinas Kabupaten/Kota yang membidangi peternakan dan kesehatan hewan kepada Bupati/Walikota dengan tembusan disampaikan kepada Kepala Dinas Provinsi yang membidangi Kesehatan Hewan dan Peternakan."
+            },
+            {
+              "nomor": 6,
+              "teks": "Pelaporan sebagaimana dimaksud pada ayat (4) dan ayat (5) dilakukan secara berkala setiap triwulan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KOORDINASI DAN KERJASAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas ."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkoordinasi dalam melaksanakan pengendalian ternak sapi dan kerbau betina produktif."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas ."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh dapat melakukan kerja sama dengan pemerintah provinsi dan/atau pemerintah kabupaten/kota di luar Aceh serta pihak lain dalam mengendalikan ternak sapi dan kerbau betina produktif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "PERAN SERTA MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas ."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Masyarakat berperan serta dalam pengendalian ternak sapi dan kerbau betina produktif sejak identifikasi status reproduksi, seleksi penjaringan, pembibitan dan/atau penyembelihan secara halal."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "meningkatkan kemandirian, keberdayaan masyarakat dan kemitraan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "menumbuhkembangkan kemampuan dan kepedulian masyarakat untuk melakukan pengawasan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "memberikan saran, pendapat dan apresiasi; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "menyampaikan informasi dan laporan."
+                }
+              ],
+              "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (1) dapat dilakukan dengan cara :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "PEMBIAYAAN DAN SUBSIDI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Alokasikan anggaran pelaksanaan pengendalian ternak sapi dan kerbau betina produktif di dalam Anggran Pendapatan dan Belanja Aceh (APBA) dan Anggaran Pendapatan dan Belanja Kabuapaten/Kota (APBK) mencakup pembiayaan untuk sosialisasi dalam jangka waktu 2 tahun berturut-turut dan segala pembiayaan yang dikeluarkan akibat dilaksanakannya Qanun ini, terutama pembiayaan untuk kegiatan penjaringan dan pengembangan kawasan peternakan."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “dikeluarkan” adalah memindahkan atau melepaskan hak kepemilikan ternak."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam pelaksanaan pengendalian ternak sapi dan kerbau betina produktif, Pemerintah Aceh bersama Pemerintah Kabupaten/Kota wajib mengalokasikan anggaran belanja dalam Anggaran Pendapatan dan Belanja Aceh dan Anggaran Pendapatan dan Belanja Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai kewenangannya menyediakan dana untuk menjaring ternak sapi dan kerbau betina produktif yang dikeluarkan oleh masyarakat."
+            },
+            {
+              "nomor": 3,
+              "teks": "Selain alokasi anggaran sebagaimana dimaksud pada ayat (1) dan ayat (2), pelaksanaan pengendalian ternak sapi dan kerbau betina produktif dapat dibiayai dari Anggaran Pendapatan Belanja Negara dan sumber lainnya yang sah."
+            },
+            {
+              "nomor": 4,
+              "teks": "Penganggaran dana sebagaimana yang dimaksud pada ayat (2) dilaksanakan berdasarkan prakiraan jumlah ternak sapi dan kerbau betina produktif yang akan dijaring sesuai kondisi spesifik lokasi."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “memberikan subsidi” adalah penyerahan sejumlah uang tertentu kepada pemelihara ternak sapi dan kerbau betina produktif yang bersertifikat ternak bibit."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban memberikan subsidi terhadap ternak sapi dan kerbau betina produktif yang sudah memenuhi persyaratan untuk dijadikan sebagai Bibit, akan tetapi tidak dikeluarkan oleh masyarakat."
+            },
+            {
+              "nomor": 2,
+              "teks": "Besaran subsidi sebagaimana dimaksud pada ayat (1) sesuai dengan kemampuan keuangan Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+            },
+            {
+              "nomor": 3,
+              "teks": "Ketentuan lebih lanjut mengenai pemberian subsidi sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Gubernur dan Peraturan Bupati/Walikota."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PENYELIDIKAN, PENYIDIKAN DAN PENINDAKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain pejabat penyidik kepolisian negara Republik Indonesia, PPNS di lingkungan Pemerintah Aceh dan Pemerintah Kabupaten/Kota sesuai dengan kewenangannya diberi wewenang khusus sebagai Penyidik untuk melakukan penyelidikan dan penyidikan tindak pidana di dalam Qanun ini sesuai dengan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menerima laporan atau pengaduan dari seseorang tentang adanya dugaan tindak pidana pelanggaran Qanun ini;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengumpulkan data dan informasi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "memanggil, menyuruh berhenti seseorang yang dicurigai dan menanyakan serta memeriksa tanda pengenal diri; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "melakukan tindakan lain yang menurut hukum dapat dipertanggungjawabkan sesuai dengan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "PPNS sebagaimana dimaksud pada ayat (1) memiliki kewenangan penyelidikan meliputi:"
+            },
+            {
+              "nomor": 3,
+              "teks": "PPNS sebagaimana dimaksud pada ayat (1) memiliki kewenangan penyidikan meliputi, a. menerima laporan atau pengaduan dari seseorang tentang adanya tindak pidana pelanggaran Qanun ini, b. melakukan tindakan pertama di Tempat Kejadian Perkara (TKP) dan melakukan pemeriksaan, c. menyuruh berhenti seorang tersangka dan memeriksa tanda pengenal diri tersangka, d. melakukan penggeledahan, dan penangkapan, e. melakukan penyitaan benda dan/atau surat sesuai dengan peraturan perundang-undangan, f. mengambil sidik jari dan memotret seorang tersangka, g. memanggil orang untuk didengar dan diperiksa sebagai tersangka atau saksi, h. mendatangkan saksi ahli yang diperlukan dalam hubungannya dengan pemeriksaan perkara, i. membuat Surat Perintah Dimulainya Penyidikan (SPDP) kepada Penuntut Umum dengan tembusan kepada Koordinator Pengawas (Korwas) PPNS setelah terlebih dahulu berkoordinasi dengan Korwas, j. melakukan penghentian penyidikan setelah berkoordinasi dengan penuntut umum, bahwa tidak terdapat cukup bukti atau peristiwa tersebut bukan merupakan tindak pidana dan tembusannya disampaikan kepada Korwas PPNS dan selanjutnya memberitahukan hal tersebut kepada tersangka atau kuasanya, dan/atau k. mengadakan tindakan lain sesuai dengan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 4,
+              "teks": "PPNS dalam melaksanakan kewenangan penggeledahan, dan penangkapan sebagaimana dimaksud pada ayat (1) huruf d, dilakukan sesuai dengan Peraturan Perundang-undangan."
+            },
+            {
+              "nomor": 5,
+              "teks": "Dalam hal PPNS sedang melakukan penyidikan terhadap suatu kasus maka instansi penyidik yang lain tidak melakukan hal yang sama terhadap kasus tersebut, kecuali diminta oleh PPNS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Setiap orang yang melanggar ketentuan dalam Pasal 19 ayat (1), Pasal 20, dan Pasal 22 ayat (1) Qanun ini, dikenakan sanksi pidana kurungan paling lama 6 (enam) bulan dan/atau denda paling banyak Rp. 50.000.000,00 (lima puluh juta rupiah)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Peraturan Gubernur sebagaimana dimaksud dalam Pasal 4 ayat (7), Pasal 11 ayat (5), Pasal 12 ayat (4) dan Pasal 28 ayat (3) ditetapkan paling lambat 1 (satu) tahun sejak Qanun ini diundangkan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku sejak diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Aceh pada masa lalu dikenal sebagai daerah lumbung ternak di Indonesia, khususnya di Sumatera. Oleh karena itu, sangat tepat jika Pemerintah Pusat telah menetapkan bahwa Aceh sebagai salah satu provinsi di Indonesia yang mendapat prioritas untuk pengembagan ternak potong baik sapi maupun kerbau. Hal tersebut didukung pula oleh potensi wilayah yang dimiliki dan fasilitas yang tersedia. Hal ini disebabkan kebutuhan konsumsi daging sapi oleh masyarakat Aceh cenderung terus meningkat sejalan dengan meningkatnya jumlah penduduk dan kesadaran masyarakat akan pentingnya protein hewani disertai dengan membaiknya perekonomian masyarakat.",
+    "Untuk memenuhi kebutuhan tersebut tingkat pemotongan sapi dari tahun ke tahun terus meningkat, sehingga berdampak terhadap upaya-upaya peningkatan populasi sapi dan kerbau dalam mengatasi ketersediaan daging sapi. Laju pertumbuhan populasi sapi dan kerbau potong di Aceh relatif lebih rendah dibandingkan dengan permintaan daging yang terus meningkat, sehingga mengakibatkan adanya selisih (disparitas) antara jumlah pemotongan dengan kelahiran dan hal ini dapat menyebabkan kekurangan jumlah sapi dan kerbau yang akan dipotong tiap tahunnya. Salah satu solusi yang dapat dilakukan yaitu dengan meningkatkan angka kelahiran dan mengontrol pemotongan ternak betina produktif.",
+    "Pengontrolan pemotongan sapi dan kerbau betina produktif dapat dilakukan dengan regulasi pengendalian sapi dan kerbau betina produktif dengan membuat Qanun (Peraturan Daerah). Kegiatan ini dipandang sangat perlu, meskipun telah ada larangan pemotongan sapi dan kerbau betina produktif yang ditetapkan oleh Pemerintah Pusat, namun pemotongan ternak sapi dan kerbau betina produktif masih terus terjadi dan sangat sulit dikendalikan. Salah satu penyebab ketidakberhasilan dalam menekan laju pemotongan ternak sapi dan kerbau betina produktif karena belum adanya peraturan baik dalam bentuk Qanun maupun Peraturan Gubernur yang dikeluarkan oleh Pemerintah Aceh berkaitan dengan aturan pengendalian, termasuk larangan pemotongan ternak sapi dan kerbau betina produktif."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "28 Juli 2016 M / 23 Syawal 1437 H",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "ZAINI ABDULLAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "29 Juli 2016 M / 24 Syawal 1437 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

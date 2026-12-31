@@ -1,0 +1,1780 @@
+{
+  "id": "perda-11-7-2018",
+  "slug": "perda-11-7-2018",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "7",
+  "tahun": 2018,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 7 Tahun 2018",
+  "judul": "Pengelolaan Daerah Aliran Sungai Terpadu",
+  "singkatan": "Qanun Aceh 7/2018 Pengelolaan DAS",
+  "lembaran_negara": "Lembaran Aceh Tahun 2019 Nomor 4, Tambahan Lembaran Aceh Nomor 107",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 7 Tahun 2018",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/5c2756ac-4ee7-4913-af27-6dc999b68376"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 4 Januari 2019. Lampiran I (daftar nama dan luas DAS hlm. 21-35) dan Lampiran II (peta DAS Aceh hlm. 36) tersedia pada berkas PDF resmi.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMAANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa daerah aliran sungai merupakan sistem penyangga kehidupan berupa kesatuan ekosistem utuh dari hulu sampai hilir yang memerlukan pengelolaan secara terpadu lintas sektor, lintas wilayah dan multi disiplin ilmu untuk pembangunan yang berkelanjutan;",
+      "bahwa kondisi daerah aliran sungai di Aceh telah menurun yang dicirikan oleh meningkatnya frekuensi bencana banjir, tanah longsor, krisis air dan/atau kekeringan yang berdampak pada perekonomian dan tata kehidupan masyarakat;",
+      "bahwa berdasarkan Lampiran Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, pelaksanaan pengelolaan Daerah Aliran Sungai (DAS) lintas daerah Kabupaten/Kota dan dalam daerah Kabupaten/Kota dalam 1 (satu) daerah provinsi menjadi kewenangan provinsi;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu membentuk Qanun Aceh tentang Pengelolaan Daerah Aliran Sungai Terpadu."
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara, (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Nomor 1103);",
+      "Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumberdaya Alam Hayati dan Ekosistemnya (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3419);",
+      "Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2004 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2004 tentang Perubahan atas 4. Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 86, Tambahan Lembaran Negara Republik Indonesia Nomor 4412);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4437);",
+      "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 4725);",
+      "Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kalinya terakhir dengan Undang-Undang 9 Tahun 2015 tentang Perubahan Kedua Atas 8. Undang-Undang Nomor 23 Tahun 2014 Tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Negara Nomor 5679);",
+      "Undang-Undang Nomor 37 Tahun 2014 tentang Konservasi Tanah dan Air (Lembaran Negara Tahun 2014 Nomor 299, Tambahan Lembaran Negara Nomor 5680);",
+      "Peraturan Pemerintah Nomor 26 Tahun 2008 tentang Rencana Tata Ruang Wilayah Nasional (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 48, Tambahan Lembaran Negara Republik Indonesia Nomor 4737);",
+      "Peraturan Pemerintah Nomor 37 Tahun 2012 tentang Pengelolaan Daerah Aliran Sungai (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 5292);",
+      "Peraturan Menteri Kehutanan Nomor P.42/Menhut-ll Tahun 2009 tentang Pola Umum Kriteria dan Standar Pengelolaan Daerah Aliran Sungai Terpadu;"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENGELOLAAN DAERAH ALIRAN SUNGAI TERPADU."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945."
+                },
+                {
+                  "label": "2",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "3",
+                  "teks": "Kabupaten/Kota adalah bagian dari daerah provinsi sebagai Suatu kesatuan masyarakat hukum yang diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang bupati/walikota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan perangkat daerah Aceh."
+                },
+                {
+                  "label": "5",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara pemerintahan daerah Kabupaten/Kota yang terdiri atas Bupati/Walikota dan perangkat daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "6",
+                  "teks": "Daerah Aliran Sungai yang selanjutnya disingkat DAS adalah suatu wilayah daratan yang merupakan satu kesatuan dengan sungai dan anak-anak sungainya, yang berfungsi menampung, menyimpan dan mengalirkan air yang berasal dari curah hujan ke danau atau ke laut secara alami, yang batas darat merupakan pemisah topografis dan batas di laut sampai dengan daerah perairan yang masih terpengaruh aktivitas daratan."
+                },
+                {
+                  "label": "7",
+                  "teks": "Satuan Wilayah Pengelolaan DAS yang selanjutnya disingkat SWP DAS adalah satuan wilayah yang terdiri dari beberapa DAS yang disatukan dalam satu wilayah pengelolaan."
+                },
+                {
+                  "label": "8",
+                  "teks": "Hulu adalah wilayah daratan dalam DAS yang memiliki ciri topografi bergelombang, berbukit atau bergunung, merupakan sumber air yang masuk ke sungai utama atau melalui anak sungai."
+                },
+                {
+                  "label": "9",
+                  "teks": "Hilir adalah wilayah daratan dalam DAS yang memiliki ciri topografi datar sampai berombak, daerah sedimen yang pada umumnya merupakan kawasan budidaya."
+                },
+                {
+                  "label": "10",
+                  "teks": "Pengelolaan DAS Terpadu adalah rangkaian upaya perumusan tujuan, sinkronisasi program dan kegiatan, pelaksanaan dan pengendalian pengelolaan sumber daya DAS secara lintas sektor, lintas wilayah dan multi disiplin ilmu, agar terwujud kelestarian ekosistem dan meningkatnya kemanfaatan sumberdaya alam secara berkelanjutan."
+                },
+                {
+                  "label": "11",
+                  "teks": "DAS yang Dipulihkan Daya Dukungnya adalah DAS yang kondisi lahan serta kualitas, kuantitas dan kontinuitas air, sosial ekonomi, investasi bangunan air dan pemanfaatan ruang wilayah tidak berfungsi sebagaimana mestinya."
+                },
+                {
+                  "label": "12",
+                  "teks": "DAS yang Dipertahankan Daya Dukungnya adalah DAS yang kondisi lahan, kualitas, kuantitas dan kontinuitas air, sosial ekonomi, investasi bangunan air dan pemanfaatan ruang wilayah berfungsi sebagaimana mestinya."
+                },
+                {
+                  "label": "13",
+                  "teks": "Daya Dukung DAS adalah kemampuan DAS untuk mewujudkan kelestarian dan keserasian ekosistem serta meningkatnya kemanfaatan sumberdaya alam bagi manusia dan makhluk hidup lainnya secara berkelanjutan."
+                },
+                {
+                  "label": "14",
+                  "teks": "Daya Tampung DAS adalah kemampuan DAS untuk menyerap zat, energi, dan/atau komponen lain yang masuk atau dimasukkan ke dalamnya."
+                },
+                {
+                  "label": "15",
+                  "teks": "Indikator Kinerja DAS adalah ukuran kuantitatif dan kualitatif yang mengindikasikan pencapaian sasaran/tujuan Pengelolaan DAS."
+                },
+                {
+                  "label": "16",
+                  "teks": "Tim Koordinasi Pengelolaan DAS Terpadu yang selanjutnya disebut TKPDAS-T adalah tim koordinasi antar instansi penyelenggara pengelolaan DAS."
+                },
+                {
+                  "label": "17",
+                  "teks": "Forum DAS adalah wahana penampungan aspirasi masyarakat dan dunia usaha dalam pengelolaan DAS."
+                },
+                {
+                  "label": "18",
+                  "teks": "Sumber Daya DAS adalah seluruh sumber daya dalam kawasan DAS yang dapat didayagunakan untuk memenuhi kebutuhan pembangunan sosial, ekonomi dan penopang sistem penyangga kehidupan manusia maupun makhluk hidup lainnya."
+                },
+                {
+                  "label": "19",
+                  "teks": "Setiap Orang adalah orang perorangan atau badan usaha, baik yang berbadan hukum maupun yang tidak berbadan hukum."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keislaman” adalah bahwa segala usaha dan/atau kegiatan pembangunan di wilayah DAS harus sesuai dengan dengan tuntunan Agama Islam/syariat Islam yang berlaku di Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kemanfaatan” adalah bahwa segala usaha dan/atau kegiatan pembangunan di wilayah DAS disesuaikan dengan potensi sumber daya alam dan lingkungan hidup untuk peningkatan kesejahteraan masyarakat dan harkat manusia selaras dengan lingkungan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keadilan” adalah bahwa pengelolaan DAS harus mencerminkan keadilan secara proporsional bagi setiap warga negara, baik lintas daerah, lintas generasi, maupun lintas gender."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas kebersamaan” adalah bahwa pengelolaan DAS harus mencerminkan kebersamaan yang melibatkan semua lapisan masyarakat dan pemerintah serta swasta."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keterpaduan” adalah bahwa pengelolaan DAS dilakukan dengan memadukan berbagai unsur atau menyinergikan berbagai komponen terkait."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keberlanjutan” adalah bahwa pengelolaan DAS harus dilakukan secara terus menerus atau berkelanjutan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas partisipatif” adalah bahwa setiap anggota masyarakat didorong untuk berperan aktif dalam proses pengambilan keputusan dan pelaksanaan pengelolaan DAS, baik secara langsung maupun tidak langsung."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas keseimbangan” adalah bahwa setiap kegiatan yang dilaksanakan di dalam DAS harus memperhitungkan keseimbangan antara aspek lingkungan dengan aspek pemanfaatan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas akuntabel dan transparan” adalah bahwa segala penggunaan dana pengelolaan DAS harus dapat dipertanggungjawabkan secara akuntabel dan transparan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “asas pengakuan kearifan lokal” adalah bahwa dalam pengelolaan DAS harus ada pengakuan dan memperhatikan nilai-nilai luhur yang berlaku dalam tata kehidupan masyarakat."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keadilan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kebersamaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "keberlanjutan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "partisipasi;"
+                },
+                {
+                  "label": "h",
+                  "teks": "keseimbangan;"
+                },
+                {
+                  "label": "i",
+                  "teks": "akuntabel dan transparan; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "pengakuan terhadap kearifan lokal."
+                }
+              ],
+              "teks": "Pengelolaan DAS Terpadu dilaksanakan berdasarkan asas:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemanfaatan ruang, pengelolaan sumber daya alam dan lingkungan dalam suatu DAS; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "perencanaan, pelaksanaan, monitoring dan evaluasi, serta pembinaan dan pengawasan pengelolaan DAS."
+                }
+              ],
+              "teks": "Pengelolaan DAS Terpadu dimaksudkan untuk menjamin kelestarian fungsi DAS sebagai sumber utama kehidupan manusia dan mahluk hidup lainnya secara serasi, seimbang, dan berkesinambungan melalui koordinasi, integrasi, sinkronisasi dan sinergi antar berbagai pihak dalam:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mewujudkan kelestarian fungsi dan manfaat sumberdaya alam DAS dalam menunjang peningkatan kesejahteraan masyarakat;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mewujudkan kondisi tata air di DAS yang optimal meliputi kuantitas, kualitas dan kontinuitas;"
+                },
+                {
+                  "label": "c",
+                  "teks": "mewujudkan kondisi lahan yang optimal sesuai daya dukung dan daya tampung DAS; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "mewujudkan kelestarian DAS yang mendukung upaya mitigasi bencana."
+                }
+              ],
+              "teks": "Pengelolaan DAS Terpadu bertujuan:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "RUANG LINGKUP DAN CAKUPAN PENGELOLAAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "wewenang dan tanggung jawab Pemerintah Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "TKPDAS-T;"
+                },
+                {
+                  "label": "c",
+                  "teks": "perencanaan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pelaksanaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "monitoring dan evaluasi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pembinaan dan pengawasan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "peran serta dan pemberdayaan masyarakat;"
+                },
+                {
+                  "label": "h",
+                  "teks": "insentif;"
+                },
+                {
+                  "label": "i",
+                  "teks": "penyelesaian sengketa;"
+                },
+                {
+                  "label": "j",
+                  "teks": "ketentuan penyelidikan dan penyidikan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "sanksi administrasi;"
+                },
+                {
+                  "label": "l",
+                  "teks": "larangan;"
+                },
+                {
+                  "label": "m",
+                  "teks": "sumber dana; dan"
+                },
+                {
+                  "label": "n",
+                  "teks": "ketentuan pidana."
+                }
+              ],
+              "teks": "Ruang lingkup pengaturan Pengelolaan DAS Terpadu dalam Qanun ini meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "DAS lintas Kabupaten/Kota;"
+                },
+                {
+                  "label": "b",
+                  "teks": "DAS dalam Kabupaten/Kota; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "DAS lintas Provinsi."
+                }
+              ],
+              "teks": "Pengelolaan DAS Terpadu sebagaimana dimaksud dalam Pasal 5 mencakup:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pengelolaan DAS lintas provinsi sebagaimana dimaksud pada ayat (1) huruf c dilaksanakan sesuai peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Nama-nama DAS dan peta DAS dalam wilayah Aceh, tercantum dalam Lampiran I dan Lampiran II, yang merupakan bagian tidak terpisahkan dari Qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "DAS yang Dipulihkan Daya Dukungnya; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "DAS yang Dipertahankan Daya Dukungnya."
+                }
+              ],
+              "teks": "Pengelolaan DAS Terpadu dilaksanakan pada:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Penetapan DAS sebagaimana dimaksud pada ayat (1) huruf a dan huruf b dilakukan dengan mempertimbangkan Indikator Kinerja DAS."
+            },
+            {
+              "nomor": 3,
+              "teks": "Indikator Kinerja DAS sebagaimana dimaksud pada ayat (2) ditentukan berdasarkan indikator dari kriteria lahan, tata air, sosial ekonomi dan budaya, nilai investasi bangunan air dan pemanfaatan ruang wilayah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengelolaan DAS Terpadu dilakukan pada DAS Prioritas Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "DAS Prioritas Aceh sebagaimana dimaksud pada ayat (1) ditetapkan dengan memperhatikan kriteria kebutuhan sumber air domestik, sumber air irigasi dan mitigasi bencana."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penetapan DAS Prioritas Aceh sebagaimana dimaksud pada ayat (2) dapat dilakukan pada masing-masing DAS atau pada SWP DAS."
+            },
+            {
+              "nomor": 4,
+              "teks": "DAS Prioritas Aceh sebagaimana dimaksud pada ayat (1) ditetapkan oleh Gubernur sesuai kewenangannya dan dilaporkan kepada Dewan Perwakilan Rakyat Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "WEWENANG DAN TANGGUNG JAWAB PEMERINTAH ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh berwenang dan bertanggung jawab melaksanakan pengelolaan DAS lintas Kabupaten/Kota dan dalam Kabupaten/Kota di Aceh dengan mempertimbangkan keistimewaan dan kekhususan Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam melaksanakan wewenang dan tanggung jawab sebagaimana dimaksud dalam Pasal 9, Gubernur membentuk TKPDAS-T yang berkedudukan pada Perangkat Aceh penunjang urusan pemerintahan bidang perencanaan pembangunan daerah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "TIM KOORDINASI PENGELOLAAN DAERAH ALIRAN SUNGAI TERPADU",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "satuan kerja perangkat aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "unit kerja instansi vertikal;"
+                },
+                {
+                  "label": "c",
+                  "teks": "akademisi/pakar/ahli;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kelompok masyarakat; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "Forum DAS."
+                }
+              ],
+              "teks": "TKPDAS-T sebagaimana dimaksud dalam Pasal 10 terdiri dari para pihak terkait yang berkepentingan dengan pengelolaan DAS, meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "merumuskan kebijakan operasional dan strategi pengelolaan DAS;"
+                },
+                {
+                  "label": "b",
+                  "teks": "melaksanakan koordinasi dan konsultasi untuk menyelaraskan kepentingan antar sektor, antar wilayah dan antar pemangku kepentingan dalam pengelolaan DAS;"
+                },
+                {
+                  "label": "c",
+                  "teks": "membantu mengintegrasikan kebijakan, program dan kegiatan serta penyelesaian konflik antar pemangku kepentingan di dalam DAS."
+                },
+                {
+                  "label": "d",
+                  "teks": "menyusun rencana Pengelolaan DAS Terpadu; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "melaksanakan monitoring dan evaluasi serta pengawasan pelaksanaan kegiatan Pengelolaan DAS Terpadu."
+                }
+              ],
+              "teks": "TKPDAS-T sebagaimana dimaksud dalam Pasal 11 bertugas:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "PERENCANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pengelolaan DAS Terpadu diselenggarakan berdasarkan rencana Pengelolaan DAS Terpadu pada masing-masing DAS atau pada SWP DAS."
+            },
+            {
+              "nomor": 2,
+              "teks": "Perencanaan sebagaimana dimaksud pada ayat (1) dilakukan secara partisipatif dengan melibatkan pihak terkait serta bersifat lintas sektor, lintas wilayah serta lintas disiplin ilmu."
+            },
+            {
+              "nomor": 3,
+              "teks": "Penyusunan rencana Pengelolaan DAS Terpadu lintas wilayah provinsi dilaksanakan oleh unit kerja instansi vertikal terkait dengan berkoordinasi antar pemerintah provinsi."
+            },
+            {
+              "nomor": 4,
+              "teks": "Rencana Pengelolaan DAS Terpadu menjadi bagian dalam penyusunan rencana pembangunan Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "profil DAS;"
+                },
+                {
+                  "label": "b",
+                  "teks": "analisis dan proyeksi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "rumusan tujuan dan sasaran;"
+                },
+                {
+                  "label": "d",
+                  "teks": "strategi pengelolaan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "sinkronisasi program/kegiatan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "rencana pelaksanaan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "rencana sumber dana;"
+                },
+                {
+                  "label": "h",
+                  "teks": "rencana pemangku kepentingan yang terlibat; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "rencana sistem monitoring dan evaluasi program dan kegiatan."
+                }
+              ],
+              "teks": "Dokumen rencana Pengelolaan DAS Terpadu berisi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Dokumen rencana Pengelolaan DAS Terpadu sebagaimana dimaksud pada ayat (1) ditetapkan oleh Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Jangka waktu perencanaan Pengelolaan DAS Terpadu berlaku selama 20 (dua puluh) tahun dan dapat ditinjau kembali setiap 5 (lima) tahun."
+            },
+            {
+              "nomor": 2,
+              "teks": "Dalam hal tertentu yang berkaitan dengan bencana alam skala besar rencana Pengelolaan DAS Terpadu dapat ditinjau kembali kurang dari 5 (lima) tahun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "PELAKSANAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pengelolaan DAS Terpadu dilaksanakan berdasarkan rencana Pengelolaan DAS yang telah ditetapkan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “instansi terkait” adalah Kementerian/Lembaga Pemerintahan, non kementerian, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota yang berkepentingan dalam pengelolaan DAS."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "menjaga dan memelihara produktivitas dan keutuhan ekosistem dalam DAS secara berkelanjutan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "optimalisasi penggunaan lahan sesuai dengan fungsi dan daya dukung wilayah;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penerapan teknik konservasi tanah dan air dilakukan dalam rangka pemeliharaan kelangsungan daerah tangkapan air, menjaga kualitas, kuantitas, kontinuitas dan distribusi air;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengelolaan vegetasi dilakukan dalam rangka pelestarian keanekaragaman hayati, peningkatan produktivitas lahan, restorasi ekosistem, rehabilitasi serta reklamasi hutan dan lahan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "peningkatan kepedulian dan peran serta pemangku kepentingan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "peningkatan koordinasi, integrasi, sinkronisasi dan sinergi antar sektor dan wilayah administrasi; dan/atau"
+                },
+                {
+                  "label": "g",
+                  "teks": "peningkatan dan pengembangan kelembagaan pengelolaan DAS."
+                }
+              ],
+              "teks": "Pelaksanaan kegiatan Pengelolaan DAS Terpadu sebagaimana dimaksud dalam Pasal 16 meliputi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelaksanaan kegiatan sebagaimana dimaksud pada ayat (1) secara teknis dilakukan oleh instansi terkait."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "MONITORING DAN EVALUASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Monitoring dilakukan dengan memperhatikan Indikator Kinerja DAS."
+            },
+            {
+              "nomor": 2,
+              "teks": "Monitoring dilakukan secara periodik paling sedikit 2 (dua) tahun sekali."
+            },
+            {
+              "nomor": 3,
+              "teks": "Hasil monitoring sebagaimana dimaksud pada ayat (1) menjadi dasar untuk melakukan evaluasi kinerja pengelolaan DAS."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Evaluasi kinerja Pengelolaan DAS dilakukan untuk memperoleh gambaran perubahan Daya Dukung DAS."
+            },
+            {
+              "nomor": 2,
+              "teks": "Evaluasi sebagaimana dimaksud pada ayat (1) mencakup evaluasi indikator kinerja sebelum, sedang dan setelah kegiatan berjalan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Evaluasi dilakukan paling sedikit 4 (empat) tahun sekali."
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "peninjauan kembali rencana pengelolaan DAS; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "penyusunan rencana tata ruang wilayah Aceh."
+                }
+              ],
+              "teks": "Hasil evaluasi pengelolaan DAS menjadi pertimbangan bagi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "TKPDAS-T mengembangkan sistem informasi Pengelolaan DAS Terpadu."
+            },
+            {
+              "nomor": 2,
+              "teks": "Sistem informasi pengelolaan DAS sebagaimana dimaksud pada ayat (1) menjadi bagian yang terintegrasi dalam sistem informasi Pemerintah Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMBINAAN DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pembinaan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembinaan pengelolaan DAS dilaksanakan pada kegiatan perencanaan, pelaksanaan maupun monitoring dan evaluasi."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "koordinasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pemberian pedoman, petunjuk pelaksanaan dan petunjuk teknis;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pemberian bimbingan, supervisi dan konsultasi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pendidikan, pelatihan dan penyuluhan;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "pemberian bantuan teknis;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "fasilitasi;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "sosialisasi dan diseminasi; dan/atau"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "penyediaan sarana dan prasarana."
+                    }
+                  ],
+                  "teks": "Pembinaan sebagaimana dimaksud pada ayat (1) meliputi:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pengawasan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pengawasan bertujuan untuk mewujudkan efektivitas dan kesesuaian pelaksanaan pengelolaan DAS sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PERAN SERTA DAN PEMBERDAYAAN MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Peran Serta Masyarakat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "23",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Masyarakat dapat berperan serta dalam pengelolaan DAS."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perseorangan atau kelompok masyarakat; atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Forum DAS."
+                    }
+                  ],
+                  "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (1) dapat dilakukan melalui:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "24",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menjaga, memelihara dan menikmati kualitas lingkungan hidup yang dihasilkan ekosistem DAS;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "mendapatkan dan memberikan informasi, saran dan pertimbangan dalam pengelolaan DAS; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mendapatkan pelatihan dan penyuluhan yang berkaitan dengan pengelolaan DAS."
+                    }
+                  ],
+                  "teks": "Peran serta masyarakat secara perseorangan atau kelompok masyarakat sebagaimana dimaksud dalam Pasal 23 ayat (2) huruf a, dapat berupa:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "25",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menampung dan menyalurkan aspirasi masyarakat terkait pengelolaan DAS;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "memberikan sumbangan pemikiran dalam pengelolaan DAS; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menumbuhkan dan megembangkan peran pengawasan masyarakat dalam pengelolaan DAS."
+                    }
+                  ],
+                  "teks": "Forum DAS sebagaimana dimaksud dalam Pasal 23 ayat (2) huruf b mempunyai fungsi untuk:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pemberdayaan Masyarakat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "26",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh menyelenggarakan pemberdayaan masyarakat untuk meningkatkan kapasitas dan kapabilitas, kepedulian, serta peran masyarakat dalam pengelolaan DAS."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "kelompok petani pengguna dan pemakai air;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "kelompok tani di lingkup pertanian, perkebunan serta perikanan dan kelautan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "kelompok tani hutan; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "kelompok pemerhati atau peduli di bidang pengelolaan DAS,"
+                    }
+                  ],
+                  "teks": "Pemberdayaan masyarakat sebagaimana dimaksud pada ayat (1) ditujukan pada kelembagaan masyarakat pengelolaan DAS yang terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemberdayaan masyarakat dalam kegiatan pengelolaan DAS sebagaimana dimaksud pada ayat (1) dan ayat (2), dapat melibatkan Badan Usaha Milik Negara, Badan Usaha Milik Aceh, Badan Usaha Milik Swasta, Koperasi dan organisasi masyarakat."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pendidikan, pelatihan dan penyuluhan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "pendampingan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pemberian bantuan modal;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "sosialisasi dan diseminasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "penyediaan sarana dan prasarana; dan/atau"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "kegiatan lainnya."
+                    }
+                  ],
+                  "teks": "Bentuk pemberdayaan masyarakat sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3), meliputi:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "INSENTIF",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh dapat memberikan insentif kepada pemangku kepentingan — dan masyarakat dengan pertimbangan keterlibatannya dalam pengelolaan DAS."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penyediaan sarana prasarana terkait pengelolaan DAS, termasuk pengelolaan sumber daya air;"
+                },
+                {
+                  "label": "b",
+                  "teks": "peningkatan pembinaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "penghargaan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "subsidi/ bantuan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "hadiah; dan/atau"
+                },
+                {
+                  "label": "f",
+                  "teks": "sertifikat/ piagam."
+                }
+              ],
+              "teks": "Insentif sebagaimana dimaksud pada ayat (1), diberikan dalam bentuk:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah Aceh memberikan insentif kepada Pemerintah Kabupaten/Kota daerah Hulu untuk perlindungan DAS sesuai dengan kemampuan keuangan Aceh dan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Kabupaten/Kota pada bagian Hilir dapat memberikan imbal jasa lingkungan kepada Pemerintah Kabupaten/Kota di bagian Hulu."
+            },
+            {
+              "nomor": 3,
+              "teks": "Setiap Orang yang mendapatkan manfaat jasa lingkungan harus memberikan insentif imbal jasa lingkungan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan lebih lanjut mengenai imbal jasa lingkungan diatur dengan atau berdasarkan Qanun Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "LARANGAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap Orang dilarang melakukan pengelolaan dan pemanfaatan DAS yang tidak sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "alih fungsi kawasan hutan dan lahan yang tidak sesuai dengan peruntukannya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kegiatan yang dapat menurunkan kualitas, kuantitas dan kontinuitas sumber daya air serta kegiatan yang meningkatkan daya rusak air;"
+                },
+                {
+                  "label": "c",
+                  "teks": "kegiatan yang tidak sesuai dengan kaidah konservasi tanah dan air; dan/atau"
+                },
+                {
+                  "label": "d",
+                  "teks": "kegiatan lainnya yang dapat menimbulkan kerusakan lingkungan hidup di kawasan DAS."
+                }
+              ],
+              "teks": "Larangan pengelolaan dan pemanfaatan DAS sebagaimana dimaksud pada ayat (1) meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "SUMBER DANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Sumber dana untuk penyelenggaraan pengelolaan DAS dapat berasal Anggaran Pendapatan dan Belanja Negara, Anggaran Pendapatan dan Belanja Aceh, Anggaran Pendapatan dan Belanja Kabupaten/Kota, hibah dan/atau sumber dana lainnya yang tidak mengikat sesuai peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penggunaan sumber dana lainnya sebagaimana dimaksud pada ayat (1) harus dipertanggungjawabkan sesuai peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PENYELESAIAN SENGKETA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Gugatan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "31",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Masyarakat berhak mengajukan gugatan perwakilan ke pengadilan dan/atau melaporkan kepada aparat penegak hukum terhadap kerusakan ekosistem DAS yang merugikan kehidupan masyarakat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Hak mengajukan gugatan sebagaimana dimaksud pada ayat (1) dimaksudkan pada tuntutan tehadap kerusakan ekosistem DAS yang tidak sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Penyelesaian Sengketa",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "32",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelesaian sengketa pengelolaan DAS dapat ditempuh melalui musyawarah mufakat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Apabila penyelesaian sengketa pengelolaan DAS sebagaimana dimaksud pada ayat (1) tidak dapat diselesaikan maka penyelesaian selanjutnya dapat ditempuh melalui pengadilan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyelesaian sengketa melalui jalur pengadilan sebagaimana dimaksud pada ayat (2) dilakukan dengan prosedur peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "KETENTUAN PENYELIDIKAN DAN PENYIDIKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain penyidik umum, penyelidikan dan penyidikan atas pelanggaran Qanun ini dilakukan oleh Pejabat Penyidik Pegawai Negeri Sipil di lingkungan Pemerintah Aceh sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Wewenang penyelidikan dan penyidikan Penyidik Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) sesuai dengan ketentuan sebagaimana diatur dalam Qanun Aceh tentang Penyidik Pegawai Negeri Sipil dan ketentuan peraturan perundang-undangan lainnya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "SANKSI ADMINISTRASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "34",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pejabat Pemerintah dan Setiap Orang yang dalam tindakannya tidak sesuai dengan kebijakan pengelolaan DAS dikenakan sanksi administratif oleh Gubernur,"
+            },
+            {
+              "nomor": 2,
+              "teks": "Prosedur dan jenis Sanksi Administratif diberlakukan sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "35",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap Orang yang melanggar larangan sebagaimana dimaksud dalam Pasal 29 ayat (2) diancam pidana sesuai peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Tindak pidana sebagaimana dimaksud pada ayat (1) adalah pelanggaran."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "36",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Forum DAS Aceh yang telah dibentuk dengan Keputusan Gubernur sebelum ditetapkan Qanun ini tetap berlaku sampai terbentuknya TKPDAS-T."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVIII",
+      "judul": "PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "37",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Daerah Aliran Sungai merupakan kesatuan ekosistem yang utuh dari hulu sampai hilir yang terdiri dari unsur-unsur utama tanah, vegetasi, air maupun udara dan memiliki fungsi penting dalam pembangunan ekonomi masyarakat yang berkelanjutan.",
+    "Kerusakan daerah aliran sungai di Provinsi Aceh dewasa ini semakin memprihatinkan, sehingga mengakibatkan bencana alam, banjir, tanah longsor, krisis air dan/atau kekeringan yang telah berdampak pada perekonomian dan tata kehidupan masyarakat Aceh.",
+    "Pengelolaan dan pengendalian daerah aliran sungai di Aceh sangat diperlukan mengingat wilayah Aceh yang besar dan sangat rentan terhadap bencana alam serta krisis air yang dapat ditimbulkan karena tidak adanya peraturan yang jelas.",
+    "Substansi Qanun Pengelolaan DAS Terpadu ini mengatur tahapan perencanaan, pelaksanaan, monitoring dan evaluasi, serta pembinaan dan pengawasan serta peran serta dan pemberdayaan masyarakat termasuk juga pendanaan pelaksanaan Pengelolaan DAS Terpadu dilakukan melalui kegiatan DAS yang akan dipulihkan daya dukungnya dan DAS yang akan dipertahankan daya dukungnya.",
+    "Dengan demikian pemberlakuan Qanun ini diharapkan dapat mengurangi dampak yang dapat ditimbulkan dari pemanfaatan daerah aliran sungai yang ada di Aceh."
+  ],
+  "lampiran": [
+    {
+      "judul": "Lampiran I: Daftar Nama dan Luas Daerah Aliran Sungai di Aceh",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/5c2756ac-4ee7-4913-af27-6dc999b68376",
+      "isi": "Memuat tabel kode, luas (Ha), dan nama DAS dalam Provinsi Aceh serta lintas provinsi (hlm. 21 sampai 35 berkas PDF resmi)."
+    },
+    {
+      "judul": "Lampiran II: Peta Daerah Aliran Sungai Dalam Wilayah Aceh",
+      "pdf": "https://jdih.acehprov.go.id/dih/detail/5c2756ac-4ee7-4913-af27-6dc999b68376",
+      "isi": "Memuat peta spasial Daerah Aliran Sungai dalam wilayah Aceh (hlm. 36 berkas PDF resmi)."
+    }
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "31 Desember 2018 M / 23 Rabiul Akhir 1440 H",
+      "jabatan": "Plt. GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "4 Januari 2019 M / 27 Rabiul Akhir 1440 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

@@ -1,0 +1,1090 @@
+{
+  "id": "perda-11-13-2016",
+  "slug": "perda-11-13-2016",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "13",
+  "tahun": 2016,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 13 Tahun 2016",
+  "judul": "Pembentukan dan Susunan Perangkat Aceh",
+  "singkatan": "Qanun Aceh 13/2016 Perangkat Aceh",
+  "lembaran_negara": "Lembaran Aceh Tahun 2016 Nomor 16, Tambahan Lembaran Aceh Nomor 87",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 13 Tahun 2016",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/a021eb60-6b8c-43b8-a502-bc440d70a9f0"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 22 Desember 2016 (pelaksanaan tugas pokok dan fungsi mulai Januari 2017). Mencabut 6 Qanun dan 1 Pergub terkait susunan organisasi perangkat daerah sebelumnya. Sebagian diubah oleh Qanun Aceh Nomor 13 Tahun 2019 dan Qanun Aceh Nomor 2 Tahun 2026.",
+    "perubahan": [
+      {
+        "peraturan": "Qanun Aceh Nomor 13 Tahun 2019",
+        "slug": "perda-11-13-2019",
+        "tanggal": "28 Oktober 2019",
+        "catatan": "Menyisipkan ketentuan Pasal 6A mengenai rumah sakit daerah."
+      },
+      {
+        "peraturan": "Qanun Aceh Nomor 2 Tahun 2026",
+        "slug": "perda-11-2-2026",
+        "tanggal": "4 Juni 2026",
+        "catatan": "Perubahan kedua atas Pembentukan dan Susunan Perangkat Aceh."
+      }
+    ]
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan Nota kesepahaman antara Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka (Memorandum of understanding between The Goverment of Republic of Indonesia and The Free Aceh Movement, Helsinki 15 Agustus 2005), Pemerintah Republik Indonesia dan Gerakan Aceh Merdeka menegaskan komitmen mereka untuk menyelesaikan konflik Aceh secara damai, menyeluruh, berkelanjutan dan bermartabat bagi semua, dan para pihak bertekad untuk menciptakan kondisi sehingga Pemerintahan Rakyat Aceh dapat diwujudkan melalui suatu proses yang demokratis dan adil dalam Negara Kesatuan Republik Indonesia;",
+      "bahwa untuk melaksanakan ketentuan Pasal 3 ayat (1) Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah dan Peraturan Menteri Dalam Negeri Nomor 95 Tahun 2016 tentang Perangkat Daerah Aceh, perlu dilakukan penataan terhadap satuan kerja perangkat Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Qanun Aceh tentang Pembentukan dan Susunan Perangkat Aceh;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) Undang Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Republik Indonesia Nomor 18 Tahun 2016 tentang Perangkat Daerah (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 114, Tambahan Lembaran Negara Republik Indonesia Nomor 5887);",
+      "Peraturan Presiden Nomor 23 Tahun 2015 tentang Pengalihan Kantor Wilayah Badan Pertanahan Nasional Aceh dan Kantor Pertanahan Kabupaten/Kota menjadi Badan Pertanahan Aceh dan Kantor Pertanahan Aceh Kabupaten/Kota (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 29);",
+      "Peraturan Menteri Dalam Negeri Nomor 95 Tahun 2016 tentang Perangkat Daerah Aceh;",
+      "Qanun Propinsi Nanggroe Aceh Darussalam Nomor 3 tahun 2004 tentang Pembentukan, Susunan Organisasi dan Tata Kerja Majelis Adat Aceh Propinsi Nanggroe Aceh Darussalam (Lembaran Daerah Propinsi Nanggroe Aceh Darussalam Tahun 2004 Nomor 8 seri D, Tambahan Lembaran Daerah Propinsi Nanggroe Aceh Darussalam Nomor 32);",
+      "Qanun Propinsi Nanggroe Aceh Darussalam Nomor 3 tahun 2006 tentang Susunan Organisasi dan Tata Kerja Majelis Pendidikan Daerah Propinsi Nanggroe Aceh Darussalam (Lembaran Daerah Propinsi Nanggroe Aceh Darussalam Tahun 2006 Nomor 3, Tambahan Lembaran Daerah Propinsi Nanggroe Aceh Darussalam Nomor 3);",
+      "Qanun Aceh Nomor 10 tahun 2007 tentang Baitul Mal (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2007 Nomor 10, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 10);",
+      "Qanun Aceh Nomor 2 tahun 2009 tentang Majelis Permusyawaratan Ulama (Lembaran Daerah Aceh Tahun 2009 Nomor 2, Tambahan Lembaran Daerah Aceh Nomor 24);",
+      "Qanun Aceh Nomor 8 tahun 2012 tentang lembaga Wali Nanggroe (Lembaran Aceh Tahun 2012 Nomor 2, Tambahan Lembaran Aceh Nomor 45), sebagaimana telah diubah dengan Qanun Aceh Nomor 9 tahun 2013 tentang perubahan atas Qanun Aceh Nomor 8 tahun 2012 tentang lembaga Wali Nanggroe (Lembaran Aceh Tahun 2013 Nomor 9, Tambahan Lembaran Aceh Nomor 53);",
+      "Qanun Aceh Nomor 6 tahun 2015 tentang Badan Reintegrasi Aceh (Lembaran Aceh Tahun 2015 Nomor 6, Tambahan Lembaran Aceh Nomor 74);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT ACEH."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan Peraturan Perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintahan Aceh adalah Pemerintahan dalam sistem Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang menyelenggarakan urusan pemerintahan yang dilaksanakan oleh Pemerintah Aceh dan Dewan Perwakilan Rakyat Aceh sesuai dengan fungsi dan kewenangan masing-masing."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara Pemerintahan Aceh yang terdiri dari Gubernur dan Perangkat Aceh."
+                },
+                {
+                  "label": "4",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "5",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggara Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "6",
+                  "teks": "Sekretaris Daerah yang selanjutnya disebut Sekda adalah Sekretaris Daerah Aceh."
+                },
+                {
+                  "label": "7",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat dengan SKPA, adalah perangkat Pemerintah Aceh."
+                },
+                {
+                  "label": "8",
+                  "teks": "Sekretariat Dewan Perwakilan Rakyat Aceh yang selanjutnya disebut Sekretariat DPRA adalah Sekretariat Dewan Perwakilan Rakyat Aceh."
+                },
+                {
+                  "label": "9",
+                  "teks": "Sekretaris Dewan Perwakilan Rakyat Aceh yang selanjutnya disebut Sekretaris DPRA adalah Sekretarias Dewan Perwakilan Rakyat Aceh."
+                },
+                {
+                  "label": "10",
+                  "teks": "Inspektorat adalah Inspektorat Aceh."
+                },
+                {
+                  "label": "11",
+                  "teks": "Dinas adalah Dinas pada Pemerintah Aceh."
+                },
+                {
+                  "label": "12",
+                  "teks": "Badan adalah Badan pada Pemerintah Aceh."
+                },
+                {
+                  "label": "13",
+                  "teks": "Unit Pelaksana Teknis Dinas yang selanjutnya disingkat UPTD adalah unsur pelaksana teknis Dinas yang melaksanakan kegiatan teknis operasional dan/atau kegiatan teknis penunjang tertentu."
+                },
+                {
+                  "label": "14",
+                  "teks": "Unit Pelaksana Teknis Badan yang selanjutnya disingkat UPTB adalah unsur pelaksana teknis Badan untuk melaksanakan kegiatan teknis operasional dan/atau kegiatan teknis penunjang tertentu."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “intensitas Urusan Pemerintahan dan potensi Aceh” adalah penentuan jumlah dan susunan Perangkat Aceh didasarkan pada volume beban tugas untuk melaksanakan suatu Urusan Pemerintahan atau volume beban tugas untuk mendukung dan menunjang pelaksanaan Urusan Pemerintahan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “efisiensi” adalah pembentukan Perangkat Aceh ditentukan berdasarkan perbandingan tingkat daya guna yang paling tinggi yang dapat diperoleh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “efektivitas” adalah pembentukan Perangkat Aceh harus berorientasi pada tujuan yang tepat guna dan berdaya guna."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “pembagian habis tugas” adalah pembentukan Perangkat Aceh yang membagi habis tugas dan fungsi penyelenggaraan pemerintahan kepada Perangkat Aceh dan tidak terdapat suatu tugas dan fungsi yang dibebankan pada lebih dari satu Perangkat Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “rentang kendali” adalah penentuan jumlah Perangkat Aceh dan jumlah unit kerja pada Perangkat Aceh didasarkan pada kemampuan pengendalian unit kerjabawahan."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “tata kerja yang jelas” adalah pelaksanaan tugas dan fungsi Perangkat Aceh dan unit kerja pada Perangkat Aceh mempunyai hubungan kerja yang jelas, baik vertikal maupun horizontal."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan asas “fleksibilitas” adalah penentuan tugas dan fungsi Perangkat Aceh dan unit kerja pada Perangkat Aceh memberikan ruang untuk menampung tugas dan fungsi yang diamanatkan oleh ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "intensitas urusan pemerintahan dan potensi Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "efisiensi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "efektivitas;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembagian habis tugas;"
+                },
+                {
+                  "label": "e",
+                  "teks": "rentang kendali;"
+                },
+                {
+                  "label": "f",
+                  "teks": "tata kerja yang jelas; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "fleksibilitas."
+                }
+              ],
+              "teks": "Dalam menetapkan besaran dan susunan Perangkat Aceh, mempunyai asas:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PEMBENTUKAN DAN SUSUNAN PERANGKAT ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dengan Qanun ini dibentuk Susunan Perangkat Aceh."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Penunjang Urusan Pemerintahan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Urusan Pemerintahan; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "Urusan Pemerintahan Wajib lainnya yang bersifat keistimewaan dan kekhususan."
+                }
+              ],
+              "teks": "Susunan Perangkat Aceh sebagaimana dimaksud pada ayat (1) di kelompokkan berdasarkan pada Urusan Pemerintahan atau Fungsi Penunjang Urusan Pemerintahan dan Kekhususan Aceh, meliputi:"
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Setda Aceh merupakan Setda Tipe A;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Sekretariat DPRA merupakan Sekretariat DPRA Tipe A;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Inspektorat Aceh merupakan Inspektorat Aceh Tipe A;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Badan Perencanaan Pembangunan Daerah Aceh merupakan Badan Perencanaan Pembangunan Daerah Aceh Tipe A;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Badan Pengelolaan Keuangan Aceh merupakan Badan Pengelolaan Keuangan Aceh Tipe A;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Badan Kepegawaian Aceh merupakan Badan Kepegawaian Aceh Tipe A;"
+                },
+                {
+                  "label": "g",
+                  "teks": "Badan Pengembangan Sumber Daya Manusia Aceh merupakan Badan Pengembangan Sumber Daya Manusia Aceh Tipe A;"
+                },
+                {
+                  "label": "h",
+                  "teks": "Badan Penanggulangan Bencana Aceh; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "Badan Penghubung Pemerintah Aceh dengan Jabatan Administrator."
+                }
+              ],
+              "teks": "Perangkat Aceh sebagaimana dimaksud pada ayat (2) huruf a, meliputi:"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Dinas Pendidikan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang pendidikan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Dinas Kesehatan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang kesehatan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Dinas Pekerjaan Umum dan Penataan Ruang Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang pekerjaan umum dan penataan ruang sub bidang sarana dan prasarana jalan dan jembatan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Dinas Pengairan Aceh Tipe A menyelenggarakan sub Urusan Pemerintahan bidang pengairan dan irigrasi;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Dinas Perumahan Rakyat dan Kawasan Permukiman Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang perumahan rakyat dan kawasan permukiman;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Dinas Sosial Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang sosial;"
+                },
+                {
+                  "label": "g",
+                  "teks": "Dinas Tenaga Kerja dan Mobilitas Penduduk Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang tenaga kerja dan urusan pemerintahan bidang transmigrasi;"
+                },
+                {
+                  "label": "h",
+                  "teks": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang pemberdayaan perempuan dan perlindungan anak;"
+                },
+                {
+                  "label": "i",
+                  "teks": "Dinas Pangan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang pangan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "Dinas Lingkungan Hidup dan Kehutanan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang lingkungan hidup dan kehutanan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "Dinas Registrasi Kependudukan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang administrasi kependudukan, registrasi dan pencatatan sipil;"
+                },
+                {
+                  "label": "l",
+                  "teks": "Dinas Pemberdayaan Masyarakat dan Gampong Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang pemberdayaan masyarakat dan gampong;"
+                },
+                {
+                  "label": "m",
+                  "teks": "Dinas Perhubungan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang perhubungan;"
+                },
+                {
+                  "label": "n",
+                  "teks": "Dinas Komunikasi, Informatika dan Persandian Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang komunikasi dan informatika, dan Urusan Pemerintahan bidang persandian;"
+                },
+                {
+                  "label": "o",
+                  "teks": "Dinas Koperasi, Usaha Kecil dan Menengah Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang koperasi, usaha kecil dan menengah;"
+                },
+                {
+                  "label": "p",
+                  "teks": "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang penanaman modal dan pelayanan terpadu satu pintu;"
+                },
+                {
+                  "label": "q",
+                  "teks": "Dinas Pemuda dan Olahraga Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang kepemudaan dan olahraga;"
+                },
+                {
+                  "label": "r",
+                  "teks": "Dinas Kebudayaan dan Pariwisata Aceh tipe A menyelenggarakan Urusan Pemerintahan bidang kebudayaan dan Urusan Pemerintahan bidang pariwisata;"
+                },
+                {
+                  "label": "s",
+                  "teks": "Dinas Perpustakaan dan Kearsipan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang perpustakaan dan Urusan Pemerintahan bidang kearsipan;"
+                },
+                {
+                  "label": "t",
+                  "teks": "Dinas Kelautan dan Perikanan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang kelautan dan perikanan;"
+                },
+                {
+                  "label": "u",
+                  "teks": "Dinas Pertanian dan Perkebunan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang pertanian sub bidang tanaman pangan dan sub bidang perkebunan;"
+                },
+                {
+                  "label": "v",
+                  "teks": "Dinas Peternakan Aceh Tipe A menyelenggaran Urusan Pemerintahan bidang pertanian sub bidang peternakan dan kesehatan hewan;"
+                },
+                {
+                  "label": "w",
+                  "teks": "Dinas Energi dan Sumber Daya Mineral Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang energi dan sumber daya mineral; dan"
+                },
+                {
+                  "label": "x",
+                  "teks": "Dinas Perindustrian dan Perdagangan Aceh Tipe A menyelenggarakan Urusan Pemerintahan bidang perindustrian dan urusan pemerintahan bidang perdagangan."
+                }
+              ],
+              "teks": "Perangkat Aceh, sebagaimana dimaksud pada ayat (2) huruf b, meliputi:"
+            },
+            {
+              "nomor": 5,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Keurukon Katibul Wali/Sekretariat Lembaga Wali Nanggroe Aceh, menyelenggarakan pelayanan terhadap Lembaga Wali Nanggroe Aceh;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Dinas Syari'at Islam Aceh, menyelenggarakan Urusan Pemerintahan bidang kehidupan beragama dalam bentuk pelaksanaan syari'at Islam;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Dinas Pendidikan Dayah Aceh, menyelenggarakan Urusan Pemerintahan bidang pendidikan dayah;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Dinas Pertanahan Aceh, menyelenggarakan Urusan Pemerintahan bidang pelayanan pertanahan di Aceh;"
+                },
+                {
+                  "label": "e",
+                  "teks": "Sekretariat Majelis Permusyawaratan Ulama Aceh, menyelenggarakan pelayanan terhadap Majelis Permusyawatan Ulama Aceh dalam bidang peran Ulama dalam penetapan kebijakan Aceh;"
+                },
+                {
+                  "label": "f",
+                  "teks": "Sekretariat Majelis Adat Aceh, menyelenggarakan pelayanan terhadap Majelis Adat Aceh dalam bidang kehidupan adat yang bersendikan syari'at Islam;"
+                },
+                {
+                  "label": "g",
+                  "teks": "Sekretariat Majelis Pendidikan Aceh, menyelenggarakan pelayanan terhadap Majelis Pendidikan Aceh bidang pendidikan yang berkualitas serta menambah materi muatan lokal sesuai dengan syari'at Islam;"
+                },
+                {
+                  "label": "h",
+                  "teks": "Sekretariat Baitul Mal Aceh, menyelenggarakan pelayanan terhadap Baitul Mal Aceh dalam bidang pengelolaan zakat, harta wakaf, dan harta agama;"
+                },
+                {
+                  "label": "i",
+                  "teks": "Sekretariat Badan Reintegrasi Aceh, menyelenggarakan pelayanan terhadap Badan Reintegrasi Aceh dalam bidang reintegrasi dan usaha penguatan perdamaian Aceh; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "Satuan Polisi Pamong Praja dan Wilayatul Hisbah Aceh dengan Tipe A menyelenggarakan urusan pemerintahan bidang ketenteraman, ketertiban umum dan perlindungan masyarakat serta penegakan Syariat Islam."
+                }
+              ],
+              "teks": "Perangkat Aceh sebagaimana dimaksud pada ayat (2) huruf c, meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PEMBENTUKAN UPTD DAN UPTB",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada perangkat Aceh yang berbentuk Dinas dan Badan dapat dibentuk UPTD dan UPTB."
+            },
+            {
+              "nomor": 2,
+              "teks": "UPTD dan UPTB dibentuk untuk melaksanakan sebagian kegiatan teknis operasional dan/atau kegiatan teknis penunjang tertentu dari Dinas dan/atau Badan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan satuan pendidikan formal meliputi Sekolah Menengah Atas, Sekolah Menengah Kejuruan dan Sekolah Pendidikan Inklusi."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain UPTD sebagaimana dimaksud dalam Pasal 4, terdapat UPTD di bidang pendidikan berupa satuan pendidikan daerah provinsi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Satuan pendidikan daerah provinsi sebagaimana dimaksud pada ayat (1) berbentuk satuan pendidikan formal."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Selain UPTD daerah provinsi sebagaimana dimaksud dalam Pasal 4, terdapat UPTD daerah provinsi di bidang kesehatan berupa rumah sakit daerah provinsi sebagai unit layanan yang bekerja secara profesional."
+            },
+            {
+              "nomor": 2,
+              "teks": "Rumah Sakit Daerah Provinsi sebagaimana dimaksud pada ayat (1) bersifat otonom dalam penyelenggaraan tata kelola klinis serta menerapkan pola pengelolaan keuangan Badan Layanan Umum Daerah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, UPTD/UPTB yang sudah dibentuk tetap melaksanakan tugasnya sampai dengan ditetapkannya Peraturan Gubernur tentang pembentukan Unit Pelaksana Teknis yang baru."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "PEMBENTUKAN CABANG DINAS",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada Perangkat Aceh yang melaksanakan Urusan Pemerintahan di bidang pendidikan dan Urusan Pemerintahan di bidang energi dan sumber daya mineral dapat dibentuk cabang dinas sesuai kebutuhan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembentukan cabang dinas sebagaimana dimaksudkan pada ayat (1) harus memenuhi syarat, kriteria dan klasifikasi yang ditetapkan oleh peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Wilayah kerja cabang dinas sebagaimana dimaksud pada ayat (1) dapat meliputi satu atau lebih kabupaten/kota dalam wilayah Aceh."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pada Perangkat Aceh yang telah dibentuk cabang dinas di kabupaten/kota, jabatan terendah pada Perangkat Aceh tersebut setingkat Administrator, kecuali pada sekretariat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "STAF AHLI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Gubernur dalam melaksanakan tugasnya dibantu 3 (tiga) staf ahli."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KEPEGAWAIAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pejabat Aparatur Sipil Negara pada Perangkat Aceh diangkat dan diberhentikan oleh Gubernur sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Segala biaya yang diperlukan untuk melaksanakan kegiatan pada Perangkat Aceh dibebankan kepada Anggaran Pendapatan dan Belanja Aceh serta sumber-sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "KETENTUAN LAIN-LAIN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, tugas dan fungsi, tata kerja Perangkat Aceh dan unit kerja di bawahnya ditetapkan dalam Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Rumah Sakit Aceh bersifat otonom dalam penyelenggaraan tata kelola rumah sakit dan tata kelola klinis serta menerapkan pola pengelolaan keuangan Badan Layanan Umum Daerah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Perangkat Aceh yang melaksanakan Urusan Pemerintahan di bidang kesatuan bangsa dan politik yang dibentuk sebelum Qanun ini diundangkan, tetap melaksanakan tugasnya sampai dengan peraturan perundang-undangan mengenai pelaksanaan urusan pemerintahan umum diundangkan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Anggaran penyelenggaraan Urusan Pemerintahan di bidang kesatuan bangsa dan politik sebagaimana dimaksud pada ayat (1) dibebankan pada Anggaran Pendapatan dan Belanja Aceh sampai dengan peraturan perundang-undangan mengenai pelaksanaan urusan pemerintahan umum diundangkan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Perangkat Aceh yang melaksanakan Urusan Pemerintahan di bidang kesatuan bangsa dan politik sebagaimana dimaksud pada ayat (1), ditetapkan dalam bentuk Badan."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, uraian tugas dan fungsi serta tata kerja Perangkat Aceh yang melaksanakan Urusan Pemerintahan di bidang kesatuan bangsa dan politik diatur dengan Peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Perangkat Aceh yang melaksanakan sub urusan pemerintahan bidang bencana, dengan susunan organisasi dan tata kerja yang telah ditetapkan sebelum Qanun ini diundangkan, tetap melaksanakan tugasnya sampai dengan dibentuknya Perangkat Aceh baru yang melaksanakan sub urusan bencana sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan kelembagaan yang ada saat ini memiliki makna kelembagaan Rumah Sakit Umum dr. Zainoel Abidin, Rumah Sakit Jiwa, Rumah Sakit Ibu dan Anak masih berstatus sebagai Satuan Kerja Perangkat Aceh."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Rumah Sakit Umum dr. Zainoel Abidin, Rumah Sakit Jiwa, Rumah Sakit Ibu dan Anak merupakan UPTD Kesehatan dengan menggunakan kelembagaan yang ada saat ini sampai dengan ditetapkan Peraturan Gubernur berdasarkan Peraturan Presiden mengenai organisasi dan tata kerja rumah sakit daerah."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, UPTD/UPTB yang sudah dibentuk tetap melaksanakan tugasnya sampai dengan ditetapkannya Peraturan Gubernur tentang pembentukan UPTD/UPTB yang baru."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Tugas Pokok, Fungsi dan Kewenangan pada Satuan Kerja Perangkat Aceh tetap berlaku sampai dengan ditetapkan Peraturan Gubernur berdasarkan Qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Perangkat Aceh melaksanakan fungsi pembinaan dan pengawasan umum dan teknis atas penyelenggaraan urusan pemerintahan oleh kabupaten/kota sampai dengan terbentuknya perangkat gubernur sebagai wakil Pemerintah Pusat."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, pejabat struktural yang ada tetap menduduki jabatannya dan melaksanakan tugasnya sampai dengan ditetapkannya pejabat struktural yang baru berdasarkan Qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pelaksanaan tugas pokok dan fungsi Perangkat Aceh, sebagaimana diatur dalam Qanun ini dilaksanakan mulai Januari Tahun 2017."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 4 Tambahan Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Nomor 4) sebagaimana telah diubah dengan Qanun Aceh Nomor 14 Tahun 2012 tentang Perubahan Atas Qanun Aceh Nomor 4 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Sekretariat Daerah dan Sekretariat Dewan Perwakilan Rakyat Aceh Provinsi Nanggroe Aceh Darussalam (Lembaran Aceh Tahun 2012 Nomor);"
+                },
+                {
+                  "label": "b",
+                  "teks": "Qanun Aceh Nomor 5 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Dinas, Lembaga Teknis Daerah dan Lembaga Daerah Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2007 Nomor 5 Tambahan Lembaran Daerah Provinsi Nanggroe Aceh Darussalam Nomor 5) sebagaimana telah diubah dengan Qanun Aceh Nomor 15 Tahun 2012 tentang Perubahan Atas Qanun Aceh Nomor 5 Tahun 2007 tentang Susunan Organisasi dan Tata Kerja Dinas, Lembaga Teknis Daerah dan Lembaga Daerah Provinsi Nanggroe Aceh Darussalam (Lembaran Aceh Tahun 2012 Nomor 15);"
+                },
+                {
+                  "label": "c",
+                  "teks": "Qanun Aceh Nomor 12 Tahun 2008 tentang Susunan Organisasi dan Tata Kerja Badan Pelayanan Perizinan Terpadu Provinsi Nanggroe Aceh Darussalam (Lembaran Daerah Nanggroe Aceh Darussalam Aceh Tahun 2008 Nomor 12 Tambahan Lembaran Aceh Nomor 22);"
+                },
+                {
+                  "label": "d",
+                  "teks": "Qanun Aceh Nomor 8 Tahun 2010 tentang Pembentukan Susunan Organisasi dan Tata Kerja Dinas Registrasi Kependudukan Aceh (Lembaran Daerah Aceh Tahun 2011 Nomor 5, Tambahan Lembaran Daerah Aceh Nomor 34);"
+                },
+                {
+                  "label": "e",
+                  "teks": "Qanun Aceh Nomor 6 Tahun 2010 tentang Pembentukan Susunan Organisasi dan Tata Kerja Badan Penanggulangan Bencana Aceh (Lembaran Daerah Aceh Tahun 2011 Nomor 03, Tambahan Lembaran Daerah Aceh Nomor 32);"
+                },
+                {
+                  "label": "f",
+                  "teks": "Qanun Aceh Nomor 10 Tahun 2013 tentang Pembentukan Susunan Organisasi dan Tata Kerja Keurukon Katibul Wali (Lembaran Aceh Tahun 2013 Nomor 10, Tambahan Lembaran Aceh Nomor 54); dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "Peraturan Gubernur Nanggroe Aceh Darussalam Nomor 33 Tahun 2008 tentang Susunan Organisasi dan Tata Kerja Sekretariat Lembaga Keistimewaan Aceh (Berita Daerah Provinsi Nanggroe Aceh Darussalam Tahun 2008 Nomor 31). Dicabut dan dinyatakan tidak berlaku."
+                }
+              ],
+              "teks": "Pada saat Qanun ini mulai berlaku, maka:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Semua ketentuan yang mengatur tentang Perangkat Aceh wajib menyesuaikan pengaturannya dengan Qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah menimbulkan perubahan yang fundamental dan signifikan terhadap pembentukan Perangkat Daerah. Pembentukan Perangkat Daerah sebagai penyelenggaraan Urusan Pemerintahan yang menjadi kewenangan Daerah, diarahkan menuju organisasi dengan prinsip tepat fungsi dan tepat ukuran (rightsizing) berdasarkan beban kerja yang sesuai dengan kondisi nyata di masing-masing Daerah.",
+    "Landasan utama pembentukan Perangkat Daerah, yaitu adanya Urusan Pemerintahan yang diserahkan kepada daerah yang terdiri atas Urusan Pemerintahan Wajib dan Urusan Pemerintahan Pilihan. Urusan Pemerintahan Wajib dibagi atas Urusan Pemerintahan yang berkaitan dengan pelayanan dasar dan Urusan Pemerintahan yang tidak berkaitan dengan pelayanan dasar.",
+    "Pembentukan Perangkat Daerah mempertimbangkan faktor luas wilayah, jumlah penduduk, kemampuan keuangan Daerah serta besaran beban tugas sesuai dengan Urusan Pemerintahan yang diserahkan kepada Daerah sebagai mandat yang wajib dilaksanakan oleh setiap daerah melalui Perangkat Daerah.",
+    "Sistem pemerintahan Negara Kesatuan Republik Indonesia menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan Undang-Undang.",
+    "Berdasarkan perjalanan ketatanegaraan Republik Indonesia, Aceh merupakan satuan pemerintahan daerah yang bersifat khusus atau istimewa terkait dengan salah satu karakter khas sejarah perjuangan masyarakat Aceh yang memiliki ketahanan dan daya juang tinggi. Ketahanan dan daya juang tinggi tersebut bersumber dari pandangan hidup yang berlandaskan syari'at Islam yang melahirkan budaya Islam yang kuat, sehingga Aceh menjadi daerah modal bagi perjuangan dalam merebut dan mempertahankan kemerdekaan Negara Kesatuan Republik Indonesia.",
+    "Penyelenggaraan pemerintahan dan pelaksanaan pembangunan di Aceh belum dapat sepenuhnya mewujudkan kesejahteraan rakyat, keadilan serta pemajuan, pemenuhan dan perlindungan hak asasi manusia sehingga Pemerintahan Aceh perlu dikembangkan dan dijalankan berdasarkan prinsip-prinsip kepemerintahan yang baik.",
+    "Berdasarkan ketentuan dalam Pasal 10 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, Pemerintah Aceh dapat membentuk lembaga, badan, dan/atau komisi menurut Undang-Undang ini dengan persetujuan DPRA kecuali yang menjadi kewenangan Pemerintah. Ketentuan lebih lanjut mengenai pembentukan lembaga, badan dan/atau komisi dimaksud diatur dengan Qanun Aceh.",
+    "Untuk melaksanakan ketentuan Pasal 118 ayat (2) Peraturan Pemerintah Nomor 18 Tahun 2016 tentang Perangkat Daerah Aceh, Pemerintah Pusat telah menetapkan Peraturan Menteri Dalam Negeri Nomor 95 Tahun 2016 tentang Perangkat Daerah Aceh.",
+    "Berdasarkan ketentuan Pasal 2 Peraturan Menteri Dalam Negeri dimaksud, Perangkat Aceh yang melaksanakan keistimewaan dan kekhususan terdiri-dari:",
+    "a. Keurukon Katibul Wali/Sekretariat Wali Nanggroe.",
+    "b. Dinas Syari'at Islam.",
+    "c. Dinas Pendidikan Dayah.",
+    "d. Dinas Pertanahan Aceh.",
+    "e. Sekretariat Majelis Permusyawaratan Ulama.",
+    "f. Sekretariat Majelis Adat Aceh.",
+    "g. Sekretariat Majelis Pendidikan Aceh.",
+    "h. Sekretariat Baitul Mal Aceh.",
+    "i. Sekretariat Badan Reintegrasi Aceh.",
+    "j. Satuan Polisi Pamong Praja dan Wilayatul Hisbah.",
+    "Selain perangkat Aceh di atas, Pemerintah Aceh dapat melakukan pembentukan dan perubahan perangkat Aceh yang menyelenggarakan keistimewaan dan kekhususan sesuai dengan kebutuhan berpedoman pada ketentuan peraturan perundang-undangan yang di atur dengan Qanun Aceh."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "22 Desember 2016 M / 22 Rabiul Awal 1438 H",
+      "jabatan": "Plt. GUBERNUR ACEH",
+      "nama": "SOEDARMO"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "22 Desember 2016 M / 22 Rabiul Awal 1438 H",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "DERMAWAN"
+    }
+  }
+}

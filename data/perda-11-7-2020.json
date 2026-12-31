@@ -1,0 +1,3294 @@
+{
+  "id": "perda-11-7-2020",
+  "slug": "perda-11-7-2020",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "7",
+  "tahun": 2020,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 7 Tahun 2020",
+  "judul": "Sistem Informasi Aceh Terpadu",
+  "singkatan": "Qanun Aceh 7/2020 SIAT",
+  "lembaran_negara": "Lembaran Aceh Tahun 2021 Nomor 6, Tambahan Lembaran Aceh Nomor 127",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 7 Tahun 2020",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/416312b7-aa0e-4a49-aadd-521f4e29f6d3"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 25 Mei 2021.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN NAMA ALLAH YANG MAHA PENGASIH LAGI MAHA PENYAYANG",
+      "ATAS RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka mendukung perencanaan pembangunan yang berkualitas, penyelenggaraan sistem informasi yang terpadu pada Pemerintah Aceh merupakan wujud layanan untuk meningkatkan kualitas hidup masyarakat;",
+      "bahwa diperlukan kemudahan layanan data dan informasi terkait pembangunan dan pelayanan untuk memenuhi hak masyarakat melalui sistem informasi Aceh terpadu;",
+      "bahwa berdasarkan Pasal 16 dan Pasal 141 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintah Aceh, perencanaan pembangunan Aceh/Kabupaten/Kota disusun secara komprehensif didasarkan pada data dan informasi yang dikelola dalam sistem informasi pembangunan daerah;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu membentuk Qanun Aceh tentang Sistem Informasi Aceh Terpadu;"
+    ],
+    "mengingat": [
+      "Pasal 18 ayat (6) dan Pasal 28F Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatera Utara (Lembaran Negara Nomor 64 Tahun 1956, Tambahan Lembaran Negara Republik Indonesia Nomor 1103);",
+      "Undang-Undang Nomor 16 Tahun 1997 tentang Statistik (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 39, Tambahan Lembaran Negara Republik Indonesia Nomor 3683);",
+      "Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 104, Tambahan Lembaran Lembaga Negara Republik Indonesia Nomor 4421);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4633);",
+      "Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 4843) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2016 tentang Perubahan Atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 251, Tambahan Lembaran Negara Republik Indonesia Nomor 5952);",
+      "Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 61, Tambahan Lembaran Negara Republik Indonesia Nomor 4846);",
+      "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 5038);",
+      "Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 5214);",
+      "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);",
+      "Peraturan Pemerintah Nomor 51 Tahun 1999 tentang Penyelenggaraan Statistik (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 96, Tambahan Lembaran Negara Republik Indonesia Nomor 3854);",
+      "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 6400);",
+      "Peraturan Pemerintah Nomor 96 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 215, Tambahan Lembaran Negara Republik Indonesia Nomor 5357);",
+      "Peraturan Pemerintah Nomor 9 Tahun 2014 tentang Pelaksanaan Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 5502);",
+      "Peraturan Presiden Nomor 27 Tahun 2014 tentang Jaringan Informasi Geospasial Nasional (Lembaran Negara Republik Indonesia Tahun 2014 Tahun 78);",
+      "Peraturan Presiden Nomor 9 Tahun 2016 tentang Percepatan Pelaksanaan Kebijakan Satu Peta pada Tingkat Ketelitian Peta Skala 1 : 50.000 (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 28);",
+      "Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 182);",
+      "Peraturan Presiden Nomor 39 Tahun 2019 tentang Satu Data Indonesia (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 112);",
+      "Peraturan Menteri Dalam Negeri Nomor 70 Tahun 2019 tentang Sistem Informasi Pemerintahan Daerah (Berita Negara Republik Indonesia Tahun 2019 Nomor 1114);",
+      "Qanun Provinsi Nanggroe Aceh Darussalam Nomor 2 Tahun 2006 tentang Pemberdayaan Masyarakat di Bidang Teknologi Informasi dan Sistem Informasi (Lembaran Daerah Nanggroe Aceh Darussalam 2006 Nomor 2, Tambahan Daerah Nanggroe Aceh Darussalam Lembaran Nomor 02);",
+      "Qanun Nomor 8 Tahun 2008 tentang Pelayanan Publik (Lembaran Nanggroe Aceh Darussalam Tahun 2008 Nomor 08, Tambahan Lembaran Nanggroe Aceh Darussalam Nomor 18);",
+      "Qanun Aceh Nomor 7 Tahun 2019 tentang Pengelolaan Keterbukaan Informasi Publik (Lembaran Aceh Tahun 2019 Nomor 15, Tambahan Lembaran Aceh Nomor 117);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG SISTEM INFORMASI ACEH TERPADU."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "teks": "Aceh adalah daerah provinsi yang merupakan kesatuan masyarakat hukum yang bersifat istimewa dan diberi kewenangan khusus untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai dengan peraturan perundang-undangan dalam sistem dan prinsip Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yang dipimpin oleh seorang Gubernur."
+                },
+                {
+                  "label": "2",
+                  "teks": "Pemerintah Aceh adalah unsur penyelenggara pemerintahan Aceh yang terdiri atas Gubernur dan perangkat daerah Aceh."
+                },
+                {
+                  "label": "3",
+                  "teks": "Pemerintah Kabupaten/Kota adalah unsur penyelenggara pemerintahan daerah Kabupaten/Kota yang terdiri atas bupati/walikota dan perangkat daerah Kabupaten/Kota."
+                },
+                {
+                  "label": "4",
+                  "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                },
+                {
+                  "label": "5",
+                  "teks": "Dewan Perwakilan Rakyat Aceh yang selanjutnya disingkat DPRA adalah unsur penyelenggaraan Pemerintahan Aceh yang anggotanya dipilih melalui pemilihan umum."
+                },
+                {
+                  "label": "6",
+                  "teks": "Lembaga Vertikal adalah kementerian, lembaga pemerintah non kementerian, kesekretariatan lembaga negara, kesekretariatan lembaga non struktural, dan lembaga pemerintah lainnya."
+                },
+                {
+                  "label": "7",
+                  "teks": "Badan Publik adalah lembaga eksekutif, legislatif, yudikatif, dan badan lain di Aceh yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara, yang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, atau organisasi non pemerintah di Aceh sepanjang sebagian atau seluruh dananya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah, sumbangan masyarakat, dan/atau luar negeri."
+                },
+                {
+                  "label": "8",
+                  "teks": "Satuan Kerja Perangkat Aceh yang selanjutnya disingkat SKPA adalah organisasi perangkat daerah pada Pemerintah Aceh."
+                },
+                {
+                  "label": "9",
+                  "teks": "Satuan Kerja Perangkat Kabupaten/Kota yang selanjutnya disingkat SKPK adalah organisasi perangkat daerah pada Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "label": "10",
+                  "teks": "Anggaran Pendapatan dan Belanja Aceh yang selanjutnya disingkat APBA adalah rencana keuangan tahunan Pemerintahan Aceh yang ditetapkan dengan Qanun Aceh."
+                },
+                {
+                  "label": "11",
+                  "teks": "Badan Pusat Statistik yang selanjutnya disingkat BPS adalah sebagaimana dimaksud dalam Undang-Undang tentang Statistik."
+                },
+                {
+                  "label": "12",
+                  "teks": "Badan Informasi Geospasial yang selanjutnya disingkat BIG adalah lembaga pemerintah non kementerian yang mengurusi tentang informasi Geospasial."
+                },
+                {
+                  "label": "13",
+                  "teks": "Gampong atau nama lain yang selanjutnya disebut Gampong adalah kesatuan masyarakat hukum yang berada di bawah mukim dan dipimpin oleh keuchik atau nama lain yang berhak menyelenggarakan urusan rumah tangga sendiri."
+                },
+                {
+                  "label": "14",
+                  "teks": "Pemerintah Gampong adalah Keuchik atau nama lain, Sekretaris Gampong beserta Perangkat Gampong lainnya yang memiliki tugas dalam penyelenggaraan Pemerintah Gampong."
+                },
+                {
+                  "label": "15",
+                  "teks": "Sistem Informasi Aceh Terpadu yang selanjutnya disingkat SIAT adalah sistem informasi yang dibangun secara terintegrasi dengan Sistem Pemerintah Berbasis Elektronik (SPBE) pengelolaan satu data, layanan keterbukaan informasi publik, dan Aceh cerdas yang digunakan untuk kebutuhan pembangunan dan pelayanan masyarakat Aceh."
+                },
+                {
+                  "label": "16",
+                  "teks": "Aceh Cerdas adalah upaya Pemerintah Aceh dalam mengelola berbagai sumberdaya secara efektif dan efisien dengan menggunakan solusi inovatif, terintegrasi, dan berkelanjutan untuk meningkatkan kualitas hidup masyarakat."
+                },
+                {
+                  "label": "17",
+                  "teks": "Penyelenggara SIAT adalah pelaksana integrasi sistem informasi, pengelolaan satu data, pelayanan keterbukaan informasi publik, dan pengembangan Aceh Cerdas."
+                },
+                {
+                  "label": "18",
+                  "teks": "Pemangku Kepentingan adalah pihak-pihak yang terkait dengan percepatan pembangunan dan pemanfaatan SIAT."
+                },
+                {
+                  "label": "19",
+                  "teks": "Pelaksana Utama adalah SKPA yang menyelenggarakan urusan pemerintahan di bidang komunikasi, informatika, statistik dan persandian Aceh."
+                },
+                {
+                  "label": "20",
+                  "teks": "Pelaksana Operasional adalah SKPA dan SKPK yang menghasilkan data berdasarkan kewenangan sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "label": "21",
+                  "teks": "Teknologi Informasi adalah ilmu pengetahuan terapan berupa penggabungan dari kemampuan komputasi dan kemampuan hubungan komunikasi berkecepatan tinggi dalam mengumpulkan, memproses, menyimpan dan menemukan kembali informasi."
+                },
+                {
+                  "label": "22",
+                  "teks": "Integrasi Sistem Informasi adalah hubungan antar satu sistem dengan sistem lain yang saling berkaitan."
+                },
+                {
+                  "label": "23",
+                  "teks": "Interoperabilitas adalah kemampuan untuk dibagipakaikan antar sistem elektroknik yang saling berinteraksi."
+                },
+                {
+                  "label": "24",
+                  "teks": "Data adalah catatan atas kumpulan fakta atau deskripsi dari sesuatu/kejadian/kenyataan yang dihadapi berupa angka, karakter, simbol, gambar, peta, tanda, isyarat, tulisan, suara dan bunyi, yang merepresentasikan keadaan sebenarnya atau menunjukkan suatu ide, objek, kondisi, atau situasi."
+                },
+                {
+                  "label": "25",
+                  "teks": "Statistik adalah kumpulan data dalam bentuk angka maupun bukan angka yang disusun dalam bentuk tabel (daftar) dan/atau diagram yang menggambarkan atau berkaitan dengan suatu masalah tertentu."
+                },
+                {
+                  "label": "26",
+                  "teks": "Metadata adalah informasi terstruktur yang mendeskripsikan, menjelaskan, menemukan, atau menjadikan suatu informasi mudah untuk ditemukan kembali, digunakan, atau dikelola serta mengandung informasi mengenai isi dari suatu data yang dipakai untuk keperluan manajemen data dalam suatu basis data."
+                },
+                {
+                  "label": "27",
+                  "teks": "Pusat Data adalah fasilitas yang digunakan untuk penempatan sistem elektronik dan komponen terkait lainnya untuk keperluan penempatan, penyimpanan, pengolahan dan pemulihan data."
+                },
+                {
+                  "label": "28",
+                  "teks": "Satu Data adalah kebijakan tata kelola data pemerintah untuk menghasilkan data yang akurat, mutakhir, terpadu, dan dapat dipertangungjawabkan, serta mudah diakses dan dibagipakaikan antar instansi pusat, dan instansi daerah melalui pemenuhan standar data, Metadata, Interoperabilitas data, dan menggunakan kode referensi dan data induk."
+                },
+                {
+                  "label": "29",
+                  "teks": "Forum Satu Data Aceh adalah wadah komunikasi dan koordinasi SKPA dan/atau Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "label": "30",
+                  "teks": "Spasial adalah aspek keruangan suatu objek atau kejadian yang mencakup lokasi, letak, dan posisinya."
+                },
+                {
+                  "label": "31",
+                  "teks": "Data Geospasial yang selanjutnya disingkat DG adalah data tentang lokasi geografis, dimensi atau ukuran, dan/atau karakteristik dan/atau buatan manusia yang berada di bawah, pada, atau di atas permukaan bumi."
+                },
+                {
+                  "label": "32",
+                  "teks": "Informasi adalah keterangan, pernyataan, gagasan, dan tanda-tanda yang mengandung nilai, makna, dan pesan, baik data, fakta maupun penjelasannya yang dapat dilihat, didengar, dan dibaca yang disajikan dalam kemasan dan format sesuai dengan perkembangan teknologi informasi dan komunikasi secara elektronik ataupun nonelektronik."
+                },
+                {
+                  "label": "33",
+                  "teks": "Informasi Publik adalah informasi yang dihasilkan, disimpan, dikelola, dikirim dan/atau, diterima oleh suatu badan publik yang berkaitan dengan penyelenggara dan penyelenggaraan negara dan/atau penyelengara dan penyelenggaraan badan publik lainnya yang sesuai dengan Undang-Undang tentang keterbukaan informasi publik serta informasi lain yang berkaitan dengan kepentingan publik."
+                },
+                {
+                  "label": "34",
+                  "teks": "Informasi Geospasial yang selanjutnya disingkat IG adalah DG yang sudah diolah sehingga dapat digunakan sebagai alat bantu dalam perumusan kebijakan, pengambilan keputusan, dan/atau pelaksanaan kegiatan yang berhubungan dengan ruang kebumian."
+                },
+                {
+                  "label": "35",
+                  "teks": "Informasi Geospasial Dasar yang selanjutnya disingkat IGD adalah IG yang berisi tentang objek yang dapat dilihat secara langsung atau diukur dari kenampakan fisik di muka bumi dan yang tidak berubah dalam waktu yang relatif lama."
+                },
+                {
+                  "label": "36",
+                  "teks": "Informasi Geospasial Tematik yang selanjutnya disingkat IGT adalah IG yang menggambarkan 1 (satu) atau lebih tema tertentu yang dibuat mengacu pada IGD."
+                },
+                {
+                  "label": "37",
+                  "teks": "Simpul Jaringan adalah institusi yang bertangungjawab dalam penyelenggaraan pengumpulan, pemeliharaan, pemutakhiran, pertukaran, dan penyebarluasan DG dan IG tertentu."
+                },
+                {
+                  "label": "38",
+                  "teks": "Jaringan Intra adalah jaringan tertutup yang menghubungkan antar simpul jaringan dalam suatu organisasi."
+                },
+                {
+                  "label": "39",
+                  "teks": "Arsitektur adalah kerangka dasar yang mendeskripsikan integrasi proses bisnis, data dan informasi, infrastruktur, aplikasi, dan keamanan untuk menghasilkan layanan yang terintegrasi."
+                },
+                {
+                  "label": "40",
+                  "teks": "Peta Jalan SIAT adalah dokumen yang mendeskripsikan arah dan langkah penyiapan dan pelaksanaan SIAT."
+                },
+                {
+                  "label": "41",
+                  "teks": "Proses Bisnis adalah sekumpulan kegiatan yang terstruktur dan saling terkait dalam pelaksanaan tugas dan fungsi Pelaksana Utama dan Pelaksana Operasional."
+                },
+                {
+                  "label": "42",
+                  "teks": "Sistem Penghubung Layanan adalah perangkat integrasi/ penghubung untuk melakukan pertukaran layanan sistem informasi yang terintegrasi."
+                },
+                {
+                  "label": "43",
+                  "teks": "Aplikasi Umum adalah Aplikasi sistem pemerintahan berbasis elektronik yang sama, standar, dan digunakan secara bagi pakai oleh instansi pusat dan/atau Pemerintah Aceh."
+                },
+                {
+                  "label": "44",
+                  "teks": "Aplikasi Khusus adalah aplikasi sistem pemerintahan berbasis elektronik yang dibangun, dikembangkan, digunakan, dan dikelola oleh instansi pusat atau Pemerintah Aceh untuk memenuhi kebutuhan khusus yang bukan kebutuhan instansi pusat dan Pemerintah daerah lain."
+                },
+                {
+                  "label": "45",
+                  "teks": "Setiap Orang adalah orang perseorangan, kelompok orang, badan hukum atau badan publik."
+                }
+              ],
+              "teks": "Dalam Qanun ini yang dimaksud dengan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": "Huruf a",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf b",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf c",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf d",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf e",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf f",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf g",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf h",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf i",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan “memperhatikan kepentingan yang lebih besar” adalah memperhatikan kepentingan masyarakat."
+                }
+              ]
+            },
+            {
+              "label": "Huruf j",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            },
+            {
+              "label": "Huruf k",
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "ketertiban dan kepastian hukum;"
+                },
+                {
+                  "label": "c",
+                  "teks": "keterpaduan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "keakuratan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "kemanfaatan;"
+                },
+                {
+                  "label": "f",
+                  "teks": "keterbukaan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "partisipatif;"
+                },
+                {
+                  "label": "h",
+                  "teks": "kemutakhiran;"
+                },
+                {
+                  "label": "i",
+                  "teks": "memperhatikan kepentingan yang lebih besar;"
+                },
+                {
+                  "label": "j",
+                  "teks": "keadilan; dan"
+                },
+                {
+                  "label": "k",
+                  "teks": "aksesibilitas."
+                }
+              ],
+              "teks": "SIAT berasaskan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "SIAT dimaksudkan untuk mewujudkan sistem informasi terpadu yang terdiri dari Integrasi Sistem Informasi, pengelolaan Satu Data, layanan keterbukaan Informasi Publik, dan Aceh Cerdas, untuk pembangunan dan pelayanan yang berkualitas dan berkelanjutan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "membangun dan mengembangkan sistem Informasi yang terintegrasi;"
+                },
+                {
+                  "label": "b",
+                  "teks": "mengelola Satu Data pembangunan dan Pelayanan yang akurat, terpusat dan terintegrasi untuk di jadikan bahan perumusan kebijakan pembangunan dan pelayanan bagi Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan Pemerintah Gampong."
+                },
+                {
+                  "label": "c",
+                  "teks": "meningkatkan pelayanan Informasi Publik secara cepat, akurat, mudah, tepat dan terbaru; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "mewujudkan harmonisasi dan sinkronisasi pembangunan Aceh Cerdas yang berkelanjutan."
+                }
+              ],
+              "teks": "SIAT bertujuan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "SIAT berfungsi sebagai pedoman bagi Pemerintah Aceh, Pemerintah Kabupaten/Kota, Pemerintah Gampong untuk pembangunan dan pelayanan masyarakat."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "penyelenggaraan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "tata kelola;"
+                },
+                {
+                  "label": "c",
+                  "teks": "sumber daya manusia;"
+                },
+                {
+                  "label": "d",
+                  "teks": "insentif dan disinsentif;"
+                },
+                {
+                  "label": "e",
+                  "teks": "koordinasi;"
+                },
+                {
+                  "label": "f",
+                  "teks": "kerja sama;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pembinaan dan pengawasan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "peran serta masyarakat;"
+                },
+                {
+                  "label": "i",
+                  "teks": "sengketa Informasi; dan"
+                },
+                {
+                  "label": "j",
+                  "teks": "pembiayaan."
+                }
+              ],
+              "teks": "Ruang lingkup SIAT, meliputi:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "PENYELENGGARAAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Penyelenggaraan",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Umum",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "7",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "pelaksanaan Integrasi Sistem Informasi;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "pengelolaan Satu Data;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "pelayanan keterbukaan Informasi Publik; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "pengembangan Aceh Cerdas."
+                        }
+                      ],
+                      "teks": "Penyelenggaraan SIAT meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Pelaksanaan Integrasi Sistem Informasi",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "8",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pelaksanaan Integrasi Sistem Informasi sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf a merupakan proses menghubungkan dan menyatukan sistem Informasi dan/atau aplikasi, serta Data dan Informasi yang ada pada Pemerintah Aceh, Pemerintah Kabupaten/Kota dan Pemerintah Gampong ke dalam 1 (satu) kesatuan alur kerja layanan SIAT."
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "pengelolaan Integrasi Sistem Informasi;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "pembangunan, pengembangan Pusat Data dan layanan SIAT;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "pembangunan Aplikasi Umum dan Aplikasi Khusus untuk kebutuhan pengelolaan administrasi pemerintahan dan pelayanan publik;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "pembangunan dan pengembangan infrastruktur Jaringan Intra pusat, Aceh, Kabupaten/Kota, dan Gampong;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "pembangunan dan pengembangan layanan penghubung pusat, Aceh, Kabupaten/Kota, dan Gampong; dan"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "keamanan Integrasi Sistem Informasi."
+                        }
+                      ],
+                      "teks": "Pelaksanaan Integrasi Sistem Informasi sebagaimana dimaksud dalam ayat (1) meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Pengelolaan Satu Data",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "9",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pengelolaan Satu Data sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf b dimaksudkan untuk mengatur penyelenggaraan tata kelola Data yang dihasilkan oleh Pemerintah Aceh, Pemerintah Kabupaten/Kota, Pemerintah Gampong, dan/atau Lembaga Vertikal di Aceh guna mendukung perencanaan, pelaksanaan, evaluasi, pengendalian pembangunan, dan pelayanan masyarakat."
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "mewujudkan ketersedian Data yang akurat mutahir, terpadu, dapat di pertanggungjawabkan serta mudah diakses dan dibagi pakaikan antar SKPA, Pemerintah Kabupaten/Kota dan Pemerintah Gampong;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mendorong perencanaan dan perumusan kebijakan pembangunan yang berbasis Data;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mendorong keterbukaan dan transparansi Data dan informasi;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "mendukung sistem Statistik nasional sesuai peraturan perundang-undangan; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "melaksanakan prinsip Satu Data Indonesia."
+                        }
+                      ],
+                      "teks": "Pengelolaan Satu Data sebagaimana dimaksud pada ayat (1) bertujuan:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "memenuhi standar Data;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "memiliki Metadata;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "memenuhi kaidah Interoperabilitas Data; dan"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "menggunakan kode referensi dan/atau Data induk."
+                        }
+                      ],
+                      "teks": "Prinsip Satu Data sebagaimana dimaksud pada ayat (2) huruf e harus:"
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "merencanakan Satu Data;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "mengumpulkan Data;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "mengolah Data;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "menganalisis Data;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "memverifikasi dan memvalidasi Data;"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "menyimpan dan mengamankan Data; dan"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "menyebarluaskan Data dan Informasi."
+                        }
+                      ],
+                      "teks": "Pengelolaan Satu Data sebagaimana dimaksud pada ayat (2) meliputi:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Pelayanan Keterbukaan Informasi Publik",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "10",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Pelayanan keterbukaan Informasi Publik sebagaimana dimaksud Pasal 7 ayat (1) huruf c berpedoman pada Qanun Aceh tentang Pengelolaan Keterbukaan Informasi Publik."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "Pengembangan Aceh Cerdas",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "11",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "pemerintahan cerdas;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "promosi cerdas;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "ekonomi cerdas;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "kehidupan cerdas;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "masyarakat cerdas; dan"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "lingkungan cerdas."
+                        }
+                      ],
+                      "teks": "Pengembangan Aceh Cerdas sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf d, meliputi:"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Strategi Penyelenggaraan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "12",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "inovasi sistem Informasi yang terintegrasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "inovasi dan analisis sistem Satu Data;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "penguatan lembaga pengelola Data Statistik dan geospasial;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pembentukan forum Satu Data Aceh dan sekretariat forum Satu Data Aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "peningkatan sumberdaya manusia; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "sinergitas kebijakan dan pengelolaan."
+                    }
+                  ],
+                  "teks": "Penyelenggaraan SIAT dilakukan dengan strategi:"
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Inovasi sistem Informasi yang terintegrasi sebagaimana dimaksud pada ayat (1) huruf a, dilakukan sesuai kebutuhan pembangunan dan pelayanan publik."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Inovasi dan analisis sistem Satu Data sebagaimana dimaksud pada ayat (1) huruf b dilakukan sesuai kebutuhan pembangunan dan pelayanan publik."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penguatan lembaga pengelola Data Statistik dan geospasial sebagaimana dimaksud pada ayat (1) huruf c untuk melaksanakan urusan pemerintahan bidang Statistik dan geospasial."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Forum Satu Data Aceh dan sekretariat forum Satu Data Aceh sebagaimana dimaksud pada ayat (1) huruf d, ditetapkan oleh Gubernur."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Peningkatan sumberdaya manusia sebagaimana dimaksud pada ayat (1) huruf e, dilakukan melalui peningkatan kompetensi."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Sinergitas kebijakan dan pengelolaan sebagaimana dimaksud pada ayat (1) huruf f, dilakukan melalui penyelarasan kebijakan antar pemerintahan dan/atau Pemangku Kepentingan lainnya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Penyelenggara",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "13",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pelaksana Utama; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pelaksana Operasional."
+                    }
+                  ],
+                  "teks": "Penyelenggara SIAT terdiri dari:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "14",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaksana Utama sebagaimana di maksud dalam Pasal 13 huruf a dilaksanakan oleh SKPA yang menyelenggarakan urusan pemerintahan di bidang komunikasi, informatika, statistik dan persandian Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "menyusun rencana induk SIAT;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melakukan pembangunan, pengembangan dan layanan SIAT;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "mengintegrasikan sistem Informasi;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "mengelola Satu Data;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengelola, menyediakan dan menyebarluaskan Informasi Publik;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melakukan kerjasama dengan para pihak;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melakukan peningkatan kapasitas sumber daya manusia dan pendampingan terhadap Penyelenggara SIAT; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menyampaikan laporan penyelenggaraan SIAT kepada Gubernur Aceh melalui Pembina."
+                    }
+                  ],
+                  "teks": "Pelaksana Utama sebagaimana dimaksud pada ayat (1) bertugas:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "15",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaksana Operasional sebagaimana dimaksud dalam Pasal 13 huruf b dilaksanakan oleh SKPA dan SKPK yang menghasilkan data berdasarkan kewenangan sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "melaksanakan rencana kerja SIAT;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "melaksanakan sistem Informasi yang terintegrasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "menyediakan Data;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "menetapkan Metadata;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "mengumpulkan, mengelompokkan, melakukan verifikasi dan validasi terhadap Data Statistik Sektoral, DG dan IG sesuai dengan standar Data;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "melakukan analisis Data;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "melayani pemenuhan hak atas Informasi Publik; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "menyampaikan laporan penyelenggaraan SIAT kepada Pelaksana Utama."
+                    }
+                  ],
+                  "teks": "Pelaksana Operasional sebagaimana dimaksud pada ayat (1) bertugas:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "16",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggara wajib melakukan koordinasi untuk kebutuhan pembangunan, pengembangan dan pelayanan Integrasi Sistem Informasi, pengelolaan Satu Data, pelayanan keterbukaan Informasi Publik dan pengelolaan Aceh Cerdas."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pemerintah Aceh;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "DPRA;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "SKPA;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "badan usaha milik aceh;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "badan usaha milik negara yang kegiatan usahanya ada di Aceh;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "partai politik lokal;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "pihak swasta; dan"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "Pemangku Kepentingan."
+                    }
+                  ],
+                  "teks": "Koordinasi sebagaimana dimaksud pada ayat (1), dilakukan dengan:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "TATA KELOLA",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Umum",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "17",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Tata kelola SIAT bertujuan untuk memastikan penerapan unsur SIAT dapat diselenggarakan secara terpadu."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "rencana induk;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "arsitektur;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "petajalan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "rencana dan anggaran;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "proses bisnis;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Data dan Informasi;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "infrastruktur;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "aplikasi;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "keamanan; dan"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "layanan."
+                    }
+                  ],
+                  "teks": "Unsur SIAT sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Unsur SIAT sebagaimana dimaksud pada ayat (2) disusun dan dilaksanakan oleh Penyelenggara SIAT."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Rencana Induk",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "18",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rencana induk SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf a bertujuan untuk memberikan arah SIAT yang berkesinambungan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "visi, misi, tujuan dan sasaran;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "arah kebijakan;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "strategi; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "peta rencana strategis."
+                    }
+                  ],
+                  "teks": "Rencana induk SIAT paling sedikit memuat:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Rencana induk SIAT sebagaimana dimaksud pada ayat (2) paling lama dibentuk 1 (satu) tahun sejak Qanun ini berlaku."
+                },
+                {
+                  "nomor": 4,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "hasil rekomendasi berdasarkan pemantauan dan evaluasi pelaksanaan rencana induk SIAT; dan/atau"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perubahan kebijakan strategis Aceh."
+                    }
+                  ],
+                  "teks": "Rencana induk SIAT dilakukan peninjauan sewaktu-waktu berdasarkan:"
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemantauan dan evaluasi Rencana Induk SIAT dikoordinasikan oleh Penyelenggara SIAT."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Rencana induk SIAT ditetapkan dengan Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Arsitektur",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "19",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Arsitektur SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf b, bertujuan untuk memberikan panduan dalam pelaksanaan integrasi proses bisnis, Data dan Informasi, infrastruktur, aplikasi, dan keamanan untuk menghasilkan layanan SIAT yang terpadu."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Arsitektur SIAT Pemerintah Aceh; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Arsitektur SIAT Pemerintah Kabupaten/Kota."
+                    }
+                  ],
+                  "teks": "Arsitektur SIAT terdiri atas:"
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "referensi Arsitektur; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "domain Arsitektur."
+                    }
+                  ],
+                  "teks": "Arsitektur SIAT Pemerintah Aceh sebagaimana dimaksud pada ayat (2) huruf a, meliputi:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Arsitektur SIAT Pemerintah Kabupaten/Kota sebagaimana dimaksud pada ayat (2) huruf b disusun dengan berpedoman pada Arsitektur SIAT Pemerintah Aceh."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Referensi Arsitektur sebagaimana dimaksud pada ayat (3) huruf a mendeskripsikan komponen dasar Arsitektur baku yang digunakan sebagai acuan untuk penyusunan setiap domain Arsitektur."
+                },
+                {
+                  "nomor": 6,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "domain Arsitektur proses bisnis;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "domain Arsitektur Data dan Informasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "domain Arsitektur infrastruktur;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "domain Arsitektur aplikasi;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "domain Arsitektur keamanan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "domain Arsitektur layanan."
+                    }
+                  ],
+                  "teks": "Domain Arsitektur sebagaimana dimaksud pada ayat (3) huruf b, mendeskripsikan subtansi Arsitektur yang memuat:"
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Arsitektur SIAT dilakukan peninjauan ulang sesuai kebutuhan."
+                },
+                {
+                  "nomor": 8,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "hasil pemantauan dan evaluasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perubahan pada unsur SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf d, huruf e, huruf f, huruf g, huruf h, huruf i atau huruf j;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "perubahan domain Arsitektur sebagaimana dimaksud pada ayat (6);"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "perubahan rencana induk SIAT sebagaimana dimaksud dalam Pasal 18 ayat (2); atau"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "perubahan Rencana Pembangunan Jangka Menengah Aceh."
+                    }
+                  ],
+                  "teks": "Peninjauan ulang Arsitektur SIAT sebagaimana dimaksud pada ayat (7) dilakukan berdasarkan:"
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Arsitektur SIAT sebagaimana dimaksud pada ayat (2) ditetapkan oleh Gubernur atau Bupati/Walikota sesuai dengan kewenangannya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Peta Jalan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "20",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Peta Jalan SIAT Pemerintah Aceh; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Peta Jalan SIAT Pemerintah Kabupaten/Kota."
+                    }
+                  ],
+                  "teks": "Peta Jalan SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf c, terdiri dari:"
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "tata kelola;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "manajemen;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "layanan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "infrastuktur;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "aplikasi;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "keamanan; dan"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "audit Teknologi Informasi dan komunikasi."
+                    }
+                  ],
+                  "teks": "Peta Jalan SIAT Pemerintah Aceh sebagaimana dimaksud pada ayat (1) huruf a, meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Peta Jalan SIAT sebagaimana dimaksud pada ayat (1) huruf a, disusun dalam bentuk program dan/atau kegiatan."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Peta Jalan SIAT Pemerintah Kabupaten/Kota sebagaimana dimaksud pada ayat (1) huruf b, disusun dengan berpedoman pada Peta Jalan SIAT Pemerintah Aceh."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Peta Jalan SIAT ditetapkan oleh Gubernur atau Bupati/Walikota sesuai dengan kewenangannya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Peta Jalan SIAT dilakukan peninjauan ulang sesuai kebutuhan."
+                },
+                {
+                  "nomor": 7,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "hasil pemantauan dan evaluasi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perubahan arsitektur SIAT; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "perubahan Rencana Kerja Pemerintah Aceh."
+                    }
+                  ],
+                  "teks": "Peninjauan ulang Peta Jalan SIAT sebagaimana dimaksud pada ayat (5), dilakukan berdasarkan:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Rencana dan Anggaran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "21",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Rencana dan anggaran SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf d disusun sesuai dengan proses perencanaan dan penganggaran tahunan Pemerintah Aceh dan Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Penyelenggara SIAT menyusun rencana dan anggaran SIAT sebagaimana dimaksud pada ayat (1) dengan berpedoman ketentuan pada Arsitektur SIAT dan Peta Jalan SIAT sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Penyelenggara SIAT dalam melakukan penyusunan rencana SIAT wajib berkoordinasi dengan SKPA yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan Aceh."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penyelenggara SIAT dalam melakukan penyusunan anggaran SIAT wajib berkoordinasi dengan SKPA yang menyelenggarakan urusan pemerintahan di bidang pengelolaan keuangan Aceh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Proses Bisnis",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "22",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyusunan Proses Bisnis sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf e bertujuan untuk memberikan pedoman dalam penggunaan Data dan Informasi serta penerapan aplikasi, keamanan, dan layanan SIAT."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Proses Bisnis sebagaimana dimaksud pada ayat (1) disusun oleh Penyelenggara SIAT berdasarkan Arsitektur SIAT."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Data dan Informasi",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Jenis Data dan Informasi",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "23",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf a",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “statistik dasar” adalah statistik yang pemanfaatannya ditujukan untuk keperluan yang bersifat luas, baik bagi Pemerintah Aceh dan Pemerintah Kabupaten/Kota maupun masyarakat, yang memiliki ciri-ciri lintas sektoral, berskala nasional, makro, dan yang penyelenggaraannya menjadi tanggung jawab Badan."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf b",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “statistik sektoral” adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan instansi tertentu dalam rangka penyelenggaraan tugas-tugas pemerintahan dan pembangunan yang merupakan tugas pokok instansi yang bersangkutan."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2) huruf c",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “statistik khusus” adalah statistik yang pemanfaatannya ditujukan untuk memenuhi kebutuhan spesifik dunia usaha, pendidikan, sosial budaya, dan kepentingan lain dalam kehidupan masyarakat, yang penyelenggaraannya dilakukan oleh lembaga, organisasi, perorangan, dan atau unsur masyarakat lainnya."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (4)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Data Statistik;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "DG; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "Informasi Publik."
+                        }
+                      ],
+                      "teks": "Data dan Informasi SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf f terdiri dari:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "statistik dasar;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "statistik sektoral; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "statistik khusus."
+                        }
+                      ],
+                      "teks": "Data Statistik sebagaimana dimaksud pada ayat (1) huruf a, meliputi:"
+                    },
+                    {
+                      "nomor": 3,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "DG dasar; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "DG tematik."
+                        }
+                      ],
+                      "teks": "DG sebagaimana dimaksud pada ayat (1) huruf b, meliputi:"
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Data dan Informasi sebagaimana dimaksud pada ayat (1) menjadi tanggungawab Pelaksana Utama dan secara teknis dikelola oleh Pelaksana Operasional."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Sumber Data dan Informasi",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "24",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "Pemerintah Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "DPRA;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "SKPA;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "badan usaha milik aceh;"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "badan usaha milik negara yang kegiatan usahanya ada di Aceh;"
+                        },
+                        {
+                          "label": "f",
+                          "teks": "Lembaga Vertikal yang kegiatannya ada di Aceh; dan"
+                        },
+                        {
+                          "label": "g",
+                          "teks": "sumber lainnya yang dapat dipertanggungjawabkan."
+                        }
+                      ],
+                      "teks": "Sumber Data dan Informasi diperoleh dari:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Data statistik dasar sebagaimana dimaksud dalam Pasal 23 ayat (2) huruf a dapat diperoleh dari BPS."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Data Statistik sektoral sebagaimana dimaksud dalam Pasal 23 ayat (2) huruf b diperoleh dari Lembaga Vertikal, SKPA, dan/atau Pemerintah Kabupaten/Kota sesuai tugas dan kewenangannya."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Data statistik khusus sebagaimana dimaksud dalam Pasal 23 ayat (2) huruf c dapat diperoleh dari BPS."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "DG dasar sebagaimana dimaksud dalam Pasal 23 ayat (3) huruf a diperoleh dari BIG."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "DG tematik sebagaimana dimaksud dalam Pasal 23 ayat (3) huruf b diperoleh dari SKPA."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "25",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup Jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Data yang dikelola dalam SIAT adalah Data Statistik Sektoral."
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "struktur Data; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Metadata."
+                        }
+                      ],
+                      "teks": "Data Statistik sektoral harus memenuhi standar meliputi:"
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Struktur Data sebagaimana dimaksud pada ayat (2) huruf a mengacu pada standar nasional."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Metadata sebagaimana dimaksud pada ayat (2) huruf b mengacu pada ketentuan peraturan perundang-undangan."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "26",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "DG; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "IG."
+                        }
+                      ],
+                      "teks": "Data dan IG yang dikelola dalam Simpul Jaringan terdiri atas:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "IGD; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "IGT."
+                        }
+                      ],
+                      "teks": "IG sebagaimana dimaksud pada ayat (1) huruf b meliputi:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "27",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "struktur Data; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "Metadata."
+                        }
+                      ],
+                      "teks": "DG dan IG sebagaimana dimaksud dalam Pasal 26 ayat (1) harus memenuhi standar meliputi:"
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Struktur Data sebagaimana dimaksud pada ayat (1) huruf a mengacu pada standar nasional."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Metadata sebagaimana dimaksud pada ayat (1) huruf b mengacu pada ketentuan peraturan perundang-undangan."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "28",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "IGD sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf a diperoleh dari Lembaga Vertikal yang melaksanakan tugas pemerintahan di bidang IG."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "IGT sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf b diperoleh dari Lembaga Vertikal dan unit produksi sesuai tugas dan kewenangannya."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Tata Kelola dan Analisis",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "29",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Tata kelola dan analisis Data SIAT merupakan tanggungjawab Pelaksana Utama."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dalam melaksanakan tanggungjawab sebagaimana dimaksud pada ayat (1) Pelaksana Utama dibantu oleh Pelaksana Operasional dalam hal tata kelola dan analisis Data tahap awal."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Tata kelola dan analisis Data tahap awal harus dilakukan secara lengkap, aktual, valid dan akuntabel."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pelaksana Operasional wajib menyampaikan hasil analisis tahap awal secara cepat, tepat waktu dan berkala kepada Pelaksana Utama."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pemerintah Kabupaten/Kota dan Pemerintah Gampong dapat melakukan tata kelola dan analisis Data sesuai kebutuhan dan ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "nomor": 6,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "pengumpulan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "pengolahan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "verifikasi dan validasi;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "penggunaan; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "penyebarluasan Data dan Informasi Publik."
+                        }
+                      ],
+                      "teks": "Tata kelola dan analisis Data dan Informasi sebagaimana dimaksud pada ayat (1) terdiri atas:"
+                    },
+                    {
+                      "nomor": 7,
+                      "teks": "Penyelenggara SIAT yang melanggar ketentuan sebagaimana dimaksud pada ayat (3) dan ayat (4), dikenai sanksi administratif sesuai ketentuan peraturan perundang-undangan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Pengumpulan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "30",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1)",
+                      "isi": [
+                        {
+                          "teks": "Cukup Jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2)",
+                      "isi": [
+                        {
+                          "teks": "Cukup Jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (3)",
+                      "isi": [
+                        {
+                          "teks": "Cukup Jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (4)",
+                      "isi": [
+                        {
+                          "teks": "Cukup Jelas."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (5)",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “Otorisator Data” adalah pejabat yang mempunyai kewenangan terhadap penyediaan, penyebarluasan, dan keabsahan data berdasarkan ketentuan peraturan perundang-undangan."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pengumpulan Data dilakukan oleh Pelaksana Operasional dengan cara langsung dan tidak langsung."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pengumpulan Data secara langsung sebagaimana dimaksud pada ayat (1) dilakukan melalui sensus, survei dan cara lain sesuai dengan perkembangan ilmu pengetahuan dan teknologi dengan supervisi dari BPS dan BIG sesuai ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Pengumpulan Data secara tidak langsung sebagaimana dimaksud pada ayat (1) dilakukan dengan cara mempergunakan Data yang sudah tersedia di Lembaga Vertikal, Pemerintah Aceh, Pemerintah Kabupaten/Kota, Pemerintah Gampong, perguruan tinggi, pelaku usaha, masyarakat, dan/atau pihak lain."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Data hasil pengumpulan dilengkapi dengan Metadata, agar mudah ditemukan kembali, dikelola, disesuaikan, dan diarsipkan."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pemerintah Aceh, Pemerintah Kabupaten/Kota, Pemerintah Gampong menetapkan penanggungjawab Data sebagai otorisator Data."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "Pengolahan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "31",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Penyelenggara SIAT melakukan pengolahan Data dengan menggunakan Teknologi Informasi."
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "penerimaan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "pengelompokan;"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "penyuntingan;"
+                        },
+                        {
+                          "label": "d",
+                          "teks": "penyandian; dan"
+                        },
+                        {
+                          "label": "e",
+                          "teks": "perekaman/penyimpanan Data."
+                        }
+                      ],
+                      "teks": "Pengolahan Data sebagaimana dimaksud pada ayat (1), dilakukan dengan tahapan:"
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Penerimaan Data sebagaimana dimaksud pada ayat (2) huruf a, dilengkapi dengan Metadata."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pengelompokan sebagaimana dimaksud pada ayat (2) huruf b, Data dilakukan sesuai dengan jenis Data."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Penyuntingan Data sebagaimana dimaksud pada ayat (2) huruf c, dilakukan untuk mendapatkan Data terpilih."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "Penyandian Data sebagaimana dimaksud pada ayat (2) huruf d, dilakukan dengan pemberian kode Data secara digital maupun manual."
+                    },
+                    {
+                      "nomor": 7,
+                      "teks": "Perekamanan/penyimpanan Data sebagaimana dimaksud pada ayat (2) huruf e, dilakukan secara digital maupun manual."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "6",
+              "judul": "Verifikasi dan Validasi",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "32",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Penyelenggara SIAT melakukan verifikasi dan validasi Data untuk memperoleh Data yang valid sesuai dengan metodologi keilmuan."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Penyelenggara SIAT dapat melibatkan BPS dalam melakukan verifikasi dan validasi Data Statistik."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Penyelenggara SIAT dapat melibatkan Badan Perencanaan Pembangunan Daerah Aceh dan BIG dalam melakukan verifikasi dan validasi Spasial."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Penyelenggara SIAT dapat membentuk Tim Teknis dalam melakukan verifikasi dan validasi Data."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "7",
+              "judul": "Penggunaan",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "33",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Penggunaan Data dan Informasi dilakukan dengan dibagipakaikan antar instansi, berdasarkan tujuan, cakupan penyediaan akses dan pemenuhan standar Interoperabilitas Data dan Informasi."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Data dan Informasi sebagaimana dimaksud pada ayat (1) digunakan oleh pengguna Data."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "34",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pengguna Data dapat melakukan permohonan Data dan Informasi melalui mekanisme sebagaimana diatur dalam Qanun Aceh tentang Pengelolaan Keterbukaan Informasi Publik."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pengguna Data sebagaimana dimaksud pada ayat (1) harus menggunakan Data sesuai dengan tujuan permohonan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Setiap pengguna Data yang menggunakan Data tidak sesuai dengan tujuan permohonan, maka dikenai sanksi administrasi sesuai ketentuan peraturan perundang-undangan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "8",
+              "judul": "Penyebarluasan Data dan Informasi Publik",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "35",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Penyebarluasan Data dan Informasi merupakan kegiatan pemberian akses, pendistribusian, dan pertukaran Data dan Informasi."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Penyebarluasan Data dan Informasi sebagaimana dimaksud pada ayat (1) menjadi tanggungjawab Pelaksana Utama melalui Pejabat Pengelola Informasi dan Dokumentasi Pemerintah Aceh."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Mekanisme penyebarluasan Data dan Informasi dilaksanakan sesuai Qanun Aceh tentang Pengelolaan Keterbukaan Informasi Publik."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedelapan",
+          "judul": "Infrastruktur",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "36",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaksana Utama berkewajiban menyediakan infrastruktur sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf g, yang bertujuan untuk meningkatkan efisiensi, keamanan, dan kemudahan integrasi dalam rangka memenuhi kebutuhan penyelenggaraan SIAT bagi internal Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pemerintah Gampong sesuai kebutuhan dan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Pusat Data;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Jaringan Intra pemerintah; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Sistem Penghubung Layanan pemerintah."
+                    }
+                  ],
+                  "teks": "Infrastruktur sebagaimana dimaksud pada ayat (1) terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Infrastruktur sebagaimana dimaksud pada ayat (2) digunakan secara bagipakai antar instansi."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pembangunan dan pengembangan infrastruktur SIAT harus didasarkan pada Arsitektur SIAT Aceh dan/atau Arsitektur SIAT Pemerintah Kabupaten/Kota masing-masing."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Infrastruktur sebagaimana dimaksud pada ayat (2) dibangun dan dikembangkan sesuai kebutuhan dengan berpedoman pada ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesembilan",
+          "judul": "Aplikasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "37",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaksana Utama menyediakan aplikasi sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf h, dalam penyelenggaraan SIAT untuk memberikan layanan sesuai kebutuhan dan ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Aplikasi Umum; dan"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Aplikasi Khusus."
+                    }
+                  ],
+                  "teks": "Aplikasi sebagaimana dimaksud pada ayat (1) terdiri dari:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelaksana Utama memberikan rekomendasi terhadap kelaikan operasi dan kelaikan keamanan aplikasi yang sedang dan/atau akan digunakan oleh Pelaksana Operasional diluar yang disediakan oleh Pelaksana Utama."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pelaksana Operasional wajib mendapatkan persetujuan Pelaksana. Utama dalam pembangunan dan/atau pengembangan aplikasi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesepuluh",
+          "judul": "Keamanan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "38",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan “Kenirsangkalan” adalah aspek keamanan informasi yang menjamin informasi tidak dapat disangkal oleh pihak pengirim maupun penerima."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (7)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (8)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (9)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pelaksana Utama wajib menjaga keamanan sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf i, dalam rangka penyelenggaraan SIAT."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pelaksana Utama membentuk tim teknis dalam melaksanakan penyelenggaraan keamanan SIAT."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "c",
+                      "teks": "ketersediaan;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "keaslian; dan"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "kenirsangkalan sumber daya terkait Data dan Informasi, infrastruktur, aplikasi dan sistem layanan penghubung."
+                    }
+                  ],
+                  "teks": "Keamanan penyelenggaraan SIAT sebagaimana dimaksud pada ayat (1) meliputi penjaminan a. kerahasiaan, b. keutuhan:"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Penjaminan kerahasiaan sebagaimana dimaksud pada ayat (2) huruf a dilakukan melalui penetapan klasifikasi keamanan, pembatasan akses, dan pengendalian keamanan lainnya."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Penjaminan keutuhan sebagaimana dimaksud pada ayat (2) huruf b dilakukan melalui pendeteksian modifikasi."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Penjaminan ketersediaan sebagaimana dimaksud pada ayat (2) huruf c dilakukan melalui penyediaan cadangan dan pemulihan."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Penjaminan keaslian sebagaimana dimaksud pada ayat (2) huruf d dilakukan melalui penyediaan mekanisme verifikasi dan validasi."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Penjaminan kenirsangkalan sebagaimana dimaksud pada ayat (2) huruf e dilakukan melalui penerapan tanda tangan digital dan jaminan pihak ketiga terpercaya melalui penggunaan sertifikat digital."
+                },
+                {
+                  "nomor": 9,
+                  "teks": "Pelaksana Operasional harus menerapkan keamanan penyelenggaraan SIAT sesuai ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesebelas",
+          "judul": "Layanan",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Umum",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "39",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Layanan SIAT sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf j, berbasis elektronik."
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "layanan administrasi pemerintahan; dan"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "layanan publik."
+                        }
+                      ],
+                      "teks": "Layanan SIAT sebagaimana dimaksud pada ayat (1) terdiri dari:"
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Layanan administrasi pemerintahan sebagaimana dimaksud pada ayat (2) huruf a merupakan layanan yang mendukung tata laksana internal birokrasi dalam rangka meningkatkan kinerja dan akuntabilitas Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pemerintah Gampong."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Layanan publik sebagaimana dimaksud pada ayat (2) huruf b merupakan layanan yang mendukung pelaksanaan pelayanan publik di Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pemerintah Gampong."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Layanan Administrasi Pemerintahan Berbasis Elektronik",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "40",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Penyelenggara SIAT wajib membangun dan mengembangkan layanan administrasi pemerintahan berbasis elektronik."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Layanan administrasi pemerintahan sebagaimana dimaksud pada ayat (1) meliputi layanan yang mendukung kegiatan di bidang perencanaan, penganggaran, keuangan, pengadaan barang dan jasa, kepegawaian, kearsipan, pengelolaan barang milik Negara, pengawasan, akuntabilitas kinerja, dan layanan lain sesuai dengan kebutuhan internal birokrasi pemerintahan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Layanan administrasi pemerintahan, diterapkan dengan pembangunan dan/atau pengembangan Aplikasi Umum."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Layanan Publik",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "41",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas."
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Penyelenggara SIAT wajib membangun dan mengembangkan layanan publik berbasis elektronik."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Layanan publik berbasis elektronik sebagaimana dimaksud pada ayat (1) dapat dikembangkan sesuai dengan kebutuhan pelayanan publik di Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pemerintah Gampong."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Layanan publik sebagaimana dimaksud pada ayat (2), diterapkan dengan menggunakan Aplikasi Umum."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Dalam hal layanan publik sebagaimana dimaksud pada ayat (2) memerlukan Aplikasi Khusus, Pemerintah Aceh, Pemerintah Kabupaten/Kota, dan/atau Pemerintah Gampong dapat melakukan pembangunan dan pengembangan Aplikasi Khusus."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pembangunan dan/atau pengembangan Aplikasi Khusus sebagaimana dimaksud pada ayat (4) dilakukan di bawah koordinasi Pelaksana Utama."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "SUMBER DAYA MANUSIA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "42",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penyelenggaraan SIAT memerlukan sumberdaya manusia yang memiliki kompetensi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota berkewajiban menyediakan sumber dana untuk peningkatan kompetensi sumberdaya manusia Penyelenggara SIAT."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "INSENTIF DAN DISINSENTIF",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Insentif",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "43",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh memberikan insentif kepada Penyelenggara SIAT sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bentuk insentif sebagaimana dimaksud pada ayat (1) berupa bantuan keuangan dan/atau penghargaan lainnya."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Disinsentif",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "44",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah Aceh dapat memberikan disinsentif kepada Penyelenggara SIAT sesuai ketentuan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Bentuk disinsentif sebagaimana dimaksud pada ayat (1) dapat berupa teguran atau bentuk lainnya."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "KOORDINASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "45",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pelaksana Utama melakukan koordinasi penyelenggaraan SIAT dengan Lembaga Vertikal, Pemerintah Kabupaten/Kota dan para Pemangku Kepentingan untuk pembangunan dan pelayanan di Aceh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "KERJASAMA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "46",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam rangka penyelenggaraan SIAT, Pemerintah Aceh dapat mengadakan kerja sama yang saling menguntungkan."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pemerintah daerah lainnya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pihak ketiga; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "lembaga pemerintah dan non pemerintah di luar negeri sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ],
+              "teks": "Kerja sama sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Pemerintah Aceh dengan:"
+            },
+            {
+              "nomor": 3,
+              "teks": "Kerjasama sebagaimana dimaksud pada ayat (2) di tuangkan dalam bentuk kesepakatan atau kerjasama sesuai dengan peraturan-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PEMBINAAN DAN PENGAWASAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "47",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Gubernur melakukan pembinaan dan pengawasan terhadap penyelenggaraan SIAT kepada SKPA, Pemerintah Kabupaten/Kota dan Pemerintah Gampong."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembinaan dan Pengawasan sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Pelaksana Utama."
+            },
+            {
+              "nomor": 3,
+              "teks": "Dalam melaksanakan pembinaan dan pengawasan sebagaimana dimaksud pada ayat (1) dapat dibentuk Tim."
+            },
+            {
+              "nomor": 4,
+              "teks": "Tim sebagaimana dimaksud pada ayat (3) ditetapkan dengan Keputusan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PERAN SERTA MASYARAKAT",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Hak Masyarakat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "48",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap Orang berhak memperoleh pemberdayaan di bidang Teknologi Informasi, Sistem Informasi dan Data."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemberdayaan di bidang Teknologi Informasi, Sistem Informasi dan Data dilaksanakan secara adil dan transparan dengan tetap memperhatikan keistimewaan dan kekhususan Aceh."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Peran Serta Masyarakat",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "49",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Setiap Orang dapat berperan serta dalam penyelenggaraan SIAT."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "50",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas."
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Penyelenggaran SIAT dilakukan dengan melibatkan peran serta masyarakat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Setiap Orang."
+                },
+                {
+                  "nomor": 3,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "penyusunan rencana induk SIAT;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penyebarluasan informasi;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "pembaharuan Data; dan"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "pelaksanaan SIAT."
+                    }
+                  ],
+                  "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (2) dilakukan dalam hal :"
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Peran serta masyarakat sebagaimana dimaksud pada ayat (3) dapat dilakukan dalam bentuk pemberian usulan, tanggapan, pengajuan keberatan, saran perbaikan dan/atau bantuan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "SENGKETA INFORMASI",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "51",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemohon Informasi Publik dapat mengajukan penyelesaian sengketa Informasi Publik kepada Komisi Informasi sesuai dengan Qanun Aceh tentang Pengelolaan Keterbukaan Informai Publik."
+            },
+            {
+              "nomor": 2,
+              "teks": "Komisi Informasi harus melakukan penyelesaian sengketa Informasi Publik sesuai dengan Qanun Aceh tentang Pengelolaan Keterbukaan Informai Publik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "52",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "APBA; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "sumber dana lainnya yang sah dan tidak mengikat."
+                }
+              ],
+              "teks": "Pembiayaan penyelenggaraan SIAT bersumber pada:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "53",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pembiayaan pembangunan dan pengembangan infrastruktur telekomunikasi di Gampong dapat bersumber dari dana infrastruktur telekomunikasi/Jaringan Intra pemerintah yang bersumber dari pendapatan negara bukan pajak dari sektor telekomunikasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "54",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pada saat Qanun ini mulai berlaku, semua Qanun Aceh, Peraturan Gubernur, dan kebijakan lainnya yang diterbitkan oleh Pemerintah Aceh serta kelembagaan yang berhubungan dengan pemanfaatan Integrasi Sistem Informasi, Interoperabilitas Data, dan Keterbukaan Informasi Publik dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Qanun ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "55",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas."
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Qanun ini dengan penempatannya dalam Lembaran Aceh.",
+  "penjelasan_umum": [
+    "Berdasarkan Konsideran menimbang huruf d Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, menyebutkan “Penyelenggaraan pemerintahan dan pelaksanaan pembangunan di Aceh belum dapat sepenuhnya mewujudkan kesejahteraan rakyat, keadilan serta pemajuan, pemenuhan, dan perlindungan hak asasi manusia sehingga Pemerintahan Aceh perlu dikembangkan dan dijalankan berdasarkan prinsip-prinsip kepemerintahan yang baik.”",
+    "Berikutnya, Pemerintahan Aceh diberi kewenangan melaksanakan urusan wajib dalam lingkup Aceh, urusan wajib lainnya yang merupakan pelaksanaan keistimewaan Aceh, dan urusan Pemerintahan Aceh yang bersifat pilihan sebagaimana diatur dalam Pasal 16 ayat (1), ayat (2) dan ayat (3) Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh. Pelaksanaan 3 (tiga) urusan dimaksud ditujukan untuk memberikan pelayanan yang seluas-luasnya kepada masyarakat. Salah satunya, Pemerintah Aceh harus menyelenggarakan pemenuhan hak atas Informasi Publik dalam pembangunan dan pelayanan publik. Pemenuhan tersebut sebagai upaya Pemerintah Aceh untuk meningkatkan partisipasi publik dalam setiap tahapan pembangunan.",
+    "Upaya yang dilakukan Pemerintah Aceh dimaksud sesuai dengan asas pelayanan publik berdasarkan Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik. Berdasarkan ketentuan Pasal 2 ayat (1) Undang-Undang Keterbukaan Informasi Publik mengatur bahwa setiap Informasi Publik bersifat terbuka dan dapat diakses oleh setiap pengguna Informasi. Berikutnya, pada ayat (3) menyebutkan bahwa Informasi Publik harus dapat diperoleh oleh semua pihak dengan cepat dan tepat waktu, biaya ringan dan cara sederhana.",
+    "Pengelolaan Informasi Publik yang baik mengharuskan tersedianya Data yang akurat dan valid. Data sangat diperlukan dalam proses pembangunan, mulai tahap perencanaan hingga pelaksanaan pembangunan.",
+    "Untuk menghasilkan perencanaan pembangunan yang berkualitas dan pengendalian pembangunan yang efektif, diperlukan adanya Interoperabilitas dan pengelolaan Data yang akurat, mutakhir, lengkap, akuntabel, dinamis, handal, mudah diakses dan berkelanjutan. Data tersebut harus didukung dengan analisis yang mendalam, tajam, dan komprehensif. Dengan kata lain, pengelolaan Data dan Informasi Publik secara baik menjadi kebutuhan mendesak, terutama untuk kepentingan pembangunan menuju masyarakat sejahtera, adil dan makmur.",
+    "Selain itu, pengelolaan sistem Informasi dan Data yang parsial selama ini menyebabkan hambatan dalam penyusunan perencanaan dan pelaksanaan pembangunan. Misalnya hambatan dalam penyajian Data dan Informasi yang tepat, akurat dan benar tentang jumlah masyarakat miskin, anak putus sekolah, angka kemiskinan dan jumlah pengangguran, termasuk luasan lahan pertanian yang produktif dan terlantar. Sehingga berdampak pada kesalahan analisis penyusunan perencanaan dan pelaksanaan program yang tidak tepat sasaran.",
+    "Pada sisi lain, Pemerintah Aceh pada Tahun 2017-2022 mengagendakan program unggulan sebagai solusi terhadap permasalahan di atas. Salah satu program unggulan yaitu melaksanakan pelayanan publik yang mudah, cepat, berkualitas dan berkeadilan melalui SIAT.",
+    "SIAT diartikan sebagai kegiatan terpadu dan mengikat dalam pengembangan pengelolaan Informasi dan database di Aceh. Sistem Informasi ini digunakan untuk pengambilan keputusan/kebijakan semua sektor pembangunan dan pelayanan masyarakat dengan seluruh Informasi yang berguna untuk pembangunan dan pelayanan secara efektif, efisien, ekonomis serta menjadi acuan perencanaan pembangunan pada setiap tingkatan pemerintahan.",
+    "SIAT memiliki 3 (tiga) kata kunci utama, yaitu Interoperabilitas sistem Informasi, pengelolaan Satu Data dan keterbukaan Informasi Publik.",
+    "Interoperabilitas sistem Informasi adalah upaya Pemerintah Aceh untuk menyediakan sistem Informasi secara terpadu dan terintegrasi dalam pemenuhan dan penggunaan Data/database terhadap berbagai layanan yang berbasis Teknologi Informasi.",
+    "Melalui layanan aplikasi sistem Informasi terpadu dan terintegrasi diharapkan proses pengelolaan Data seperti menambahkan Data, menghapus Data dan mengubah Data cukup dilakukan melalui satu pintu aplikasi saja.",
+    "Sedangkan pengelolaan Satu Data dimaksudkan untuk proses perencanaan pembangunan untuk mewujudkan bank Data yang terpadu dan terintegrasi dalam sebuah portal Data daerah dengan format terbuka.",
+    "Portal Data tersebut diharapkan menjadi acuan bersama oleh seluruh lembaga pemerintahan dan nonpemerintah di Aceh. Berikutnya, untuk pemenuhan hak publik terhadap Informasi dilaksanakan melalui layanan keterbukaan Informasi Publik.",
+    "Ketersediaan sistem Informasi yang terpadu, pengelolaan Data serta pelayanan Informasi Publik yang efektif diharapkan meningkatnya peran Pemerintah Aceh dalam pelaksanaan pembangunan serta meningkatnya partisipasi publik melalui pemenuhan hak atas Informasi Publik."
+  ],
+  "putusan_mk": [],
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "30 Desember 2020 / 15 Jumadil Awal 1442",
+      "jabatan": "GUBERNUR ACEH",
+      "nama": "NOVA IRIANSYAH"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "25 Mei 2021 / 13 Syawal 1442",
+      "jabatan": "SEKRETARIS DAERAH ACEH",
+      "nama": "TAQWALLAH"
+    }
+  }
+}

@@ -1,0 +1,4107 @@
+{
+  "id": "perda-11-6-2008",
+  "slug": "perda-11-6-2008",
+  "format": 1,
+  "jenis": "Peraturan Daerah",
+  "nomor": "6",
+  "tahun": 2008,
+  "wilayah": "11",
+  "daerah": "Aceh",
+  "sebutan": "Qanun Aceh Nomor 6 Tahun 2008",
+  "judul": "Penyelenggaraan Administrasi Kependudukan",
+  "singkatan": "Qanun Aceh 6/2008 Administrasi Kependudukan",
+  "lembaran_negara": "Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2008 Nomor 06, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 16",
+  "sumber": "Diolah dari salinan resmi (PDF) di JDIH Pemerintah Aceh. Teks wajib dicek ulang terhadap salinan resmi.",
+  "pdf_resmi": [
+    {
+      "judul": "Qanun Aceh Nomor 6 Tahun 2008",
+      "peran": "naskah",
+      "url": "https://jdih.acehprov.go.id/dih/detail/4cbe020e-3b82-4240-857f-8a56b22500c9"
+    }
+  ],
+  "status": {
+    "berlaku": true,
+    "catatan": "Berlaku sejak 21 Juli 2008.",
+    "perubahan": []
+  },
+  "konsideran": {
+    "pembuka": [
+      "BISMILLAHIRRAHMANIRRAHIM",
+      "DENGAN RAHMAT ALLAH YANG MAHA KUASA",
+      "GUBERNUR ACEH,"
+    ],
+    "menimbang": [
+      "bahwa dalam rangka pelaksanaan ketentuan Pasal 16 ayat (1) huruf l dan ayat (4), dan Pasal 212 Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan, dipandang perlu pengaturan lebih lanjut penyelenggaraan pelayanan administrasi kependudukan;",
+      "bahwa dalam upaya memberikan perlindungan, kepastian, dan pengakuan terhadap status hukum atas setiap peristiwa kependudukan dan peristiwa penting serta peristiwa penting lainnya yang dialami oleh setiap penduduk, perlu tertib administrasi pelayanan pendaftaran penduduk dan pencatatan sipil;",
+      "bahwa berdasarkan fatwa Majelis Permusyawaratan Ulama Provinsi Aceh tanggal 21 November 2006 penyelenggaraan Administrasi Kependudukan (Al-Idaratus Sukkaniyah) merupakan tuntutan Syari’at Islam yang harus dilaksanakan di Aceh;",
+      "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c perlu membentuk Qanun tentang Administrasi Kependudukan;"
+    ],
+    "mengingat": [
+      "Undang-Undang Nomor 24 Tahun 1956 tentang Pembentukan Daerah Otonom Propinsi Atjeh dan Perubahan Peraturan Pembentukan Propinsi Sumatra Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 1092);",
+      "Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 1 Tambahan Lembaran Negara Republik Indonesia Nomor 3019);",
+      "Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 1989 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3400) sebagai mana telah diubah dengan Undang-Undang Nomor 3 Tahun 2006 tentang Perubahan atas Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 4611);",
+      "Undang-Undang Nomor 9 tahun 1992 tentang Keimigrasian (Lembaga Negara Republik Indonesia Tahun 1992 Nomor 33, Tambahan Lembaran Negara Republik Indonesia Nomor 3474);",
+      "Undang-Undang Nomor 44 Tahun 1999 tentang Penyelenggaraan Keistimewaan Propinsi Daerah Istimewa Aceh (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 172, Tambahan Lembaran Negara Republik Indonesia Nomor 3893);",
+      "Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintah Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);",
+      "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 4389);",
+      "Undang-Undang Nomor 12 Tahun 2006 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 4634);",
+      "Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 4674);",
+      "Peraturan Pemerintah Nomor 9 tahun 1975 tentang Pelaksanaan Undang-undang Nomor 1 tahun 1974 tentang Perkawinan (Lembaran Negara Republik Indonesia Tahun 1975 Nomor 12, Tambahan Lembaran Negara Republik Indonesia Nomor 3050);",
+      "Peraturan Pemerintah Nomor 37 Tahun 2007 tentang Pelaksanaan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 80, Tambahan Lembaran Negara Republik Indonesia Nomor 4736;",
+      "Peraturan Presiden Republik Indonesia Nomor 25 Tahun 2008 tentang Persyaratan dan Tata Cara Pendaftaran Penduduk dan Pencatatan Sipil;",
+      "Peraturan Menteri Dalam Negeri Nomor 8 Tahun 2005 tentang Pedoman Penyelenggaraan dan Pendaftaran Penduduk dan Pencatatan Sipil di daerah;",
+      "Qanun Aceh Nomor 10 Tahun 2002 tentang Peradilan Syariat Islam (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2002 Nomor 14, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 4);",
+      "Qanun Nomor 3 Tahun 2007 tentang Tata Cara Pembentukan Qanun (Lembaran Daerah Nanggroe Aceh Darussalam Tahun 2007 Nomor 03, Tambahan Lembaran Daerah Nanggroe Aceh Darussalam Nomor 03);"
+    ],
+    "persetujuan": [
+      "Dengan Persetujuan Bersama",
+      "DEWAN PERWAKILAN RAKYAT ACEH",
+      "dan",
+      "GUBERNUR ACEH"
+    ],
+    "memutuskan": "QANUN ACEH TENTANG PENYELENGGARAAN ADMINISTRASI KEPENDUDUKAN."
+  },
+  "isi": [
+    {
+      "jenis": "bab",
+      "nomor": "I",
+      "judul": "KETENTUAN UMUM",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "1",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "1",
+                  "angka": [
+                    {
+                      "label": "2",
+                      "teks": "Penduduk adalah setiap orang, baik warga negara Indonesia maupun orang asing yang bertempat tinggal di wilayah Provinsi Aceh;"
+                    },
+                    {
+                      "label": "3",
+                      "teks": "Penduduk Aceh adalah setiap orang yang bertempat tinggal secara menetap di Aceh tanpa membedakan suku, ras, agama, dan keturunan."
+                    },
+                    {
+                      "label": "4",
+                      "teks": "Gubernur adalah Kepala Pemerintah Aceh yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur, dan adil."
+                    },
+                    {
+                      "label": "5",
+                      "teks": "Bupati/Walikota adalah kepala pemerintahan daerah kabupaten/kota yang dipilih melalui suatu proses demokratis yang dilakukan berdasarkan asas langsung, umum, bebas, rahasia, jujur dan adil."
+                    },
+                    {
+                      "label": "6",
+                      "teks": "Camat adalah pemimpin dan koordinator penyelenggaraan pemerintahan di wilayah kerja kecamatan yang dalam pelaksanaan tugasnya memperoleh pelimpahan kewenangan pemerintahan dari Bupati/Walikota untuk menangani sebagian urusan otonomi daerah, dan menyelenggarakan tugas umum pemerintahan."
+                    },
+                    {
+                      "label": "7",
+                      "teks": "Keuchik atau nama lain adalah kepala pemerintah gampong yang dipilih secara langsung dari dan oleh anggota masyarakat."
+                    },
+                    {
+                      "label": "8",
+                      "teks": "Dokumen Kependudukan adalah dokumen resmi yang diterbitkan oleh Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota, Kantor Urusan Agama Kecamatan, Mahkamah Syar’iyah Kab/Kota yang mempunyai kekuatan hukum sebagai alat bukti autentik yang dihasilkan dari pelayanan Pendaftaran Penduduk dan Pencatatan Sipil dan peristiwa penting lainnya."
+                    },
+                    {
+                      "label": "9",
+                      "teks": "Data Kependudukan adalah data perseorangan dan/atau data agregat yang terstruktur sebagai hasil dari kegiatan Pendaftaran Penduduk dan Pencatatan Sipil dan peristiwa penting lainnya."
+                    },
+                    {
+                      "label": "10",
+                      "teks": "Pendaftaran penduduk adalah pencatatan biodata penduduk, pencatatan atas pelaporan Peristiwa kependudukan dan pendataan penduduk rentan Administrasi Kependudukan serta penerbitan Dokumen Kependudukan berupa kartu identitas atau surat keterangan kependudukan."
+                    },
+                    {
+                      "label": "11",
+                      "teks": "Peristiwa Kependudukan adalah kejadian yang dialami penduduk yang harus dilaporkan karena membawa akibat terhadap penerbitan dan perubahan kartu keluarga, kartu tanda penduduk dan atau surat keterangan kependudukan lainnya meliputi pindah datang perubahan alamat serta status tinggal terbatas, status izin tinggal sementara menjadi tinggal tetap."
+                    },
+                    {
+                      "label": "12",
+                      "teks": "Nomor Induk Kependudukan, selanjutnya disingkat NIK, adalah nomor identitas Penduduk yang bersifat unik atau khas, tunggal dan melekat pada seseorang yang terdaftar sebagai penduduk Indonesia."
+                    },
+                    {
+                      "label": "13",
+                      "teks": "Kartu Keluarga, selanjutnya disingkat KK, adalah kartu identitas keluarga yang memuat data tentang nama, susunan dan hubungan dalam keluarga, serta identitas anggota keluarga."
+                    },
+                    {
+                      "label": "14",
+                      "teks": "Kartu Tanda Penduduk selanjutnya disingkat KTP, adalah identitas resmi Penduduk sebagai bukti diri yang diterbitkan oleh Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota yang berlaku di seluruh wilayah Negara Kesatuan Republik Indonesia."
+                    },
+                    {
+                      "label": "15",
+                      "teks": "Pencatatan Sipil adalah pencatatan Peristiwa Penting yang dialami oleh seseorang dalam register Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota."
+                    },
+                    {
+                      "label": "16",
+                      "teks": "Pejabat Pencatatan Sipil adalah pejabat yang melakukan pencatatan peristiwa penting yang dialami seseorang pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota yang pengangkatannya sesuai dengan ketentuan Peraturan Perundang-undangan."
+                    },
+                    {
+                      "label": "17",
+                      "teks": "Pejabat Pencatat Peristiwa Penting lainnya adalah pejabat yang melakukan pencatatan peristiwa penting yang dialami oleh umat Islam pada Kantor Urusan Agama Kecamatan dan Mahkamah Syar’iyah Kab/Kota."
+                    },
+                    {
+                      "label": "18",
+                      "teks": "Peristiwa Penting adalah kejadian yang dialami oleh seseorang meliputi kelahiran, kematian, lahir mati, perkawinan, perceraian, pengangkatan anak, pengakuan anak, perubahan nama, dan perubahan status kewarganegaraan."
+                    },
+                    {
+                      "label": "19",
+                      "teks": "Peristiwa Penting Lainnya adalah kejadian yang dialami oleh seseorang meliputi perwalian, masuk agama Islam, pembatalan perkawinan dan ruju'."
+                    },
+                    {
+                      "label": "20",
+                      "teks": "Pembatalan perkawinan adalah tindakan Pengadilan/Mahkamah Syar’iyah yang berupa keputusan yang menyatakan perkawinan yang dilakukan itu tidak sah."
+                    },
+                    {
+                      "label": "21",
+                      "teks": "Ruju' adalah pernyataan melnjutkan hubungan suami isteri selama masih dalam masa iddah akibat dari talak rajji' yang dilakukan dihadapan pegawai pencatan nikah atau pembantu pencatat nikah yang mewilayahi tempat tinggal suami isteri."
+                    },
+                    {
+                      "label": "22",
+                      "teks": "Orang Asing adalah orang bukan warga negara Indonesia."
+                    },
+                    {
+                      "label": "23",
+                      "teks": "Izin Tinggal Terbatas adalah izin tinggal yang diberikan kepada orang asing untuk tinggal di wilayah Aceh dalam jangka waktu yang terbatas sesuai dengan ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "label": "24",
+                      "teks": "Izin Tinggal Tetap adalah izin tinggal yang diberikan kepada orang asing untuk tinggal menetap di wilayah Aceh sesuai dengan ketentuan peraturan perundang-undangan."
+                    },
+                    {
+                      "label": "25",
+                      "teks": "Petugas Registrasi adalah Pegawai Negeri Sipil yang diberi tugas dan tanggungjawab memberikan pelayanan pelaporan Peristiwa Kependudukan dan Peristiwa Penting, peristiwa penting lainnya serta pengelolaan dan penyajian Data Kependudukan di gampong."
+                    },
+                    {
+                      "label": "26",
+                      "teks": "Kantor Urusan Agama Kecamatan (KUA Kec.) adalah satuan kerja yang melaksanakan pencatatan nikah, talak, cerai dan ruju' pada tingkat kecamatan bagi penduduk yang beragama Islam."
+                    },
+                    {
+                      "label": "27",
+                      "teks": "Unit Pelaksana Teknis Dinas Kependudukan dan Pencatatan Sipil, selanjutnya disingkat UPT Dinas Kependudukan dan Pencatatan Sipil adalah satuan kerja perangkat daerah Kabupaten/Kota di tingkat kecamatan yang melaksanakan pelayanan pencatatan sipil dan peristiwa penting lainnya dengan kewenangan menerbitkan akta."
+                    },
+                    {
+                      "label": "28",
+                      "teks": "Mahkamah Syar’iyah Aceh dan Mahkamah Syar’iyah Kabupaten/Kota adalah pengadilan selaku pelaksanaan kekuasaan kehakiman dalam lingkungan peradilan agama yang merupakan bagian dari sistem peradilan nasional."
+                    },
+                    {
+                      "label": "29",
+                      "teks": "Pemerintahan Gampong atau nama lain adalah pemerintahan yang terdiri dari keuchik atau nama lain dan badan permusyawaratan gampong yang disebut tuha peuet atau nama lain."
+                    }
+                  ],
+                  "teks": "Administrasi kependudukan adalah rangkaian kegiatan penataan dan penertiban dalam penerbitan dokumen dan data kependudukan melalui pendaftaran penduduk, pencatatan sipil, Pencatatan Perkawinan bagi umat Islam, pengelolaan informasi administrasi kependudukan serta pendayagunaan hasilnya untuk pelayanan publik dan pembangunan:"
+                }
+              ],
+              "teks": "Dalam qanun ini yang dimaksud dengan :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "II",
+      "judul": "ASAS DAN TUJUAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "2",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "asas keislaman;"
+                },
+                {
+                  "label": "b",
+                  "teks": "asas kebangsaan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "asas keadilan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "asas persamaan kedudukan dalam hukum;"
+                },
+                {
+                  "label": "e",
+                  "teks": "asas ketertiban dan kepastian hukum;"
+                },
+                {
+                  "label": "f",
+                  "teks": "asas partisipasi;"
+                },
+                {
+                  "label": "g",
+                  "teks": "asas kemanfaatan;"
+                },
+                {
+                  "label": "h",
+                  "teks": "asas transparansi; dan"
+                },
+                {
+                  "label": "i",
+                  "teks": "asas karakteristik Aceh."
+                }
+              ],
+              "teks": "Pelayanan administrasi kependudukan diselenggarakan berlandaskan pada :"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "3",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "kepastian status hukum setiap penduduk;"
+                },
+                {
+                  "label": "b",
+                  "teks": "perlindungan terhadap hak-hak penduduk;"
+                },
+                {
+                  "label": "c",
+                  "teks": "tertib administrasi kependudukan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengelolaan informasi administrasi kependudukan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "jaminan pelayanan terhadap hak-hak penduduk."
+                }
+              ],
+              "teks": "Administrasi kependudukan dilaksanakan dengan tujuan untuk :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "III",
+      "judul": "PENDUDUK ACEH",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "4",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang lahir di Aceh, juga termasuk anak temuan dan anak yang dipungut/diadopsi oleh penduduk Aceh."
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (4)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Orang Aceh adalah setiap individu yang lahir di Aceh atau memiliki garis keturunan Aceh baik yang ada di Aceh maupun di luar Aceh dan mengakui dirinya sebagai orang Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Orang Aceh sebagaimana dimaksud pada ayat (1) terdiri dari etnik Aceh, Alas, Gayo, Aneuk Jame, Kluet, Simeulue, Singkil dan Tamiang."
+            },
+            {
+              "nomor": 3,
+              "teks": "Garis keturunan sebagaimana dimaksud pada ayat (1) di Aceh menganut garis keturunan bapak dan/atau ibu."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pengakuan diri sebagai orang Aceh sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Qanun."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "5",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Penduduk Aceh adalah setiap orang yang bertempat tinggal secara menetap di Aceh tanpa membedakan suku, ras, agama dan keturunan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Penduduk Aceh sebagaimana dimaksud pada ayat (1) terdiri dari orang Aceh dan para pendatang yang bertempat tinggal secara menetap di Aceh."
+            },
+            {
+              "nomor": 3,
+              "teks": "Para pendatang sebagaimana dimaksud pada ayat (2) adalah orang yang tidak termasuk dalam kategori sebagaimana dimaksud dalam Pasal 4 ayat (1) dan ayat (2)."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "6",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah, Pemerintah Aceh, dan Pemerintah Kabupaten/Kota mengakui, menghormati, dan melindungi keanekaragaman etnik di Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh dan Pemerintah Kabupaten/Kota mengakui dan melindungi hak setiap kelompok etnik yang ada di Aceh untuk diperlakukan setara dalam bidang Politik, ekonomi, sosial, dan budaya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IV",
+      "judul": "HAK DAN KEWAJIBAN PENDUDUK",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "7",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "dokumen kependudukan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "perlakuan yang sama dalam pelayanan Pendaftaran Penduduk dan Pencatatan Sipil dan pelayanan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "c",
+                  "teks": "perlindungan atas data pribadi;"
+                },
+                {
+                  "label": "d",
+                  "teks": "kepastian hukum atas kepemilikan dokumen kependudukan; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "informasi tentang data hasil Pendaftaran Penduduk dan Pencatatan Sipil dan pelayanan peristiwa penting lainnya atas dirinya dan/atau keluarganya."
+                }
+              ],
+              "teks": "Setiap penduduk berhak mendapatkan pelayanan untuk memperoleh :"
+            },
+            {
+              "nomor": 2,
+              "teks": "Setiap penduduk berhak mendapatkan ganti rugi dan pemulihan nama baik sebagai akibat kesalahan dalam Pendaftaran Penduduk dan Pencatatan Sipil serta penyalahgunaan data pribadi oleh Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota dan penjabat pencatat peristiwa penting lainnya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "8",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap penduduk atau keluarganya wajib melaporkan peristiwa kependudukan, peristiwa penting dan peristiwa penting lainnya yang dialaminya kepada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota, Kantor Urusan Agama Kecamatan melalui pemerintah gampong atau nama lain."
+            },
+            {
+              "nomor": 2,
+              "teks": "Kewajiban melaporkan sebagaimana dimaksud pada ayat (1) dengan memenuhi persyaratan kelengkapan administrasi yang diperlukan dalam pendaftaran penduduk dan pencatatan sipil dan peristiwa penting lainnya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "V",
+      "judul": "KEWENANGAN PEMERINTAH ACEH DAN KABUPATEN/KOTA Bahagian Pertama Pemerintah Aceh",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "9",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinasi penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pemberian bimbingan, supervisi, dan konsultasi pelaksanaan pendaftaran penduduk dan pencatatan sipil dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pembinaan dan sosialisasi penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pengelolaan dan penyajian data kependudukan dan peristiwa penting lainnya; dan"
+                },
+                {
+                  "label": "e",
+                  "teks": "koordinasi pengawasan atas penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya."
+                }
+              ],
+              "teks": "Pemerintah Aceh berkewajiban dan bertanggungjawab menyelenggarakan urusan pelayanan administrasi kependudukan, peristiwa penting dan peristiwa penting lainnya, dengan kewenangan meliputi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Pemerintah Aceh menyelenggarakan urusan pelayanan administrasi kependudukan sebagaimana dimaksud pada ayat (1) sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "10",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Kewenangan Pemerintah Aceh dalam pelayanan administrasi kependudukan sebagaimana dimaksud dalam Pasal 9 ayat (1) diselenggarakan oleh Dinas Kependudukan dan Catatan Sipil Aceh."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "11",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "dengan instansi vertikal, lembaga pemerintah non departemen dan Lembaga Peradilan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "antar kabupaten/kota mengenai penyelenggaraan urusan Administrasi Kependudukan dan peristiwa penting lainnya."
+                }
+              ],
+              "teks": "Dalam menyelenggarakan kewenangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a, Dinas Kependudukan dan Catatan Sipil Aceh melaksanakan koordinasi:"
+            },
+            {
+              "nomor": 2,
+              "teks": "Koordinasi sebagaimana dimaksud pada ayat (1) berkaitan dengan perencanaan, pengorganisasian, pelaksanaan, pengawasan dan evaluasi penyelenggaraan Administrasi Kependudukan dan peristiwa penting lainnya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "12",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "memberikan bimbingan teknis pendaftaran penduduk, pencatatan sipil, peristiwa penting lainnya, pengelolaan informasi kependudukan dan pendayagunaan data kependudukan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "melaksanakan supervisi kegiatan verifikasi dan validasi data kependudukan serta penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya; dan"
+                },
+                {
+                  "label": "c",
+                  "teks": "memberikan konsultasi penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya."
+                }
+              ],
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf b, Dinas Kependudukan dan Catatan Sipil Aceh:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "13",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinasi sosialisasi antar instansi vertikal dan lembaga pemerintah non departemen dan lembaga peradilan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kerja sama dengan organisasi kemasyarakatan, lembaga swadaya masyarakat dan perguruan tinggi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "sosialisasi iklan layanan masyarakat melalui media cetak dan elektronik; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "komunikasi, informasi dan edukasi kepada seluruh lapisan masyarakat."
+                }
+              ],
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf c, Dinas Kependudukan dan Catatan Sipil Aceh mengadakan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "14",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengelolaan data kependudukan yang bersifat perseorangan, agregat dan data pribadi; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "penyajian data kependudukan yang valid, akurat dan dapat dipertanggungjawabkan."
+                }
+              ],
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf d , Dinas Kependudukan dan Catatan Sipil Aceh melakukan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "15",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf e, Dinas Kependudukan dan Catatan Sipil Aceh melakukan koordinasi pengawasan antarinstansi terkait."
+            },
+            {
+              "nomor": 2,
+              "teks": "Koordinasi pengawasan sebagaimana dimaksud pada ayat (1) dilakukan melalui rapat koordinasi, konsultasi, pencegahan dan tindakan koreksi. Bahagian Kedua Pemerintah Kabupaten/Kota"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "16",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinasi penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "b",
+                  "teks": "pembentukan perangkat daerah sebagai instansi pelaksana yang tugas dan fungsinya dibidang administrasi kependudukan dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "c",
+                  "teks": "pengaturan teknis penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya sesuai dengan ketentuan peraturan perundang-undangan;"
+                },
+                {
+                  "label": "d",
+                  "teks": "pembinaan dan sosialisasi penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pelaksanaan kegiatan pelayanan kepada masyarakat di bidang administrasi kependudukan dan peristiwa penting lainnya;"
+                },
+                {
+                  "label": "f",
+                  "teks": "penugasan kepada gampong untuk menyelenggarakan sebagian urusan administrasi kependudukan dan peristiwa penting lainnya berdasarkan asas tugas pembantuan;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pengelolaan dan penyajian data kependudukan dan peristiwa penting lainnya; dan"
+                },
+                {
+                  "label": "h",
+                  "teks": "koordinasi pengawasan atas penyelenggaraan administrasi kependudukan dan peristiwa penting lainnya."
+                }
+              ],
+              "teks": "Pemerintah kabupaten/kota berkewajiban dan bertanggung jawab menyelenggarakan urusan pelayanan administrasi kependudukan dan peristiwa penting lainnya, dengan kewenangan meliputi :"
+            },
+            {
+              "nomor": 2,
+              "teks": "Urusan pelayanan administrasi kependudukan pada pemerintah kabupaten/kota diselenggarakan oleh perangkat daerah kabupaten/kota berbentuk Dinas Kependudukan dan Catatan Sipil."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "17",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf a, Dinas Kependudukan dan Catatan Sipil kabupaten/kota mengadakan koordinasi dengan instansi vertikal dan lembaga pemerintah non departemen dan lembaga peradilan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Koordinasi sebagaimana dimaksud pada ayat (1) berkaitan dengan aspek perencanaan, pengorganisasian, pelaksanaan, pengawasan dan evaluasi penyelenggaraan Administrasi Kependudukan dan peristiwa penting lainnya."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "18",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Urusan administrasi kependudukan di kabupaten/kota dilaksanakan oleh Dinas Kependudukan dan Catatan Sipil."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pelaksanaan pencatatan sipil yang meliputi pencatatan peristiwa kelahiran, kematian, perkawinan, perceraian, pengakuan anak di kecamatan tertentu dilakukan oleh UPT Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pelaksanaan pencatatan nikah, talak, cerai dan ruju' bagi yang beragama Islam dan peristiwa penting lainnya dilaksanakan oleh kantor urusan agama kecamatan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "19",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf c, Dinas Kependudukan dan Catatan Sipil kabupaten/kota mengadakan — pengaturan teknis penyelenggaraan — Administrasi Kependudukan dan peristiwa penting lainnya, diatur dengan qanun dan/atau Peraturan Bupati/Walikota berpedoman pada Peraturan Perundang-undangan di bidang Administrasi Kependudukan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "20",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "koordinasi sosialisasi antar instansi vertikal, lembaga pemerintah non departemen dan lembaga peradilan;"
+                },
+                {
+                  "label": "b",
+                  "teks": "kerja sama dengan organisasi kemasyarakatan, lembaga swadaya masyarakat dan perguruan tinggi;"
+                },
+                {
+                  "label": "c",
+                  "teks": "sosialisasi iklan layanan masyarakat melalui media cetak dan elektronik; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "komunikasi, informasi dan edukasi kepada seluruh lapisan masyarakat."
+                }
+              ],
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf d, Dinas Kependudukan dan Catatan Sipil kabupaten/kota mengadakan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "21",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf e, Dinas Kependudukan dan Catatan Sipil kabupaten/kota menyelenggarakan kegiatan pelayanan masyarakat di bidang Administrasi Kependudukan dan peristiwa penting lainnya, dilaksanakan secara terus menerus, cepat dan mudah kepada seluruh penduduk."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "22",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf f, Dinas Kependudukan dan Catatan Sipil kabupaten/kota memberikan penugasan kepada gampong atau nama lain untuk menyelenggarakan sebagian urusan Administrasi — Kependudukan berasaskan tugas pembantuan, disertai pembiayaan, sarana dan prasarana serta sumber daya manusia berdasarkan Peraturan Bupati/Walikota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "23",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "pengelolaan data kependudukan yang bersifat perseorangan, agregat dan data pribadi; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "penyajian data kependudukan yang valid, akurat dan dapat dipertanggungjawabkan:"
+                }
+              ],
+              "teks": "Dalam menyelenggarakan kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf g, Dinas Kependudukan dan Catatan Sipil kabupaten/kota melakukan:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "24",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Kewenangan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf h, Dinas Kependudukan dan Catatan Sipil kabupaten/kota melakukan koordinasi pengawasan antar instansi terkait."
+            },
+            {
+              "nomor": 2,
+              "teks": "Koordinasi pengawasan sebagaimana dimaksud pada ayat (1) dilakukan melalui rapat koordinasi, konsultasi, pencegahan dan tindakan koreksi."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "25",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup Jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "mendaftarkan peristiwa kependudukan dan peristiwa penting;"
+                },
+                {
+                  "label": "b",
+                  "teks": "memberikan pelayanan yang sama dan profesional kepada setiap penduduk atas pelaporan peristiwa kependudukan dan peristiwa penting;"
+                },
+                {
+                  "label": "c",
+                  "teks": "melakukan verifikasi dan validasi data dan informasi yang disampaikan oleh penduduk dalam pelayanan pendaftaran penduduk dan pencatatan sipil."
+                },
+                {
+                  "label": "d",
+                  "teks": "menjamin kerahasiaan dan keamanan data atas peristiwa kependudukan dan peristiwa penting;"
+                },
+                {
+                  "label": "e",
+                  "teks": "menerbitkan dokumen kependudukan; dan"
+                },
+                {
+                  "label": "f",
+                  "teks": "mendokumentasikan hasil pendaftaran penduduk dan pencatatan sipil."
+                }
+              ],
+              "teks": "Dinas Kependudukan dan Catatan Sipil kabupaten/kota melaksanakan administrasi kependudukan dengan kewajiban meliputi:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "26",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Mengumpulkan keterangan dan data yang benar tentang peristiwa kependudukan dan peristiwa penting yang dilaporkan penduduk melalui pemerintah Gampong atau nama lain;"
+                },
+                {
+                  "label": "b",
+                  "teks": "Memperoleh data mengenai peristiwa penting yang dialami penduduk atas dasar putusan atau penetapan pengadilan;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Memberikan keterangan untuk kepentingan penyelidikan, penyidikan, dan pembuktian kepada lembaga peradilan mengenai laporan peristiwa kependudukan dan peristiwa penting; dan"
+                },
+                {
+                  "label": "d",
+                  "teks": "Mengelola dan mendayagunakan informasi hasil pendaftaran penduduk dan pencatatan sipil."
+                }
+              ],
+              "teks": "Kewenangan Dinas Kependudukan dan Catatan Sipil kabupaten/kota dalam melaksanakan urusan administrasi kependudukan, meliputi :"
+            },
+            {
+              "nomor": 2,
+              "teks": "Dinas Kependudukan dan Catatan Sipil kabupaten/kota selain sebagaimana disebutkan pada ayat (1) juga mempunyai kewenangan untuk mendapatkan data hasil pencatatan nikah, talak, cerai dan rujuk bagi penduduk yang beragama Islam dari Kantor Urusan Agama Kecamatan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "27",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Melakukan koordinasi dengan Kantor Departemen Agama kabupaten/kota dan Pengadilan Agama berkaitan dengan pencatatan nikah, talak, cerai dan rujuk bagi penduduk yang beragama Islam yang dilakukan oleh Kanor Urusan Agama Kecamatan; dan"
+                },
+                {
+                  "label": "b",
+                  "teks": "Melakukan supervisi bersama dengan Kantor Departemen Agama kabupaten/kota dan Pengadilan Agama mengenai pelaporan pencatatan sebagaimana dimaksud pada huruf a dalam rangka pembangunan database kependudukan."
+                }
+              ],
+              "teks": "Dalam melaksanakan ketentuan mengenai Administrasi Kependudukan, Dinas Kependudukan dan Catatan Sipil kabupaten/kota berwenang:"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "28",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Teknis pelaksanaan kewenangan kabupaten/kota dalam pelayanan administrasi kependudukan dan catatan sipil diatur lebih lanjut dengan Peraturan Bupati/Walikota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "29",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada setiap kecamatan dibentuk Unit Pelaksana Teknis (UPT) Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "UPT Dinas Kependudukan dan Catatan Sipil kabupaten/kota sebagaimana dimaksud pada ayat (1) bertugas melakukan pelayanan Pendaftaran penduduk dan Pencatatan Sipil."
+            },
+            {
+              "nomor": 3,
+              "huruf": [
+                {
+                  "label": "d",
+                  "teks": "perubahan alamat;"
+                },
+                {
+                  "label": "e",
+                  "teks": "pendaftaran pindah penduduk, pendatang/penduduk sementara dalam dan luar daerah serta luar negeri;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pendaftaran kedatangan penduduk atau pendatang dari dalam dan luar daerah;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pelaporan tamu;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pendaftaran penduduk yang bertransmigrasi;"
+                },
+                {
+                  "label": "i",
+                  "teks": "pendataan penduduk rentan administrasi kependudukan;"
+                },
+                {
+                  "label": "j",
+                  "teks": "penerbitan dokumen kependudukan bagi petugas rahasia khusus. (kewenangan Kabupaten/Kota)"
+                }
+              ],
+              "teks": "Pelayanan Pendaftaran penduduk sebagaimana dimaksud pada ayat (2) meliputi : a menerbitkan dokumen kependudukan, b. pelaporan kelahiran, c. pelaporan kematian:"
+            },
+            {
+              "nomor": 4,
+              "huruf": [
+                {
+                  "label": "b",
+                  "teks": "kematian;"
+                },
+                {
+                  "label": "c",
+                  "teks": "lahir mati;"
+                },
+                {
+                  "label": "d",
+                  "teks": "perkawinan;"
+                },
+                {
+                  "label": "e",
+                  "teks": "perceraian;"
+                },
+                {
+                  "label": "f",
+                  "teks": "pengakuan anak;"
+                },
+                {
+                  "label": "g",
+                  "teks": "pengesahan anak;"
+                },
+                {
+                  "label": "h",
+                  "teks": "pengangkatan anak;"
+                },
+                {
+                  "label": "i",
+                  "teks": "perubahan nama;"
+                },
+                {
+                  "label": "j",
+                  "teks": "perubahan status kewarganegaraan;"
+                },
+                {
+                  "label": "k",
+                  "teks": "pembatalan perkawinan;"
+                },
+                {
+                  "label": "l",
+                  "teks": "penerbitan akta pencatatan sipil;"
+                },
+                {
+                  "label": "m",
+                  "teks": "pembatalan perceraian; dan"
+                },
+                {
+                  "label": "n",
+                  "teks": "peristiwa penting lainnya."
+                }
+              ],
+              "teks": "Pelayanan Pencatatan Sipil sebagaimana dimaksud pada ayat (2) meliputi a. kelahiran:"
+            },
+            {
+              "nomor": 5,
+              "teks": "Pelaksanaan tugas pelayanan Pendaftaran penduduk dan Pencatatan Sipil sebagaimana dimaksud pada ayat (3) dan ayat (4) dilaksanakan berdasarkan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "30",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Ketentuan lebih lanjut mengenai teknis penyelenggaraan kewenangan UPT Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota diatur dengan Peraturan Bupati/Walikota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "31",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pencatatan Sipil yang berkaitan dengan Nikah, Talak, Cerai dan Ruju' bagi penduduk yang beragama Islam diselenggarakan oleh Kantor Urusan Agama Kecamatan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pencatatan Sipil selain yang diatur pada ayat (1) diselenggarakan oleh Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "32",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pada Dinas Kependudukan dan Catatan Sipil kabupaten/kota diangkat Pejabat Pencatatan Sipil (PPS)."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pejabat Pencatatan Sipil (PPS) sebagaimana dimaksud pada ayat (1) diangkat dari Pegawai Negeri Sipil."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pejabat Pencatatan Sipil (PPS) diangkat dan diberhentikan oleh Bupati/Walikota atas usul Kepala Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pejabat Pencatatan Sipil (PPS) mempunyai kewenangan untuk melakukan verifikasi dan validasi data, membuktikan kebenaran pencatatan atas nama jabatannya, mencatat data dalam register akta catatan sipil, dan membuat catatan pinggir pada akta catatan sipil."
+            },
+            {
+              "nomor": 5,
+              "teks": "Kewenangan sebagaimana dimaksud pada ayat (4) juga berlaku untuk Pencatat nikah, talak, cerai, dan ruju' pada Kantor Urusan Agama Kecamatan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "33",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pelayanan administrasi kependudukan pada tingkat gampong dilaksanakan oleh pemerintah gampong."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VI",
+      "judul": "NOMOR INDUK KEPENDUDUKAN (NIK) DAN NOMOR IDENTITAS PENDUDUK SEMENTARA (NIPS)",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Nomor Induk Kependudukan (NIK)",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "34",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap penduduk Aceh wajib memiliki NIK yang berlaku seumur hidup, tidak berubah dan tidak mengikuti perubahan domisili."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "6 (enam) digit pertama merupakan kode wilayah - 2 (dua) digit kode wilayah Provinsi - 2 (dua) digit kode wilayah Kabupaten/Kota - 2 (dua) digit kode wilayah Kecamatan b.6 (enam) digit kedua merupakan tanggal lahir pemegang NIK - 2 (dua) digit tanggal kelahiran - 2 (dua) digit bulan kelahiran - 2 (dua) digit tahun kelahiran C. 4 (empat) digit terakhir merupakan nomor urut penerbitan NIK yang diproses secara otomatis dengan SIAK."
+                    }
+                  ],
+                  "teks": "NIK terdiri dari 16 (enambelas) digit, yaitu:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "NIK diterbitkan oleh Dinas Kependudukan dan Catatan Sipil kabupaten/kota setelah dilakukan pencatatan biodata penduduk, sebagai dasar penerbitan KK, KTP dan dokumen kependudukan lainnya."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "NIK sebagaimana dimaksud pada ayat (1) wajib dicantumkan dalam setiap Dokumen Kependudukan dan dijadikan dasar penerbitan Paspor, Akta Nikah, Surat Izin Mengemudi (SIM), Nomor Pokok Wajib Pajak (NPWP), Polis Asuransi, Sertifikat Hak Atas Tanah, Izin Usaha, Izin Mendirikan Bangunan (IMB), Buku Pemilik Kenderaan Bermotor (BPKB) dan bukti kepemilikan lainnya."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Aceh melakukan koordinasi dengan Pemerintah serta memberikan bimbingan, supervisi, pembinaan dan sosialisasi kepada pemerintah kabupaten/kota dalam proses penerbitan NIK."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Penerbitan NIK sebagaimana dimaksud pada ayat (3), dilakukan setelah biodata penduduk direkam dalam Bank Data Kependudukan Nasional menggunakan Sistem Informasi Administrasi Kependudukan (SIAK)."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Persyaratan dan tata cara untuk mendapatkan NIK diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Nomor Identitas Penduduk Sementara (NIPS)",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "35",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "NIPS diberikan kepada setiap orang, selama yang bersangkutan terdaftar sebagai Penduduk Sementara."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "NIPS dicantumkan dalam dokumen pendaftaran penduduk."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Persyaratan dan tata cara untuk mendapatkan NIPS diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VII",
+      "judul": "PENDAFTARAN PENDUDUK",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Pertama",
+          "judul": "Pendaftaran Peristiwa Kependudukan",
+          "isi": [
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Pelaporan Kelahiran",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "36",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap kelahiran wajib dilaporkan oleh kepala keluarga atau walinya kepada Pemerintah Gampong selambat-lambatnya 30 (tiga puluh) hari, sejak tanggal kelahiran."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Keuchik atau nama lain mengeluarkan Surat Keterangan Kelahiran berdasarkan laporan sebagaimana dimaksud pada ayat (1)."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Surat Keterangan Kelahiran sebagaimana dimaksud pada ayat (2) digunakan sebagai persyaratan untuk pengurusan Akta Kelahiran."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Pelaporan Lahir Mati",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "37",
+                  "penjelasan": [
+                    {
+                      "label": "Ayat (1)",
+                      "isi": [
+                        {
+                          "teks": "Yang dimaksud dengan “lahir mati” adalah kelahiran seorang bayi dari kandungan yang berumur paling sedikit 28 (dua puluh delapan) minggu pada saat dilahirkan tanpa menunjukkan tanda-tanda kehidupan."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Ayat (2)",
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap Lahir Mati wajib dilaporkan oleh kepala keluarga atau walinya kepada keuchik selambat-lambatnya 30 (tiga puluh) hari, sejak tanggal Lahir Mati."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Keuchik mencatat peristiwa Lahir Mati berdasarkan laporan sebagaimana dimaksud pada ayat (1)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Pelaporan Kematian",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "38",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap kematian wajib dilaporkan oleh keluarga, ahli waris atau yang mewakili kepada Pemerintah Gampong selambat-lambatnya 3 (tiga) hari, sejak tanggal kematian."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Keuchik atau nama lain mengeluarkan Surat Keterangan Kematian berdasarkan laporan sebagaimana dimaksud pada ayat (1)."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Surat Keterangan Kematian sebagaimana dimaksud pada ayat (2) digunakan sebagai persyaratan untuk pengurusan Akta Kematian."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Pemerintah gampong melaporkan peristiwa kematian sebagaimana dimaksud pada ayat (1) kepada UPTD selambat-lambatnya 30 (tiga puluh) hari sejak tanggal kematian."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Perubahan Alamat",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "39",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap perubahan alamat penduduk atau penduduk sementara wajib dilaporkan kepada Pemerintah Gampong."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Keuchik atau nama lain melaporkan perubahan alamat penduduk sebagaimana dimaksud pada ayat (1) kepada UPT Dinas Kependudukan dan Catatan Sipil Kabupeten/Kota."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Berdasarkan laporan keuchik, UPT Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota wajib menerbitkan perubahan dokumen pendaftaran penduduk."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Dalam hal terjadi pemekaran wilayah yang menyebabkan perubahan alamat penduduk, pemerintah Aceh melakukan koordinasi dengan pemerintah kabupaten/kota dalam pelaksanaan perubahan dokumen kependudukan tanpa dipungut biaya."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "Pelaporan Pindah Datang",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "40",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pendaftaran pindah datang penduduk dilakukan dengan penerbitan Surat Keterangan Pindah Datang."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Surat Keterangan Pindah Datang antar gampong dalam satu kabupaten/kota ditandatangani oleh keuchik di daerah asal."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Surat Keterangan Pindah Datang antar gampong, antar kabupaten/kota dan antar provinsi ditandatangani oleh keuchik dan mengetahui camat di daerah asal serta dilaporkan oleh penduduk kepada Keuchik atau nama lain di daerah tujuan."
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "penerbitan KK di daerah tujuan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "penerbitan perubahan alamat dalam KTP di daerah tujuan."
+                        }
+                      ],
+                      "teks": "Surat Keterangan Pindah Datang sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) digunakan sebagai dasar:"
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pendaftaran pindah datang penduduk sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) menggunakan formulir surat Keterangan Pindah Datang."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "41",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "antar kabupaten/kota dalam Provinsi Aceh;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "antara Provinsi Aceh dengan provinsi lain dalam wilayah Republik Indonesia."
+                        }
+                      ],
+                      "teks": "Pemerintah Aceh melakukan pengawasan pendaftaran pindah datang penduduk:"
+                    },
+                    {
+                      "nomor": 2,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "antar gampong atau nama lain dalam satu kecamatan;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "antar kecamatan dalam satu kabupaten/kota."
+                        }
+                      ],
+                      "teks": "Pemerintah kabupaten/kota melakukan pengawasan pendaftaran pindah datang penduduk:"
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "42",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Pemerintah kabupaten/kota melakukan koordinasi dengan Pemerintah Aceh dalam pendaftaran pindah datang."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Pendaftaran penduduk Orang Asing dalam wilayah Aceh dilakukan oleh Dinas Kependudukan dan Pencatatan Sipil Kabupaten/Kota dengan berpedoman pada peraturan perundang-undangan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Pemerintah Aceh melakukan pembinaan, monitoring dan evaluasi terhadap pelaksanaan tugas pendaftaran pindah datang dan pendaftaran penduduk Orang Asing oleh pemerintah kabupaten/kota."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "43",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap perpindahan Penduduk Aceh ke luar negeri wajib dilaporkan kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/kota untuk mendapatkan Surat Keterangan Pindah ke Luar Negeri."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Persyaratan dan tata cara untuk mendapatkan Surat Keterangan Pindah ke Luar Negeri sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "6",
+              "judul": "Pelaporan Kedatangan Penduduk dari Luar Negeri",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "44",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap kedatangan Penduduk WNI yang pindah datang dari luar negeri wajib melaporkan kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota selambat-lambatnya 14 (empat belas) hari kerja sejak kedatangan yang bersangkutan di Aceh, untuk mendapatkan Surat Keterangan Datang dari Luar Negeri."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Surat Keterangan Datang dari Luar Negeri sebagaimana dimaksud pada ayat (1) digunakan sebagai dasar penerbitan KK dan KTP yang bersangkutan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Persyaratan dan tata cara untuk mendapatkan Surat Keterangan Datang dari Luar Negeri diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                },
+                {
+                  "jenis": "pasal",
+                  "nomor": "45",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap kedatangan Orang Asing yang memiliki izin tinggal terbatas dan orang asing yang memiliki izin lainnya yang telah berubah status sebagai pemegang izin tinggal terbatas yang hendak bertempat tinggal di Aceh wajib dilaporkan kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota selambat-lambatnya 14 (empat belas) hari kerja sejak diterbitkan izin tinggal terbatas, untuk mendapatkan Surat Keterangan Tempat Tinggal."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Persyaratan dan tata cara untuk mendapatkan Surat Keterangan Tempat Tinggal dari Luar Negeri diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "7",
+              "judul": "Pelaporan Tamu",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "46",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "Setiap Tamu yang berkunjung ke Aceh wajib melapor kepada Keuchik atau nama lain selambat-lambatnya 1 x 24 jam sejak waktu kedatangan untuk mendapatkan Surat Keterangan Pelaporan Tamu."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Terhadap laporan yang diterima oleh keuchik atau nama lain dilaporkan kepada UPT Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota selambat-lambatnya 7 hari kerja sejak menerima laporan."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Ketentuan sebagaimana dimaksud pada ayat (1) juga berlaku untuk tamu antar gampong, antar kecamatan dan antar kabupaten/kota dalam wilayah Aceh."
+                    },
+                    {
+                      "nomor": 4,
+                      "huruf": [
+                        {
+                          "label": "a",
+                          "teks": "anak di bawah umur yang dibawa/beserta orang tua/wali;"
+                        },
+                        {
+                          "label": "b",
+                          "teks": "warga negara asing dalam kepentingan diplomatik; dan"
+                        },
+                        {
+                          "label": "c",
+                          "teks": "alasan kepentingan kedinasan."
+                        }
+                      ],
+                      "teks": "Pelaporan tamu sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) dikecualikan terhadap:"
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pelaksanaan ketentuan sebagaimana dimaksud ayat (1), ayat (2), ayat (3) dan ayat (4) diatur lebih lanjut dalam Peraturan Bupati/Walikota."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pendaftaran Penduduk Transmigrasi",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "47",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap transmigran yang di tempatkan di Aceh wajib dilaporkan kepada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota untuk mendapatkan Surat Keterangan Pindah Datang."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap perpindahan penduduk karena transmigrasi lokal wajib dilaporkan oleh Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota daerah asal kepada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota daerah tujuan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pelaporan sebagaiman dimaksud pada ayat (2) untuk mendapatkan surat keterangan pindah datang."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Persyaratan dan tata cara untuk mendapatkan surat keterangan pindah datang karena transmigrasi atau transmigrasi lokal sebagaimana dimaksud pada ayat (1) dan ayat (3) diatur dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pendaftaran Penduduk Kelompok Rentan Administrasi Kependudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "48",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan Penduduk Rentan Administrasi Kependudukan adalah penduduk yang mengalami hambatan dalam memperoleh dokumen kependudukan yang disebabkan oleh bencana alam dan bencana sosial."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf a",
+                  "isi": [
+                    {
+                      "teks": "Yang dimaksud dengan Pengungsi adalah pengungsi akibat bencana alam dan bencana sosial."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf b",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf c",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf d",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf e",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2) huruf f",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dinas Kependudukan dan Catatan Sipil kabupaten/kota melalui UPT melakukan pendataan Penduduk Rentan Administrasi Kependudukan."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "pengungsi;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "penduduk korban bencana alam, sosial dan politik;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "komunitas terpencil;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "suku terasing;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "orang terlantar termasuk gelandangan, pengemis; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "ketidakmampuan akibat gangguan kesehatan"
+                    }
+                  ],
+                  "teks": "Penduduk Rentan Administrasi Kependudukan sebagaimana dimaksud pada ayat (1) terdiri atas:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah kabupaten/kota melakukan koordinasi dengan Pemerintah Aceh dalam pendataan penduduk rentan administrasi kependudukan sebagaimana dimaksud pada ayat (1) dan ayat (2)."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah kabupaten/kota melakukan pembinaan dan sosialisasi kepada penduduk rentan administrasi kependudukan tentang manfaat administrasi kependudukan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pemerintah Aceh melakukan pembinaan, monitoring dan evaluasi terhadap pelaksanaan tugas pendataan penduduk Rentan Administrasi Kependudukan oleh pemerintah kabupaten/kota"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "VIII",
+      "judul": "PENCATATAN SIPIL",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Pertama",
+          "judul": "Pencatatan Kelahiran",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "49",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Berdasarkan Surat Keterangan Kelahiran dari keuchik sebagaimana dimaksud dalam Pasal 36 ayat (2), kepala keluarga atau walinya wajib mengurus Akta Kelahiran kepada UPT Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota selambat-lambatnya 60 (enam puluh) hari sejak tanggal kelahiran."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (1), pejabat Pencatatan Sipil mencatat pada Register Akta Kelahiran dan menerbitkan Kutipan Akta Kelahiran."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "50",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pencatatan kelahiran terhadap peristiwa kelahiran yang tidak diketahui asal usulnya atau keberadaan orang tuanya, didasarkan pada laporan orang yang menemukan kepada keuchik tempat anak ditemukan dan dilengkapi Berita Acara Pemeriksaan dari kepolisian."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pencatatan sebagaimana dimaksud pada ayat (1) didasarkan pada ketentuan peraturan perundang-undangan dan syariat Islam."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "51",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Pencatatan kelahiran di luar wilayah Negara Kesatuan Republik Indonesia dan pencatatan kelahiran di atas kapal laut atau pesawat terbang dilakukan sesuai dengan ketentuan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "52",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pencatatan kelahiran yang melampaui batas waktu 60 (enam puluh) hari sampai dengan 1 (satu) tahun sejak tanggal kelahiran dilaksanakan setelah mendapat persetujuan kepala Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pencatatan kelahiran yang melampaui batas waktu 1 (satu) tahun dilaksanakan berdasarkan penetapan pengadilan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "53",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pencatatan kelahiran dilakukan oleh Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota sesuai dengan peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah kabupaten/kota melakukan koordinasi dengan Pemerintah Aceh dalam penyelenggarakan tugas pencatatan kelahiran."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah kabupaten/kota melakukan sosialisasi kepada masyarakat tentang manfaat pencatatan kelahiran."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pemerintah Aceh melakukan pembinaan, monitoring dan evaluasi terhadap pelaksanaan tugas pencatatan kelahiran oleh pemerintah kabupaten/kota."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Pencatatan Lahir Mati",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "54",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setelah menerima laporan Lahir Mati sebagaimana dimaksud pada Pasal 37 ayat (2), Keuchik atas nama Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota menerbitkan Surat Keterangan Lahir Mati."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Keuchik berkewajiban mengirim Surat Keterangan Lahir Mati sebagaimana dimaksud pada ayat (1) kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota untuk dilakukan pencatatan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pencatatan Perkawinan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "55",
+              "penjelasan": [
+                {
+                  "label": "Ayat (1)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (2)",
+                  "isi": [
+                    {
+                      "teks": "Setiap perkawinan harus dilangsungkan dihadapan dan di bawah pengawasan Pegawai Pencatat Nikah."
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (3)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (4)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (5)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                },
+                {
+                  "label": "Ayat (6)",
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap perkawinan baik bagi penduduk yang beragama Islam maupun yang beragama lain harus dicatat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pencatatan perkawinan bagi penduduk yang beragama Islam sebagaimana dimaksud pada ayat (1) dilaksanakan oleh pegawai pencatat nikah pada Kantor Urusan Agama Kecamatan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pencatatan perkawinan bagi penduduk yang beragama lain sebagaimana dimaksud pada ayat (1) dilaksanakan oleh pejabat Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Pegawai pencatat nikah pada Kantor Urusan Agama Kecamatan mencatat perkawinan pada Akta Nikah dan menerbitkan Kutipan Akta Nikah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pejabat Pencatatan Sipil mencatat perkawinan pada Register Akta Perkawinan dan menerbitkan Kutipan Akta Perkawinan."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Data hasil pencatatan perkawinan wajib disampaikan oleh Kantor Urusan Agama Kecamatan kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota dalam waktu paling lambat 10 (sepuluh) hari setelah pencatatan perkawinan dilaksanakan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "56",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "perkawinan yang ditetapkan oleh pengadilan/Mahkamah Syari'yah;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "perkawinan Warga Negara Asing yang dilakukan di Aceh atas permintaan Warga Negara Asing yang bersangkutan."
+                    }
+                  ],
+                  "teks": "Pencatatan perkawinan sebagaimana dimaksud dalam Pasal 55 berlaku juga bagi:"
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "57",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pemerintah kabupaten/kota melakukan koordinasi dengan Pemerintah Aceh dalam pelaksanaan pencatatan perkawinan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pemerintah kabupaten/kota melakukan sosialisasi kepada masyarakat tentang manfaat pencatatan perkawinan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemerintah Aceh melakukan pembinaan, monitoring dan evaluasi terhadap pelaksanaan tugas pencatatan perkawinan oleh pemerintah kabupaten/kota."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempat",
+          "judul": "Pencatatan Pembatalan Perkawinan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "58",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pembatalan perkawinan wajib dilaporkan oleh salah satu pasangan suami istri yang mengalami pembatalan perkawinan kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota paling lambat 90 (sembilan puluh) hari setelah putusan pengadilan/Mahkamah Syar’iyah setelah memperoleh kekuatan hukum tetap."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengadilan/Mahkamah Syar’iyah mengirimkan salinan putusan pembatalan perkawinan kepada Dinas Kependudukan dan Pencatatan Sipil Kabupaten/Kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Berdasarkan bukti keputusan Pengadilan, Dinas Kependudukan dan Pencatatan Sipil Kabupaten/Kota mencabut kutipan Akta Perkawinan dari kepemilikan subjek Akta dan mengeluarkan Surat Keterangan Pembatalan Perkawinan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kelima",
+          "judul": "Pencatatan Perceraian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "59",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perceraian yang sah berdasarkan peraturan perundang-undangan wajib dilaporkan oleh pengadilan/Mahkamah Syar’iyah dan pasangan yang beragama Islam kepada Kantor Urusan Agama Kecamatan dan oleh pasangan beragama lainnya kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota setempat paling lambat 60 (enam puluh) hari sejak tanggal perceraian."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pencatatan perceraian yang telah memperoleh putusan Mahkamah Syar’iyah yang berkekuatan hukum tetap bagi penduduk yang beragama Islam dilaksanakan oleh Kantor Urusan Agama Kecamatan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pencatatan perceraian bagi yang beragama lainnya, yang telah memperoleh putusan pengadilan yang berkekuatan hukum tetap, dilaksanakan oleh Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota setempat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (1) pegawai pencatat pada Kantor Urusan Agama Kecamatan mencatat pada Akta Nikah dan Kutipan Akta Nikah atau pejabat Pencatatan Sipil mencatat pada Register Akta Perkawinan dan menerbitkan Kutipan Akta Perkawinan."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pencatatan data sebagaimana dimaksud pada ayat (4) khusus bagi yang beragama Islam tidak memerlukan penerbitan Kutipan Akta Perceraian."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Data hasil pencatatan perceraian wajib disampaikan oleh Kantor Urusan Agama Kecamatan kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota setempat dalam waktu paling lambat 10 (sepuluh) hari setelah pencatatan perceraian dilaksanakan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keenam",
+          "judul": "Pencatatan Ruju'/Pembatalan Perceraian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "60",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Ruju' dilaksanakan di hadapan Pegawai Pencatat Nikah kantor Urusan Agama Kecamatan dan dicatat pada Akta Ruju’."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kantor Urusan Agama Kecamatan sebagaimana dimaksud pada ayat (1) melaporkan kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota setempat paling lambat 30 (tiga puluh) hari sejak Ruju' dilakukan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pembatalan perceraian wajib dilaporkan oleh salah satu pasangan suami istri kepada Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota setempat paling lambat 60 (enam puluh) hari setelah putusan pengadilan tentang pembatalan perceraian mempunyai kekuatan hukum tetap."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (3), Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota setempat mencabut Kutipan Akta Perceraian dari kepemilikan subjek akta dan mengeluarkan Surat Keterangan Pembatalan Perceraian."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Persyaratan dan tata cara pencatatan Ruju'/pembatalan perceraian berpedoman pada ketentuan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketujuh",
+          "judul": "Pencatatan Kematian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "61",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap kematian wajib dilaporkan oleh keluarganya atau yang mewakili kepada keuchik selanjutnya keuchik meneruskan kepada Dinas kependudukan dan Catatan Sipil kabupaten/kota paling lambat 30 (tiga puluh) hari sejak tanggal kematian."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (1) Pejabat Pencatatan Sipil mencatat pada Register Akta Kematian dan menerbitkan Kutipan Akta Kematian."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pencatatan kematian sebagaimana dimaksud pada ayat (2) dilakukan berdasarkan keterangan kematian dari pihak yang berwenang."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Dalam hal terjadi ketidakjelasan keberadaan seseorang karena hilang atau meninggal tetapi tidak ditemukan jenazahnya, pencatatan oleh Pejabat Pencatatan Sipil dilakukan setelah adanya penetapan pengadilan/Mahkamah Syar’iyah."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dalam hal terjadi kematian seseorang yang tidak jelas identitasnya, Dinas Kependudukan dan Catatan Sipil kabupaten/kota melakukan pencatatan kematian berdasarkan keterangan dari kepolisian."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Pencatatan kematian penduduk Aceh yang terjadi di luar wilayah Negara Kesatuan Republik Indonesia dilakukan sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedelapan",
+          "judul": "Pencatatan Pengangkatan Anak",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "62",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pencatatan pengangkatan anak dilaksanakan berdasarkan penetapan Mahkamah Syar’iyah untuk yang beragama Islam dan Pengadilan Negeri untuk penduduk yang beragama lain."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pengangkatan anak tidak memutuskan hubungan darah/nasab antara anak dengan orang tua kandungnya."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pencatatan pengangkatan anak sebagaimana dimaksud pada ayat (1) wajib dilaporkan oleh orang tua angkatnya kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (1), Pejabat Pencatatan Sipil menerbitkan Kutipan Akta Kelahiran paling lambat 30 (tiga puluh) hari setelah diterimanya salinan penetapan Mahkamah Syar’iyah untuk yang beragama Islam dan Pengadilan Negeri untuk penduduk yang beragama lain yang disampaikan oleh orang tua angkatnya."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (3) Pejabat Pencatatan Sipil membuat catatan pinggir pada Register Akta Kelahiran dan kutipan Akta Kelahiran anak yang bersangkutan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesembilan",
+          "judul": "Pencatatan Pengakuan Anak",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "63",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengakuan anak wajib dilaporkan oleh orang tua kepada Dinas Kependudukan dan Pencatatan Sipil paling lambat 30 hari sejak tanggal Surat Pengakuan Anak oleh ayah dan disetujui oleh ibu dari anak yang bersangkutan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kewajiban melapor sebagaimana dimaksud pada ayat (1) dikecualikan bagi orang tua yang agamanya tidak membenarkan pengakuan anak yang lahir diluar hubungan perkawinan yang sah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (1), Pejabat Pencatatan Sipil mencatat pada Register Akta Pengakuan Anak dan menerbitkan Kutipan Akta Pengakuan Anak serta membuat catatan pinggir pada Akta Kelahiran anak yang bersangkutan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesepuluh",
+          "judul": "Pencatatan Pengesahan Anak",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "64",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap pengesahan anak wajib dilaporkan oleh orang tuanya kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota paling lambat 30 hari sejak ayah dan ibu dari anak yang bersangkutan melakukan perkawinan dan mendapatkan Akta Perkawinan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Kewajiban melapor sebagaimana dimaksud pada ayat (1) dikecualikan bagi orang tua yang agamanya tidak membenarkan pengesahan anak yang lahir diluar hubungan perkawinan yang sah."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Berdasarkan laporan pengesahan anak sebagaimana dimaksud pada ayat (1), Pejabat Pencatatan Sipil mencatat pada Register Akta Pengesahan Anak dan membuat catatan pinggir pada Akta Kelahiran anak yang bersangkutan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kesebelas",
+          "judul": "Pencatatan Perubahan Nama",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "65",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pencatatan perubahan nama dilaksanakan oleh Dinas Kependudukan dan Catatan Sipil kabupaten/kota berdasarkan penetapan pengadilan/ Mahkamah Syar'iah di tempat tinggal pemohon."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Pencatatan perubahan nama sebagaimana dimaksud pada ayat (1) wajib dilaporkan kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota oleh orang tuanya atau oleh yang bersangkutan"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (2) Pejabat Pencatatan Sipil menerbitkan Akta Pencatatan Perubahan Nama paling lambat 30 (tiga puluh hari) sejak diterimanya salinan penetapan pengadilan/Mahkamah Syar’iyah oleh pemohon."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (2) Pejabat Pencatatan Sipil membuat catatan pinggir pada Register Akta Pencatatan Sipil dan kutipan Akta Pencatatan Sipil."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keduabelas",
+          "judul": "Masuk Agama Islam",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "66",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap orang yang masuk agama Islam wajib mendaftarkan diri/didaftarkan kepada keuchik atau kepada panitia penyelenggara pensyahadatan tempat yang bersangkutan mengucapkan dua kalimah syahadat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Setiap penduduk yang masuk agama Islam wajib mendaftarkan diri kepada keuchik tempat yang bersangkutan bertempat tinggal."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Panitia penyelenggara pensyahadatan melaporkan perihal peristiwa masuk agama Islam sebagaimana dimaksud pada ayat (1) kepada keuchik setempat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Keuchik mencatat dan meneruskan pencatatan tersebut kepada Dinas Syariat Islam dan Dinas Kependudukan dan Catatan Sipil kabupaten/kota untuk dicatat dan disesuaikan data kependudukannya terkait dengan masuk agama Islam sebagaimana dimaksud pada ayat (1) dan ayat (2)."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dinas Syariat Islam sebagaimana dimaksud pada ayat (4) mengeluarkan surat keterangan masuk agama Islam."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dalam hal terjadi perubahan nama karena masuk agama Islam sebagaimana dimaksud pada ayat (1) dan ayat (2) maka pencatatan perubahan nama dilakukan secara bersamaan pada saat pencatatan masuk agama Islam."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Pencatatan perubahan status agama lainnya berpedoman pada peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketigabelas",
+          "judul": "Pencatatan Perwalian",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "67",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap wali yang telah mendapat penetapan pengadilan/ Mahkamah Syar’iyah wajib melaporkan penetapan perwaliannnya kepada keuchik tempat tinggal anak untuk dicatat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "keuchik setelah melakukan pencatatan sebagaimana dimaksud pada ayat (1) melaporkan kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota untuk dicatat pada register perwalian."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Keempatbelas",
+          "judul": "Pencatatan Perubahan Status Kewarganegaraan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "68",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Perubahan status kewarganegaraan dari warga negara asing menjadi Warga Negara Indonesia yang berdomisili di Aceh wajib dilaporkan oleh Penduduk yang bersangkutan kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota di tempat peristiwa perubahan status kewarganegaraan paling lambat 60 (enam puluh) hari sejak berita acara pengucapan sumpah atau pernyataan janji setia oleh pejabat."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Warga Negara Republik Indonesia asal Aceh yang telah kehilangan kewarganegaraannya akibat konflik atau sebab-sebab lainnya dan telah mendapatkan kembali kewarganegaraan mereka sesuai dengan peraturan perundang-undangan dan berdomisili di Aceh, wajib dicatat pada Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Berdasarkan laporan sebagaimana dimaksud pada ayat (1) dan ayat (2), Pejabat Pencatatan Sipil membuat catatan pinggir pada register akta Pencatatan Sipil dan kutipan akta Pencatatan Sipil."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "69",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Setiap penduduk Aceh yang mengalami perubahan status kewarganegaraan dari Warga Negara Indonesia menjadi Warga Negara Asing di luar negeri yang telah mendapatkan Surat Keterangan Pelepasan Kewarganegaraan Republik Indonesia diberitahukan oleh Perwakilan Republik Indonesia setempat atau Menteri yang berwenang kepada Dinas Kependudukan dan Catatan Sipil Aceh dan kabupaten/kota."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dinas Kependudukan dan Catatan Sipil Kabupaten/kota sebagaimana dimaksud pada ayat (1) berkewajiban untuk meneruskan pemberitahuan kepada keuchik alamat penduduk yang bersangkutan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "70",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": null,
+                  "teks": "Tata cara pencatatan peristiwa penting dan peristiwa pentingnya lainnya sepanjang tidak diatur dalam qanun ini diatur lebih lanjut dalam Peraturan Gubernur."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "IX",
+      "judul": "PENDAFTARAN PENDUDUK DAN PENCATATAN SIPIL SAAT ACEH DALAM KEADAAN DARURAT DAN LUAR BIASA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "71",
+          "penjelasan": [
+            {
+              "label": "Ayat (1)",
+              "isi": [
+                {
+                  "teks": "Yang dimaksud dengan situasi darurat adalah suatu keadaan yang menyebabkan Dinas Kependudukan dan Catatan Sipil tidak dapat menjalankan fungsinya secara normal"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (2)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            },
+            {
+              "label": "Ayat (3)",
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Apabila Aceh dinyatakan dalam keadaan darurat dengan segala tingkatannya berdasarkan peraturan perundang-undangan, pejabat pemegang otoritas pemerintahan pada saat itu membuat surat keterangan mengenai Peristiwa Kependudukan, Peristiwa Penting dan peristiwa penting lainnya sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Surat keterangan sebagaimana dimaksud pada ayat (1) sebagai dasar penerbitan Dokumen Kependudukan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Apabila keadaan sudah dinyatakan pulih, Dinas Kependudukan dan Catatan Sipil kabupaten/kota mendata ulang dengan melakukan pendaftaran penduduk dan pencatatan sipil."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "72",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Dalam hal terjadi keadaan luar biasa sebagai akibat bencana alam, Dinas Kependudukan dan Catatan Sipil kabupaten/kota wajib melakukan pendaftaran penduduk bagi pengungsi dan korban bencana alam."
+            },
+            {
+              "nomor": 2,
+              "teks": "Dinas Kependudukan dan Catatan Sipil kabupaten/kota menerbitkan Surat Keterangan Pengganti Tanda Identitas dan Surat Keterangan Pencatatan Sipil berdasarkan hasil pendaftaran sebagaimana dimaksud pada ayat (1) sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Surat Keterangan Pengganti Tanda Identitas atau Surat keterangan Pencatatan Sipil digunakan sebagai tanda bukti diri dan bahan pertimbangan untuk penerbitan Dokumen Kependudukan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "X",
+      "judul": "SISTEM INFORMASI ADMINISTRASI KEPENDUDUKAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Pengelolaan Informasi Kependudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "73",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengelolaan informasi administrasi kependudukan yang berskala Aceh dilakukan oleh Pemerintah Aceh dan yang berskala kabupaten/kota dilakukan oleh Pemerintah Kabupaten/Kota."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Perekaman data pendaftaran penduduk dan pencatatan sipil ke dalam database kependudukan;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Pengelolaan data, pendaftaran penduduk dan pencatatan sipil; dan"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Penyajian data sebagai informasi data kependudukan untuk kepentingan perumusan kebijakan di bidang pemerintahan dan pembangunan."
+                    }
+                  ],
+                  "teks": "Pengelolan informasi administrasi kependudukan sebagaimana dimaksud pada ayat (1) meliputi:"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pengelolaan sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan melalui pengembangan Sistem Informasi Administrasi Kependudukan (SIAK) sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "74",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Pengelolaan SIAK dilakukan secara berjenjang oleh pemerintah gampong, kecamatan, pemerintah kabupaten/kota dan Pemerintah Aceh."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Keuchik bertugas dan berwenang untuk melakukan pencatatan dan pelaporan data administrasi kependudukan di tingkat gampong."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "UPT Dinas Kependudukan dan Catatan Sipil kabupaten/kotabertugas dan berwenang untuk mengumpulkan dan mengelola data kependudukan dari gampong dan Kantor Urusan Agama yang ada dalam wilayah kecamatan dan berkoordinasi dengan Camat."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "UPT Dinas Kependudukan dan Catatan Sipil kabupaten/kota secara berkala menyampaikan data administrasi kependudukan kepada Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Dinas Kependudukan dan Catatan Sipil kabupaten/kota bertugas dan berwenang untuk mengumpulkan dan mengelola data administrasi kependudukan dari seluruh kecamatan, Pengadilan Negeri dan Mahkamah Syar’iyah yang ada dalam wilayah lingkungan kerjanya."
+                },
+                {
+                  "nomor": 6,
+                  "teks": "Dinas Kependudukan dan Catatan Sipil kabupaten/kota setiap bulan mengirimkan data kependudukan kepada Pemerintah Aceh."
+                },
+                {
+                  "nomor": 7,
+                  "teks": "Pemerintah Aceh bertugas dan berwenang untuk mengumpulkan dan mengelola data administrasi kependudukan dari seluruh kabupaten/kota."
+                },
+                {
+                  "nomor": 8,
+                  "teks": "Pemerintah Aceh setiap bulan mengirimkan data kependudukan kepada menteri yang bertanggung jawab dalam bidang kependudukan dan pancatatan sipil."
+                }
+              ]
+            },
+            {
+              "jenis": "pasal",
+              "nomor": "75",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Seluruh Informasi Kependudukan dikelola dengan sebuah sistem komputerisasi kependudukan."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Data Penduduk yang dihasilkan oleh Sistem Informasi Administrasi Kependudukan dan tersimpan di dalam database kependudukan dimanfaatkan untuk kepentingan perumusan kebijakan di bidang pemerintahan dan pembangunan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Pemanfaatan data Penduduk sebagaimana dimaksud pada ayat (1) harus mendapatkan izin dari Dinas Kependudukan dan Catatan Sipil kabupaten/kota."
+                },
+                {
+                  "nomor": 4,
+                  "teks": "Persyaratan dan tata cara mendapatkan izin sebagaimana dimaksud pada ayat (3) diatur lebih lanjut dalam peraturan Gubernur."
+                },
+                {
+                  "nomor": 5,
+                  "teks": "Pengkajian dan pengembangan Sistem Informasi Administrasi Kependudukan dilakukan oleh Pemerintah Aceh dan pemerintah kabupaten/kota sesuai dengan peraturan perundang-undangan."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XI",
+      "judul": "DATA DAN DOKUMEN KEPENDUDUKAN",
+      "isi": [
+        {
+          "jenis": "bagian",
+          "nomor": "Kesatu",
+          "judul": "Data Kependudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "76",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Data Kependudukan terdiri atas data perseorangan dan/atau data agregat Penduduk."
+                },
+                {
+                  "nomor": 2,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "nomor KK;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "NIK;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "nama lengkap;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "jenis kelamin;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "tempat/tanggal lahir/bulan/tahun lahir;"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "golongan darah;"
+                    },
+                    {
+                      "label": "g",
+                      "teks": "agama/kepercayaan;"
+                    },
+                    {
+                      "label": "h",
+                      "teks": "status perkawinan;"
+                    },
+                    {
+                      "label": "i",
+                      "teks": "status hubungan dalam keluarga;"
+                    },
+                    {
+                      "label": "j",
+                      "teks": "cacat fisik dan/atau mental;"
+                    },
+                    {
+                      "label": "k",
+                      "teks": "pendidikan terakhir;"
+                    },
+                    {
+                      "label": "l",
+                      "teks": "jenis pekerjaan;"
+                    },
+                    {
+                      "label": "m",
+                      "teks": "NIK ibu kandung;"
+                    },
+                    {
+                      "label": "n",
+                      "teks": "nama ibu kandung;"
+                    },
+                    {
+                      "label": "o",
+                      "teks": "NIK ayah;"
+                    },
+                    {
+                      "label": "p",
+                      "teks": "nama ayah;"
+                    },
+                    {
+                      "label": "q",
+                      "teks": "alamat sebelumnya;"
+                    },
+                    {
+                      "label": "r",
+                      "teks": "alamat sekarang;"
+                    },
+                    {
+                      "label": "s",
+                      "teks": "kepemilikan akta kelahiran/surat kenal lahir;"
+                    },
+                    {
+                      "label": "t",
+                      "teks": "nomor akta kelahiran/nomor surat kenal lahir;"
+                    },
+                    {
+                      "label": "u",
+                      "teks": "kepemilikan akta perkawinan/buku nikah;"
+                    },
+                    {
+                      "label": "v",
+                      "teks": "nomor akta perkawinan/buku nikah;"
+                    },
+                    {
+                      "label": "w",
+                      "teks": "tanggal perkawinan;"
+                    },
+                    {
+                      "label": "x",
+                      "teks": "kepemilikan akta perceraian;"
+                    },
+                    {
+                      "label": "y",
+                      "teks": "nomor akta perceraian/surat cerai;"
+                    },
+                    {
+                      "label": "z",
+                      "teks": "tanggal perceraian, dan aa. nomor dan tanggal akta ruju'/pembatalan perceraian."
+                    }
+                  ],
+                  "teks": "Data perseorangan meliputi :"
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Data agregat meliputi himpunan data perseorangan yang berupa data kuantitatif dan data kualitatif."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Kedua",
+          "judul": "Dokumen Kependudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "77",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "huruf": [
+                    {
+                      "label": "a",
+                      "teks": "Biodata Penduduk;"
+                    },
+                    {
+                      "label": "b",
+                      "teks": "Kartu Keluarga;"
+                    },
+                    {
+                      "label": "c",
+                      "teks": "Kartu Tanda Penduduk;"
+                    },
+                    {
+                      "label": "d",
+                      "teks": "Kartu Identitas Pendatang;"
+                    },
+                    {
+                      "label": "e",
+                      "teks": "Surat Keterangan Kependudukan; dan"
+                    },
+                    {
+                      "label": "f",
+                      "teks": "Akta Pencatatan Sipil."
+                    }
+                  ],
+                  "teks": "Dokumen Kependudukan meliputi:"
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "1",
+              "judul": "Biodata Penduduk",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "78",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": null,
+                      "teks": "Biodata Penduduk paling sedikit memuat keterangan tentang nama, tempat dan tanggal lahir, alamat dan jati diri lainnya secara lengkap, serta perubahan data sehubungan dengan Peristiwa Kependudukan, Peristiwa Penting dan peristiwa penting lainnya yang dialami."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "2",
+              "judul": "Kartu Keluarga",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "79",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "KK diberikan kepada setiap Keluarga."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Dalam KK dicatat biodata Kepala Keluarga dan semua anggota keluarga yang memuat keterangan mengenai kolom nomor KK, nama lengkap kepala keluarga dan anggota keluarga, NIK, jenis kelamin, alamat, tempat lahir, tanggal lahir, agama, pendidikan, pekerjaan, status perkawinan, status hubungan dalam keluarga, kewarganegaraan, dokumen imigrasi, nama orang tua."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Keterangan mengenai kolom agama sebagaimana dimaksud pada ayat (2) bagi penduduk yang agamanya belum diakui sebagai agama berdasarkan ketentuan peraturan perundang-undangan atau bagi penghayat kepercayaan tidak diisi, tetapi tetap dilayani dan dicatat dalam database kependudukan."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "KK dibedakan menjadi KK WNI dan KK WNA."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Anggota keluarga dalam sesuatu keluarga yang berbeda kewarganegaraannya dicatat dalam satu KK mengikuti KK Kepala Keluarganya."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "KK dijadikan dasar penerbitan dokumen kependudukan lainnya."
+                    },
+                    {
+                      "nomor": 7,
+                      "teks": "Nomor KK berlaku untuk selamanya, kecuali terjadi perubahan kepala keluarga."
+                    },
+                    {
+                      "nomor": 8,
+                      "teks": "Perubahan susunan keluarga dalam KK wajib dilaporkan kepada Dinas Kependudukan dan Catatan Sipil paling lambat 30 (tigapuluh) hari kerja sejak terjadinya perubahan."
+                    },
+                    {
+                      "nomor": 9,
+                      "teks": "Pedoman persyaratan dan tata cara untuk mendapatkan KK sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "3",
+              "judul": "Kartu Tanda Penduduk",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "80",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "KTP wajib dimiliki oleh setiap penduduk Aceh yang telah berusia 17 tahun ke atas atau sebelumnya pernah menikah."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "Setiap penduduk Aceh yang telah berusia 17 tahun dan/atau sebelumnya telah menikah berhak mendapat pelayanan yang baik untuk mendapat KTP."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "KTP sebagaimana dimaksud ayat (1) diberikan atas permohonan penduduk yang telah berusia 17 tahun ke atas atau sebelumnya pernah menikah."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Setiap penduduk hanya memiliki 1 (satu) KTP dan harus dibawa pada saat bepergian."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "KTP dibedakan antara KTP WNI dan KTP WNA."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "Kewajiban memiliki KTP sebagaimana dimaksud pada ayat (1), dilakukan selambat-lambatnya dalam jangka waktu 14 (empat belas) hari kerja sejak yang bersangkutan menjadi penduduk, atau telah mencapai usia 17 tahun atau sejak tanggal perkawinan jika kawin di bawah usia 17 tahun."
+                    },
+                    {
+                      "nomor": 7,
+                      "teks": "KTP berlaku 5 (lima) tahun bagi WNI dan untuk WNA disesuaikan dengan masa berlaku izin tinggal tetap. Bagi KTP yang telah habis masa berlakunya, dalam jangka waktu 14 (empat belas) hari kerja yang bersangkutan wajib melaporkan kembali kepada keuchik dan diteruskan kepada Dinas Kependudukan dan Catatan Sipil untuk diberikan KTP baru."
+                    },
+                    {
+                      "nomor": 8,
+                      "teks": "Penduduk Warga Negara Indonesia yang bertempat tinggal tetap di Aceh dan telah berusia 60 tahun diberikan KTP seumur hidup."
+                    },
+                    {
+                      "nomor": 9,
+                      "teks": "KTP diterbitkan oleh pemerintah kabupaten/kota dan ditandatangani oleh pejabat Dinas Kependudukan dan Catatan Sipil. (J0) Pedoman persyaratan dan tata cara untuk mendapatkan KTP diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "4",
+              "judul": "Kartu Identitas Penduduk Aceh Sementara (KIPAS)",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "81",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "KIPAS wajib dimiliki oleh Penduduk Sementara WNI dari luar Aceh dan WNA yang telah berusia 17 tahun ke atas atau sebelumnya pernah menikah."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "bagi penduduk sementara sebagaimana dimaksud pada ayat (1) berhak memperoleh KIPAS dari Dinas Kependudukan dan Catatan Sipil."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "KIPAS terdiri dari KIPAS WNI dan KIPAS WNA."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Setiap penduduk sementara WNI dan WNA hanya memiliki 1 (satu) KIPAS dan harus dibawa pada saat bepergian."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Bagi penduduk sementara yang berusia di bawah 17 tahun dicatat dalam Buku Penduduk Sementara dan diterbitkan Surat Keterangan susunan keluarga Penduduk Sementara."
+                    },
+                    {
+                      "nomor": 6,
+                      "teks": "Kewajiban memiliki KIPAS sebagaimana dimaksud pada ayat (1), dilaksanakan selambat-lambatnya 30 (tigapuluh) hari kerja sejak tanggal yang bersangkutan datang dari daerah bagi WNI dan sejak tanggal izin tinggal terbatas dari Imigrasi bagi WNA."
+                    },
+                    {
+                      "nomor": 7,
+                      "teks": "Pedoman persyaratan dan tata cara untuk mendapatkan KIPAS sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "jenis": "paragraf",
+              "nomor": "5",
+              "judul": "Surat Keterangan Tinggal Sementara (SKTS)",
+              "isi": [
+                {
+                  "jenis": "pasal",
+                  "nomor": "82",
+                  "penjelasan": [
+                    {
+                      "label": null,
+                      "isi": [
+                        {
+                          "teks": "Cukup jelas"
+                        }
+                      ]
+                    }
+                  ],
+                  "riwayat": [],
+                  "ayat": [
+                    {
+                      "nomor": 1,
+                      "teks": "SKTS wajib dimiliki oleh WNI yang bertempat tinggal sementara dalam Provinsi Aceh."
+                    },
+                    {
+                      "nomor": 2,
+                      "teks": "bagi penduduk tinggal sementara sebagaimana dimaksud pada ayat (1) berhak memperoleh SKTS dari keuchik."
+                    },
+                    {
+                      "nomor": 3,
+                      "teks": "Bagi penduduk yang bertempat tinggal sementara yang berusia di bawah 17 tahun dicatat dalam Buku Penduduk Sementara dan diterbitkan Surat Keterangan susunan keluarga penduduk tinggal sementara."
+                    },
+                    {
+                      "nomor": 4,
+                      "teks": "Kewajiban memiliki SKTS sebagaimana dimaksud pada ayat (1), dilaksanakan selambat-lambatnya 5 (lima) hari kerja sejak tanggal yang bersangkutan datang dari daerah asalnya."
+                    },
+                    {
+                      "nomor": 5,
+                      "teks": "Pedoman persyaratan dan tata cara untuk mendapatkan SKTS sebagaimana dimaksud pada ayat (1) diatur dalam peraturan Gubernur."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "jenis": "bagian",
+          "nomor": "Ketiga",
+          "judul": "Pendayagunaan Dokumen dan Data Kependudukan",
+          "isi": [
+            {
+              "jenis": "pasal",
+              "nomor": "83",
+              "penjelasan": [
+                {
+                  "label": null,
+                  "isi": [
+                    {
+                      "teks": "Cukup jelas"
+                    }
+                  ]
+                }
+              ],
+              "riwayat": [],
+              "ayat": [
+                {
+                  "nomor": 1,
+                  "teks": "Dokumen Kependudukan menjadi syarat utama bagi masyarakat untuk mengakses pelayanan publik."
+                },
+                {
+                  "nomor": 2,
+                  "teks": "Dokumen Kependudukan menjadi syarat utama bagi masyarakat untuk memperoleh dan melaksanakan hak-hak penduduk sesuai peraturan perundang-undangan."
+                },
+                {
+                  "nomor": 3,
+                  "teks": "Data Kependudukan dipergunakan untuk bahan penyusunan kebijakan Aceh dan kebijakan kabupaten/kota."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XII",
+      "judul": "PERLINDUNGAN DATA DAN DOKUMEN KEPENDUDUKAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "84",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Data dan dokumen kependudukan wajib disimpan dan dilindungi pemerintah Aceh dan Kabupaten/Kota."
+            },
+            {
+              "nomor": 2,
+              "teks": "Dinas Kependudukan dan Catatan Sipil Kabupaten/Kota atas persetujuan Gubernur Aceh berwenang mengelola, memasukkan, menyimpan, membaca, merubah, meralat dan menghapus, serta menggandakan data dan dokumen kependudukan setelah melakukan verifikasi secara berjenjang."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pengelolaan data dan informasi kependudukan sebagaimana dimaksud dalam Pasal 73, Pasal 74 dan Pasal 75 mencakup pula jaminan kerahasiaan dan keamanan mengenai Data Pribadi penduduk."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pedoman dan mekanisme pengelolaan data dan informasi kependudukan diatur dalam peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "85",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Data pribadi penduduk yang dihasilkan oleh Sistem Informasi Administrasi Kependudukan wajib dilindungi."
+            },
+            {
+              "nomor": 2,
+              "huruf": [
+                {
+                  "label": "a",
+                  "teks": "Nomor KK;"
+                },
+                {
+                  "label": "b",
+                  "teks": "NIK;"
+                },
+                {
+                  "label": "c",
+                  "teks": "Tanggal bulan dan tahun lahir;"
+                },
+                {
+                  "label": "d",
+                  "teks": "Keterangan tentang kecacatan fisik dan/atau mental;"
+                },
+                {
+                  "label": "e",
+                  "teks": "NIK ibu kandung;"
+                },
+                {
+                  "label": "f",
+                  "teks": "NIK ayah kandung; dan"
+                },
+                {
+                  "label": "g",
+                  "teks": "Beberapa isi catatan Peristiwa Penting dan Peristiwa Penting Lainnya."
+                }
+              ],
+              "teks": "Data pribadi Penduduk yang wajib dilindungi sebagaimana dimaksud pada ayat (1) meliputi :"
+            },
+            {
+              "nomor": 3,
+              "teks": "Data pribadi sebagaimana dimaksud pada ayat (2) disimpan dan dilindungi kerahasiannya oleh Pemerintah Aceh dan Kabupaten/Kota."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "86",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Data kependudukan yang boleh diakses secara terbuka hanya data dalam bentuk terkompilasi."
+            },
+            {
+              "nomor": 2,
+              "teks": "Data pribadi penduduk hanya boleh diakses untuk kepentingan dan kondisi tertentu dengan mempertimbangkan kepentingan yang tidak merugikan penduduk tersebut, dan/atau dengan persetujuan penduduk yang bersangkutan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Akses data pribadi penduduk sebagaimana dimaksud pada ayat (2) mengikuti norma, standar dan prosedur sebagaimana diatur dalam peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIII",
+      "judul": "PEMBIAYAAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "87",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pembiayaan penyelenggaraan administrasi kependudukan dibebankan pada Anggaran Pendapatan dan Belanja Negara (APBN), Anggaran Pendapatan dan Belanja Aceh (APBA), dan Anggaran Pendapatan dan Belanja Kabupaten/Kota (APBK)."
+            },
+            {
+              "nomor": 2,
+              "teks": "Pembiayaan sebagaimana dimaksud pada ayat (1) digunakan untuk membiayai penyelenggaraan administrasi kependudukan sesuai dengan wewenang dan tanggung jawab masing-masing tingkat pemerintahan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Pemerintah Aceh menanggung biaya pelayanan administrasi kependudukan sesuai dengan kewenangannya sebagaimana dimaksud dalam Pasal 9."
+            },
+            {
+              "nomor": 4,
+              "teks": "Pemerintah kabupaten/kota menanggung biaya pelayanan administrasi kependudukan sesuai dengan kewenanganya sebagaimana dimaksud dalam pasal 16."
+            },
+            {
+              "nomor": 5,
+              "teks": "Pembiayaan jaringan komunikasi data dalam pelaksanaan SIAK dari gampong ke kecamatan, dari kecamatan ke kabupaten/kota dan dari kabupaten/kota ke provinsi menjadi beban APBK, sedangkan dari Pemerintah Aceh ke Pemerintah menjadi beban APBA."
+            },
+            {
+              "nomor": 6,
+              "teks": "Ketentuan sebagaiman dimaksud pada ayat (3), ayat (4) dan ayat (5) diatur lebih lanjut dalam peraturan Gubernur."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "88",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pemerintah Aceh dan pemerintah kabupaten/kota dapat menerima dana hibah dari pihak ketiga yang sifatnya tidak mengikat untuk pemajuan Sistem Administrasi Kependudukan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XIV",
+      "judul": "SANKSI ADMINISTRATIF",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "89",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Setiap penduduk yang tidak melaporkan peristiwa kependudukan, peristiwa penting dan peristiwa penting lainnya yang dialaminya kepada pejabat yang berwenang dalam batas waktu sebagaimana ditentukan dalam qanun ini dikenakan sanksi administratif berupa denda sesuai dengan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 2,
+              "teks": "Setiap penduduk Warga Negara Indonesia yang bepergian tidak membawa KTP dikenakan denda administratif sebanyak Rp 50.000 (lima puluh ribu Rupiah)."
+            },
+            {
+              "nomor": 3,
+              "teks": "Setiap Warga Negara Asing Tinggal Tetap di Aceh yang berpergian tidak membawa KTP/KIPAS dikenakan denda administratif sebanyak Rp 100.000 (seratus ribu Rupiah)."
+            },
+            {
+              "nomor": 4,
+              "teks": "Denda adminstratif sebagaimana dimaksud pada ayat (2) dan ayat (3) merupakan pendapatan kabupaten/kota dan disetor ke kas umum kabupaten/kota pada pos penerimaan lain-lain."
+            },
+            {
+              "nomor": 5,
+              "teks": "Prosedur dan tata cara pelaksanaan denda administratif sebagaimana dimaksud pada ayat (2) dan ayat (3) diatur dalam Peraturan Gubernur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XV",
+      "judul": "KETENTUAN PIDANA",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "90",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pelanggaran terhadap Qanun ini dapat dikenakan sanksi pidana sesuai dengan ketentuan peraturan perundang-undangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVI",
+      "judul": "KETENTUAN PERALIHAN",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "91",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Semua dokumen kependudukan yang telah diterbitkan atau telah ada pada saat qanun ini diundangkan dinyatakan tetap berlaku."
+            },
+            {
+              "nomor": 2,
+              "teks": "Semua dokumen kependudukan yang rusak atau hilang dapat diganti dengan dokumen kependudukan baru sesuai dengan ketentuan peraturan perundang-undangan."
+            },
+            {
+              "nomor": 3,
+              "teks": "Semua peristiwa perkawinan/pernikahan yang dilakukan pada masa konflik dinyatakan sah dan dapat diterbitkan akta perkawinan/nikah."
+            },
+            {
+              "nomor": 4,
+              "teks": "Ketentuan sebagaimana dimaksud ayat (1) dikecualikan untuk KK dan KTP sampai dengan batas waktu berlakunya atau diterbitkannya KK dan KTP yang sesuai dengan ketentuan qanun ini."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "92",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": 1,
+              "teks": "Pemerintah kabupaten/kota paling lambat dalam waktu 1 (satu) tahun sejak qanun ini diundangkan wajib memberikan NIK kepada setiap penduduk Aceh."
+            },
+            {
+              "nomor": 2,
+              "teks": "Semua instansi Pemerintah Aceh dan pemerintah kabupaten/kota wajib menjadikan NIK sebagai dasar penerbitan/dalam menerbitkan dokumen sebagaimana dimaksud dalam Pasal 34 ayat (4)."
+            },
+            {
+              "nomor": 3,
+              "teks": "KTP seumur hidup yang pada waktu qanun ini diundangkan sudah mempunyai NIK dinyatak tetap berlaku, dan KTP yang belum mempunyai NIK harus disesuaikan dengan ketentuan qanun ini."
+            },
+            {
+              "nomor": 4,
+              "teks": "KTP yang belum mengacu pada ketentuan qanun ini dinyatakan tetap berlaku sampai dengan batas waktu berakhirnya masa berlaku KTP."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "93",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Dinas Kependudukan dan Catatan Sipil harus sudah dibentuk atau diseragamkan sebutan nomenklaturnya paling lambat 1 (satu) tahun sejak Qanun ini diundangkan"
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "94",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Pembentukan UPT Dinas Kependudukan dan Catatan Sipil kabupaten/kota sebagaimana dimaksud dalam Pasal 29 ayat (1), dilakukan paling lambat 2 (dua) tahun sejak qanun ini diundangkan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jenis": "bab",
+      "nomor": "XVII",
+      "judul": "KETENTUAN PENUTUP",
+      "isi": [
+        {
+          "jenis": "pasal",
+          "nomor": "95",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Hal-hal yang belum diatur dalam qanun ini, sepanjang menyangkut kewenangan Pemerintah Aceh diatur lebih lanjut dalam Peraturan Gubernur dan sepanjang menyangkut kewenangan pemerintah kabupaten/kota diatur lebih lanjut dalam Peraturan Bupati/Walikota sesuai dengan peraturan perundang-undangan."
+            }
+          ]
+        },
+        {
+          "jenis": "pasal",
+          "nomor": "96",
+          "penjelasan": [
+            {
+              "label": null,
+              "isi": [
+                {
+                  "teks": "Cukup jelas"
+                }
+              ]
+            }
+          ],
+          "riwayat": [],
+          "ayat": [
+            {
+              "nomor": null,
+              "teks": "Qanun ini mulai berlaku pada tanggal diundangkan."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "penjelasan_umum": [
+    "Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh dan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan, mengamanahkan agar administrasi kependudukan yang meliputi pendaftaran penduduk dan pencatatan sipil, dilaksanakan dengan tertib dan pasti. Pelaksanaan ini dimaksudkan untuk melindungi status/hak-hak sipil dari setiap penduduk sebagai upaya untuk mewujudkan kesejahteraannya.",
+    "Kewenangan dan pengaturan administrasi kependudukan dilaksanakan pada tingkat nasional, provinsi dan kabupaten/kota.",
+    "Adanya Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh, yang didalamnya juga mengatur masalah kependudukan menyebabkan perlunya pengaturan dan kewenangan pelaksanaan administrasi kependudukan, dilakukan dengan membentuk Qanun Aceh tentang Pelayanan Administrasi Kependudukan.",
+    "Dalam Qanun Aceh ini diatur berbagai hal yang meliputi asas-asas dan tujuan, hak dan kewajiban penduduk, instansi pelaksana, pendaftaran penduduk, pencatatan sipil serta sistim informasi dan administrasi kependudukan.",
+    "Pengaturan dengan Qanun Aceh ini dimaksudkan untuk mengatur dan mempertegas kewenangan serta untuk adanya keseragaman dan kepastian dalam pelaksanaan administrasi kependudukan diseluruh Provinsi Nanggroe Aceh Darussalam."
+  ],
+  "lampiran": [],
+  "penutup": "Agar setiap orang mengetahuinya, memerintahkan pengundangan qanun ini dengan penempatannya dalam Lembaran Daerah Provinsi Nanggroe Aceh Darussalam.",
+  "pengesahan": {
+    "disahkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "18 Juli 2008 / 15 Rajab 1429",
+      "jabatan": "GUBERNUR NANGGROE ACEH DARUSSALAM",
+      "nama": "IRWANDI YUSUF"
+    },
+    "diundangkan": {
+      "tempat": "Banda Aceh",
+      "tanggal": "21 Juli 2008 / 18 Rajab 1429",
+      "jabatan": "SEKRETARIS DAERAH NANGGROE ACEH DARUSSALAM",
+      "nama": "HUSNI BAHRI TOB"
+    }
+  }
+}
